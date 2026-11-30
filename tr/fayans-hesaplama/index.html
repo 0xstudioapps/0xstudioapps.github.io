@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fayans Hesaplama – Kaç Kutu Seramik Gerekir? | 0X Studio</title>
+<meta name="description" content="Ücretsiz fayans ve seramik hesaplama: oda ve karo ölçüsünü girin; kaç karo ve kaç kutu gerektiğini, kesilecek karoları, yapıştırıcı ve derz dolgusunu döşeme çizimiyle görün.">
+<link rel="canonical" href="https://0xstudioapps.github.io/tr/fayans-hesaplama/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/tile-calculator/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/fayans-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/tile-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Fayans Hesaplama">
+<meta property="og:description" content="Ücretsiz fayans ve seramik hesaplama: oda ve karo ölçüsünü girin; kaç karo ve kaç kutu gerektiğini, kesilecek karoları, yapıştırıcı ve derz dolgusunu döşeme çizimiyle görün.">
+<meta property="og:url" content="https://0xstudioapps.github.io/tr/fayans-hesaplama/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/layplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Fayans Hesaplama", "url": "https://0xstudioapps.github.io/tr/fayans-hesaplama/", "description": "Ücretsiz fayans ve seramik hesaplama: oda ve karo ölçüsünü girin; kaç karo ve kaç kutu gerektiğini, kesilecek karoları, yapıştırıcı ve derz dolgusunu döşeme çizimiyle görün.", "inLanguage": "tr", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Tile</span></a>
+    <nav class="langs" aria-label="Dil"><a href="/en/tile-calculator/" hreflang="en" lang="en">EN</a><a href="/tr/fayans-hesaplama/" hreflang="tr" lang="tr" aria-current="page">TR</a></nav>
+  </header>
+
+  <h1>Fayans Hesaplama</h1>
+  <p class="lead">Odanın ve karonun ölçüsünü girin. Kaç karo ve kaç kutu almanız gerektiğini, hangi karoların kesileceğini ve her karonun nereye geleceğini görün. Ücretsiz, üyelik yok, ölçüleriniz cihazınızdan çıkmaz.</p>
+
+  <section class="card" aria-labelledby="room-h">
+    <div class="card-title">
+      <h2 id="room-h">Oda (zemin ya da duvar)</h2>
+      <div class="seg" id="units" role="group" aria-label="Birim"><button type="button" data-unit="mm">mm</button><button type="button" data-unit="cm">cm</button><button type="button" data-unit="in">in</button></div>
+    </div>
+    <div class="sheet-dims">
+      <label class="f"><span>Uzunluk (<span data-unit-label>cm</span>)</span><input type="text" id="rl" inputmode="decimal" autocomplete="off"></label>
+      <span class="x">×</span>
+      <label class="f"><span>Genişlik (<span data-unit-label>cm</span>)</span><input type="text" id="rw" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="tile-h">
+    <div class="card-title"><h2 id="tile-h">Karo</h2></div>
+    <div class="sheet-dims">
+      <label class="f"><span>Uzunluk (<span data-unit-label>cm</span>)</span><input type="text" id="tl" inputmode="decimal" autocomplete="off"></label>
+      <span class="x">×</span>
+      <label class="f"><span>Genişlik (<span data-unit-label>cm</span>)</span><input type="text" id="tw" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    <div class="chips" id="presets" role="group" aria-label="Yaygın karo ölçüleri"></div>
+    <div class="opts">
+      <label class="f"><span>Desen</span><select id="pattern"><option value="straight">Düz</option><option value="half">Şaşırtmalı, 1/2</option><option value="third">Şaşırtmalı, 1/3</option></select></label>
+      <label class="f"><span>Başlangıç</span><select id="start"><option value="auto">Otomatik (ince parça kalmasın)</option><option value="corner">Köşeden</option><option value="center">Ortadan</option></select></label>
+      <label class="f"><span>Derz (mm)</span><input type="text" id="joint" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Kutudaki adet</span><input type="text" id="perbox" inputmode="numeric" autocomplete="off"></label>
+      <label class="f"><span>Yedek (%)</span><input type="text" id="breakage" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Sonuç</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-buy">–</b><span>Alınacak karo</span></div>
+      <div class="stat"><b id="r-boxes">–</b><span>Kutu</span></div>
+      <div class="stat"><b id="r-area">–</b><span id="r-area-l">m²</span></div>
+      <div class="stat"><b id="r-cut">–</b><span>Kesilen karo</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Bu hesaplayıcı için JavaScript gerekir.</p></noscript>
+    <div class="sheets" id="plan"></div>
+    <p class="list" id="extra"></p>
+    <div class="share"><button type="button" class="btn ghost" id="share">Bu planı paylaş</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/layplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">0X Tile Android&#x27;e geliyor</h2><p>0X Cut&#x27;ı yapan ekipten</p></div>
+    </div>
+    <ul><li>L şekilli odalar, kapı, pencere ve duş teknesi boşlukları</li><li>Artık karoların kullanımıyla kutu hesabı</li><li>Yapıştırıcı, derz dolgusu ve maliyet</li><li>İnternetsiz çalışır, işlerinizi saklar</li></ul>
+    <a class="btn" href="https://www.instagram.com/0xstudioapps/">Çıkışı kaçırmamak için takip edin</a>
+    <p class="fine">O zamana kadar ücretsiz 0X Cut uygulaması sunta ve MDF kesim planı çıkarır.</p>
+  </section>
+
+  <article>
+<h2>Fayans hesaplama nasıl kullanılır</h2>
+    <ol>
+      <li><b>Odayı girin.</b> Zeminin ya da duvarın uzunluğu ve genişliği; cm, mm ya da inç.</li>
+      <li><b>Karoyu girin.</b> Ölçüsünü yazın ya da yaygın bir ölçüye dokunun; deseni ve başlangıcı seçin.</li>
+      <li><b>Sonucu okuyun.</b> Alınacak karo ve kutu, kesilecek karolar, yapıştırıcı ve derz dolgusu ile her karonun çizimi.</li>
+    </ol>
+    <h2>Neden alan bölü karodan daha az çıkıyor</h2>
+    <p>Bir duvar dibinde kesilen karonun artığı çoğu zaman karşı duvardaki kesiğe yeter. Hesap bunları eşleştirir; basit alan bölmesinden daha az karo alırsınız, kırılma için yedek payı yine de eklenir.</p>
+    <h2>Desen, başlangıç ve yedek</h2>
+    <p><b>Otomatik başlangıç</b> ızgarayı kaydırır, duvar dibinde ince şerit kalmaz. <b>Şaşırtmalı</b> desende her sıra yarım ya da üçte bir karo kayar. Düz döşemede yaklaşık %5, şaşırtmalı ya da büyük karoda %10 yedek ekleyin.</p>
+    <h2>Sorular</h2>
+    <dl>
+      <dt>Ücretsiz mi?</dt><dd>Evet. Üyelik yok, reklam yok.</dd>
+      <dt>Ölçülerim bir yere gönderiliyor mu?</dt><dd>Hayır. Her şey tarayıcınızda hesaplanır.</dd>
+      <dt>Ben levha kesiyorum.</dt><dd><a href="/tr/sunta-mdf-kesim-plani/">Sunta ve MDF kesim planı</a> ya da <a href="/tr/profil-kesim-hesaplama/">profil kesim hesaplama</a> sayfasını kullanın.</dd>
+    </dl>
+  </article>
+
+  <footer>Çerez yok, takip yok. Hesap tarayıcınızda yapılır; ölçüleriniz hiçbir yere gönderilmez.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"presets":[{"l":600,"w":600},{"l":300,"w":600},{"l":600,"w":1200},{"l":450,"w":450},{"l":300,"w":300},{"l":200,"w":200}],"presetsIn":[{"l":304.8,"w":304.8},{"l":304.8,"w":609.6},{"l":609.6,"w":609.6},{"l":152.4,"w":609.6}],"example":{"room":[3600,2800],"tile":[600,600],"joint":2,"pattern":"straight","start":"auto","perBox":4,"breakage":5},"decimalComma":true,"unit":"cm","strings":{"needRoom":"Odanın uzunluğunu ve genişliğini yazın.","needTile":"Karonun uzunluğunu ve genişliğini yazın.","tooBig":"Bu 20.000 karodan fazla. Birimleri kontrol edin.","error":"Bir şeyler ters gitti. Ölçüleri kontrol edip yeniden deneyin.","notched":"(çentikli)","summary":"{full} tam ve {cut} kesik karo; {need} karo gerekiyor, %{b} yedekle {buy} karo alınmalı.","reuse":"Bir kenarın artıkları karşı kenardaki kesikleri karşılıyor.","materials":"Yapıştırıcı yaklaşık {adh} kg, derz dolgusu yaklaşık {grout} kg (tahmini).","cutList":"Kesimler:","planLabel":"Döşeme çizimi","partial":"Döşemenin yalnızca bir kısmı çizildi.","legendFull":"tam karo","legendCut":"kesik karo","copied":"Bağlantı kopyalandı"}}</script>
+<script src="/assets/calc/tile.js" defer></script>
+</body>
+</html>

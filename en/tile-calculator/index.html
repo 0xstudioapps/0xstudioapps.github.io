@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tile Calculator – How Many Tiles and Boxes Do I Need? | 0X Studio</title>
+<meta name="description" content="Free tile calculator: enter the room and tile size and get the number of tiles and boxes, the cut tiles, adhesive and grout, with a drawing of the layout. Runs in your browser.">
+<link rel="canonical" href="https://0xstudioapps.github.io/en/tile-calculator/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/tile-calculator/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/fayans-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/tile-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Tile Calculator">
+<meta property="og:description" content="Free tile calculator: enter the room and tile size and get the number of tiles and boxes, the cut tiles, adhesive and grout, with a drawing of the layout. Runs in your browser.">
+<meta property="og:url" content="https://0xstudioapps.github.io/en/tile-calculator/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/layplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Tile Calculator", "url": "https://0xstudioapps.github.io/en/tile-calculator/", "description": "Free tile calculator: enter the room and tile size and get the number of tiles and boxes, the cut tiles, adhesive and grout, with a drawing of the layout. Runs in your browser.", "inLanguage": "en", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Tile</span></a>
+    <nav class="langs" aria-label="Language"><a href="/en/tile-calculator/" hreflang="en" lang="en" aria-current="page">EN</a><a href="/tr/fayans-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Tile Calculator</h1>
+  <p class="lead">Enter the room and the tile size. See how many tiles and boxes to buy, which tiles need cutting and where every tile goes. Free, no sign-up, and your sizes never leave your device.</p>
+
+  <section class="card" aria-labelledby="room-h">
+    <div class="card-title">
+      <h2 id="room-h">Room (floor or wall)</h2>
+      <div class="seg" id="units" role="group" aria-label="Unit"><button type="button" data-unit="mm">mm</button><button type="button" data-unit="cm">cm</button><button type="button" data-unit="in">in</button></div>
+    </div>
+    <div class="sheet-dims">
+      <label class="f"><span>Length (<span data-unit-label>cm</span>)</span><input type="text" id="rl" inputmode="decimal" autocomplete="off"></label>
+      <span class="x">×</span>
+      <label class="f"><span>Width (<span data-unit-label>cm</span>)</span><input type="text" id="rw" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="tile-h">
+    <div class="card-title"><h2 id="tile-h">Tile</h2></div>
+    <div class="sheet-dims">
+      <label class="f"><span>Length (<span data-unit-label>cm</span>)</span><input type="text" id="tl" inputmode="decimal" autocomplete="off"></label>
+      <span class="x">×</span>
+      <label class="f"><span>Width (<span data-unit-label>cm</span>)</span><input type="text" id="tw" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    <div class="chips" id="presets" role="group" aria-label="Common tile sizes"></div>
+    <div class="opts">
+      <label class="f"><span>Pattern</span><select id="pattern"><option value="straight">Straight</option><option value="half">Brick, 1/2 offset</option><option value="third">Brick, 1/3 offset</option></select></label>
+      <label class="f"><span>Start</span><select id="start"><option value="auto">Auto (no thin slivers)</option><option value="corner">From a corner</option><option value="center">From the center</option></select></label>
+      <label class="f"><span>Joint (mm)</span><input type="text" id="joint" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Tiles per box</span><input type="text" id="perbox" inputmode="numeric" autocomplete="off"></label>
+      <label class="f"><span>Extra (%)</span><input type="text" id="breakage" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Result</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-buy">–</b><span>Tiles to buy</span></div>
+      <div class="stat"><b id="r-boxes">–</b><span>Boxes</span></div>
+      <div class="stat"><b id="r-area">–</b><span id="r-area-l">m²</span></div>
+      <div class="stat"><b id="r-cut">–</b><span>Cut tiles</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">This calculator needs JavaScript.</p></noscript>
+    <div class="sheets" id="plan"></div>
+    <p class="list" id="extra"></p>
+    <div class="share"><button type="button" class="btn ghost" id="share">Share this plan</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/layplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">0X Tile is coming to Android</h2><p>From the makers of 0X Cut</p></div>
+    </div>
+    <ul><li>L-shaped rooms, doors, windows and shower trays</li><li>Box count with offcut reuse</li><li>Adhesive, grout and cost</li><li>Works offline and saves your jobs</li></ul>
+    <a class="btn" href="https://www.instagram.com/0xstudioapps/">Follow us for the launch</a>
+    <p class="fine">Until then, the free 0X Cut app plans plywood and MDF cut lists.</p>
+  </section>
+
+  <article>
+<h2>How to use the tile calculator</h2>
+    <ol>
+      <li><b>Enter the room.</b> Length and width of the floor or the wall, in cm, mm or inches.</li>
+      <li><b>Enter the tile.</b> Type its size or tap a common one, then choose the pattern and where to start.</li>
+      <li><b>Read the result.</b> Tiles and boxes to buy, the cut tiles, adhesive and grout, and a drawing of every tile.</li>
+    </ol>
+    <h2>Why the count is lower than area divided by tile</h2>
+    <p>Cut tiles at one wall leave offcuts that often fit the cuts at the opposite wall. The calculator pairs them, so you buy fewer tiles than a simple area division suggests, and it still adds your extra for breakage.</p>
+    <h2>Pattern, start and extra</h2>
+    <p><b>Auto start</b> shifts the grid so no thin sliver is left at a wall. <b>Brick</b> patterns offset every row by half or a third of a tile. Add about 5% extra for straight layouts and 10% for brick or large tiles.</p>
+    <h2>Questions</h2>
+    <dl>
+      <dt>Is it free?</dt><dd>Yes. No sign-up, no ads.</dd>
+      <dt>Are my sizes sent anywhere?</dt><dd>No. Everything runs in your browser.</dd>
+      <dt>I cut plywood, not tiles.</dt><dd>Use the <a href="/en/cut-list-optimizer/">cut list optimizer for sheets</a> or the <a href="/en/linear-cut-optimizer/">linear cut optimizer for bars</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>No cookies, no tracking. The calculation runs in your browser; your sizes are not sent anywhere.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"presets":[{"l":600,"w":600},{"l":300,"w":600},{"l":600,"w":1200},{"l":450,"w":450},{"l":300,"w":300},{"l":200,"w":200}],"presetsIn":[{"l":304.8,"w":304.8},{"l":304.8,"w":609.6},{"l":609.6,"w":609.6},{"l":152.4,"w":609.6}],"example":{"room":[3600,2800],"tile":[600,600],"joint":2,"pattern":"straight","start":"auto","perBox":4,"breakage":5},"decimalComma":false,"unit":"cm","strings":{"needRoom":"Enter the room length and width.","needTile":"Enter the tile length and width.","tooBig":"This is more than 20,000 tiles. Check the units.","error":"Something went wrong. Check the sizes and try again.","notched":"(notched)","summary":"{full} full and {cut} cut tiles; {need} tiles needed, {buy} to buy with {b}% extra.","reuse":"Offcuts from one edge cover cuts on the opposite edge.","materials":"Adhesive about {adh} kg, grout about {grout} kg (estimates).","cutList":"Cuts:","planLabel":"Tile layout drawing","partial":"Only part of the layout is drawn.","legendFull":"full tile","legendCut":"cut tile","copied":"Link copied"},"imperialExample":{"room":[3657.6,3048],"tile":[304.8,609.6],"joint":3,"pattern":"half","start":"auto","perBox":8,"breakage":10}}</script>
+<script src="/assets/calc/tile.js" defer></script>
+</body>
+</html>
