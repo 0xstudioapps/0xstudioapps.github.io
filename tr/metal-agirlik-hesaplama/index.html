@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metal Ağırlık Hesaplama – Demir, Sac, Profil ve Boru Ağırlığı | 0X Studio</title>
+<meta name="description" content="Ücretsiz metal ağırlık hesaplama: demir, paslanmaz, alüminyum, bakır, pirinç. Sac, lama, mil, boru, kutu profil, köşebent ve U profil. Parça ve toplam ağırlık, metre ağırlığı ve maliyet. Tarayıcıda çalışır.">
+<link rel="canonical" href="https://0xstudioapps.github.io/tr/metal-agirlik-hesaplama/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/metal-weight-calculator/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/metal-agirlik-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/metal-weight-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Metal Ağırlık Hesaplama">
+<meta property="og:description" content="Ücretsiz metal ağırlık hesaplama: demir, paslanmaz, alüminyum, bakır, pirinç. Sac, lama, mil, boru, kutu profil, köşebent ve U profil. Parça ve toplam ağırlık, metre ağırlığı ve maliyet. Tarayıcıda çalışır.">
+<meta property="og:url" content="https://0xstudioapps.github.io/tr/metal-agirlik-hesaplama/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Metal Ağırlık Hesaplama", "url": "https://0xstudioapps.github.io/tr/metal-agirlik-hesaplama/", "description": "Ücretsiz metal ağırlık hesaplama: demir, paslanmaz, alüminyum, bakır, pirinç. Sac, lama, mil, boru, kutu profil, köşebent ve U profil. Parça ve toplam ağırlık, metre ağırlığı ve maliyet. Tarayıcıda çalışır.", "inLanguage": "tr", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Dil"><a href="/en/metal-weight-calculator/" hreflang="en" lang="en">EN</a><a href="/tr/metal-agirlik-hesaplama/" hreflang="tr" lang="tr" aria-current="page">TR</a></nav>
+  </header>
+
+  <h1>Metal Ağırlık Hesaplama</h1>
+  <p class="lead">Malzemeyi ve kesiti seçin, ölçüleri girin: bir parçanın ağırlığı, toplam ağırlık, metre ağırlığı ve isterseniz maliyet. Ücretsiz, üyelik yok; ölçüleriniz cihazınızdan çıkmaz.</p>
+
+  <section class="card" aria-labelledby="mat-h">
+    <div class="card-title">
+      <h2 id="mat-h">Malzeme</h2>
+      <div class="seg" id="units" role="group" aria-label="Birim"><button type="button" data-unit="mm">mm · kg</button><button type="button" data-unit="in">in · lb</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Malzeme</span><select id="mat"></select></label>
+      <label class="f"><span>Yoğunluk (g/cm³)</span><input type="text" id="dens" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="shape-h">
+    <div class="card-title"><h2 id="shape-h">Kesit ve ölçüler</h2></div>
+    <div class="chips" id="shapes" role="group" aria-label="Kesit ve ölçüler"></div>
+    <div class="opts" id="dims"></div>
+    <div class="opts">
+      <label class="f" id="len-f"><span>Boy (<span id="len-u">m</span>)</span><input type="text" id="len" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Adet</span><input type="text" id="qty" inputmode="numeric" autocomplete="off"></label>
+      <label class="f"><span id="price-l">Kilogram fiyatı (isteğe bağlı)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Ağırlık</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-piece">–</b><span>Bir parça</span></div>
+      <div class="stat"><b id="r-total">–</b><span>Toplam</span></div>
+      <div class="stat"><b id="r-perlen">–</b><span id="r-perlen-l">kg/m</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Maliyet</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Bu hesaplayıcı JavaScript gerektirir.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Bu hesabı paylaş</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Profil, boru ya da çubuk mu kesiyorsunuz?</h2><p>0X Cut, Android için ücretsiz uygulama</p></div>
+    </div>
+    <ul><li>6 m stok boylardan kesim listesi</li><li>Testere payı, artıklar ve en az boy</li><li>Boyun başından işaretli, adım adım kesim</li><li>İnternetsiz çalışır</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dmetal_agirlik_tr">Google Play&#x27;den indirin</a>
+    <p class="fine">Ücretsiz, hesap yok, reklam yok. İsteğe bağlı Pro; artık stoğu, logolu teklif, QR etiket ve dolap modülü ekler.</p>
+  </section>
+
+  <article>
+<h2>Metal ağırlık hesaplama nasıl yapılır?</h2>
+    <ol>
+      <li><b>Malzemeyi seçin.</b> Demir, paslanmaz, alüminyum, bakır, pirinç ve diğerleri; ya da kendi yoğunluğunuzu yazın.</li>
+      <li><b>Kesiti seçip ölçüleri girin.</b> Sac, mil, kare dolu, lama, altıgen, boru, kutu profil, köşebent ya da U profil.</li>
+      <li><b>Ağırlığı okuyun.</b> Bir parça, adede göre toplam, metre ağırlığı ve fiyat girerseniz maliyet.</li>
+    </ol>
+    <h2>Formül</h2>
+    <p>Ağırlık = kesit alanı × boy × yoğunluk. 20 mm demir milin kesiti 314,16 mm²'dir; bir metresi 314,16 × 1 × 7,85 / 1000 = <b>2,47 kg</b> gelir. 10 mm demir sacın metrekaresi 78,5 kg'dır.</p>
+    <h2>Kullanılan yoğunluklar</h2>
+    <table>
+      <tr><th>Malzeme</th><th>g/cm³</th></tr>
+      <tr><td>Demir / çelik</td><td>7,85</td></tr>
+      <tr><td>Paslanmaz çelik</td><td>7,93</td></tr>
+      <tr><td>Alüminyum</td><td>2,70</td></tr>
+      <tr><td>Bakır</td><td>8,96</td></tr>
+      <tr><td>Pirinç</td><td>8,50</td></tr>
+      <tr><td>Bronz</td><td>8,80</td></tr>
+      <tr><td>Dökme demir</td><td>7,20</td></tr>
+      <tr><td>Titanyum</td><td>4,51</td></tr>
+    </table>
+    <h2>Sorular</h2>
+    <dl>
+      <dt>Kutu profil ve köşebentte ne kadar doğru?</dt><dd>Çok yakın. Hesap keskin köşe varsayar. Köşesi yuvarlak gerçek kutu profiller %2–4 kadar daha hafiftir; köşebentte fark %1–2 içindedir. Kanatları eğimli hadde profiller (IPE, UPN) için üreticinin tablosuna bakın.</dd>
+      <dt>Ücretsiz mi?</dt><dd>Evet. Üyelik yok, reklam yok.</dd>
+      <dt>Ölçülerim bir yere gönderiliyor mu?</dt><dd>Hayır. Her şey tarayıcınızda çalışır.</dd>
+      <dt>Profilleri kesmem de gerekiyor.</dt><dd><a href="/tr/profil-kesim-hesaplama/">Profil kesim hesaplama</a> sayfası 6 m'lik boylardan en az boyla kesim planı çıkarır; levha için <a href="/tr/sunta-mdf-kesim-plani/">sunta ve MDF kesim planı</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Çerez yok, takip yok. Hesap tarayıcınızda yapılır; ölçüleriniz hiçbir yere gönderilmez.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"mm","decimalComma":true,"materials":[{"id":"steel","name":"Demir / çelik","rho":7.85},{"id":"stainless","name":"Paslanmaz çelik","rho":7.93},{"id":"aluminium","name":"Alüminyum","rho":2.7},{"id":"copper","name":"Bakır","rho":8.96},{"id":"brass","name":"Pirinç","rho":8.5},{"id":"bronze","name":"Bronz","rho":8.8},{"id":"castiron","name":"Dökme demir","rho":7.2},{"id":"titanium","name":"Titanyum","rho":4.51},{"id":"zinc","name":"Çinko","rho":7.14},{"id":"lead","name":"Kurşun","rho":11.34},{"id":"custom","name":"Diğer (yoğunluğu yazın)","rho":null}],"shapes":[{"id":"plate","name":"Sac / levha","fields":[{"k":"t","label":"Kalınlık"},{"k":"w","label":"En"},{"k":"l","label":"Boy"}]},{"id":"round","name":"Yuvarlak dolu (mil)","fields":[{"k":"d","label":"Çap"}]},{"id":"square","name":"Kare dolu","fields":[{"k":"a","label":"Kenar"}]},{"id":"flat","name":"Lama","fields":[{"k":"w","label":"En"},{"k":"t","label":"Kalınlık"}]},{"id":"hex","name":"Altıgen","fields":[{"k":"s","label":"Anahtar ağzı"}]},{"id":"tube","name":"Boru","fields":[{"k":"d","label":"Dış çap"},{"k":"t","label":"Et kalınlığı"}]},{"id":"rect","name":"Kutu profil","fields":[{"k":"a","label":"A kenarı"},{"k":"b","label":"B kenarı"},{"k":"t","label":"Et kalınlığı"}],"note":"Köşeler keskin varsayıldı; köşesi yuvarlak gerçek profiller %2–4 kadar daha hafiftir."},{"id":"angle","name":"Köşebent (L)","fields":[{"k":"a","label":"A kolu"},{"k":"b","label":"B kolu"},{"k":"t","label":"Kalınlık"}],"note":"Köşe yarıçapları hesaba katılmadı; sonuç %1–2 içinde."},{"id":"channel","name":"U profil","fields":[{"k":"h","label":"Yükseklik"},{"k":"b","label":"Kanat"},{"k":"t","label":"Kalınlık"}],"note":"Kalınlık her yerde aynı (bükme U). Kanatları eğimli hadde U profil (UPN) için üreticinin tablosuna bakın."}],"example":{"shape":"rect","rho":7.85,"dims":{"a":40,"b":40,"t":2},"len":6,"qty":10,"price":""},"strings":{"needDensity":"Yoğunluğu girin.","needSizes":"Bütün ölçüleri girin.","needLength":"Boyu girin.","wallTooThick":"Et kalınlığı ya da kalınlık bu ölçüler için fazla büyük.","formula":"Kesit {area} × {len} × {rho} g/cm³ × {qty} adet.","pricePerKg":"Kilogram fiyatı (isteğe bağlı)","pricePerLb":"Libre fiyatı (isteğe bağlı)","copied":"Bağlantı kopyalandı"}}</script>
+<script src="/assets/calc/metal.js" defer></script>
+</body>
+</html>

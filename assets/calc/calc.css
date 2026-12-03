@@ -134,6 +134,9 @@ article ol, article ul { padding-left: 22px; }
 article dl { margin: 0; }
 article dt { font-weight: 700; margin-top: 14px; }
 article dd { margin: 2px 0 0; color: var(--muted); }
+article table { border-collapse: collapse; margin: 8px 0; font-size: 14px; font-variant-numeric: tabular-nums; }
+article th, article td { border: 1px solid var(--line-soft); padding: 4px 12px; text-align: left; }
+article th { color: var(--muted); font-weight: 600; }
 footer { color: var(--muted); font-size: 13px; margin-top: 32px; padding-top: 14px; border-top: 1px solid var(--line); text-align: center; }
 footer a { color: var(--ink); }
 

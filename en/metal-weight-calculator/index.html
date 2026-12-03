@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metal Weight Calculator – Steel, Aluminium, Pipe, Tube &amp; Plate Weight | 0X Studio</title>
+<meta name="description" content="Free metal weight calculator: steel, stainless, aluminium, copper and brass. Plate, round and flat bar, pipe, square tube, angle and channel. Weight per piece, total, kg/m and cost. Runs in your browser.">
+<link rel="canonical" href="https://0xstudioapps.github.io/en/metal-weight-calculator/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/metal-weight-calculator/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/metal-agirlik-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/metal-weight-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Metal Weight Calculator">
+<meta property="og:description" content="Free metal weight calculator: steel, stainless, aluminium, copper and brass. Plate, round and flat bar, pipe, square tube, angle and channel. Weight per piece, total, kg/m and cost. Runs in your browser.">
+<meta property="og:url" content="https://0xstudioapps.github.io/en/metal-weight-calculator/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Metal Weight Calculator", "url": "https://0xstudioapps.github.io/en/metal-weight-calculator/", "description": "Free metal weight calculator: steel, stainless, aluminium, copper and brass. Plate, round and flat bar, pipe, square tube, angle and channel. Weight per piece, total, kg/m and cost. Runs in your browser.", "inLanguage": "en", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Language"><a href="/en/metal-weight-calculator/" hreflang="en" lang="en" aria-current="page">EN</a><a href="/tr/metal-agirlik-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Metal Weight Calculator</h1>
+  <p class="lead">Pick the material and the shape, type the sizes, and see the weight of one piece, the total, the weight per meter and, if you like, the cost. Free, no sign-up, and your sizes never leave your device.</p>
+
+  <section class="card" aria-labelledby="mat-h">
+    <div class="card-title">
+      <h2 id="mat-h">Material</h2>
+      <div class="seg" id="units" role="group" aria-label="Unit"><button type="button" data-unit="mm">mm · kg</button><button type="button" data-unit="in">in · lb</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Material</span><select id="mat"></select></label>
+      <label class="f"><span>Density (g/cm³)</span><input type="text" id="dens" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="shape-h">
+    <div class="card-title"><h2 id="shape-h">Shape and size</h2></div>
+    <div class="chips" id="shapes" role="group" aria-label="Shape and size"></div>
+    <div class="opts" id="dims"></div>
+    <div class="opts">
+      <label class="f" id="len-f"><span>Length (<span id="len-u">m</span>)</span><input type="text" id="len" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Quantity</span><input type="text" id="qty" inputmode="numeric" autocomplete="off"></label>
+      <label class="f"><span id="price-l">Price per kg (optional)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Weight</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-piece">–</b><span>Per piece</span></div>
+      <div class="stat"><b id="r-total">–</b><span>Total</span></div>
+      <div class="stat"><b id="r-perlen">–</b><span id="r-perlen-l">kg/m</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Cost</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">This calculator needs JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Share this calculation</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Cutting bars, tubes or profiles?</h2><p>0X Cut, a free app for Android</p></div>
+    </div>
+    <ul><li>Cut list from stock lengths (6 m, 20 ft)</li><li>Saw kerf, offcuts and the fewest bars to buy</li><li>Step-by-step cutting with marks from the bar start</li><li>Works offline</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dmetal_weight_en">Get it on Google Play</a>
+    <p class="fine">Free, no account, no ads. Optional Pro adds offcut inventory, quotes with your logo, QR labels and the cabinet module.</p>
+  </section>
+
+  <article>
+<h2>How to use the metal weight calculator</h2>
+    <ol>
+      <li><b>Pick the material.</b> Steel, stainless, aluminium, copper, brass and more, or type your own density.</li>
+      <li><b>Pick the shape and type the sizes.</b> Plate, round, square, flat or hex bar, pipe, square or rectangular tube, angle or channel.</li>
+      <li><b>Read the weight.</b> One piece, the total for your quantity, the weight per meter (or foot) and the cost if you enter a price.</li>
+    </ol>
+    <h2>The formula</h2>
+    <p>Weight = cross-section area × length × density. A 20 mm steel round bar has an area of 314.16 mm², so one meter weighs 314.16 × 1 × 7.85 / 1000 = <b>2.47 kg</b>. A 10 mm steel plate weighs 78.5 kg per square meter.</p>
+    <h2>Densities used</h2>
+    <table>
+      <tr><th>Material</th><th>g/cm³</th></tr>
+      <tr><td>Steel</td><td>7.85</td></tr>
+      <tr><td>Stainless steel</td><td>7.93</td></tr>
+      <tr><td>Aluminium</td><td>2.70</td></tr>
+      <tr><td>Copper</td><td>8.96</td></tr>
+      <tr><td>Brass</td><td>8.50</td></tr>
+      <tr><td>Bronze</td><td>8.80</td></tr>
+      <tr><td>Cast iron</td><td>7.20</td></tr>
+      <tr><td>Titanium</td><td>4.51</td></tr>
+    </table>
+    <h2>Questions</h2>
+    <dl>
+      <dt>How exact is it for tubes and angles?</dt><dd>Very close. The calculator uses sharp corners. Real tubes have rounded corners and weigh about 2–4% less; angles are within about 1–2%. For rolled beams and channels with tapered flanges, use the maker's table.</dd>
+      <dt>Is it free?</dt><dd>Yes. No sign-up, no ads.</dd>
+      <dt>Are my sizes sent anywhere?</dt><dd>No. Everything runs in your browser.</dd>
+      <dt>I also need to cut the bars.</dt><dd>Use the <a href="/en/linear-cut-optimizer/">linear cut optimizer</a>: it plans the cuts from stock lengths with the fewest bars, or the <a href="/en/cut-list-optimizer/">cut list optimizer</a> for sheets.</dd>
+    </dl>
+  </article>
+
+  <footer>No cookies, no tracking. The calculation runs in your browser; your sizes are not sent anywhere.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"mm","decimalComma":false,"materials":[{"id":"steel","name":"Steel","rho":7.85},{"id":"stainless","name":"Stainless steel","rho":7.93},{"id":"aluminium","name":"Aluminium","rho":2.7},{"id":"copper","name":"Copper","rho":8.96},{"id":"brass","name":"Brass","rho":8.5},{"id":"bronze","name":"Bronze","rho":8.8},{"id":"castiron","name":"Cast iron","rho":7.2},{"id":"titanium","name":"Titanium","rho":4.51},{"id":"zinc","name":"Zinc","rho":7.14},{"id":"lead","name":"Lead","rho":11.34},{"id":"custom","name":"Other (type the density)","rho":null}],"shapes":[{"id":"plate","name":"Plate / sheet","fields":[{"k":"t","label":"Thickness"},{"k":"w","label":"Width"},{"k":"l","label":"Length"}]},{"id":"round","name":"Round bar","fields":[{"k":"d","label":"Diameter"}]},{"id":"square","name":"Square bar","fields":[{"k":"a","label":"Side"}]},{"id":"flat","name":"Flat bar","fields":[{"k":"w","label":"Width"},{"k":"t","label":"Thickness"}]},{"id":"hex","name":"Hex bar","fields":[{"k":"s","label":"Across flats"}]},{"id":"tube","name":"Round tube / pipe","fields":[{"k":"d","label":"Outer diameter"},{"k":"t","label":"Wall"}]},{"id":"rect","name":"Square / rectangular tube","fields":[{"k":"a","label":"Side A"},{"k":"b","label":"Side B"},{"k":"t","label":"Wall"}],"note":"Sharp corners assumed; real tubes with rounded corners weigh about 2–4% less."},{"id":"angle","name":"Angle (L)","fields":[{"k":"a","label":"Leg A"},{"k":"b","label":"Leg B"},{"k":"t","label":"Thickness"}],"note":"Corner radii are ignored; the result is within about 1–2%."},{"id":"channel","name":"Channel (U)","fields":[{"k":"h","label":"Height"},{"k":"b","label":"Flange"},{"k":"t","label":"Thickness"}],"note":"Even thickness (bent channel). Rolled channels with tapered flanges: use the maker's table."}],"example":{"shape":"rect","rho":7.85,"dims":{"a":40,"b":40,"t":2},"len":6,"qty":10,"price":""},"imperialExample":{"shape":"rect","rho":7.85,"dims":{"a":2,"b":2,"t":0.125},"len":20,"qty":10,"price":""},"strings":{"needDensity":"Enter the density.","needSizes":"Enter all sizes.","needLength":"Enter the length.","wallTooThick":"The wall or thickness is too large for these sizes.","formula":"Cross-section {area} × {len} × {rho} g/cm³ × {qty} pcs.","pricePerKg":"Price per kg (optional)","pricePerLb":"Price per lb (optional)","copied":"Link copied"}}</script>
+<script src="/assets/calc/metal.js" defer></script>
+</body>
+</html>
