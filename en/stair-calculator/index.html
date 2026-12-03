@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stair Calculator – Number of Steps, Riser Height, Run and Stringer | 0X Studio</title>
+<meta name="description" content="Free stair calculator: enter the floor-to-floor rise and get the number of steps, exact riser height, total run, angle, a side view and the cut list for treads, risers and stringers. Runs in your browser.">
+<link rel="canonical" href="https://0xstudioapps.github.io/en/stair-calculator/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/stair-calculator/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/merdiven-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/stair-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Stair Calculator">
+<meta property="og:description" content="Free stair calculator: enter the floor-to-floor rise and get the number of steps, exact riser height, total run, angle, a side view and the cut list for treads, risers and stringers. Runs in your browser.">
+<meta property="og:url" content="https://0xstudioapps.github.io/en/stair-calculator/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Stair Calculator", "url": "https://0xstudioapps.github.io/en/stair-calculator/", "description": "Free stair calculator: enter the floor-to-floor rise and get the number of steps, exact riser height, total run, angle, a side view and the cut list for treads, risers and stringers. Runs in your browser.", "inLanguage": "en", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Language"><a href="/en/stair-calculator/" hreflang="en" lang="en" aria-current="page">EN</a><a href="/tr/merdiven-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Stair Calculator</h1>
+  <p class="lead">Enter the total rise and the step size you want. See how many steps you need, the exact riser height, the total run and the angle, with a side view and a cut list. Free, no sign-up, and your sizes never leave your device.</p>
+
+  <section class="card" aria-labelledby="in-h">
+    <div class="card-title">
+      <h2 id="in-h">Stair</h2>
+      <div class="seg" id="units" role="group" aria-label="Unit"><button type="button" data-unit="mm">mm</button><button type="button" data-unit="cm">cm</button><button type="button" data-unit="in">in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Total rise (floor to floor) (<span data-unit-label>mm</span>)</span><input type="text" id="rise" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Target riser height (<span data-unit-label>mm</span>)</span><input type="text" id="riser" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Tread depth (going) (<span data-unit-label>mm</span>)</span><input type="text" id="going" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Stair width (<span data-unit-label>mm</span>)</span><input type="text" id="width" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Nosing (<span data-unit-label>mm</span>)</span><input type="text" id="nosing" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Risers</span><select id="closed"><option value="1">Closed (riser boards)</option><option value="0">Open (no riser boards)</option></select></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Result</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-n">–</b><span>Risers (steps)</span></div>
+      <div class="stat"><b id="r-h">–</b><span>Riser height</span></div>
+      <div class="stat"><b id="r-run">–</b><span>Total run</span></div>
+      <div class="stat"><b id="r-angle">–</b><span>Angle</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">This calculator needs JavaScript.</p></noscript>
+    <div class="sheets" id="plan"></div>
+    <p class="list" id="cuts"></p>
+    <div class="share"><button type="button" class="btn ghost" id="share">Share this stair</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Cut the treads and risers with less waste</h2><p>0X Cut, a free app for Android</p></div>
+    </div>
+    <ul><li>Treads and risers into a sheet or board cut plan</li><li>Fewest sheets, saw kerf and grain direction</li><li>Step-by-step cutting and a PDF for the shop</li><li>Works offline</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dstair_en">Get it on Google Play</a>
+    <p class="fine">Free, no account, no ads. Optional Pro adds offcut inventory, quotes with your logo, QR labels and the cabinet module.</p>
+  </section>
+
+  <article>
+<h2>How to use the stair calculator</h2>
+    <ol>
+      <li><b>Measure the total rise.</b> From the finished floor below to the finished floor above.</li>
+      <li><b>Type the step you want.</b> A target riser height and the tread depth. The calculator rounds to a whole number of risers and gives the exact riser height.</li>
+      <li><b>Read the result.</b> Number of steps, riser height, total run, angle, a side view and the cut list for treads, risers and stringers.</li>
+    </ol>
+    <h2>Rules of thumb</h2>
+    <p><b>Blondel's rule:</b> 2 × riser + tread should be 600–650 mm (about 24–26 in). Stairs between 30° and 37° feel comfortable. In the US, the residential code (IRC) allows risers up to 7¾ in and treads from 10 in, with 6 ft 8 in of headroom. Always check your local building code.</p>
+    <h2>Questions</h2>
+    <dl>
+      <dt>Why is there one tread fewer than risers?</dt><dd>The last riser ends at the upper floor, which works as the top step. So 16 risers need 15 treads.</dd>
+      <dt>Is it free?</dt><dd>Yes. No sign-up, no ads.</dd>
+      <dt>Are my sizes sent anywhere?</dt><dd>No. Everything runs in your browser.</dd>
+      <dt>How do I cut the treads from sheets?</dt><dd>Use the <a href="/en/cut-list-optimizer/">cut list optimizer</a>: it places the parts on sheets with the least waste.</dd>
+    </dl>
+  </article>
+
+  <footer>No cookies, no tracking. The calculation runs in your browser; your sizes are not sent anywhere.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"mm","decimalComma":false,"limits":{"riserMax":190,"riserMin":140,"goingMin":240},"limitsUS":{"riserMax":196.85,"riserMin":101.6,"goingMin":254},"example":{"rise":2800,"riser":175,"going":270,"width":900,"nosing":20,"closed":true},"imperialExample":{"rise":2743.2,"riser":190.5,"going":254,"width":914.4,"nosing":25.4,"closed":true},"strings":{"needRise":"Enter the total rise (floor to floor).","needStep":"Enter the target riser height and the tread depth.","tooMany":"That is more than 200 steps. Check the units.","summary":"{treads} treads; 2 × riser + tread = {comfort}; stringer line {diag}.","altLead":"Other options:","alt":"{n} risers of {h}","riserHigh":"Riser height is above {max}, the usual maximum.","riserLow":"Riser height is below {min}; very low steps are easy to trip on.","goingShort":"Tread depth is under {min}; the foot may not fit on the step.","comfortOut":"2 × riser + tread is {v}; the comfortable range is {a} to {b} (Blondel's rule).","tooSteep":"Steeper than 42°: this is closer to a ladder stair.","cutTreads":"Treads {n} × {w} × {d}","cutRisers":"Risers {n} × {w} × {h}","cutStringers":"Stringers 2 × about {l} long","cutNote":"Sizes before board thickness; adjust them to your joints.","drawing":"Side view","riseLabel":"rise {v}","runLabel":"run {v}","copied":"Link copied"}}</script>
+<script src="/assets/calc/stair.js" defer></script>
+</body>
+</html>

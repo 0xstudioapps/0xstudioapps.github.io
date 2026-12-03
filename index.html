@@ -1,12 +1,12 @@
 <!doctype html>
-<html lang="tr">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>0X Studio</title>
-<meta name="description" content="0X Cut Google Play'de; 0X Tile'ı herkese açılmadan önce dene. 0X Cut is on Google Play; try 0X Tile before it launches.">
+<meta name="description" content="0X Cut is on Google Play; 0X Tile and 0X Frame are coming soon. Calculator apps for makers in 13 languages. 0X Cut Google Play'de; 0X Tile ve 0X Frame yakında.">
 <meta property="og:title" content="0X Studio">
-<meta property="og:description" content="0X Cut (kesim planı) Google Play'de, 0X Tile (fayans hesabı) testte. Reklamsız, internetsiz.">
+<meta property="og:description" content="Calculator apps for makers: 0X Cut (cut lists) on Google Play; 0X Tile (tiles) and 0X Frame (windows and doors) coming soon. No ads, works offline.">
 <meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
 <meta property="og:url" content="https://0xstudioapps.github.io/">
 <meta name="twitter:card" content="summary_large_image">
@@ -14,7 +14,7 @@
 <style>
   :root {
     --bg: #0b0c0f; --card: #15171c; --line: #262a31; --ink: #f2f3f5; --muted: #a9b0bb;
-    --mars: #e2783a; --mars-ink: #1a0d05; --teal: #2dd4bf; --teal-ink: #04201c;
+    --mars: #e2783a; --mars-ink: #1a0d05; --teal: #2dd4bf; --teal-ink: #04201c; --glass: #60a5fa; --glass-ink: #04142b;
   }
   * { box-sizing: border-box; }
   body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
@@ -22,9 +22,7 @@
   header { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 20px; }
   .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: .02em; }
   .brand img { height: 30px; width: auto; }
-  .lang { display: flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
-  .lang button { background: none; border: 0; color: var(--muted); padding: 6px 12px; font: inherit; font-size: 14px; cursor: pointer; }
-  .lang button[aria-pressed="true"] { background: var(--line); color: var(--ink); }
+  .lang select { background: var(--card); color: var(--ink); border: 1px solid var(--line); border-radius: 999px; padding: 6px 12px; font: inherit; font-size: 14px; cursor: pointer; }
   h1 { font-size: 28px; line-height: 1.2; margin: 8px 0 8px; }
   .lead { color: var(--muted); margin: 0 0 24px; }
   .card { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 20px; margin-bottom: 16px; }
@@ -34,103 +32,108 @@
   .tag { display: inline-block; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 999px; margin-top: 4px; }
   .cut .tag { background: rgba(226,120,58,.15); color: var(--mars); }
   .lay .tag { background: rgba(45,212,191,.12); color: var(--teal); }
+  .frm .tag { background: rgba(96,165,250,.14); color: var(--glass); }
   .card > p { color: var(--muted); margin: 0 0 16px; }
-  ol { list-style: none; padding: 0; margin: 0; counter-reset: s; }
-  ol li { counter-increment: s; display: grid; grid-template-columns: 28px 1fr; gap: 4px 10px; align-items: start; padding: 12px 0; border-top: 1px solid var(--line); }
-  ol li::before { content: counter(s); width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; font-size: 14px; font-weight: 700; background: var(--line); }
-  ol li b { display: block; }
-  ol li small { color: var(--muted); display: block; margin-top: 2px; }
-  .btn { grid-column: 2; justify-self: start; display: inline-block; margin-top: 8px; padding: 10px 16px; border-radius: 10px; font-weight: 700; text-decoration: none; }
+  .btn { display: inline-block; margin: 8px 6px 0 0; padding: 10px 16px; border-radius: 10px; font-weight: 700; text-decoration: none; }
+  [dir="rtl"] .btn { margin: 8px 0 0 6px; }
   .cut .btn { background: var(--mars); color: var(--mars-ink); }
   .lay .btn { background: var(--teal); color: var(--teal-ink); }
+  .frm .btn { background: var(--glass); color: var(--glass-ink); }
   .btn.ghost { background: none !important; border: 1px solid var(--line); color: var(--ink) !important; }
-  .note { font-size: 14px; color: var(--muted); margin: 12px 0 0; }
+  .calc h2 { font-size: 20px; margin: 0 0 6px; }
+  .calcs { list-style: none; padding: 0; margin: 0; }
+  .calcs li { padding: 11px 0; border-top: 1px solid var(--line); }
+  .calcs a { color: var(--ink); font-weight: 600; text-decoration: none; }
+  .calcs a::after { content: " →"; color: var(--muted); }
+  [dir="rtl"] .calcs a::after { content: " ←"; }
+  .calc .note { font-size: 13px; color: var(--muted); margin: -8px 0 12px; }
   footer { color: var(--muted); font-size: 14px; margin-top: 28px; text-align: center; }
   footer a { color: var(--ink); }
-  [data-l] { display: none; }
-  html[lang="tr"] [data-l="tr"], html[lang="en"] [data-l="en"] { display: revert; }
 </style>
 </head>
 <body>
 <main>
   <header>
     <div class="brand"><img src="logo.svg" alt="0X Studio"></div>
-    <div class="lang" role="group" aria-label="Dil / Language">
-      <button type="button" data-set="tr">TR</button><button type="button" data-set="en">EN</button>
-    </div>
+    <label class="lang"><span hidden data-t="langLabel">Language</span><select id="lang" aria-label="Language / Dil"><option value="en">English</option><option value="tr">Türkçe</option><option value="es">Español</option><option value="pt">Português</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="pl">Polski</option><option value="ru">Русский</option><option value="uk">Українська</option><option value="ar">العربية</option><option value="fa">فارسی</option><option value="hi">हिन्दी</option></select></label>
   </header>
 
-  <h1><span data-l="tr">Ustalar için hesap uygulamaları</span><span data-l="en">Calculator apps for makers</span></h1>
-  <p class="lead">
-    <span data-l="tr">0X Cut artık Google Play'de; 0X Tile'ı herkesten önce dene. Reklamsız, internetsiz çalışır.</span>
-    <span data-l="en">0X Cut is now on Google Play; try 0X Tile before everyone else. No ads, works offline.</span>
-  </p>
+  <h1 data-t="h1">Calculator apps for makers</h1>
+  <p class="lead" data-t="lead">0X Cut is on Google Play; 0X Tile and 0X Frame are coming soon. No ads, works offline.</p>
 
   <section class="card cut">
     <div class="app">
       <img src="cutplan.png" alt="">
-      <div>
-        <h2>0X Cut</h2>
-        <span class="tag"><span data-l="tr">Google Play'de</span><span data-l="en">On Google Play</span></span>
-      </div>
+      <div><h2>0X Cut</h2><span class="tag" data-t="cutTag">On Google Play</span></div>
     </div>
-    <p>
-      <span data-l="tr">Sunta, MDF, kontrplak ve profiller için az fireli kesim planı. Usta modu ile daha az kesim, PDF ve parça etiketleri. Ücretsiz; dolap modülü ve logolu teklif için isteğe bağlı Pro.</span>
-      <span data-l="en">Cutting plans for sheets and bars with less waste. Shop mode for fewer cuts, PDF and part labels. Free; optional Pro for cabinets and branded quotes.</span>
-    </p>
-    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3D0xcut"><span data-l="tr">Google Play'den indir</span><span data-l="en">Get it on Google Play</span></a>
-    <a class="btn ghost" data-l="tr" href="/tr/sunta-mdf-kesim-plani/">Tarayıcıda dene</a><a class="btn ghost" data-l="en" href="/en/cut-list-optimizer/">Try it in your browser</a>
+    <p data-t="cutDesc">Cutting plans for sheets and bars with less waste. Shop mode for fewer cuts, PDF and part labels. Free; optional Pro for cabinets and branded quotes.</p>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dsite%26utm_medium%3Dweb%26utm_campaign%3D0xcut" data-t="cutPlay">Get it on Google Play</a>
+    <a class="btn ghost" data-t="tryBrowser" data-en="/en/cut-list-optimizer/" data-tr="/tr/sunta-mdf-kesim-plani/" href="/en/cut-list-optimizer/">Try it in your browser</a>
   </section>
 
   <section class="card lay">
     <div class="app">
       <img src="layplan.png" alt="">
-      <div>
-        <h2>0X Tile</h2>
-        <span class="tag"><span data-l="tr">Yeni · fayans hesabı</span><span data-l="en">New · tile calculator</span></span>
-      </div>
+      <div><h2>0X Tile</h2><span class="tag" data-t="tileTag">Coming soon · tile calculator</span></div>
     </div>
-    <p>
-      <span data-l="tr">Almadan önce kaç karo ve kutu gerektiği, ne kadar tutacağı ve duvar dibinde ince şerit kalmasın diye nereden başlanacağı.</span>
-      <span data-l="en">Before you buy: how many tiles and boxes, what it costs, and where to start so no thin strips are left at the walls.</span>
-    </p>
-    <ol>
-      <li>
-        <div><b><span data-l="tr">Beta grubuna katıl</span><span data-l="en">Join the beta group</span></b>
-        <small><span data-l="tr">Telefonundaki Play Store'da hangi Google hesabı açıksa onunla katıl. Daha önce katıldıysan bu adımı geç.</span><span data-l="en">Use the same Google account as the Play Store on your phone. Skip this if you joined before.</span></small></div>
-        <a class="btn" href="https://groups.google.com/g/0x-studio-beta"><span data-l="tr">Gruba katıl</span><span data-l="en">Join group</span></a>
-      </li>
-      <li>
-        <div><b><span data-l="tr">Test kullanıcısı ol ve indir</span><span data-l="en">Become a tester and install</span></b></div>
-        <a class="btn" href="https://play.google.com/apps/testing/com.zeroxstudio.layplan"><span data-l="tr">0X Tile testine katıl</span><span data-l="en">Join 0X Tile test</span></a>
-      </li>
-    </ol>
+    <p data-t="tileDesc">Before you buy: how many tiles and boxes, what it costs, and where to start so no thin strips are left at the walls.</p>
+    <a class="btn" href="https://www.instagram.com/0xstudioapps/" data-t="notify">Get notified at launch</a>
+    <a class="btn ghost" data-t="tryBrowser" data-en="/en/tile-calculator/" data-tr="/tr/fayans-hesaplama/" href="/en/tile-calculator/">Try it in your browser</a>
   </section>
 
-  <p class="note">
-    <span data-l="tr">0X Tile linki "bulunamadı" derse: gruba katılımın işlenmesi birkaç dakika sürebilir, yeni test sürümleri de Google onayından sonra açılır. Biraz sonra tekrar dene.</span>
-    <span data-l="en">If the 0X Tile link says "not found": joining the group can take a few minutes, and new test versions open after Google's review. Try again a little later.</span>
-  </p>
+  <section class="card frm">
+    <div class="app">
+      <img src="frame.png" alt="">
+      <div><h2>0X Frame</h2><span class="tag" data-t="frameTag">Coming soon · windows and doors</span></div>
+    </div>
+    <p data-t="frameDesc">Cut lists for PVC and aluminium windows and doors: the bars to buy, the glass order and a quote. Type the sizes once and the app does the rest.</p>
+    <a class="btn" href="https://www.instagram.com/0xstudioapps/" data-t="notify">Get notified at launch</a>
+  </section>
+
+  <section class="card calc">
+    <h2 data-t="calcTitle">Free calculators</h2>
+    <p data-t="calcSub">They run in your browser: no sign-up, no ads, and your sizes stay on your device.</p>
+    <p class="note" data-t="calcNote" hidden></p>
+    <ul class="calcs">
+      <li><a data-t="c1" data-en="/en/cut-list-optimizer/" data-tr="/tr/sunta-mdf-kesim-plani/" href="/en/cut-list-optimizer/">Cut list optimizer (sheets)</a></li>
+      <li><a data-t="c2" data-en="/en/linear-cut-optimizer/" data-tr="/tr/profil-kesim-hesaplama/" href="/en/linear-cut-optimizer/">Linear cut optimizer (bars, pipes, profiles)</a></li>
+      <li><a data-t="c3" data-en="/en/metal-weight-calculator/" data-tr="/tr/metal-agirlik-hesaplama/" href="/en/metal-weight-calculator/">Metal weight calculator</a></li>
+      <li><a data-t="c4" data-en="/en/stair-calculator/" data-tr="/tr/merdiven-hesaplama/" href="/en/stair-calculator/">Stair calculator</a></li>
+      <li><a data-t="c5" data-en="/en/tile-calculator/" data-tr="/tr/fayans-hesaplama/" href="/en/tile-calculator/">Tile calculator</a></li>
+    </ul>
+  </section>
 
   <footer>
-    <span data-l="tr">Geri bildirim ve sorular:</span><span data-l="en">Feedback and questions:</span>
+    <span data-t="feedback">Feedback and questions:</span>
     <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a><br>
-    <span data-l="tr">Gizlilik:</span><span data-l="en">Privacy:</span>
+    <span data-t="privacy">Privacy:</span>
     <a href="https://0xstudioapps.github.io/cutplan/">0X Cut</a> · <a href="https://0xstudioapps.github.io/layplan/">0X Tile</a>
   </footer>
 </main>
+<script type="application/json" id="i18n">{"en":{"h1":"Calculator apps for makers","lead":"0X Cut is on Google Play; 0X Tile and 0X Frame are coming soon. No ads, works offline.","cutTag":"On Google Play","cutDesc":"Cutting plans for sheets and bars with less waste. Shop mode for fewer cuts, PDF and part labels. Free; optional Pro for cabinets and branded quotes.","cutPlay":"Get it on Google Play","tryBrowser":"Try it in your browser","tileTag":"Coming soon · tile calculator","tileDesc":"Before you buy: how many tiles and boxes, what it costs, and where to start so no thin strips are left at the walls.","notify":"Get notified at launch","frameTag":"Coming soon · windows and doors","frameDesc":"Cut lists for PVC and aluminium windows and doors: the bars to buy, the glass order and a quote. Type the sizes once and the app does the rest.","calcTitle":"Free calculators","calcSub":"They run in your browser: no sign-up, no ads, and your sizes stay on your device.","calcNote":"","c1":"Cut list optimizer (sheets)","c2":"Linear cut optimizer (bars, pipes, profiles)","c3":"Metal weight calculator","c4":"Stair calculator","c5":"Tile calculator","feedback":"Feedback and questions:","privacy":"Privacy:","langLabel":"Language"},"tr":{"h1":"Ustalar için hesap uygulamaları","lead":"0X Cut artık Google Play'de; 0X Tile ve 0X Frame yakında. Reklamsız, internetsiz çalışır.","cutTag":"Google Play'de","cutDesc":"Sunta, MDF, kontrplak ve profiller için az fireli kesim planı. Usta modu ile daha az kesim, PDF ve parça etiketleri. Ücretsiz; dolap modülü ve logolu teklif için isteğe bağlı Pro.","cutPlay":"Google Play'den indir","tryBrowser":"Tarayıcıda dene","tileTag":"Yakında · fayans hesabı","tileDesc":"Almadan önce kaç karo ve kutu gerektiği, ne kadar tutacağı ve duvar dibinde ince şerit kalmasın diye nereden başlanacağı.","notify":"Çıkınca haber al","frameTag":"Yakında · kapı ve pencere","frameDesc":"PVC ve alüminyum kapı-pencere için kesim listesi, alınacak profil boyu, cam siparişi ve teklif. Ölçüleri bir kez yaz, gerisini uygulama çıkarsın.","calcTitle":"Ücretsiz hesaplayıcılar","calcSub":"Tarayıcıda çalışır; üyelik yok, reklam yok, ölçülerin cihazından çıkmaz.","calcNote":"","c1":"Sunta ve MDF kesim planı","c2":"Profil ve boru kesim hesaplama","c3":"Metal ağırlık hesaplama","c4":"Merdiven hesaplama","c5":"Fayans hesaplama","feedback":"Geri bildirim ve sorular:","privacy":"Gizlilik:","langLabel":"Dil"},"es":{"h1":"Apps de cálculo para quienes fabrican","lead":"0X Cut ya está en Google Play; 0X Tile y 0X Frame llegan pronto. Sin anuncios, funciona sin internet.","cutTag":"En Google Play","cutDesc":"Planes de corte para tableros y perfiles con menos desperdicio. Modo taller con menos cortes, PDF y etiquetas de piezas. Gratis; Pro opcional para muebles y presupuestos con tu logo.","cutPlay":"Descárgala en Google Play","tryBrowser":"Pruébala en el navegador","tileTag":"Muy pronto · cálculo de cerámica","tileDesc":"Antes de comprar: cuántas piezas y cajas necesitas, cuánto cuesta y por dónde empezar para que no queden tiras finas junto a la pared.","notify":"Avísame cuando salga","frameTag":"Muy pronto · puertas y ventanas","frameDesc":"Lista de cortes para ventanas y puertas de PVC y aluminio: los tramos a comprar, el pedido de vidrio y el presupuesto. Escribe las medidas una vez y la app hace el resto.","calcTitle":"Calculadoras gratis","calcSub":"Funcionan en el navegador: sin registro, sin anuncios y tus medidas no salen de tu dispositivo.","calcNote":"Por ahora las páginas están en inglés.","c1":"Optimizador de cortes (tableros)","c2":"Optimizador de cortes lineales (barras, tubos, perfiles)","c3":"Calculadora de peso de metales","c4":"Calculadora de escaleras","c5":"Calculadora de cerámica","feedback":"Comentarios y preguntas:","privacy":"Privacidad:","langLabel":"Idioma"},"pt":{"h1":"Apps de cálculo para quem fabrica","lead":"O 0X Cut já está no Google Play; 0X Tile e 0X Frame chegam em breve. Sem anúncios, funciona sem internet.","cutTag":"No Google Play","cutDesc":"Planos de corte para chapas e perfis com menos desperdício. Modo oficina com menos cortes, PDF e etiquetas de peças. Grátis; Pro opcional para armários e orçamentos com sua logo.","cutPlay":"Baixe no Google Play","tryBrowser":"Teste no navegador","tileTag":"Em breve · cálculo de piso","tileDesc":"Antes de comprar: quantas peças e caixas, quanto custa e por onde começar para não sobrar tiras finas na parede.","notify":"Avise-me no lançamento","frameTag":"Em breve · portas e janelas","frameDesc":"Lista de cortes para janelas e portas de PVC e alumínio: as barras a comprar, o pedido de vidro e o orçamento. Digite as medidas uma vez e o app faz o resto.","calcTitle":"Calculadoras grátis","calcSub":"Funcionam no navegador: sem cadastro, sem anúncios, e suas medidas não saem do seu aparelho.","calcNote":"Por enquanto as páginas estão em inglês.","c1":"Otimizador de corte (chapas)","c2":"Otimizador de corte linear (barras, tubos, perfis)","c3":"Calculadora de peso de metais","c4":"Calculadora de escadas","c5":"Calculadora de piso e revestimento","feedback":"Sugestões e dúvidas:","privacy":"Privacidade:","langLabel":"Idioma"},"fr":{"h1":"Des applis de calcul pour ceux qui fabriquent","lead":"0X Cut est sur Google Play ; 0X Tile et 0X Frame arrivent bientôt. Sans pub, fonctionne hors ligne.","cutTag":"Sur Google Play","cutDesc":"Plans de découpe pour panneaux et barres avec moins de chutes. Mode atelier pour moins de coupes, PDF et étiquettes de pièces. Gratuit ; Pro en option pour les meubles et les devis à votre logo.","cutPlay":"Disponible sur Google Play","tryBrowser":"Essayer dans le navigateur","tileTag":"Bientôt · calcul de carrelage","tileDesc":"Avant d'acheter : combien de carreaux et de boîtes, combien ça coûte et où commencer pour éviter les fines bandes le long des murs.","notify":"Être averti du lancement","frameTag":"Bientôt · portes et fenêtres","frameDesc":"Listes de débit pour fenêtres et portes en PVC et aluminium : les barres à acheter, la commande de vitrage et le devis. Saisissez les cotes une fois, l'appli fait le reste.","calcTitle":"Calculateurs gratuits","calcSub":"Ils fonctionnent dans le navigateur : sans inscription, sans pub, et vos cotes restent sur votre appareil.","calcNote":"Pour l'instant, les pages sont en anglais.","c1":"Optimiseur de découpe (panneaux)","c2":"Optimiseur de découpe linéaire (barres, tubes, profilés)","c3":"Calcul du poids des métaux","c4":"Calcul d'escalier","c5":"Calcul de carrelage","feedback":"Avis et questions :","privacy":"Confidentialité :","langLabel":"Langue"},"de":{"h1":"Rechen-Apps für Macher","lead":"0X Cut ist bei Google Play; 0X Tile und 0X Frame kommen bald. Ohne Werbung, funktioniert offline.","cutTag":"Bei Google Play","cutDesc":"Zuschnittpläne für Platten und Stäbe mit weniger Verschnitt. Werkstattmodus für weniger Schnitte, PDF und Teileetiketten. Kostenlos; optionales Pro für Schränke und Angebote mit deinem Logo.","cutPlay":"Jetzt bei Google Play","tryBrowser":"Im Browser testen","tileTag":"Bald · Fliesenrechner","tileDesc":"Vor dem Kauf: wie viele Fliesen und Pakete, was es kostet und wo du anfängst, damit keine schmalen Streifen an der Wand bleiben.","notify":"Zum Start benachrichtigen","frameTag":"Bald · Fenster und Türen","frameDesc":"Zuschnittlisten für Fenster und Türen aus PVC und Aluminium: die zu kaufenden Stäbe, die Glasbestellung und das Angebot. Maße einmal eingeben, den Rest macht die App.","calcTitle":"Kostenlose Rechner","calcSub":"Sie laufen im Browser: ohne Anmeldung, ohne Werbung, und deine Maße bleiben auf deinem Gerät.","calcNote":"Die Seiten gibt es vorerst auf Englisch.","c1":"Zuschnittoptimierer (Platten)","c2":"Längenzuschnitt-Optimierer (Stäbe, Rohre, Profile)","c3":"Metallgewicht-Rechner","c4":"Treppenrechner","c5":"Fliesenrechner","feedback":"Feedback und Fragen:","privacy":"Datenschutz:","langLabel":"Sprache"},"it":{"h1":"App di calcolo per chi costruisce","lead":"0X Cut è su Google Play; 0X Tile e 0X Frame arrivano presto. Senza pubblicità, funziona offline.","cutTag":"Su Google Play","cutDesc":"Piani di taglio per pannelli e barre con meno sfrido. Modalità officina per meno tagli, PDF ed etichette dei pezzi. Gratis; Pro opzionale per mobili e preventivi con il tuo logo.","cutPlay":"Scaricala da Google Play","tryBrowser":"Provala nel browser","tileTag":"Presto · calcolo piastrelle","tileDesc":"Prima di comprare: quante piastrelle e scatole, quanto costa e da dove iniziare perché non restino strisce sottili lungo i muri.","notify":"Avvisami all'uscita","frameTag":"Presto · porte e finestre","frameDesc":"Distinte di taglio per finestre e porte in PVC e alluminio: le barre da comprare, l'ordine dei vetri e il preventivo. Scrivi le misure una volta e l'app fa il resto.","calcTitle":"Calcolatori gratuiti","calcSub":"Funzionano nel browser: niente registrazione, niente pubblicità, e le tue misure restano sul tuo dispositivo.","calcNote":"Per ora le pagine sono in inglese.","c1":"Ottimizzatore di taglio (pannelli)","c2":"Ottimizzatore di taglio lineare (barre, tubi, profili)","c3":"Calcolo del peso dei metalli","c4":"Calcolo scale","c5":"Calcolo piastrelle","feedback":"Commenti e domande:","privacy":"Privacy:","langLabel":"Lingua"},"pl":{"h1":"Aplikacje obliczeniowe dla fachowców","lead":"0X Cut jest już w Google Play; 0X Tile i 0X Frame wkrótce. Bez reklam, działa offline.","cutTag":"W Google Play","cutDesc":"Plany cięcia płyt i prętów z mniejszym odpadem. Tryb warsztatowy z mniejszą liczbą cięć, PDF i etykiety elementów. Za darmo; opcjonalny Pro do szafek i ofert z Twoim logo.","cutPlay":"Pobierz z Google Play","tryBrowser":"Wypróbuj w przeglądarce","tileTag":"Wkrótce · kalkulator płytek","tileDesc":"Przed zakupem: ile płytek i paczek, ile to kosztuje i od czego zacząć, żeby przy ścianie nie zostały wąskie paski.","notify":"Powiadom mnie o premierze","frameTag":"Wkrótce · okna i drzwi","frameDesc":"Listy cięcia okien i drzwi z PVC i aluminium: profile do kupienia, zamówienie szyb i oferta. Wpisz wymiary raz, a aplikacja zrobi resztę.","calcTitle":"Darmowe kalkulatory","calcSub":"Działają w przeglądarce: bez rejestracji, bez reklam, a Twoje wymiary zostają na Twoim urządzeniu.","calcNote":"Na razie strony są po angielsku.","c1":"Optymalizator rozkroju (płyty)","c2":"Optymalizator cięcia na długość (pręty, rury, profile)","c3":"Kalkulator wagi metali","c4":"Kalkulator schodów","c5":"Kalkulator płytek","feedback":"Opinie i pytania:","privacy":"Prywatność:","langLabel":"Język"},"ru":{"h1":"Приложения-калькуляторы для мастеров","lead":"0X Cut уже в Google Play; 0X Tile и 0X Frame скоро. Без рекламы, работает без интернета.","cutTag":"В Google Play","cutDesc":"Карты раскроя для листов и профилей с меньшими отходами. Режим мастерской с меньшим числом резов, PDF и этикетки деталей. Бесплатно; Pro по желанию для шкафов и смет с вашим логотипом.","cutPlay":"Скачать в Google Play","tryBrowser":"Попробовать в браузере","tileTag":"Скоро · расчёт плитки","tileDesc":"До покупки: сколько плитки и упаковок, сколько это стоит и откуда начинать, чтобы у стен не осталось узких полосок.","notify":"Сообщить о выходе","frameTag":"Скоро · окна и двери","frameDesc":"Списки раскроя для окон и дверей из ПВХ и алюминия: сколько профиля купить, заказ стекла и смета. Введите размеры один раз, остальное сделает приложение.","calcTitle":"Бесплатные калькуляторы","calcSub":"Работают в браузере: без регистрации, без рекламы, и ваши размеры остаются на вашем устройстве.","calcNote":"Пока страницы на английском.","c1":"Оптимизатор раскроя (листы)","c2":"Линейный раскрой (прутки, трубы, профили)","c3":"Калькулятор веса металла","c4":"Калькулятор лестницы","c5":"Калькулятор плитки","feedback":"Отзывы и вопросы:","privacy":"Конфиденциальность:","langLabel":"Язык"},"uk":{"h1":"Застосунки-калькулятори для майстрів","lead":"0X Cut уже в Google Play; 0X Tile і 0X Frame незабаром. Без реклами, працює без інтернету.","cutTag":"У Google Play","cutDesc":"Карти розкрою для листів і профілів з меншими відходами. Режим майстерні з меншою кількістю різів, PDF та етикетки деталей. Безкоштовно; Pro за бажанням для шаф і кошторисів з вашим логотипом.","cutPlay":"Завантажити в Google Play","tryBrowser":"Спробувати в браузері","tileTag":"Незабаром · розрахунок плитки","tileDesc":"До покупки: скільки плитки й упаковок, скільки це коштує і звідки починати, щоб біля стін не лишилося вузьких смужок.","notify":"Повідомити про вихід","frameTag":"Незабаром · вікна і двері","frameDesc":"Списки розкрою для вікон і дверей з ПВХ та алюмінію: скільки профілю купити, замовлення скла й кошторис. Введіть розміри один раз, решту зробить застосунок.","calcTitle":"Безкоштовні калькулятори","calcSub":"Працюють у браузері: без реєстрації, без реклами, і ваші розміри лишаються на вашому пристрої.","calcNote":"Поки що сторінки англійською.","c1":"Оптимізатор розкрою (листи)","c2":"Лінійний розкрій (прутки, труби, профілі)","c3":"Калькулятор ваги металу","c4":"Калькулятор сходів","c5":"Калькулятор плитки","feedback":"Відгуки та запитання:","privacy":"Конфіденційність:","langLabel":"Мова"},"ar":{"h1":"تطبيقات حساب للحرفيين","lead":"‏0X Cut متاح الآن على Google Play، و0X Tile و0X Frame قريبًا. بدون إعلانات ويعمل بدون إنترنت.","cutTag":"على Google Play","cutDesc":"خطط تقطيع للألواح والقطاعات بهدر أقل. وضع الورشة لقطعات أقل، وملف PDF وملصقات للقطع. مجاني، ونسخة Pro اختيارية للخزائن وعروض الأسعار بشعارك.","cutPlay":"حمّله من Google Play","tryBrowser":"جرّبه في المتصفح","tileTag":"قريبًا · حساب البلاط","tileDesc":"قبل الشراء: كم بلاطة وكم كرتونة، وكم التكلفة، ومن أين تبدأ حتى لا تبقى شرائح رفيعة عند الجدار.","notify":"أخبرني عند الإطلاق","frameTag":"قريبًا · الأبواب والشبابيك","frameDesc":"قوائم تقطيع لشبابيك وأبواب PVC والألوميتال: الأعواد المطلوب شراؤها وطلبية الزجاج وعرض السعر. اكتب المقاسات مرة واحدة والتطبيق يكمل الباقي.","calcTitle":"حاسبات مجانية","calcSub":"تعمل في المتصفح: بدون تسجيل وبدون إعلانات، ومقاساتك تبقى على جهازك.","calcNote":"الصفحات بالإنجليزية حاليًا.","c1":"مُحسِّن تقطيع الألواح","c2":"مُحسِّن التقطيع الطولي (قضبان، مواسير، قطاعات)","c3":"حاسبة وزن المعادن","c4":"حاسبة السلالم","c5":"حاسبة البلاط","feedback":"ملاحظات وأسئلة:","privacy":"الخصوصية:","langLabel":"اللغة"},"fa":{"h1":"اپلیکیشن‌های محاسبه برای سازندگان","lead":"‏0X Cut اکنون در Google Play است؛ 0X Tile و 0X Frame به‌زودی. بدون تبلیغات، بدون اینترنت کار می‌کند.","cutTag":"در Google Play","cutDesc":"نقشه برش برای ورق و پروفیل با پرت کمتر. حالت کارگاه برای برش کمتر، PDF و برچسب قطعات. رایگان.","cutPlay":"دریافت از Google Play","tryBrowser":"در مرورگر امتحان کنید","tileTag":"به‌زودی · محاسبه کاشی","tileDesc":"پیش از خرید: چند کاشی و چند کارتن، هزینه چقدر است و از کجا شروع کنید تا کنار دیوار نوار باریک نماند.","notify":"هنگام انتشار خبرم کن","frameTag":"به‌زودی · در و پنجره","frameDesc":"فهرست برش برای در و پنجره UPVC و آلومینیوم: شاخه‌هایی که باید بخرید، سفارش شیشه و پیش‌فاکتور. اندازه‌ها را یک بار بنویسید، بقیه با اپلیکیشن.","calcTitle":"ماشین‌حساب‌های رایگان","calcSub":"در مرورگر کار می‌کنند: بدون ثبت‌نام، بدون تبلیغات، و اندازه‌های شما روی دستگاهتان می‌ماند.","calcNote":"فعلاً صفحه‌ها انگلیسی هستند.","c1":"بهینه‌ساز برش ورق","c2":"بهینه‌ساز برش طولی (میلگرد، لوله، پروفیل)","c3":"محاسبه وزن فلزات","c4":"محاسبه پله","c5":"محاسبه کاشی","feedback":"نظرات و پرسش‌ها:","privacy":"حریم خصوصی:","langLabel":"زبان"},"hi":{"h1":"कारीगरों के लिए हिसाब ऐप","lead":"0X Cut अब Google Play पर है; 0X Tile और 0X Frame जल्द आ रहे हैं। बिना विज्ञापन, बिना इंटरनेट चलता है।","cutTag":"Google Play पर","cutDesc":"शीट और पट्टियों के लिए कम वेस्ट वाला कटिंग प्लान। कम कट के लिए वर्कशॉप मोड, PDF और पार्ट लेबल। मुफ़्त; कैबिनेट और आपके लोगो वाले कोटेशन के लिए वैकल्पिक Pro।","cutPlay":"Google Play से डाउनलोड करें","tryBrowser":"ब्राउज़र में आज़माएँ","tileTag":"जल्द · टाइल हिसाब","tileDesc":"ख़रीदने से पहले: कितनी टाइल और कितने डिब्बे, कितना ख़र्च, और कहाँ से शुरू करें ताकि दीवार के पास पतली पट्टियाँ न बचें।","notify":"लॉन्च पर बताएँ","frameTag":"जल्द · खिड़की और दरवाज़े","frameDesc":"PVC और एल्युमिनियम खिड़की-दरवाज़ों की कटिंग लिस्ट: कितने बार ख़रीदने हैं, काँच का ऑर्डर और कोटेशन। नाप एक बार लिखें, बाकी ऐप कर देगा।","calcTitle":"मुफ़्त कैलकुलेटर","calcSub":"ब्राउज़र में चलते हैं: न साइन-अप, न विज्ञापन, और आपके नाप आपके डिवाइस पर ही रहते हैं।","calcNote":"अभी ये पेज अंग्रेज़ी में हैं।","c1":"कटिंग ऑप्टिमाइज़र (शीट)","c2":"लीनियर कटिंग ऑप्टिमाइज़र (रॉड, पाइप, प्रोफ़ाइल)","c3":"मेटल वज़न कैलकुलेटर","c4":"सीढ़ी कैलकुलेटर","c5":"टाइल कैलकुलेटर","feedback":"सुझाव और सवाल:","privacy":"गोपनीयता:","langLabel":"भाषा"}}</script>
 <script>
   (function () {
-    var saved = null;
-    try { saved = localStorage.getItem('lang'); } catch (e) {}
-    var lang = saved || ((navigator.language || 'tr').toLowerCase().indexOf('tr') === 0 ? 'tr' : 'en');
+    var D = JSON.parse(document.getElementById('i18n').textContent);
+    var sel = document.getElementById('lang');
+    function pick() {
+      var saved = null;
+      try { saved = localStorage.getItem('lang'); } catch (e) {}
+      if (saved && D[saved]) return saved;
+      var list = navigator.languages || [navigator.language || 'en'];
+      for (var i = 0; i < list.length; i++) { var l = String(list[i]).toLowerCase().split('-')[0]; if (D[l]) return l; }
+      return 'en';
+    }
     function set(l) {
+      var t = D[l];
       document.documentElement.lang = l;
-      document.querySelectorAll('.lang button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.set === l); });
+      document.documentElement.dir = (l === 'ar' || l === 'fa') ? 'rtl' : 'ltr';
+      document.querySelectorAll('[data-t]').forEach(function (el) { var v = t[el.dataset.t]; el.textContent = v; if (el.dataset.t === 'calcNote') el.hidden = !v; });
+      document.querySelectorAll('a[data-en]').forEach(function (a) { a.href = l === 'tr' ? a.dataset.tr : a.dataset.en; });
+      sel.value = l;
       try { localStorage.setItem('lang', l); } catch (e) {}
     }
-    document.querySelectorAll('.lang button').forEach(function (b) { b.onclick = function () { set(b.dataset.set); }; });
-    set(lang);
+    sel.addEventListener('change', function () { set(sel.value); });
+    set(pick());
   })();
 </script>
 </body>
