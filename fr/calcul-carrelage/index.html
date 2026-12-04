@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calcul de carrelage – combien de carreaux et de cartons ? | 0X Studio</title>
+<meta name="description" content="Calculateur de carrelage gratuit : saisissez la taille de la pièce et du carreau et obtenez le nombre de carreaux et de cartons à acheter, les coupes, la colle et le joint, avec un dessin de la pose. Fonctionne dans votre navigateur.">
+<link rel="canonical" href="https://0xstudioapps.github.io/fr/calcul-carrelage/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/tile-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/tile-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/fliesenrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-ceramica/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-carrelage/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/tile-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-piso/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-plitki/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/fayans-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/tile-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Calcul de carrelage">
+<meta property="og:description" content="Calculateur de carrelage gratuit : saisissez la taille de la pièce et du carreau et obtenez le nombre de carreaux et de cartons à acheter, les coupes, la colle et le joint, avec un dessin de la pose. Fonctionne dans votre navigateur.">
+<meta property="og:url" content="https://0xstudioapps.github.io/fr/calcul-carrelage/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/layplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calcul de carrelage", "url": "https://0xstudioapps.github.io/fr/calcul-carrelage/", "description": "Calculateur de carrelage gratuit : saisissez la taille de la pièce et du carreau et obtenez le nombre de carreaux et de cartons à acheter, les coupes, la colle et le joint, avec un dessin de la pose. Fonctionne dans votre navigateur.", "inLanguage": "fr", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Tile</span></a>
+    <nav class="langs" aria-label="Langue"><a href="/en/tile-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/tile-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/fliesenrechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-ceramica/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-carrelage/" hreflang="fr" lang="fr" aria-current="page">FR</a><a href="/hi/tile-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-piso/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-plitki/" hreflang="ru" lang="ru">RU</a><a href="/tr/fayans-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Calcul de carrelage</h1>
+  <p class="lead">Saisissez la taille de la pièce et du carreau. Voyez combien de carreaux et de cartons acheter, lesquels couper et où va chacun. Gratuit, sans inscription, et vos mesures restent sur votre appareil.</p>
+
+  <section class="card" aria-labelledby="room-h">
+    <div class="card-title">
+      <h2 id="room-h">Surface (sol ou mur)</h2>
+      <div class="seg" id="units" role="group" aria-label="Unité"><button type="button" data-unit="mm">mm</button><button type="button" data-unit="cm">cm</button><button type="button" data-unit="in">in</button></div>
+    </div>
+    <div class="sheet-dims">
+      <label class="f"><span>Longueur (<span data-unit-label>cm</span>)</span><input type="text" id="rl" inputmode="decimal" autocomplete="off"></label>
+      <span class="x">×</span>
+      <label class="f"><span>Largeur (<span data-unit-label>cm</span>)</span><input type="text" id="rw" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="tile-h">
+    <div class="card-title"><h2 id="tile-h">Carreau</h2></div>
+    <div class="sheet-dims">
+      <label class="f"><span>Longueur (<span data-unit-label>cm</span>)</span><input type="text" id="tl" inputmode="decimal" autocomplete="off"></label>
+      <span class="x">×</span>
+      <label class="f"><span>Largeur (<span data-unit-label>cm</span>)</span><input type="text" id="tw" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    <div class="chips" id="presets" role="group" aria-label="Formats courants"></div>
+    <div class="opts">
+      <label class="f"><span>Pose</span><select id="pattern"><option value="straight">Droite</option><option value="half">Décalée 1/2</option><option value="third">Décalée 1/3</option></select></label>
+      <label class="f"><span>Départ</span><select id="start"><option value="auto">Auto (sans bandes fines)</option><option value="corner">Depuis l&#x27;angle</option><option value="center">Depuis le centre</option></select></label>
+      <label class="f"><span>Joint (mm)</span><input type="text" id="joint" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Carreaux par carton</span><input type="text" id="perbox" inputmode="numeric" autocomplete="off"></label>
+      <label class="f"><span>Marge (%)</span><input type="text" id="breakage" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Résultat</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-buy">–</b><span>Carreaux à acheter</span></div>
+      <div class="stat"><b id="r-boxes">–</b><span>Cartons</span></div>
+      <div class="stat"><b id="r-area">–</b><span id="r-area-l">m²</span></div>
+      <div class="stat"><b id="r-cut">–</b><span>Carreaux coupés</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Ce calculateur a besoin de JavaScript.</p></noscript>
+    <div class="sheets" id="plan"></div>
+    <p class="list" id="extra"></p>
+    <div class="share"><button type="button" class="btn ghost" id="share">Partager ce plan</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/layplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">0X Tile arrive bientôt sur Android</h2><p>Par les créateurs de 0X Cut</p></div>
+    </div>
+    <ul><li>Pièces en L, portes, fenêtres et receveurs de douche</li><li>Cartons en tenant compte de la réutilisation des chutes</li><li>Colle, joint et coût</li><li>Fonctionne hors ligne et enregistre vos travaux</li></ul>
+    <a class="btn" href="https://www.instagram.com/0xstudioapps/">Suivez-nous pour le lancement</a>
+    <p class="fine">En attendant, l&#x27;appli gratuite 0X Cut fait les plans de découpe de mélaminé et MDF.</p>
+  </section>
+
+  <article>
+<h2>Comment utiliser le calcul de carrelage</h2>
+    <ol>
+      <li><b>Saisissez la surface.</b> Longueur et largeur du sol ou du mur, en cm, mm ou pouces.</li>
+      <li><b>Saisissez le carreau.</b> Sa taille ou touchez un format courant ; choisissez ensuite la pose et le départ.</li>
+      <li><b>Lisez le résultat.</b> Carreaux et cartons à acheter, coupes, colle et joint, et un dessin de chaque carreau.</li>
+    </ol>
+    <h2>Pourquoi moins que la surface divisée par le carreau</h2>
+    <p>Les carreaux coupés le long d'un mur laissent des chutes qui servent souvent aux coupes du mur opposé. Le calcul les associe, vous achetez donc moins qu'avec une simple division des surfaces, tout en ajoutant votre marge de casse.</p>
+    <h2>Pose, départ et marge</h2>
+    <p>Le <b>départ auto</b> décale la grille pour éviter une bande fine contre le mur. La pose <b>décalée</b> décale chaque rang d'un demi ou d'un tiers de carreau. Comptez environ 5 % de marge en pose droite et 10 % en pose décalée ou grand format.</p>
+    <h2>Questions</h2>
+    <dl>
+      <dt>C'est gratuit ?</dt><dd>Oui. Sans inscription, sans publicité.</dd>
+      <dt>Mes mesures sont-elles envoyées quelque part ?</dt><dd>Non. Tout fonctionne dans votre navigateur.</dd>
+      <dt>Je coupe du mélaminé, pas du carrelage.</dt><dd>Utilisez l'<a href="/fr/optimisation-decoupe-panneaux/">optimisation de découpe de panneaux</a> ou l'<a href="/fr/optimisation-coupe-barres/">optimisation de coupe de barres</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Sans cookies ni pistage. Le calcul se fait dans votre navigateur ; vos mesures ne sont envoyées nulle part.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"presets":[{"l":600,"w":600},{"l":300,"w":600},{"l":600,"w":1200},{"l":450,"w":450},{"l":300,"w":300},{"l":200,"w":200}],"presetsIn":[{"l":304.8,"w":304.8},{"l":304.8,"w":609.6},{"l":609.6,"w":609.6},{"l":152.4,"w":609.6}],"example":{"room":[3600,2800],"tile":[600,600],"joint":2,"pattern":"straight","start":"auto","perBox":4,"breakage":5},"decimalComma":true,"unit":"cm","strings":{"needRoom":"Saisissez la longueur et la largeur de la surface.","needTile":"Saisissez la longueur et la largeur du carreau.","tooBig":"Plus de 20 000 carreaux. Vérifiez l’unité.","error":"Un problème est survenu. Vérifiez les mesures et réessayez.","notched":"(avec encoche)","summary":"{full} carreaux entiers et {cut} coupés ; il en faut {need}, achetez-en {buy} avec {b} % de marge.","reuse":"Les chutes d'un bord couvrent les coupes du bord opposé.","materials":"Colle environ {adh} kg, joint environ {grout} kg (estimation).","cutList":"Coupes :","planLabel":"Dessin de la pose","partial":"Seule une partie de la pose est dessinée.","legendFull":"carreau entier","legendCut":"carreau coupé","copied":"Lien copié"}}</script>
+<script src="/assets/calc/tile.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

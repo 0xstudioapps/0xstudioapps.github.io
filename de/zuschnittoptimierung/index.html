@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zuschnittoptimierung online – kostenloser Plattenzuschnitt für Spanplatte, MDF und Sperrholz | 0X Cut</title>
+<meta name="description" content="Kostenlose Zuschnittoptimierung: Plattenmaß und Teile eingeben und in Sekunden den Zuschnittplan erhalten. Beschichtete Spanplatte, MDF, Sperrholz und Multiplex; mm, cm oder Zoll. Läuft im Browser.">
+<link rel="canonical" href="https://0xstudioapps.github.io/de/zuschnittoptimierung/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/cut-list-optimizer/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/cut-list-optimizer/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/zuschnittoptimierung/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/optimizador-de-cortes/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/optimisation-decoupe-panneaux/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/cut-list-optimizer/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/plano-de-corte/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/raskroy-ldsp/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/sunta-mdf-kesim-plani/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/cut-list-optimizer/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Zuschnittoptimierung">
+<meta property="og:description" content="Kostenlose Zuschnittoptimierung: Plattenmaß und Teile eingeben und in Sekunden den Zuschnittplan erhalten. Beschichtete Spanplatte, MDF, Sperrholz und Multiplex; mm, cm oder Zoll. Läuft im Browser.">
+<meta property="og:url" content="https://0xstudioapps.github.io/de/zuschnittoptimierung/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Zuschnittoptimierung", "url": "https://0xstudioapps.github.io/de/zuschnittoptimierung/", "description": "Kostenlose Zuschnittoptimierung: Plattenmaß und Teile eingeben und in Sekunden den Zuschnittplan erhalten. Beschichtete Spanplatte, MDF, Sperrholz und Multiplex; mm, cm oder Zoll. Läuft im Browser.", "inLanguage": "de", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Cut</span></a>
+    <nav class="langs" aria-label="Sprache"><a href="/en/cut-list-optimizer/" hreflang="en" lang="en">EN</a><a href="/ar/cut-list-optimizer/" hreflang="ar" lang="ar">AR</a><a href="/de/zuschnittoptimierung/" hreflang="de" lang="de" aria-current="page">DE</a><a href="/es/optimizador-de-cortes/" hreflang="es" lang="es">ES</a><a href="/fr/optimisation-decoupe-panneaux/" hreflang="fr" lang="fr">FR</a><a href="/hi/cut-list-optimizer/" hreflang="hi" lang="hi">HI</a><a href="/pt/plano-de-corte/" hreflang="pt" lang="pt">PT</a><a href="/ru/raskroy-ldsp/" hreflang="ru" lang="ru">RU</a><a href="/tr/sunta-mdf-kesim-plani/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Zuschnittoptimierung</h1>
+  <p class="lead">Geben Sie das Plattenmaß und die Teile ein. Sehen Sie, wie viele Platten Sie brauchen und wo jedes Teil liegt. Kostenlos, ohne Anmeldung, und Ihre Maße bleiben auf Ihrem Gerät.</p>
+
+  <section class="card" aria-labelledby="sheet-h">
+    <div class="card-title">
+      <h2 id="sheet-h">Platte</h2>
+      <div class="seg" id="units" role="group" aria-label="Einheit"><button type="button" data-unit="mm">mm</button><button type="button" data-unit="cm">cm</button><button type="button" data-unit="in">in</button></div>
+    </div>
+    <div class="sheet-dims">
+      <label class="f"><span>Länge (<span data-unit-label>mm</span>)</span><input type="text" id="sl" inputmode="decimal" autocomplete="off"></label>
+      <span class="x">×</span>
+      <label class="f"><span>Breite (<span data-unit-label>mm</span>)</span><input type="text" id="sw" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    <div class="chips" id="presets" role="group" aria-label="Gängige Plattenformate"></div>
+  </section>
+
+  <section class="card" aria-labelledby="parts-h">
+    <div class="card-title">
+      <h2 id="parts-h">Teile</h2>
+      <button type="button" class="btn ghost" id="clear" style="padding:5px 10px;font-size:13px">Leeren</button>
+    </div>
+    <div class="row head" aria-hidden="true"><span>Name</span><span>Länge</span><span>Breite</span><span>Anz.</span><span></span></div>
+    <div class="rows" id="rows"></div>
+    <div class="row-actions"><button type="button" class="btn ghost" id="add">+ Teil hinzufügen</button></div>
+    <p class="hint">Tipp: Sie können Zeilen aus Excel oder einer Nachricht einfügen (Name, Länge, Breite, Anzahl).</p>
+    <details class="more">
+      <summary>Sägeblatt, Besäumen, Maserung</summary>
+      <div class="opts">
+        <label class="f"><span>Schnittbreite (<span data-unit-label>mm</span>)</span><input type="text" id="kerf" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Plattenkanten besäumen (<span data-unit-label>mm</span>)</span><input type="text" id="trim" inputmode="decimal" autocomplete="off"></label>
+        <label class="check"><input type="checkbox" id="grain"><span>Die Platte hat Maserung: jedes Teil behält seine Länge in Plattenlängsrichtung</span></label>
+      </div>
+    </details>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Zuschnittplan</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-sheets">–</b><span>Platten</span></div>
+      <div class="stat"><b id="r-used">–</b><span><i class="k-used"></i>Genutzt</span></div>
+      <div class="stat"><b id="r-off">–</b><span><i class="k-off"></i>Reststück</span></div>
+      <div class="stat"><b id="r-waste">–</b><span><i class="k-waste"></i>Verschnitt</span></div>
+    </div>
+    <div class="meter" id="meter" aria-hidden="true"><i class="k-used"></i><i class="k-off"></i><i class="k-waste"></i></div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Dieser Rechner braucht JavaScript.</p></noscript>
+    <div class="sheets" id="sheets"></div>
+    <div class="share"><button type="button" class="btn ghost" id="share">Diesen Plan teilen</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Nehmen Sie den Plan mit an die Säge</h2><p>0X Cut, kostenlose App für Android</p></div>
+    </div>
+    <ul><li>Jeder Schnitt in Werkstattreihenfolge, mit Streifenbreite für Ihre Säge</li><li>PDF in A4 oder Letter, Bilder für WhatsApp, Excel und Teileetiketten</li><li>Mehrere Materialien in einem Auftrag, Kanten, Dreiecke und Kreise</li><li>Speichert Ihre Aufträge und funktioniert offline</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dcut_list_de">Bei Google Play laden</a>
+    <p class="fine">Kostenlos, ohne Konto und ohne Werbung. Pro optional: Reststück-Lager, Angebote mit Ihrem Logo, QR-Etiketten und Korpusmodul.</p>
+  </section>
+
+  <article>
+<h2>So nutzen Sie die Zuschnittoptimierung</h2>
+    <ol>
+      <li><b>Platte wählen.</b> Länge und Breite eingeben oder ein gängiges Format antippen. mm, cm oder Zoll wählen; in Zoll gehen auch Brüche wie 23 1/2.</li>
+      <li><b>Teile eingeben.</b> Eine Zeile pro Teilemaß, mit Anzahl. Der Name ist optional; Teile ohne Namen bekommen die Buchstaben A, B, C.</li>
+      <li><b>Plan lesen.</b> Er aktualisiert sich beim Tippen. Jede Platte ist maßstäblich gezeichnet, mit Namen und Maßen der Teile.</li>
+    </ol>
+
+    <h2>Genutzt, Reststück und Verschnitt sind nicht dasselbe</h2>
+    <p>Eine zu 84 % genutzte Platte hat nicht 16 % Verschnitt. Ein Teil des Rests ist oft ein sauberes Reststück für den nächsten Auftrag: ein Schubkastenboden, ein Fachboden, die Rückwand eines kleinen Schranks. Dieser Rechner zählt Stücke ab 200 × 100 mm als Reststück und zeigt sie grün. Verschnitt ist nur, was in den Container geht: die Schnittfuge und zu schmale Streifen.</p>
+    <p>Brauchen zwei Pläne gleich viele Platten, wählt die Optimierung den mit dem größten Reststück.</p>
+
+    <h2>Schnittbreite, Besäumen und Maserung</h2>
+    <p><b>Schnittbreite</b>: das Material, das das Sägeblatt bei jedem Schnitt zu Spänen macht, meist 3 bis 4 mm. Die Optimierung lässt sie zwischen den Teilen, Sie erhalten also genau die eingegebenen Maße.</p>
+    <p><b>Besäumen</b>: schneidet zuerst einen Streifen von jeder Plattenkante. Sinnvoll, wenn die Werkskanten beschädigt sind.</p>
+    <p><b>Maserung</b>: bei furnierten Platten oder Dekorspan in Holzoptik die Maserung einschalten, dann behält jedes Teil seine Länge in Plattenlängsrichtung. Ohne Maserung dürfen Teile gedreht werden, um besser auszunutzen.</p>
+
+    <h2>Fragen</h2>
+    <dl>
+      <dt>Ist das kostenlos?</dt>
+      <dd>Ja. Ohne Anmeldung, ohne Werbung und ohne Limit.</dd>
+      <dt>Werden meine Maße irgendwohin gesendet?</dt>
+      <dd>Nein. Die Optimierung läuft in Ihrem Browser. Der Teilen-Link trägt die Maße hinter dem #-Zeichen, einem Teil der Adresse, den Browser nicht an Server senden.</dd>
+      <dt>Rechnet die Seite wie die App?</dt>
+      <dd>Ja. Diese Seite nutzt dieselbe Zuschnitt-Engine wie die App 0X Cut.</dd>
+      <dt>Was fehlt der Webversion?</dt>
+      <dd>Die Seite plant ein Plattenformat mit bis zu 300 Teilen. Die App kombiniert mehrere Materialien und Formate in einem Auftrag, nutzt Reststücke, liefert die Schnittfolge für Ihre Säge, PDF und Etiketten und speichert Ihre Aufträge.</dd>
+      <dt>Geht das für Spanplatte, MDF und Sperrholz?</dt>
+      <dd>Ja, und für jede rechteckige Platte wie Glas, Acryl oder Alu-Verbund, solange jeder Schnitt das Teil ganz durchtrennt, wie auf einer Formatkreissäge oder Tischkreissäge.</dd>
+      <dt>Ich schneide Stangen, keine Platten.</dt>
+      <dd>Nutzen Sie den <a href="/de/stangen-zuschnitt/">Längenzuschnitt für Stangen, Rohre und Profile</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Keine Cookies, kein Tracking. Die Berechnung läuft in Ihrem Browser; Ihre Maße werden nirgendwohin gesendet.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"decimalComma":true,"unit":"mm","sheet":[2800,2070],"kerf":3.2,"presets":[{"name":"Spanplatte","l":2800,"w":2070},{"l":2500,"w":1250},{"l":2440,"w":1220},{"l":3050,"w":1250}],"presetsIn":[{"name":"8×4 ft","l":2438.4,"w":1219.2},{"name":"10×5 ft","l":3048,"w":1524},{"name":"5×5 ft","l":1524,"w":1524}],"example":[{"name":"Seite","l":2100,"w":560,"q":2},{"name":"Deckel/Boden","l":864,"w":560,"q":2},{"name":"Fachboden","l":864,"w":540,"q":3},{"name":"Tür","l":2096,"w":446,"q":2}],"strings":{"name":"Name","length":"Länge","width":"Breite","qty":"Anz.","remove":"Teil entfernen","pct":"{n} %","needSheet":"Geben Sie Länge und Breite der Platte ein.","empty":"Geben Sie mindestens ein Teil mit Länge und Breite ein.","tooMany":"Die Webversion plant bis zu {max} Teile. Für größere Aufträge nutzen Sie die kostenlose App 0X Cut.","calculating":"Berechne…","error":"Etwas ist schiefgelaufen. Prüfen Sie die Maße und versuchen Sie es erneut.","tooLarge":"{name} ×{n} passt nicht auf diese Platte.","sheetOne":"Platte {i}","sheetRange":"Platten {a}–{b} (×{n})","usedOf":"{p} genutzt","offcut":"Reststück","moreSheets":"+{n} weitere Platten (die App zeigt alle)","svgLabel":"{title}: {n} Teile, {p} genutzt","copied":"Link kopiert"}}</script>
+<script src="/assets/calc/cut.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

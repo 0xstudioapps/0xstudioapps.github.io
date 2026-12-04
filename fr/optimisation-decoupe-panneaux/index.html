@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Optimisation de découpe de panneaux – plan de débit gratuit pour mélaminé, MDF et contreplaqué | 0X Cut</title>
+<meta name="description" content="Optimiseur de découpe gratuit : saisissez la taille du panneau et des pièces et obtenez le plan de débit en quelques secondes. Mélaminé, MDF, aggloméré et contreplaqué ; mm, cm ou pouces. Fonctionne dans votre navigateur.">
+<link rel="canonical" href="https://0xstudioapps.github.io/fr/optimisation-decoupe-panneaux/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/cut-list-optimizer/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/cut-list-optimizer/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/zuschnittoptimierung/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/optimizador-de-cortes/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/optimisation-decoupe-panneaux/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/cut-list-optimizer/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/plano-de-corte/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/raskroy-ldsp/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/sunta-mdf-kesim-plani/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/cut-list-optimizer/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Optimisation de découpe de panneaux">
+<meta property="og:description" content="Optimiseur de découpe gratuit : saisissez la taille du panneau et des pièces et obtenez le plan de débit en quelques secondes. Mélaminé, MDF, aggloméré et contreplaqué ; mm, cm ou pouces. Fonctionne dans votre navigateur.">
+<meta property="og:url" content="https://0xstudioapps.github.io/fr/optimisation-decoupe-panneaux/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Optimisation de découpe de panneaux", "url": "https://0xstudioapps.github.io/fr/optimisation-decoupe-panneaux/", "description": "Optimiseur de découpe gratuit : saisissez la taille du panneau et des pièces et obtenez le plan de débit en quelques secondes. Mélaminé, MDF, aggloméré et contreplaqué ; mm, cm ou pouces. Fonctionne dans votre navigateur.", "inLanguage": "fr", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Cut</span></a>
+    <nav class="langs" aria-label="Langue"><a href="/en/cut-list-optimizer/" hreflang="en" lang="en">EN</a><a href="/ar/cut-list-optimizer/" hreflang="ar" lang="ar">AR</a><a href="/de/zuschnittoptimierung/" hreflang="de" lang="de">DE</a><a href="/es/optimizador-de-cortes/" hreflang="es" lang="es">ES</a><a href="/fr/optimisation-decoupe-panneaux/" hreflang="fr" lang="fr" aria-current="page">FR</a><a href="/hi/cut-list-optimizer/" hreflang="hi" lang="hi">HI</a><a href="/pt/plano-de-corte/" hreflang="pt" lang="pt">PT</a><a href="/ru/raskroy-ldsp/" hreflang="ru" lang="ru">RU</a><a href="/tr/sunta-mdf-kesim-plani/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Optimisation de découpe de panneaux</h1>
+  <p class="lead">Saisissez la taille du panneau et des pièces. Voyez combien de panneaux il faut et où va chaque pièce. Gratuit, sans inscription, et vos mesures restent sur votre appareil.</p>
+
+  <section class="card" aria-labelledby="sheet-h">
+    <div class="card-title">
+      <h2 id="sheet-h">Panneau</h2>
+      <div class="seg" id="units" role="group" aria-label="Unité"><button type="button" data-unit="mm">mm</button><button type="button" data-unit="cm">cm</button><button type="button" data-unit="in">in</button></div>
+    </div>
+    <div class="sheet-dims">
+      <label class="f"><span>Longueur (<span data-unit-label>mm</span>)</span><input type="text" id="sl" inputmode="decimal" autocomplete="off"></label>
+      <span class="x">×</span>
+      <label class="f"><span>Largeur (<span data-unit-label>mm</span>)</span><input type="text" id="sw" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    <div class="chips" id="presets" role="group" aria-label="Formats courants"></div>
+  </section>
+
+  <section class="card" aria-labelledby="parts-h">
+    <div class="card-title">
+      <h2 id="parts-h">Pièces</h2>
+      <button type="button" class="btn ghost" id="clear" style="padding:5px 10px;font-size:13px">Effacer</button>
+    </div>
+    <div class="row head" aria-hidden="true"><span>Nom</span><span>Longueur</span><span>Largeur</span><span>Qté</span><span></span></div>
+    <div class="rows" id="rows"></div>
+    <div class="row-actions"><button type="button" class="btn ghost" id="add">+ Ajouter une pièce</button></div>
+    <p class="hint">Astuce : vous pouvez coller des lignes depuis Excel ou un message (nom, longueur, largeur, quantité).</p>
+    <details class="more">
+      <summary>Lame, délignage, fil du bois</summary>
+      <div class="opts">
+        <label class="f"><span>Épaisseur de lame (<span data-unit-label>mm</span>)</span><input type="text" id="kerf" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Délignage des bords (<span data-unit-label>mm</span>)</span><input type="text" id="trim" inputmode="decimal" autocomplete="off"></label>
+        <label class="check"><input type="checkbox" id="grain"><span>Le panneau a un fil : chaque pièce garde sa longueur dans le sens du panneau</span></label>
+      </div>
+    </details>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Plan de débit</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-sheets">–</b><span>Panneaux</span></div>
+      <div class="stat"><b id="r-used">–</b><span><i class="k-used"></i>Utilisé</span></div>
+      <div class="stat"><b id="r-off">–</b><span><i class="k-off"></i>Chute</span></div>
+      <div class="stat"><b id="r-waste">–</b><span><i class="k-waste"></i>Perte</span></div>
+    </div>
+    <div class="meter" id="meter" aria-hidden="true"><i class="k-used"></i><i class="k-off"></i><i class="k-waste"></i></div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Ce calculateur a besoin de JavaScript.</p></noscript>
+    <div class="sheets" id="sheets"></div>
+    <div class="share"><button type="button" class="btn ghost" id="share">Partager ce plan</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Emportez le plan à la scie</h2><p>0X Cut, appli gratuite pour Android</p></div>
+    </div>
+    <ul><li>Chaque coupe dans l&#x27;ordre de l&#x27;atelier, avec la largeur de bande pour votre scie</li><li>PDF A4 ou Letter, images pour WhatsApp, Excel et étiquettes de pièces</li><li>Plusieurs matériaux dans un travail, chants, triangles et cercles</li><li>Enregistre vos travaux et fonctionne hors ligne</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dcut_list_fr">Télécharger sur Google Play</a>
+    <p class="fine">Gratuit, sans compte et sans publicité. Pro en option : stock de chutes, devis avec votre logo, étiquettes QR et module meubles.</p>
+  </section>
+
+  <article>
+<h2>Comment utiliser l'optimiseur de découpe</h2>
+    <ol>
+      <li><b>Choisissez le panneau.</b> Saisissez sa longueur et sa largeur ou touchez un format courant. Choisissez mm, cm ou pouces ; en pouces vous pouvez écrire des fractions comme 23 1/2.</li>
+      <li><b>Saisissez les pièces.</b> Une ligne par dimension de pièce, avec la quantité. Le nom est facultatif ; les pièces sans nom reçoivent les lettres A, B, C.</li>
+      <li><b>Lisez le plan.</b> Il se met à jour pendant la saisie. Chaque panneau est dessiné à l'échelle avec les noms et cotes des pièces.</li>
+    </ol>
+
+    <h2>Utilisé, chute et perte ne sont pas la même chose</h2>
+    <p>Un panneau utilisé à 84 % n'a pas 16 % de perte. Une partie du reste est souvent une chute propre pour le prochain travail : un fond de tiroir, une tablette, le dos d'un petit meuble. Ce calculateur compte comme chute les morceaux d'au moins 200 × 100 mm et les affiche en vert. La perte, c'est seulement ce qui part à la benne : le trait de scie et les bandes trop étroites.</p>
+    <p>Quand deux plans demandent le même nombre de panneaux, l'optimiseur choisit celui qui laisse la plus grande chute.</p>
+
+    <h2>Lame, délignage et fil du bois</h2>
+    <p><b>Épaisseur de lame</b> : la matière que la lame transforme en sciure à chaque coupe, en général 3 à 4 mm. L'optimiseur la laisse entre les pièces, vous obtenez donc les cotes saisies.</p>
+    <p><b>Délignage</b> : coupe d'abord une bande sur chaque bord du panneau. Utile quand les bords d'usine sont abîmés.</p>
+    <p><b>Fil du bois</b> : pour le plaqué ou le mélaminé décor bois, activez le fil et chaque pièce garde sa longueur dans le sens du panneau. Sans fil, les pièces peuvent pivoter pour un meilleur rendement.</p>
+
+    <h2>Questions</h2>
+    <dl>
+      <dt>C'est gratuit ?</dt>
+      <dd>Oui. Sans inscription, sans publicité et sans limite.</dd>
+      <dt>Mes mesures sont-elles envoyées quelque part ?</dt>
+      <dd>Non. L'optimiseur fonctionne dans votre navigateur. Le lien de partage garde les mesures après le signe #, une partie de l'adresse que les navigateurs n'envoient pas aux serveurs.</dd>
+      <dt>Est-ce le même calcul que l'appli ?</dt>
+      <dd>Oui. Cette page utilise le même moteur de découpe que l'appli 0X Cut.</dd>
+      <dt>Que n'a pas la version web ?</dt>
+      <dd>La page planifie un format de panneau avec jusqu'à 300 pièces. L'appli réunit plusieurs matériaux et formats dans un travail, réutilise les chutes, donne l'ordre de coupe pour votre scie, PDF et étiquettes, et enregistre vos travaux.</dd>
+      <dt>Ça marche pour le mélaminé, le MDF et l'aggloméré ?</dt>
+      <dd>Oui, et pour tout panneau rectangulaire comme le verre, l'acrylique ou le composite alu, tant que chaque coupe traverse la pièce de part en part, comme sur une scie à panneaux ou une scie sur table.</dd>
+      <dt>Je coupe des barres, pas des panneaux.</dt>
+      <dd>Utilisez l'<a href="/fr/optimisation-coupe-barres/">optimiseur de coupe de barres, tubes et profilés</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Sans cookies ni pistage. Le calcul se fait dans votre navigateur ; vos mesures ne sont envoyées nulle part.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"decimalComma":true,"unit":"mm","sheet":[2800,2070],"kerf":3.2,"presets":[{"name":"Mélaminé","l":2800,"w":2070},{"l":2500,"w":1250},{"l":2440,"w":1220},{"l":3050,"w":1530}],"presetsIn":[{"name":"8×4 ft","l":2438.4,"w":1219.2},{"name":"10×5 ft","l":3048,"w":1524},{"name":"5×5 ft","l":1524,"w":1524}],"example":[{"name":"Côté","l":2100,"w":560,"q":2},{"name":"Dessus/dessous","l":864,"w":560,"q":2},{"name":"Tablette","l":864,"w":540,"q":3},{"name":"Porte","l":2096,"w":446,"q":2}],"strings":{"name":"Nom","length":"Longueur","width":"Largeur","qty":"Qté","remove":"Supprimer la pièce","pct":"{n} %","needSheet":"Saisissez la longueur et la largeur du panneau.","empty":"Saisissez au moins une pièce avec longueur et largeur.","tooMany":"La version web planifie jusqu'à {max} pièces. Pour les gros travaux, utilisez l'appli gratuite 0X Cut.","calculating":"Calcul…","error":"Un problème est survenu. Vérifiez les mesures et réessayez.","tooLarge":"{name} ×{n} ne rentre pas dans ce panneau.","sheetOne":"Panneau {i}","sheetRange":"Panneaux {a}–{b} (×{n})","usedOf":"{p} utilisé","offcut":"chute","moreSheets":"+{n} panneaux de plus (l'appli les montre tous)","svgLabel":"{title} : {n} pièces, {p} utilisé","copied":"Lien copié"}}</script>
+<script src="/assets/calc/cut.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

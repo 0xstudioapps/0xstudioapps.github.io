@@ -36,7 +36,9 @@ a { color: var(--accent); }
 .brand img { height: 26px; width: auto; }
 .brand span { color: var(--muted); font-weight: 600; font-size: 14px; }
 @media (prefers-color-scheme: light) { .brand img { filter: invert(1) hue-rotate(180deg); } }
-.langs { display: flex; border: 1px solid var(--line); border-radius: 999px; overflow: hidden; font-size: 14px; }
+.langs { display: flex; border: 1px solid var(--line); border-radius: 999px; overflow-x: auto; scrollbar-width: none; min-width: 0; font-size: 14px; }
+.langs::-webkit-scrollbar { display: none; }
+.langs a { flex: none; }
 .langs a { padding: 5px 12px; color: var(--muted); text-decoration: none; }
 .langs a[aria-current="page"] { background: var(--line-soft); color: var(--ink); font-weight: 600; }
 h1 { font-size: 28px; line-height: 1.2; margin: 6px 0 6px; letter-spacing: -.01em; }

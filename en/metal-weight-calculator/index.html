@@ -8,8 +8,12 @@
 <link rel="canonical" href="https://0xstudioapps.github.io/en/metal-weight-calculator/">
 <link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/metal-weight-calculator/">
 <link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/metal-weight-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/gewichtsrechner-metall/">
 <link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-peso-metal/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-poids-metal/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/metal-weight-calculator/">
 <link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/peso-de-metais/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-metalla/">
 <link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/metal-agirlik-hesaplama/">
 <link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/metal-weight-calculator/">
 <meta property="og:type" content="website">
@@ -29,7 +33,7 @@
 <main>
   <header class="top">
     <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
-    <nav class="langs" aria-label="Language"><a href="/en/metal-weight-calculator/" hreflang="en" lang="en" aria-current="page">EN</a><a href="/ar/metal-weight-calculator/" hreflang="ar" lang="ar">AR</a><a href="/es/calculadora-peso-metal/" hreflang="es" lang="es">ES</a><a href="/pt/peso-de-metais/" hreflang="pt" lang="pt">PT</a><a href="/tr/metal-agirlik-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+    <nav class="langs" aria-label="Language"><a href="/en/metal-weight-calculator/" hreflang="en" lang="en" aria-current="page">EN</a><a href="/ar/metal-weight-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/gewichtsrechner-metall/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-peso-metal/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-poids-metal/" hreflang="fr" lang="fr">FR</a><a href="/hi/metal-weight-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/peso-de-metais/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-metalla/" hreflang="ru" lang="ru">RU</a><a href="/tr/metal-agirlik-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
   </header>
 
   <h1>Metal Weight Calculator</h1>
@@ -115,5 +119,6 @@
 </main>
 <script type="application/json" id="calc-config">{"unit":"mm","decimalComma":false,"materials":[{"id":"steel","name":"Steel","rho":7.85},{"id":"stainless","name":"Stainless steel","rho":7.93},{"id":"aluminium","name":"Aluminium","rho":2.7},{"id":"copper","name":"Copper","rho":8.96},{"id":"brass","name":"Brass","rho":8.5},{"id":"bronze","name":"Bronze","rho":8.8},{"id":"castiron","name":"Cast iron","rho":7.2},{"id":"titanium","name":"Titanium","rho":4.51},{"id":"zinc","name":"Zinc","rho":7.14},{"id":"lead","name":"Lead","rho":11.34},{"id":"custom","name":"Other (type the density)","rho":null}],"shapes":[{"id":"plate","name":"Plate / sheet","fields":[{"k":"t","label":"Thickness"},{"k":"w","label":"Width"},{"k":"l","label":"Length"}]},{"id":"round","name":"Round bar","fields":[{"k":"d","label":"Diameter"}]},{"id":"square","name":"Square bar","fields":[{"k":"a","label":"Side"}]},{"id":"flat","name":"Flat bar","fields":[{"k":"w","label":"Width"},{"k":"t","label":"Thickness"}]},{"id":"hex","name":"Hex bar","fields":[{"k":"s","label":"Across flats"}]},{"id":"tube","name":"Round tube / pipe","fields":[{"k":"d","label":"Outer diameter"},{"k":"t","label":"Wall"}]},{"id":"rect","name":"Square / rectangular tube","fields":[{"k":"a","label":"Side A"},{"k":"b","label":"Side B"},{"k":"t","label":"Wall"}],"note":"Sharp corners assumed; real tubes with rounded corners weigh about 2–4% less."},{"id":"angle","name":"Angle (L)","fields":[{"k":"a","label":"Leg A"},{"k":"b","label":"Leg B"},{"k":"t","label":"Thickness"}],"note":"Corner radii are ignored; the result is within about 1–2%."},{"id":"channel","name":"Channel (U)","fields":[{"k":"h","label":"Height"},{"k":"b","label":"Flange"},{"k":"t","label":"Thickness"}],"note":"Even thickness (bent channel). Rolled channels with tapered flanges: use the maker's table."}],"example":{"shape":"rect","rho":7.85,"dims":{"a":40,"b":40,"t":2},"len":6,"qty":10,"price":""},"imperialExample":{"shape":"rect","rho":7.85,"dims":{"a":2,"b":2,"t":0.125},"len":20,"qty":10,"price":""},"strings":{"needDensity":"Enter the density.","needSizes":"Enter all sizes.","needLength":"Enter the length.","wallTooThick":"The wall or thickness is too large for these sizes.","formula":"Cross-section {area} × {len} × {rho} g/cm³ × {qty} pcs.","pricePerKg":"Price per kg (optional)","pricePerLb":"Price per lb (optional)","copied":"Link copied"}}</script>
 <script src="/assets/calc/metal.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
 </body>
 </html>

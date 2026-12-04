@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Treppenrechner – Stufenanzahl, Steigung, Auftritt und Wange | 0X Studio</title>
+<meta name="description" content="Kostenloser Treppenrechner: Geschosshöhe eingeben und Stufenanzahl, genaue Steigung, Lauflänge, Winkel, Seitenansicht und Zuschnittliste für Trittstufen, Setzstufen und Wangen erhalten. Läuft im Browser.">
+<link rel="canonical" href="https://0xstudioapps.github.io/de/treppenrechner/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/stair-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/stair-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/treppenrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-escaleras/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-escalier/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/stair-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-escada/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-lestnicy/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/merdiven-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/stair-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Treppenrechner">
+<meta property="og:description" content="Kostenloser Treppenrechner: Geschosshöhe eingeben und Stufenanzahl, genaue Steigung, Lauflänge, Winkel, Seitenansicht und Zuschnittliste für Trittstufen, Setzstufen und Wangen erhalten. Läuft im Browser.">
+<meta property="og:url" content="https://0xstudioapps.github.io/de/treppenrechner/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Treppenrechner", "url": "https://0xstudioapps.github.io/de/treppenrechner/", "description": "Kostenloser Treppenrechner: Geschosshöhe eingeben und Stufenanzahl, genaue Steigung, Lauflänge, Winkel, Seitenansicht und Zuschnittliste für Trittstufen, Setzstufen und Wangen erhalten. Läuft im Browser.", "inLanguage": "de", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Sprache"><a href="/en/stair-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/stair-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/treppenrechner/" hreflang="de" lang="de" aria-current="page">DE</a><a href="/es/calculadora-escaleras/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-escalier/" hreflang="fr" lang="fr">FR</a><a href="/hi/stair-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-escada/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-lestnicy/" hreflang="ru" lang="ru">RU</a><a href="/tr/merdiven-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Treppenrechner</h1>
+  <p class="lead">Geben Sie die Gesamthöhe und die gewünschte Stufe ein. Sehen Sie, wie viele Stufen Sie brauchen, die genaue Steigung, Lauflänge und Winkel, mit Seitenansicht und Zuschnittliste. Kostenlos, ohne Anmeldung, und Ihre Maße bleiben auf Ihrem Gerät.</p>
+
+  <section class="card" aria-labelledby="in-h">
+    <div class="card-title">
+      <h2 id="in-h">Treppe</h2>
+      <div class="seg" id="units" role="group" aria-label="Einheit"><button type="button" data-unit="mm">mm</button><button type="button" data-unit="cm">cm</button><button type="button" data-unit="in">in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Geschosshöhe (Fußboden bis Fußboden) (<span data-unit-label>mm</span>)</span><input type="text" id="rise" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Gewünschte Steigung (<span data-unit-label>mm</span>)</span><input type="text" id="riser" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Auftritt (Stufentiefe) (<span data-unit-label>mm</span>)</span><input type="text" id="going" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Laufbreite (<span data-unit-label>mm</span>)</span><input type="text" id="width" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Unterschneidung (<span data-unit-label>mm</span>)</span><input type="text" id="nosing" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Setzstufen</span><select id="closed"><option value="1">Geschlossen (mit Setzstufen)</option><option value="0">Offen (ohne Setzstufen)</option></select></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Ergebnis</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-n">–</b><span>Steigungen (Stufen)</span></div>
+      <div class="stat"><b id="r-h">–</b><span>Steigungshöhe</span></div>
+      <div class="stat"><b id="r-run">–</b><span>Lauflänge</span></div>
+      <div class="stat"><b id="r-angle">–</b><span>Winkel</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Dieser Rechner braucht JavaScript.</p></noscript>
+    <div class="sheets" id="plan"></div>
+    <p class="list" id="cuts"></p>
+    <div class="share"><button type="button" class="btn ghost" id="share">Diese Treppe teilen</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Tritt- und Setzstufen mit weniger Verschnitt zuschneiden</h2><p>0X Cut, kostenlose App für Android</p></div>
+    </div>
+    <ul><li>Tritt- und Setzstufen im Zuschnittplan für Platten oder Bohlen</li><li>Möglichst wenige Platten, Schnittbreite und Maserung</li><li>Schnitt für Schnitt und PDF für die Werkstatt</li><li>Funktioniert offline</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dstair_de">Bei Google Play laden</a>
+    <p class="fine">Kostenlos, ohne Konto und ohne Werbung. Pro optional: Reststück-Lager, Angebote mit Ihrem Logo, QR-Etiketten und Korpusmodul.</p>
+  </section>
+
+  <article>
+<h2>So nutzen Sie den Treppenrechner</h2>
+    <ol>
+      <li><b>Geschosshöhe messen.</b> Von Fertigfußboden unten bis Fertigfußboden oben.</li>
+      <li><b>Gewünschte Stufe eingeben.</b> Eine gewünschte Steigung und den Auftritt. Der Rechner rundet auf eine ganze Zahl von Steigungen und gibt die genaue Höhe.</li>
+      <li><b>Ergebnis lesen.</b> Stufenanzahl, Steigung, Lauflänge, Winkel, Seitenansicht und Zuschnittliste für Tritt-, Setzstufen und Wangen.</li>
+    </ol>
+    <h2>Faustregeln</h2>
+    <p><b>Schrittmaßregel:</b> 2 × Steigung + Auftritt sollte 60–65 cm ergeben. Treppen zwischen 30° und 37° sind bequem. Im Wohnbau sind 15–18 cm Steigung und 25–30 cm Auftritt üblich. Prüfen Sie immer die örtliche Bauordnung (z. B. DIN 18065).</p>
+    <h2>Fragen</h2>
+    <dl>
+      <dt>Warum eine Trittstufe weniger als Steigungen?</dt><dd>Die letzte Steigung endet auf dem oberen Geschossboden, der als letzte Stufe dient. Deshalb brauchen 16 Steigungen 15 Trittstufen.</dd>
+      <dt>Ist das kostenlos?</dt><dd>Ja. Ohne Anmeldung, ohne Werbung.</dd>
+      <dt>Werden meine Maße irgendwohin gesendet?</dt><dd>Nein. Alles läuft in Ihrem Browser.</dd>
+      <dt>Wie schneide ich Trittstufen aus einer Platte?</dt><dd>Nutzen Sie die <a href="/de/zuschnittoptimierung/">Zuschnittoptimierung</a>: sie verteilt die Teile mit dem geringsten Verschnitt auf die Platten.</dd>
+    </dl>
+  </article>
+
+  <footer>Keine Cookies, kein Tracking. Die Berechnung läuft in Ihrem Browser; Ihre Maße werden nirgendwohin gesendet.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"mm","decimalComma":true,"limits":{"riserMax":190,"riserMin":140,"goingMin":240},"limitsUS":{"riserMax":196.85,"riserMin":101.6,"goingMin":254},"example":{"rise":2800,"riser":175,"going":270,"width":900,"nosing":20,"closed":true},"strings":{"needRise":"Geben Sie die Geschosshöhe ein (Fußboden bis Fußboden).","needStep":"Geben Sie die gewünschte Steigung und den Auftritt ein.","tooMany":"Mehr als 200 Stufen. Prüfen Sie die Einheit.","summary":"{treads} Trittstufen; 2 × Steigung + Auftritt = {comfort}; Wangenlinie {diag}.","altLead":"Andere Möglichkeiten:","alt":"{n} Steigungen à {h}","riserHigh":"Die Steigung liegt über {max}, dem üblichen Höchstwert.","riserLow":"Die Steigung liegt unter {min}; sehr flache Stufen sind Stolperfallen.","goingShort":"Der Auftritt liegt unter {min}; der Fuß passt eventuell nicht auf die Stufe.","comfortOut":"2 × Steigung + Auftritt = {v}; bequem ist {a} bis {b} (Schrittmaßregel).","tooSteep":"Über 42°: das ist eher eine Leitertreppe.","cutTreads":"Trittstufen {n} × {w} × {d}","cutRisers":"Setzstufen {n} × {w} × {h}","cutStringers":"Wangen 2 × etwa {l} lang","cutNote":"Maße ohne Abzug der Brettdicke; an Ihre Verbindungen anpassen.","drawing":"Seitenansicht","riseLabel":"Höhe {v}","runLabel":"Lauflänge {v}","copied":"Link kopiert"}}</script>
+<script src="/assets/calc/stair.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

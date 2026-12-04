@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Калькулятор плитки – сколько плитки и упаковок нужно? | 0X Studio</title>
+<meta name="description" content="Бесплатный калькулятор плитки: введите размер помещения и плитки и узнайте, сколько плиток и упаковок купить, сколько подрезок, клея и затирки, с рисунком раскладки. Работает в браузере.">
+<link rel="canonical" href="https://0xstudioapps.github.io/ru/kalkulyator-plitki/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/tile-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/tile-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/fliesenrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-ceramica/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-carrelage/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/tile-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-piso/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-plitki/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/fayans-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/tile-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Калькулятор плитки">
+<meta property="og:description" content="Бесплатный калькулятор плитки: введите размер помещения и плитки и узнайте, сколько плиток и упаковок купить, сколько подрезок, клея и затирки, с рисунком раскладки. Работает в браузере.">
+<meta property="og:url" content="https://0xstudioapps.github.io/ru/kalkulyator-plitki/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/layplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Калькулятор плитки", "url": "https://0xstudioapps.github.io/ru/kalkulyator-plitki/", "description": "Бесплатный калькулятор плитки: введите размер помещения и плитки и узнайте, сколько плиток и упаковок купить, сколько подрезок, клея и затирки, с рисунком раскладки. Работает в браузере.", "inLanguage": "ru", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Tile</span></a>
+    <nav class="langs" aria-label="Язык"><a href="/en/tile-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/tile-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/fliesenrechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-ceramica/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-carrelage/" hreflang="fr" lang="fr">FR</a><a href="/hi/tile-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-piso/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-plitki/" hreflang="ru" lang="ru" aria-current="page">RU</a><a href="/tr/fayans-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Калькулятор плитки</h1>
+  <p class="lead">Введите размер помещения и плитки. Узнайте, сколько плиток и упаковок купить, какие нужно подрезать и где лежит каждая. Бесплатно, без регистрации, и ваши размеры не покидают устройство.</p>
+
+  <section class="card" aria-labelledby="room-h">
+    <div class="card-title">
+      <h2 id="room-h">Помещение (пол или стена)</h2>
+      <div class="seg" id="units" role="group" aria-label="Единицы"><button type="button" data-unit="mm">mm</button><button type="button" data-unit="cm">cm</button><button type="button" data-unit="in">in</button></div>
+    </div>
+    <div class="sheet-dims">
+      <label class="f"><span>Длина (<span data-unit-label>cm</span>)</span><input type="text" id="rl" inputmode="decimal" autocomplete="off"></label>
+      <span class="x">×</span>
+      <label class="f"><span>Ширина (<span data-unit-label>cm</span>)</span><input type="text" id="rw" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="tile-h">
+    <div class="card-title"><h2 id="tile-h">Плитка</h2></div>
+    <div class="sheet-dims">
+      <label class="f"><span>Длина (<span data-unit-label>cm</span>)</span><input type="text" id="tl" inputmode="decimal" autocomplete="off"></label>
+      <span class="x">×</span>
+      <label class="f"><span>Ширина (<span data-unit-label>cm</span>)</span><input type="text" id="tw" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    <div class="chips" id="presets" role="group" aria-label="Ходовые размеры"></div>
+    <div class="opts">
+      <label class="f"><span>Раскладка</span><select id="pattern"><option value="straight">Прямая</option><option value="half">Со смещением на 1/2</option><option value="third">Со смещением на 1/3</option></select></label>
+      <label class="f"><span>Начало</span><select id="start"><option value="auto">Авто (без узких полос)</option><option value="corner">От угла</option><option value="center">От центра</option></select></label>
+      <label class="f"><span>Шов (mm)</span><input type="text" id="joint" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Плиток в упаковке</span><input type="text" id="perbox" inputmode="numeric" autocomplete="off"></label>
+      <label class="f"><span>Запас (%)</span><input type="text" id="breakage" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Результат</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-buy">–</b><span>Купить плиток</span></div>
+      <div class="stat"><b id="r-boxes">–</b><span>Упаковки</span></div>
+      <div class="stat"><b id="r-area">–</b><span id="r-area-l">m²</span></div>
+      <div class="stat"><b id="r-cut">–</b><span>Подрезанные плитки</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Для этого калькулятора нужен JavaScript.</p></noscript>
+    <div class="sheets" id="plan"></div>
+    <p class="list" id="extra"></p>
+    <div class="share"><button type="button" class="btn ghost" id="share">Поделиться раскладкой</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/layplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">0X Tile скоро на Android</h2><p>От создателей 0X Cut</p></div>
+    </div>
+    <ul><li>Г-образные помещения, двери, окна и душевые поддоны</li><li>Упаковки с учётом повторного использования обрезков</li><li>Клей, затирка и стоимость</li><li>Работает без интернета и сохраняет заказы</li></ul>
+    <a class="btn" href="https://www.instagram.com/0xstudioapps/">Подпишитесь, чтобы узнать о запуске</a>
+    <p class="fine">А пока бесплатное приложение 0X Cut делает раскрой ЛДСП и МДФ.</p>
+  </section>
+
+  <article>
+<h2>Как пользоваться калькулятором плитки</h2>
+    <ol>
+      <li><b>Введите помещение.</b> Длину и ширину пола или стены в см, мм или дюймах.</li>
+      <li><b>Введите плитку.</b> Её размер или нажмите ходовой; затем выберите раскладку и откуда начинать.</li>
+      <li><b>Смотрите результат.</b> Сколько плиток и упаковок купить, подрезки, клей и затирка, и рисунок каждой плитки.</li>
+    </ol>
+    <h2>Почему выходит меньше, чем площадь, делённая на плитку</h2>
+    <p>Подрезанные плитки у одной стены оставляют обрезки, которые часто подходят для подрезок у противоположной. Калькулятор их сопоставляет, поэтому покупать нужно меньше, чем при простом делении площадей, и всё равно добавляется ваш запас на бой.</p>
+    <h2>Раскладка, начало и запас</h2>
+    <p><b>Авто-начало</b> сдвигает сетку так, чтобы у стены не осталось узкой полосы. Раскладка <b>со смещением</b> сдвигает каждый ряд на половину или треть плитки. Берите около 5 % запаса при прямой раскладке и 10 % при смещённой или крупном формате.</p>
+    <h2>Вопросы</h2>
+    <dl>
+      <dt>Это бесплатно?</dt><dd>Да. Без регистрации, без рекламы.</dd>
+      <dt>Мои размеры куда-то отправляются?</dt><dd>Нет. Всё работает в браузере.</dd>
+      <dt>Я режу ЛДСП, а не плитку.</dt><dd>Используйте <a href="/ru/raskroy-ldsp/">раскрой ЛДСП</a> или <a href="/ru/lineyny-raskroy/">линейный раскрой</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Без cookies и слежки. Расчёт идёт в вашем браузере; ваши размеры никуда не отправляются.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"presets":[{"l":600,"w":600},{"l":300,"w":600},{"l":600,"w":1200},{"l":450,"w":450},{"l":300,"w":300},{"l":200,"w":200}],"presetsIn":[{"l":304.8,"w":304.8},{"l":304.8,"w":609.6},{"l":609.6,"w":609.6},{"l":152.4,"w":609.6}],"example":{"room":[3600,2800],"tile":[600,600],"joint":2,"pattern":"straight","start":"auto","perBox":4,"breakage":5},"decimalComma":true,"unit":"cm","strings":{"needRoom":"Введите длину и ширину помещения.","needTile":"Введите длину и ширину плитки.","tooBig":"Больше 20 000 плиток. Проверьте единицы.","error":"Что-то пошло не так. Проверьте размеры и попробуйте ещё раз.","notched":"(с вырезом)","summary":"{full} целых и {cut} подрезанных; нужно {need}, купить {buy} с запасом {b} %.","reuse":"Обрезки с одного края закрывают подрезки противоположного.","materials":"Клей около {adh} кг, затирка около {grout} кг (оценка).","cutList":"Подрезки:","planLabel":"Рисунок раскладки","partial":"Показана только часть раскладки.","legendFull":"целая плитка","legendCut":"подрезанная плитка","copied":"Ссылка скопирована"}}</script>
+<script src="/assets/calc/tile.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

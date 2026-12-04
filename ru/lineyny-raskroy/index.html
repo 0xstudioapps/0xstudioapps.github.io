@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Линейный раскрой онлайн – раскрой хлыстов, труб, арматуры и профиля | 0X Cut</title>
+<meta name="description" content="Бесплатный линейный раскрой онлайн: введите длину хлыста и нужные детали и узнайте, сколько хлыстов купить и где резать каждый. Сталь, алюминий, ПВХ, трубы, брус.">
+<link rel="canonical" href="https://0xstudioapps.github.io/ru/lineyny-raskroy/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/linear-cut-optimizer/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/linear-cut-optimizer/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/stangen-zuschnitt/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/optimizador-de-corte-lineal/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/optimisation-coupe-barres/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/linear-cut-optimizer/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/corte-linear/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/lineyny-raskroy/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/profil-kesim-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/linear-cut-optimizer/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Линейный раскрой онлайн">
+<meta property="og:description" content="Бесплатный линейный раскрой онлайн: введите длину хлыста и нужные детали и узнайте, сколько хлыстов купить и где резать каждый. Сталь, алюминий, ПВХ, трубы, брус.">
+<meta property="og:url" content="https://0xstudioapps.github.io/ru/lineyny-raskroy/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Линейный раскрой онлайн", "url": "https://0xstudioapps.github.io/ru/lineyny-raskroy/", "description": "Бесплатный линейный раскрой онлайн: введите длину хлыста и нужные детали и узнайте, сколько хлыстов купить и где резать каждый. Сталь, алюминий, ПВХ, трубы, брус.", "inLanguage": "ru", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Cut</span></a>
+    <nav class="langs" aria-label="Язык"><a href="/en/linear-cut-optimizer/" hreflang="en" lang="en">EN</a><a href="/ar/linear-cut-optimizer/" hreflang="ar" lang="ar">AR</a><a href="/de/stangen-zuschnitt/" hreflang="de" lang="de">DE</a><a href="/es/optimizador-de-corte-lineal/" hreflang="es" lang="es">ES</a><a href="/fr/optimisation-coupe-barres/" hreflang="fr" lang="fr">FR</a><a href="/hi/linear-cut-optimizer/" hreflang="hi" lang="hi">HI</a><a href="/pt/corte-linear/" hreflang="pt" lang="pt">PT</a><a href="/ru/lineyny-raskroy/" hreflang="ru" lang="ru" aria-current="page">RU</a><a href="/tr/profil-kesim-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Линейный раскрой онлайн</h1>
+  <p class="lead">Введите длину хлыста и нужные детали. Узнайте, сколько хлыстов купить, где резать каждый и что останется. Бесплатно, без регистрации, и ваши размеры не покидают устройство.</p>
+
+  <section class="card" aria-labelledby="sheet-h">
+    <div class="card-title">
+      <h2 id="sheet-h">Хлыст</h2>
+      <div class="seg" id="units" role="group" aria-label="Единицы"><button type="button" data-unit="mm">mm</button><button type="button" data-unit="cm">cm</button><button type="button" data-unit="in">in</button></div>
+    </div>
+    <div class="bar-dims">
+      <label class="f"><span>Длина хлыста (<span data-unit-label>mm</span>)</span><input type="text" id="bl" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    <div class="chips" id="presets" role="group" aria-label="Ходовые длины"></div>
+  </section>
+
+  <section class="card" aria-labelledby="parts-h">
+    <div class="card-title">
+      <h2 id="parts-h">Детали</h2>
+      <button type="button" class="btn ghost" id="clear" style="padding:5px 10px;font-size:13px">Очистить</button>
+    </div>
+    <div class="row head b3" aria-hidden="true"><span>Название</span><span>Длина</span><span>Кол-во</span><span></span></div>
+    <div class="rows b3" id="rows"></div>
+    <div class="row-actions"><button type="button" class="btn ghost" id="add">+ Добавить деталь</button></div>
+    <p class="hint">Совет: можно вставить строки из Excel или из сообщения (название, длина, количество).</p>
+    <details class="more">
+      <summary>Пропил, торцовка</summary>
+      <div class="opts">
+        <label class="f"><span>Толщина пропила (<span data-unit-label>mm</span>)</span><input type="text" id="kerf" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Торцовка концов (<span data-unit-label>mm</span>)</span><input type="text" id="trim" inputmode="decimal" autocomplete="off"></label>
+      </div>
+    </details>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Карта раскроя</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-sheets">–</b><span>Хлысты</span></div>
+      <div class="stat"><b id="r-used">–</b><span><i class="k-used"></i>Использовано</span></div>
+      <div class="stat"><b id="r-off">–</b><span><i class="k-off"></i>Деловой остаток</span></div>
+      <div class="stat"><b id="r-waste">–</b><span><i class="k-waste"></i>Отходы</span></div>
+    </div>
+    <div class="meter" id="meter" aria-hidden="true"><i class="k-used"></i><i class="k-off"></i><i class="k-waste"></i></div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Для этого калькулятора нужен JavaScript.</p></noscript>
+    <div class="sheets" id="sheets"></div>
+    <div class="share"><button type="button" class="btn ghost" id="share">Поделиться раскроем</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Возьмите раскрой к пиле</h2><p>0X Cut, бесплатное приложение для Android</p></div>
+    </div>
+    <ul><li>Несколько длин хлыстов и ваши обрезки в одном заказе</li><li>Список резов по хлыстам, PDF, картинки для WhatsApp и Excel</li><li>А также раскрой листов ЛДСП и МДФ</li><li>Сохраняет заказы и работает без интернета</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dlinear_cut_ru">Скачать в Google Play</a>
+    <p class="fine">Бесплатно, без аккаунта и без рекламы. Pro по желанию: склад обрезков, сметы с вашим логотипом, QR-этикетки и модуль корпусной мебели.</p>
+  </section>
+
+  <article>
+<h2>Как пользоваться линейным раскроем</h2>
+    <ol>
+      <li><b>Введите длину хлыста.</b> Длину, которую вы покупаете, или нажмите ходовую: 6 м сталь и алюминий, 6,5 м профиль ПВХ, 12 м арматура, длины бруса. Выберите мм, см или дюймы.</li>
+      <li><b>Впишите детали.</b> Одна строка на длину детали, с количеством. Название не обязательно; детали без названия получают буквы A, B, C.</li>
+      <li><b>Смотрите карту раскроя.</b> Она обновляется по мере ввода. Каждый хлыст нарисован в масштабе, слева направо в порядке резов.</li>
+    </ol>
+
+    <h2>Использовано, деловой остаток и отходы</h2>
+    <p>Остаток в конце хлыста — не всегда отходы. Если он 300 мм или длиннее, карта отмечает его зелёным как деловой остаток для следующего заказа. Отходы — это пропил и короткие концы, которые никуда не пойдут. Если двум раскроям нужно одинаковое число хлыстов, выбирается тот, где остаются самые длинные остатки.</p>
+
+    <h2>Пропил и торцовка</h2>
+    <p><b>Толщина пропила</b>: сколько снимает диск на каждом резе: около 3 мм на отрезной или торцовочной пиле, 1–2 мм на ленточной. Калькулятор оставляет его между деталями, поэтому вы получаете ровно те длины, что ввели.</p>
+    <p><b>Торцовка</b>: сначала срезается немного с обоих концов каждого хлыста. Используйте, если концы гнутые, ржавые или не под прямым углом.</p>
+
+    <h2>Вопросы</h2>
+    <dl>
+      <dt>Это бесплатно?</dt>
+      <dd>Да. Без регистрации, без рекламы и без ограничений.</dd>
+      <dt>Что можно раскроить?</dt>
+      <dd>Всё, что режется по длине из прямого хлыста: стальные трубы и уголки, алюминиевый и ПВХ профиль для окон, трубы, арматуру, брус, карнизы, кабельные лотки.</dd>
+      <dt>Мои размеры куда-то отправляются?</dt>
+      <dd>Нет. Калькулятор работает в браузере. Ссылка хранит размеры после знака #, который браузеры не передают на серверы.</dd>
+      <dt>Это тот же расчёт, что в приложении?</dt>
+      <dd>Да. Страница использует тот же движок раскроя, что и приложение 0X Cut.</dd>
+      <dt>Чего нет в веб-версии?</dt>
+      <dd>Страница раскраивает одну длину хлыста до 500 деталей. Приложение объединяет несколько длин и ваши обрезки в одном заказе, даёт PDF и картинки и сохраняет заказы.</dd>
+      <dt>Я режу листы, а не хлысты.</dt>
+      <dd>Используйте <a href="/ru/raskroy-ldsp/">раскрой ЛДСП и МДФ</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Без cookies и слежки. Расчёт идёт в вашем браузере; ваши размеры никуда не отправляются.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"decimalComma":true,"unit":"mm","bar":6000,"kerf":3,"presets":[{"name":"Сталь / алюминий","l":6000},{"name":"Профиль ПВХ","l":6500},{"name":"Арматура","l":12000},{"name":"Брус","l":2400},{"l":4800}],"presetsIn":[{"name":"20 ft","l":6096},{"name":"24 ft","l":7315.2},{"name":"8 ft","l":2438.4},{"name":"10 ft","l":3048},{"name":"12 ft","l":3657.6},{"name":"16 ft","l":4876.8}],"example":[{"name":"Верхняя перекладина","l":1500,"q":2},{"name":"Боковая перекладина","l":700,"q":4},{"name":"Ножка","l":750,"q":4},{"name":"Перекладина полки","l":1500,"q":2}],"strings":{"name":"Название","length":"Длина","qty":"Кол-во","remove":"Удалить деталь","pct":"{n} %","needBar":"Введите длину хлыста.","empty":"Введите хотя бы одну деталь с длиной.","tooMany":"Веб-версия раскраивает до {max} деталей. Для больших заказов используйте бесплатное приложение 0X Cut.","calculating":"Считаем…","error":"Что-то пошло не так. Проверьте размеры и попробуйте ещё раз.","tooLong":"{name} ×{n} длиннее хлыста.","barOne":"Хлыст {i}","barRange":"Хлысты {a}–{b} (×{n})","usedOf":"{p} использовано","offcut":"остаток","moreBars":"+{n} хлыстов (в приложении видны все)","svgLabel":"{title}: {n} деталей, {p} использовано","copied":"Ссылка скопирована"}}</script>
+<script src="/assets/calc/bars.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

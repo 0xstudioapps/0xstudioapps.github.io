@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Калькулятор металла – вес листа, трубы, уголка, швеллера и арматуры | 0X Studio</title>
+<meta name="description" content="Бесплатный калькулятор веса металла: сталь, нержавейка, алюминий, медь, латунь. Лист, круг, квадрат, полоса, труба круглая и профильная, уголок и швеллер. Вес детали, общий вес, кг/м и стоимость. Работает в браузере.">
+<link rel="canonical" href="https://0xstudioapps.github.io/ru/kalkulyator-metalla/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/metal-weight-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/metal-weight-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/gewichtsrechner-metall/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-peso-metal/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-poids-metal/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/metal-weight-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/peso-de-metais/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-metalla/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/metal-agirlik-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/metal-weight-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Калькулятор металла">
+<meta property="og:description" content="Бесплатный калькулятор веса металла: сталь, нержавейка, алюминий, медь, латунь. Лист, круг, квадрат, полоса, труба круглая и профильная, уголок и швеллер. Вес детали, общий вес, кг/м и стоимость. Работает в браузере.">
+<meta property="og:url" content="https://0xstudioapps.github.io/ru/kalkulyator-metalla/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Калькулятор металла", "url": "https://0xstudioapps.github.io/ru/kalkulyator-metalla/", "description": "Бесплатный калькулятор веса металла: сталь, нержавейка, алюминий, медь, латунь. Лист, круг, квадрат, полоса, труба круглая и профильная, уголок и швеллер. Вес детали, общий вес, кг/м и стоимость. Работает в браузере.", "inLanguage": "ru", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Язык"><a href="/en/metal-weight-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/metal-weight-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/gewichtsrechner-metall/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-peso-metal/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-poids-metal/" hreflang="fr" lang="fr">FR</a><a href="/hi/metal-weight-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/peso-de-metais/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-metalla/" hreflang="ru" lang="ru" aria-current="page">RU</a><a href="/tr/metal-agirlik-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Калькулятор металла</h1>
+  <p class="lead">Выберите материал и профиль, введите размеры и узнайте вес одной детали, общий вес, вес погонного метра и, если нужно, стоимость. Бесплатно, без регистрации, и ваши размеры не покидают устройство.</p>
+
+  <section class="card" aria-labelledby="mat-h">
+    <div class="card-title">
+      <h2 id="mat-h">Материал</h2>
+      <div class="seg" id="units" role="group" aria-label="Единицы"><button type="button" data-unit="mm">mm · kg</button><button type="button" data-unit="in">in · lb</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Материал</span><select id="mat"></select></label>
+      <label class="f"><span>Плотность (g/cm³)</span><input type="text" id="dens" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="shape-h">
+    <div class="card-title"><h2 id="shape-h">Профиль и размеры</h2></div>
+    <div class="chips" id="shapes" role="group" aria-label="Профиль и размеры"></div>
+    <div class="opts" id="dims"></div>
+    <div class="opts">
+      <label class="f" id="len-f"><span>Длина (<span id="len-u">m</span>)</span><input type="text" id="len" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Количество</span><input type="text" id="qty" inputmode="numeric" autocomplete="off"></label>
+      <label class="f"><span id="price-l">Цена за кг (необязательно)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Вес</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-piece">–</b><span>Одна деталь</span></div>
+      <div class="stat"><b id="r-total">–</b><span>Всего</span></div>
+      <div class="stat"><b id="r-perlen">–</b><span id="r-perlen-l">kg/m</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Стоимость</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Для этого калькулятора нужен JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Поделиться расчётом</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Режете хлысты, трубы или профиль?</h2><p>0X Cut, бесплатное приложение для Android</p></div>
+    </div>
+    <ul><li>Раскрой из хлыстов со склада (6 м)</li><li>Пропил, остатки и наименьшее число хлыстов</li><li>Пошаговые резы с отметками от конца хлыста</li><li>Работает без интернета</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dmetal_weight_ru">Скачать в Google Play</a>
+    <p class="fine">Бесплатно, без аккаунта и без рекламы. Pro по желанию: склад обрезков, сметы с вашим логотипом, QR-этикетки и модуль корпусной мебели.</p>
+  </section>
+
+  <article>
+<h2>Как пользоваться калькулятором металла</h2>
+    <ol>
+      <li><b>Выберите материал.</b> Сталь, нержавейка, алюминий, медь, латунь и другие, или введите свою плотность.</li>
+      <li><b>Выберите профиль и введите размеры.</b> Лист, круг, квадрат, полоса, шестигранник, труба круглая или профильная, уголок или швеллер.</li>
+      <li><b>Смотрите вес.</b> Одна деталь, общий вес для вашего количества, вес погонного метра и стоимость, если указать цену.</li>
+    </ol>
+    <h2>Формула</h2>
+    <p>Вес = площадь сечения × длина × плотность. Стальной круг 20 мм имеет сечение 314,16 мм², поэтому метр весит 314,16 × 1 × 7,85 / 1000 = <b>2,47 кг</b>. Стальной лист 10 мм весит 78,5 кг на квадратный метр.</p>
+    <h2>Плотности</h2>
+    <table>
+      <tr><th>Материал</th><th>г/см³</th></tr>
+      <tr><td>Сталь</td><td>7,85</td></tr>
+      <tr><td>Нержавеющая сталь</td><td>7,93</td></tr>
+      <tr><td>Алюминий</td><td>2,70</td></tr>
+      <tr><td>Медь</td><td>8,96</td></tr>
+      <tr><td>Латунь</td><td>8,50</td></tr>
+      <tr><td>Бронза</td><td>8,80</td></tr>
+      <tr><td>Чугун</td><td>7,20</td></tr>
+      <tr><td>Титан</td><td>4,51</td></tr>
+    </table>
+    <h2>Вопросы</h2>
+    <dl>
+      <dt>Насколько точно для труб и уголков?</dt><dd>Очень близко. Калькулятор считает углы острыми. Реальные трубы со скруглёнными углами легче примерно на 2–4 %, уголки — в пределах 1–2 %. Для горячекатаных балок и швеллеров с уклоном полок смотрите сортамент.</dd>
+      <dt>Это бесплатно?</dt><dd>Да. Без регистрации, без рекламы.</dd>
+      <dt>Мои размеры куда-то отправляются?</dt><dd>Нет. Всё работает в браузере.</dd>
+      <dt>Мне ещё нужно нарезать хлысты.</dt><dd>Используйте <a href="/ru/lineyny-raskroy/">линейный раскрой</a>: он раскраивает хлысты со склада с наименьшим числом хлыстов, или <a href="/ru/raskroy-ldsp/">раскрой ЛДСП</a> для листов.</dd>
+    </dl>
+  </article>
+
+  <footer>Без cookies и слежки. Расчёт идёт в вашем браузере; ваши размеры никуда не отправляются.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"mm","decimalComma":true,"materials":[{"id":"steel","name":"Сталь","rho":7.85},{"id":"stainless","name":"Нержавеющая сталь","rho":7.93},{"id":"aluminium","name":"Алюминий","rho":2.7},{"id":"copper","name":"Медь","rho":8.96},{"id":"brass","name":"Латунь","rho":8.5},{"id":"bronze","name":"Бронза","rho":8.8},{"id":"castiron","name":"Чугун","rho":7.2},{"id":"titanium","name":"Титан","rho":4.51},{"id":"zinc","name":"Цинк","rho":7.14},{"id":"lead","name":"Свинец","rho":11.34},{"id":"custom","name":"Другое (введите плотность)","rho":null}],"shapes":[{"id":"plate","name":"Лист","fields":[{"k":"t","label":"Толщина"},{"k":"w","label":"Ширина"},{"k":"l","label":"Длина"}]},{"id":"round","name":"Круг","fields":[{"k":"d","label":"Диаметр"}]},{"id":"square","name":"Квадрат","fields":[{"k":"a","label":"Сторона"}]},{"id":"flat","name":"Полоса","fields":[{"k":"w","label":"Ширина"},{"k":"t","label":"Толщина"}]},{"id":"hex","name":"Шестигранник","fields":[{"k":"s","label":"Размер под ключ"}]},{"id":"tube","name":"Труба круглая","fields":[{"k":"d","label":"Наружный диаметр"},{"k":"t","label":"Стенка"}]},{"id":"rect","name":"Труба профильная","fields":[{"k":"a","label":"Сторона A"},{"k":"b","label":"Сторона B"},{"k":"t","label":"Стенка"}],"note":"Острые углы; реальные трубы со скруглёнными углами легче примерно на 2–4 %."},{"id":"angle","name":"Уголок","fields":[{"k":"a","label":"Полка A"},{"k":"b","label":"Полка B"},{"k":"t","label":"Толщина"}],"note":"Без радиусов скругления; результат в пределах 1–2 %."},{"id":"channel","name":"Швеллер","fields":[{"k":"h","label":"Высота"},{"k":"b","label":"Полка"},{"k":"t","label":"Толщина"}],"note":"Одинаковая толщина (гнутый швеллер). Для горячекатаного швеллера с уклоном полок смотрите сортамент."}],"example":{"shape":"rect","rho":7.85,"dims":{"a":40,"b":40,"t":2},"len":6,"qty":10,"price":""},"strings":{"needDensity":"Введите плотность.","needSizes":"Введите все размеры.","needLength":"Введите длину.","wallTooThick":"Стенка или толщина слишком велика для этих размеров.","formula":"Сечение {area} × {len} × {rho} г/см³ × {qty} шт.","pricePerKg":"Цена за кг (необязательно)","pricePerLb":"Цена за фунт (необязательно)","copied":"Ссылка скопирована"}}</script>
+<script src="/assets/calc/metal.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

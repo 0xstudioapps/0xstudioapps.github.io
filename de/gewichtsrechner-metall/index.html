@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gewichtsrechner Metall – Stahl, Edelstahl, Alu, Blech, Rohr, Winkel und U-Profil | 0X Studio</title>
+<meta name="description" content="Kostenloser Gewichtsrechner für Metall: Stahl, Edelstahl, Aluminium, Kupfer und Messing. Blech, Rundstahl, Vierkant, Flachstahl, Rundrohr, Vierkant- und Rechteckrohr, Winkel und U-Profil. Gewicht pro Stück, gesamt, kg/m und Kosten. Läuft im Browser.">
+<link rel="canonical" href="https://0xstudioapps.github.io/de/gewichtsrechner-metall/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/metal-weight-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/metal-weight-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/gewichtsrechner-metall/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-peso-metal/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-poids-metal/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/metal-weight-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/peso-de-metais/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-metalla/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/metal-agirlik-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/metal-weight-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Gewichtsrechner Metall">
+<meta property="og:description" content="Kostenloser Gewichtsrechner für Metall: Stahl, Edelstahl, Aluminium, Kupfer und Messing. Blech, Rundstahl, Vierkant, Flachstahl, Rundrohr, Vierkant- und Rechteckrohr, Winkel und U-Profil. Gewicht pro Stück, gesamt, kg/m und Kosten. Läuft im Browser.">
+<meta property="og:url" content="https://0xstudioapps.github.io/de/gewichtsrechner-metall/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Gewichtsrechner Metall", "url": "https://0xstudioapps.github.io/de/gewichtsrechner-metall/", "description": "Kostenloser Gewichtsrechner für Metall: Stahl, Edelstahl, Aluminium, Kupfer und Messing. Blech, Rundstahl, Vierkant, Flachstahl, Rundrohr, Vierkant- und Rechteckrohr, Winkel und U-Profil. Gewicht pro Stück, gesamt, kg/m und Kosten. Läuft im Browser.", "inLanguage": "de", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Sprache"><a href="/en/metal-weight-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/metal-weight-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/gewichtsrechner-metall/" hreflang="de" lang="de" aria-current="page">DE</a><a href="/es/calculadora-peso-metal/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-poids-metal/" hreflang="fr" lang="fr">FR</a><a href="/hi/metal-weight-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/peso-de-metais/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-metalla/" hreflang="ru" lang="ru">RU</a><a href="/tr/metal-agirlik-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Gewichtsrechner Metall</h1>
+  <p class="lead">Werkstoff und Profil wählen, Maße eingeben und das Gewicht eines Stücks, das Gesamtgewicht, das Metergewicht und auf Wunsch die Kosten sehen. Kostenlos, ohne Anmeldung, und Ihre Maße bleiben auf Ihrem Gerät.</p>
+
+  <section class="card" aria-labelledby="mat-h">
+    <div class="card-title">
+      <h2 id="mat-h">Werkstoff</h2>
+      <div class="seg" id="units" role="group" aria-label="Einheit"><button type="button" data-unit="mm">mm · kg</button><button type="button" data-unit="in">in · lb</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Werkstoff</span><select id="mat"></select></label>
+      <label class="f"><span>Dichte (g/cm³)</span><input type="text" id="dens" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="shape-h">
+    <div class="card-title"><h2 id="shape-h">Profil und Maße</h2></div>
+    <div class="chips" id="shapes" role="group" aria-label="Profil und Maße"></div>
+    <div class="opts" id="dims"></div>
+    <div class="opts">
+      <label class="f" id="len-f"><span>Länge (<span id="len-u">m</span>)</span><input type="text" id="len" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Anzahl</span><input type="text" id="qty" inputmode="numeric" autocomplete="off"></label>
+      <label class="f"><span id="price-l">Preis pro kg (optional)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Gewicht</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-piece">–</b><span>Pro Stück</span></div>
+      <div class="stat"><b id="r-total">–</b><span>Gesamt</span></div>
+      <div class="stat"><b id="r-perlen">–</b><span id="r-perlen-l">kg/m</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Kosten</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Dieser Rechner braucht JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Diese Berechnung teilen</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Sie längen Stangen, Rohre oder Profile ab?</h2><p>0X Cut, kostenlose App für Android</p></div>
+    </div>
+    <ul><li>Schnittliste aus Lagerstangen (6 m)</li><li>Schnittbreite, Reststücke und möglichst wenige Stangen</li><li>Schritt-für-Schritt-Schnitte mit Markierungen vom Stangenende</li><li>Funktioniert offline</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dmetal_weight_de">Bei Google Play laden</a>
+    <p class="fine">Kostenlos, ohne Konto und ohne Werbung. Pro optional: Reststück-Lager, Angebote mit Ihrem Logo, QR-Etiketten und Korpusmodul.</p>
+  </section>
+
+  <article>
+<h2>So nutzen Sie den Gewichtsrechner</h2>
+    <ol>
+      <li><b>Werkstoff wählen.</b> Stahl, Edelstahl, Aluminium, Kupfer, Messing und mehr, oder eigene Dichte eingeben.</li>
+      <li><b>Profil wählen und Maße eingeben.</b> Blech, Rund-, Vierkant-, Flach- oder Sechskantstahl, Rundrohr, Vierkant- oder Rechteckrohr, Winkel oder U-Profil.</li>
+      <li><b>Gewicht lesen.</b> Ein Stück, das Gesamtgewicht für Ihre Anzahl, das Metergewicht und die Kosten, wenn Sie einen Preis eingeben.</li>
+    </ol>
+    <h2>Die Formel</h2>
+    <p>Gewicht = Querschnittsfläche × Länge × Dichte. Rundstahl 20 mm hat 314,16 mm² Querschnitt, ein Meter wiegt also 314,16 × 1 × 7,85 / 1000 = <b>2,47 kg</b>. Stahlblech 10 mm wiegt 78,5 kg pro Quadratmeter.</p>
+    <h2>Verwendete Dichten</h2>
+    <table>
+      <tr><th>Werkstoff</th><th>g/cm³</th></tr>
+      <tr><td>Stahl</td><td>7,85</td></tr>
+      <tr><td>Edelstahl</td><td>7,93</td></tr>
+      <tr><td>Aluminium</td><td>2,70</td></tr>
+      <tr><td>Kupfer</td><td>8,96</td></tr>
+      <tr><td>Messing</td><td>8,50</td></tr>
+      <tr><td>Bronze</td><td>8,80</td></tr>
+      <tr><td>Gusseisen</td><td>7,20</td></tr>
+      <tr><td>Titan</td><td>4,51</td></tr>
+    </table>
+    <h2>Fragen</h2>
+    <dl>
+      <dt>Wie genau ist das bei Rohren und Winkeln?</dt><dd>Sehr nah. Der Rechner nimmt scharfe Ecken an. Echte Rohre mit Eckradien wiegen etwa 2–4 % weniger; Winkel liegen innerhalb von 1–2 %. Für warmgewalzte Träger und U-Profile mit geneigten Flanschen die Herstellertabelle nutzen.</dd>
+      <dt>Ist das kostenlos?</dt><dd>Ja. Ohne Anmeldung, ohne Werbung.</dd>
+      <dt>Werden meine Maße irgendwohin gesendet?</dt><dd>Nein. Alles läuft in Ihrem Browser.</dd>
+      <dt>Ich muss die Stangen auch ablängen.</dt><dd>Nutzen Sie den <a href="/de/stangen-zuschnitt/">Längenzuschnitt</a>: er plant die Schnitte aus Lagerstangen mit möglichst wenigen Stangen, oder die <a href="/de/zuschnittoptimierung/">Zuschnittoptimierung</a> für Platten.</dd>
+    </dl>
+  </article>
+
+  <footer>Keine Cookies, kein Tracking. Die Berechnung läuft in Ihrem Browser; Ihre Maße werden nirgendwohin gesendet.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"mm","decimalComma":true,"materials":[{"id":"steel","name":"Stahl","rho":7.85},{"id":"stainless","name":"Edelstahl","rho":7.93},{"id":"aluminium","name":"Aluminium","rho":2.7},{"id":"copper","name":"Kupfer","rho":8.96},{"id":"brass","name":"Messing","rho":8.5},{"id":"bronze","name":"Bronze","rho":8.8},{"id":"castiron","name":"Gusseisen","rho":7.2},{"id":"titanium","name":"Titan","rho":4.51},{"id":"zinc","name":"Zink","rho":7.14},{"id":"lead","name":"Blei","rho":11.34},{"id":"custom","name":"Andere (Dichte eingeben)","rho":null}],"shapes":[{"id":"plate","name":"Blech","fields":[{"k":"t","label":"Dicke"},{"k":"w","label":"Breite"},{"k":"l","label":"Länge"}]},{"id":"round","name":"Rundstahl","fields":[{"k":"d","label":"Durchmesser"}]},{"id":"square","name":"Vierkantstahl","fields":[{"k":"a","label":"Kantenlänge"}]},{"id":"flat","name":"Flachstahl","fields":[{"k":"w","label":"Breite"},{"k":"t","label":"Dicke"}]},{"id":"hex","name":"Sechskant","fields":[{"k":"s","label":"Schlüsselweite"}]},{"id":"tube","name":"Rundrohr","fields":[{"k":"d","label":"Außendurchmesser"},{"k":"t","label":"Wandstärke"}]},{"id":"rect","name":"Vierkant- / Rechteckrohr","fields":[{"k":"a","label":"Seite A"},{"k":"b","label":"Seite B"},{"k":"t","label":"Wandstärke"}],"note":"Scharfe Ecken; echte Rohre mit Eckradien wiegen etwa 2–4 % weniger."},{"id":"angle","name":"Winkel (L)","fields":[{"k":"a","label":"Schenkel A"},{"k":"b","label":"Schenkel B"},{"k":"t","label":"Dicke"}],"note":"Ohne Eckradien; das Ergebnis liegt innerhalb von 1–2 %."},{"id":"channel","name":"U-Profil","fields":[{"k":"h","label":"Höhe"},{"k":"b","label":"Flansch"},{"k":"t","label":"Dicke"}],"note":"Gleichmäßige Dicke (gekantetes U). Für warmgewalzte U-Profile mit geneigten Flanschen die Herstellertabelle nutzen."}],"example":{"shape":"rect","rho":7.85,"dims":{"a":40,"b":40,"t":2},"len":6,"qty":10,"price":""},"strings":{"needDensity":"Geben Sie die Dichte ein.","needSizes":"Geben Sie alle Maße ein.","needLength":"Geben Sie die Länge ein.","wallTooThick":"Wand oder Dicke ist für diese Maße zu groß.","formula":"Querschnitt {area} × {len} × {rho} g/cm³ × {qty} Stk.","pricePerKg":"Preis pro kg (optional)","pricePerLb":"Preis pro lb (optional)","copied":"Link kopiert"}}</script>
+<script src="/assets/calc/metal.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

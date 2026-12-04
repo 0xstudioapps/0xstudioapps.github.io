@@ -8,8 +8,12 @@
 <link rel="canonical" href="https://0xstudioapps.github.io/es/calculadora-peso-metal/">
 <link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/metal-weight-calculator/">
 <link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/metal-weight-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/gewichtsrechner-metall/">
 <link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-peso-metal/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-poids-metal/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/metal-weight-calculator/">
 <link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/peso-de-metais/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-metalla/">
 <link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/metal-agirlik-hesaplama/">
 <link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/metal-weight-calculator/">
 <meta property="og:type" content="website">
@@ -29,7 +33,7 @@
 <main>
   <header class="top">
     <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
-    <nav class="langs" aria-label="Idioma"><a href="/en/metal-weight-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/metal-weight-calculator/" hreflang="ar" lang="ar">AR</a><a href="/es/calculadora-peso-metal/" hreflang="es" lang="es" aria-current="page">ES</a><a href="/pt/peso-de-metais/" hreflang="pt" lang="pt">PT</a><a href="/tr/metal-agirlik-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+    <nav class="langs" aria-label="Idioma"><a href="/en/metal-weight-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/metal-weight-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/gewichtsrechner-metall/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-peso-metal/" hreflang="es" lang="es" aria-current="page">ES</a><a href="/fr/calcul-poids-metal/" hreflang="fr" lang="fr">FR</a><a href="/hi/metal-weight-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/peso-de-metais/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-metalla/" hreflang="ru" lang="ru">RU</a><a href="/tr/metal-agirlik-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
   </header>
 
   <h1>Calculadora de peso de metales</h1>
@@ -115,5 +119,6 @@
 </main>
 <script type="application/json" id="calc-config">{"unit":"mm","decimalComma":true,"materials":[{"id":"steel","name":"Acero","rho":7.85},{"id":"stainless","name":"Acero inoxidable","rho":7.93},{"id":"aluminium","name":"Aluminio","rho":2.7},{"id":"copper","name":"Cobre","rho":8.96},{"id":"brass","name":"Latón","rho":8.5},{"id":"bronze","name":"Bronce","rho":8.8},{"id":"castiron","name":"Hierro fundido","rho":7.2},{"id":"titanium","name":"Titanio","rho":4.51},{"id":"zinc","name":"Zinc","rho":7.14},{"id":"lead","name":"Plomo","rho":11.34},{"id":"custom","name":"Otro (escribe la densidad)","rho":null}],"shapes":[{"id":"plate","name":"Chapa / plancha","fields":[{"k":"t","label":"Espesor"},{"k":"w","label":"Ancho"},{"k":"l","label":"Largo"}]},{"id":"round","name":"Barra redonda","fields":[{"k":"d","label":"Diámetro"}]},{"id":"square","name":"Barra cuadrada","fields":[{"k":"a","label":"Lado"}]},{"id":"flat","name":"Planchuela / platina","fields":[{"k":"w","label":"Ancho"},{"k":"t","label":"Espesor"}]},{"id":"hex","name":"Barra hexagonal","fields":[{"k":"s","label":"Entre caras"}]},{"id":"tube","name":"Tubo redondo / caño","fields":[{"k":"d","label":"Diámetro exterior"},{"k":"t","label":"Pared"}]},{"id":"rect","name":"Tubo cuadrado / rectangular","fields":[{"k":"a","label":"Lado A"},{"k":"b","label":"Lado B"},{"k":"t","label":"Pared"}],"note":"Esquinas vivas; los tubos reales con esquinas redondeadas pesan cerca de 2–4 % menos."},{"id":"angle","name":"Ángulo (L)","fields":[{"k":"a","label":"Ala A"},{"k":"b","label":"Ala B"},{"k":"t","label":"Espesor"}],"note":"Sin radios de esquina; el resultado queda dentro de 1–2 %."},{"id":"channel","name":"Canal (U)","fields":[{"k":"h","label":"Alto"},{"k":"b","label":"Ala"},{"k":"t","label":"Espesor"}],"note":"Espesor uniforme (canal plegado). Para canales laminados con alas inclinadas, usa la tabla del fabricante."}],"example":{"shape":"rect","rho":7.85,"dims":{"a":40,"b":40,"t":2},"len":6,"qty":10,"price":""},"strings":{"needDensity":"Escribe la densidad.","needSizes":"Escribe todas las medidas.","needLength":"Escribe el largo.","wallTooThick":"La pared o el espesor es demasiado grande para estas medidas.","formula":"Sección {area} × {len} × {rho} g/cm³ × {qty} pzas.","pricePerKg":"Precio por kg (opcional)","pricePerLb":"Precio por lb (opcional)","copied":"Enlace copiado"}}</script>
 <script src="/assets/calc/metal.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
 </body>
 </html>

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calcul d&#x27;escalier – nombre de marches, hauteur de marche, giron et limon | 0X Studio</title>
+<meta name="description" content="Calcul d&#x27;escalier gratuit : saisissez la hauteur à monter et obtenez le nombre de marches, la hauteur de marche exacte, l&#x27;encombrement, l&#x27;angle, une vue de côté et la liste de débit des marches, contremarches et limons. Fonctionne dans votre navigateur.">
+<link rel="canonical" href="https://0xstudioapps.github.io/fr/calcul-escalier/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/stair-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/stair-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/treppenrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-escaleras/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-escalier/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/stair-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-escada/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-lestnicy/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/merdiven-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/stair-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Calcul d&#x27;escalier">
+<meta property="og:description" content="Calcul d&#x27;escalier gratuit : saisissez la hauteur à monter et obtenez le nombre de marches, la hauteur de marche exacte, l&#x27;encombrement, l&#x27;angle, une vue de côté et la liste de débit des marches, contremarches et limons. Fonctionne dans votre navigateur.">
+<meta property="og:url" content="https://0xstudioapps.github.io/fr/calcul-escalier/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calcul d'escalier", "url": "https://0xstudioapps.github.io/fr/calcul-escalier/", "description": "Calcul d'escalier gratuit : saisissez la hauteur à monter et obtenez le nombre de marches, la hauteur de marche exacte, l'encombrement, l'angle, une vue de côté et la liste de débit des marches, contremarches et limons. Fonctionne dans votre navigateur.", "inLanguage": "fr", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Langue"><a href="/en/stair-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/stair-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/treppenrechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-escaleras/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-escalier/" hreflang="fr" lang="fr" aria-current="page">FR</a><a href="/hi/stair-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-escada/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-lestnicy/" hreflang="ru" lang="ru">RU</a><a href="/tr/merdiven-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Calcul d&#x27;escalier</h1>
+  <p class="lead">Saisissez la hauteur totale et la marche souhaitée. Voyez combien de marches il faut, la hauteur exacte, l&#x27;encombrement et l&#x27;angle, avec vue de côté et liste de débit. Gratuit, sans inscription, et vos mesures restent sur votre appareil.</p>
+
+  <section class="card" aria-labelledby="in-h">
+    <div class="card-title">
+      <h2 id="in-h">Escalier</h2>
+      <div class="seg" id="units" role="group" aria-label="Unité"><button type="button" data-unit="mm">mm</button><button type="button" data-unit="cm">cm</button><button type="button" data-unit="in">in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Hauteur à monter (sol fini à sol fini) (<span data-unit-label>mm</span>)</span><input type="text" id="rise" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Hauteur de marche souhaitée (<span data-unit-label>mm</span>)</span><input type="text" id="riser" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Giron (profondeur de marche) (<span data-unit-label>mm</span>)</span><input type="text" id="going" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Largeur d&#x27;emmarchement (<span data-unit-label>mm</span>)</span><input type="text" id="width" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Nez de marche (<span data-unit-label>mm</span>)</span><input type="text" id="nosing" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Contremarches</span><select id="closed"><option value="1">Fermé (avec contremarches)</option><option value="0">Ouvert (sans contremarches)</option></select></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Résultat</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-n">–</b><span>Hauteurs (marches)</span></div>
+      <div class="stat"><b id="r-h">–</b><span>Hauteur de marche</span></div>
+      <div class="stat"><b id="r-run">–</b><span>Encombrement</span></div>
+      <div class="stat"><b id="r-angle">–</b><span>Angle</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Ce calculateur a besoin de JavaScript.</p></noscript>
+    <div class="sheets" id="plan"></div>
+    <p class="list" id="cuts"></p>
+    <div class="share"><button type="button" class="btn ghost" id="share">Partager cet escalier</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Débitez marches et contremarches avec moins de perte</h2><p>0X Cut, appli gratuite pour Android</p></div>
+    </div>
+    <ul><li>Marches et contremarches dans un plan de découpe de panneaux ou de planches</li><li>Le moins de panneaux, trait de scie et fil du bois</li><li>Coupe pas à pas et PDF pour l&#x27;atelier</li><li>Fonctionne hors ligne</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dstair_fr">Télécharger sur Google Play</a>
+    <p class="fine">Gratuit, sans compte et sans publicité. Pro en option : stock de chutes, devis avec votre logo, étiquettes QR et module meubles.</p>
+  </section>
+
+  <article>
+<h2>Comment utiliser le calcul d'escalier</h2>
+    <ol>
+      <li><b>Mesurez la hauteur à monter.</b> Du sol fini en bas au sol fini en haut.</li>
+      <li><b>Saisissez la marche souhaitée.</b> Une hauteur de marche et un giron. Le calcul arrondit à un nombre entier de hauteurs et donne la hauteur exacte.</li>
+      <li><b>Lisez le résultat.</b> Nombre de marches, hauteur, encombrement, angle, vue de côté et liste de débit des marches, contremarches et limons.</li>
+    </ol>
+    <h2>Règles pratiques</h2>
+    <p><b>Loi de Blondel :</b> 2 × hauteur + giron doit faire 60–65 cm. Les escaliers entre 30° et 37° sont confortables. En logement, on prend souvent 15–18 cm de hauteur et 25–30 cm de giron. Vérifiez toujours les règles de construction locales.</p>
+    <h2>Questions</h2>
+    <dl>
+      <dt>Pourquoi une marche de moins que de hauteurs ?</dt><dd>La dernière hauteur arrive sur le sol de l'étage, qui sert de dernière marche. Donc 16 hauteurs demandent 15 marches.</dd>
+      <dt>C'est gratuit ?</dt><dd>Oui. Sans inscription, sans publicité.</dd>
+      <dt>Mes mesures sont-elles envoyées quelque part ?</dt><dd>Non. Tout fonctionne dans votre navigateur.</dd>
+      <dt>Comment débiter les marches dans un panneau ?</dt><dd>Utilisez l'<a href="/fr/optimisation-decoupe-panneaux/">optimisation de découpe de panneaux</a> : elle place les pièces avec le moins de perte.</dd>
+    </dl>
+  </article>
+
+  <footer>Sans cookies ni pistage. Le calcul se fait dans votre navigateur ; vos mesures ne sont envoyées nulle part.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"mm","decimalComma":true,"limits":{"riserMax":190,"riserMin":140,"goingMin":240},"limitsUS":{"riserMax":196.85,"riserMin":101.6,"goingMin":254},"example":{"rise":2800,"riser":175,"going":270,"width":900,"nosing":20,"closed":true},"strings":{"needRise":"Saisissez la hauteur à monter (sol fini à sol fini).","needStep":"Saisissez la hauteur de marche souhaitée et le giron.","tooMany":"Plus de 200 marches. Vérifiez l’unité.","summary":"{treads} marches ; 2 × hauteur + giron = {comfort} ; ligne de limon {diag}.","altLead":"Autres options :","alt":"{n} hauteurs de {h}","riserHigh":"La hauteur de marche dépasse {max}, le maximum habituel.","riserLow":"La hauteur de marche est sous {min} ; les marches trop basses font trébucher.","goingShort":"Le giron est sous {min} ; le pied risque de ne pas tenir sur la marche.","comfortOut":"2 × hauteur + giron = {v} ; la plage confortable va de {a} à {b} (loi de Blondel).","tooSteep":"Plus de 42° : cela ressemble plutôt à une échelle de meunier.","cutTreads":"Marches {n} × {w} × {d}","cutRisers":"Contremarches {n} × {w} × {h}","cutStringers":"Limons 2 × environ {l} de long","cutNote":"Cotes sans déduire l'épaisseur des planches ; adaptez-les à vos assemblages.","drawing":"Vue de côté","riseLabel":"hauteur {v}","runLabel":"encombrement {v}","copied":"Lien copié"}}</script>
+<script src="/assets/calc/stair.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

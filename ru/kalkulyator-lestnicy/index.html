@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Калькулятор лестницы – число ступеней, подступенок, проступь и тетива | 0X Studio</title>
+<meta name="description" content="Бесплатный калькулятор лестницы: введите высоту между этажами и получите число ступеней, точную высоту подступенка, длину марша, угол, вид сбоку и список деталей: проступи, подступенки и тетивы. Работает в браузере.">
+<link rel="canonical" href="https://0xstudioapps.github.io/ru/kalkulyator-lestnicy/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/stair-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/stair-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/treppenrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-escaleras/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-escalier/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/stair-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-escada/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-lestnicy/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/merdiven-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/stair-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Калькулятор лестницы">
+<meta property="og:description" content="Бесплатный калькулятор лестницы: введите высоту между этажами и получите число ступеней, точную высоту подступенка, длину марша, угол, вид сбоку и список деталей: проступи, подступенки и тетивы. Работает в браузере.">
+<meta property="og:url" content="https://0xstudioapps.github.io/ru/kalkulyator-lestnicy/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Калькулятор лестницы", "url": "https://0xstudioapps.github.io/ru/kalkulyator-lestnicy/", "description": "Бесплатный калькулятор лестницы: введите высоту между этажами и получите число ступеней, точную высоту подступенка, длину марша, угол, вид сбоку и список деталей: проступи, подступенки и тетивы. Работает в браузере.", "inLanguage": "ru", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Язык"><a href="/en/stair-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/stair-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/treppenrechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-escaleras/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-escalier/" hreflang="fr" lang="fr">FR</a><a href="/hi/stair-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-escada/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-lestnicy/" hreflang="ru" lang="ru" aria-current="page">RU</a><a href="/tr/merdiven-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Калькулятор лестницы</h1>
+  <p class="lead">Введите общую высоту и желаемую ступень. Узнайте, сколько нужно ступеней, точный подступенок, длину марша и угол, с видом сбоку и списком деталей. Бесплатно, без регистрации, и ваши размеры не покидают устройство.</p>
+
+  <section class="card" aria-labelledby="in-h">
+    <div class="card-title">
+      <h2 id="in-h">Лестница</h2>
+      <div class="seg" id="units" role="group" aria-label="Единицы"><button type="button" data-unit="mm">mm</button><button type="button" data-unit="cm">cm</button><button type="button" data-unit="in">in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Общая высота (от пола до пола) (<span data-unit-label>mm</span>)</span><input type="text" id="rise" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Желаемый подступенок (<span data-unit-label>mm</span>)</span><input type="text" id="riser" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Проступь (глубина ступени) (<span data-unit-label>mm</span>)</span><input type="text" id="going" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Ширина марша (<span data-unit-label>mm</span>)</span><input type="text" id="width" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Свес ступени (<span data-unit-label>mm</span>)</span><input type="text" id="nosing" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Подступенки</span><select id="closed"><option value="1">Закрытая (с подступенками)</option><option value="0">Открытая (без подступенков)</option></select></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Результат</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-n">–</b><span>Подступенки (ступени)</span></div>
+      <div class="stat"><b id="r-h">–</b><span>Высота подступенка</span></div>
+      <div class="stat"><b id="r-run">–</b><span>Длина марша</span></div>
+      <div class="stat"><b id="r-angle">–</b><span>Угол</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Для этого калькулятора нужен JavaScript.</p></noscript>
+    <div class="sheets" id="plan"></div>
+    <p class="list" id="cuts"></p>
+    <div class="share"><button type="button" class="btn ghost" id="share">Поделиться лестницей</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Раскроите проступи и подступенки с меньшими отходами</h2><p>0X Cut, бесплатное приложение для Android</p></div>
+    </div>
+    <ul><li>Проступи и подступенки в раскрой листов или досок</li><li>Наименьшее число листов, пропил и текстура</li><li>Пошаговый раскрой и PDF для цеха</li><li>Работает без интернета</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dstair_ru">Скачать в Google Play</a>
+    <p class="fine">Бесплатно, без аккаунта и без рекламы. Pro по желанию: склад обрезков, сметы с вашим логотипом, QR-этикетки и модуль корпусной мебели.</p>
+  </section>
+
+  <article>
+<h2>Как пользоваться калькулятором лестницы</h2>
+    <ol>
+      <li><b>Измерьте общую высоту.</b> От чистового пола внизу до чистового пола наверху.</li>
+      <li><b>Введите желаемую ступень.</b> Желаемый подступенок и проступь. Калькулятор округляет до целого числа подступенков и даёт точную высоту.</li>
+      <li><b>Смотрите результат.</b> Число ступеней, подступенок, длина марша, угол, вид сбоку и список деталей: проступи, подступенки и тетивы.</li>
+    </ol>
+    <h2>Практические правила</h2>
+    <p><b>Правило Блонделя:</b> 2 × подступенок + проступь должно быть 60–65 см. Удобны лестницы от 30° до 37°. В жилых домах обычно подступенок 15–18 см и проступь 25–30 см. Всегда сверяйтесь с местными строительными нормами.</p>
+    <h2>Вопросы</h2>
+    <dl>
+      <dt>Почему проступей на одну меньше, чем подступенков?</dt><dd>Последний подступенок выходит на пол верхнего этажа, который и служит последней ступенью. Поэтому 16 подступенкам нужно 15 проступей.</dd>
+      <dt>Это бесплатно?</dt><dd>Да. Без регистрации, без рекламы.</dd>
+      <dt>Мои размеры куда-то отправляются?</dt><dd>Нет. Всё работает в браузере.</dd>
+      <dt>Как раскроить проступи из листа?</dt><dd>Используйте <a href="/ru/raskroy-ldsp/">раскрой ЛДСП</a>: он раскладывает детали по листам с наименьшими отходами.</dd>
+    </dl>
+  </article>
+
+  <footer>Без cookies и слежки. Расчёт идёт в вашем браузере; ваши размеры никуда не отправляются.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"mm","decimalComma":true,"limits":{"riserMax":190,"riserMin":140,"goingMin":240},"limitsUS":{"riserMax":196.85,"riserMin":101.6,"goingMin":254},"example":{"rise":2800,"riser":175,"going":270,"width":900,"nosing":20,"closed":true},"strings":{"needRise":"Введите общую высоту (от пола до пола).","needStep":"Введите желаемый подступенок и проступь.","tooMany":"Больше 200 ступеней. Проверьте единицы.","summary":"{treads} проступей; 2 × подступенок + проступь = {comfort}; линия тетивы {diag}.","altLead":"Другие варианты:","alt":"{n} подступенков по {h}","riserHigh":"Подступенок выше {max}, обычного максимума.","riserLow":"Подступенок ниже {min}; о слишком низкие ступени спотыкаются.","goingShort":"Проступь меньше {min}; стопа может не помещаться на ступени.","comfortOut":"2 × подступенок + проступь = {v}; удобный диапазон от {a} до {b} (правило Блонделя).","tooSteep":"Больше 42°: это скорее стремянка.","cutTreads":"Проступи {n} × {w} × {d}","cutRisers":"Подступенки {n} × {w} × {h}","cutStringers":"Тетивы 2 × длиной около {l}","cutNote":"Размеры без учёта толщины доски; подгоните под свои соединения.","drawing":"Вид сбоку","riseLabel":"высота {v}","runLabel":"длина {v}","copied":"Ссылка скопирована"}}</script>
+<script src="/assets/calc/stair.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

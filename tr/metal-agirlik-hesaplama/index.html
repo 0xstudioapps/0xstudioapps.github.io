@@ -8,8 +8,12 @@
 <link rel="canonical" href="https://0xstudioapps.github.io/tr/metal-agirlik-hesaplama/">
 <link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/metal-weight-calculator/">
 <link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/metal-weight-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/gewichtsrechner-metall/">
 <link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-peso-metal/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-poids-metal/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/metal-weight-calculator/">
 <link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/peso-de-metais/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-metalla/">
 <link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/metal-agirlik-hesaplama/">
 <link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/metal-weight-calculator/">
 <meta property="og:type" content="website">
@@ -29,7 +33,7 @@
 <main>
   <header class="top">
     <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
-    <nav class="langs" aria-label="Dil"><a href="/en/metal-weight-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/metal-weight-calculator/" hreflang="ar" lang="ar">AR</a><a href="/es/calculadora-peso-metal/" hreflang="es" lang="es">ES</a><a href="/pt/peso-de-metais/" hreflang="pt" lang="pt">PT</a><a href="/tr/metal-agirlik-hesaplama/" hreflang="tr" lang="tr" aria-current="page">TR</a></nav>
+    <nav class="langs" aria-label="Dil"><a href="/en/metal-weight-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/metal-weight-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/gewichtsrechner-metall/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-peso-metal/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-poids-metal/" hreflang="fr" lang="fr">FR</a><a href="/hi/metal-weight-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/peso-de-metais/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-metalla/" hreflang="ru" lang="ru">RU</a><a href="/tr/metal-agirlik-hesaplama/" hreflang="tr" lang="tr" aria-current="page">TR</a></nav>
   </header>
 
   <h1>Metal Ağırlık Hesaplama</h1>
@@ -115,5 +119,6 @@
 </main>
 <script type="application/json" id="calc-config">{"unit":"mm","decimalComma":true,"materials":[{"id":"steel","name":"Demir / çelik","rho":7.85},{"id":"stainless","name":"Paslanmaz çelik","rho":7.93},{"id":"aluminium","name":"Alüminyum","rho":2.7},{"id":"copper","name":"Bakır","rho":8.96},{"id":"brass","name":"Pirinç","rho":8.5},{"id":"bronze","name":"Bronz","rho":8.8},{"id":"castiron","name":"Dökme demir","rho":7.2},{"id":"titanium","name":"Titanyum","rho":4.51},{"id":"zinc","name":"Çinko","rho":7.14},{"id":"lead","name":"Kurşun","rho":11.34},{"id":"custom","name":"Diğer (yoğunluğu yazın)","rho":null}],"shapes":[{"id":"plate","name":"Sac / levha","fields":[{"k":"t","label":"Kalınlık"},{"k":"w","label":"En"},{"k":"l","label":"Boy"}]},{"id":"round","name":"Yuvarlak dolu (mil)","fields":[{"k":"d","label":"Çap"}]},{"id":"square","name":"Kare dolu","fields":[{"k":"a","label":"Kenar"}]},{"id":"flat","name":"Lama","fields":[{"k":"w","label":"En"},{"k":"t","label":"Kalınlık"}]},{"id":"hex","name":"Altıgen","fields":[{"k":"s","label":"Anahtar ağzı"}]},{"id":"tube","name":"Boru","fields":[{"k":"d","label":"Dış çap"},{"k":"t","label":"Et kalınlığı"}]},{"id":"rect","name":"Kutu profil","fields":[{"k":"a","label":"A kenarı"},{"k":"b","label":"B kenarı"},{"k":"t","label":"Et kalınlığı"}],"note":"Köşeler keskin varsayıldı; köşesi yuvarlak gerçek profiller %2–4 kadar daha hafiftir."},{"id":"angle","name":"Köşebent (L)","fields":[{"k":"a","label":"A kolu"},{"k":"b","label":"B kolu"},{"k":"t","label":"Kalınlık"}],"note":"Köşe yarıçapları hesaba katılmadı; sonuç %1–2 içinde."},{"id":"channel","name":"U profil","fields":[{"k":"h","label":"Yükseklik"},{"k":"b","label":"Kanat"},{"k":"t","label":"Kalınlık"}],"note":"Kalınlık her yerde aynı (bükme U). Kanatları eğimli hadde U profil (UPN) için üreticinin tablosuna bakın."}],"example":{"shape":"rect","rho":7.85,"dims":{"a":40,"b":40,"t":2},"len":6,"qty":10,"price":""},"strings":{"needDensity":"Yoğunluğu girin.","needSizes":"Bütün ölçüleri girin.","needLength":"Boyu girin.","wallTooThick":"Et kalınlığı ya da kalınlık bu ölçüler için fazla büyük.","formula":"Kesit {area} × {len} × {rho} g/cm³ × {qty} adet.","pricePerKg":"Kilogram fiyatı (isteğe bağlı)","pricePerLb":"Libre fiyatı (isteğe bağlı)","copied":"Bağlantı kopyalandı"}}</script>
 <script src="/assets/calc/metal.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
 </body>
 </html>

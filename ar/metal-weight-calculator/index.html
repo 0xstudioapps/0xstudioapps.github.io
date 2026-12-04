@@ -8,8 +8,12 @@
 <link rel="canonical" href="https://0xstudioapps.github.io/ar/metal-weight-calculator/">
 <link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/metal-weight-calculator/">
 <link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/metal-weight-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/gewichtsrechner-metall/">
 <link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-peso-metal/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-poids-metal/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/metal-weight-calculator/">
 <link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/peso-de-metais/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-metalla/">
 <link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/metal-agirlik-hesaplama/">
 <link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/metal-weight-calculator/">
 <meta property="og:type" content="website">
@@ -29,7 +33,7 @@
 <main>
   <header class="top">
     <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
-    <nav class="langs" aria-label="اللغة"><a href="/en/metal-weight-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/metal-weight-calculator/" hreflang="ar" lang="ar" aria-current="page">AR</a><a href="/es/calculadora-peso-metal/" hreflang="es" lang="es">ES</a><a href="/pt/peso-de-metais/" hreflang="pt" lang="pt">PT</a><a href="/tr/metal-agirlik-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+    <nav class="langs" aria-label="اللغة"><a href="/en/metal-weight-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/metal-weight-calculator/" hreflang="ar" lang="ar" aria-current="page">AR</a><a href="/de/gewichtsrechner-metall/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-peso-metal/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-poids-metal/" hreflang="fr" lang="fr">FR</a><a href="/hi/metal-weight-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/peso-de-metais/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-metalla/" hreflang="ru" lang="ru">RU</a><a href="/tr/metal-agirlik-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
   </header>
 
   <h1>حاسبة وزن الحديد والمعادن</h1>
@@ -115,5 +119,6 @@
 </main>
 <script type="application/json" id="calc-config">{"unit":"mm","decimalComma":false,"materials":[{"id":"steel","name":"حديد (صلب)","rho":7.85},{"id":"stainless","name":"ستانلس ستيل","rho":7.93},{"id":"aluminium","name":"ألومنيوم","rho":2.7},{"id":"copper","name":"نحاس أحمر","rho":8.96},{"id":"brass","name":"نحاس أصفر","rho":8.5},{"id":"bronze","name":"برونز","rho":8.8},{"id":"castiron","name":"زهر","rho":7.2},{"id":"titanium","name":"تيتانيوم","rho":4.51},{"id":"zinc","name":"زنك","rho":7.14},{"id":"lead","name":"رصاص","rho":11.34},{"id":"custom","name":"أخرى (اكتب الكثافة)","rho":null}],"shapes":[{"id":"plate","name":"صاج / لوح","fields":[{"k":"t","label":"السمك"},{"k":"w","label":"العرض"},{"k":"l","label":"الطول"}]},{"id":"round","name":"حديد مدور","fields":[{"k":"d","label":"القطر"}]},{"id":"square","name":"حديد مربع مصمت","fields":[{"k":"a","label":"الضلع"}]},{"id":"flat","name":"حديد مبطط (شريط)","fields":[{"k":"w","label":"العرض"},{"k":"t","label":"السمك"}]},{"id":"hex","name":"حديد سداسي","fields":[{"k":"s","label":"بين الوجهين"}]},{"id":"tube","name":"ماسورة مدورة","fields":[{"k":"d","label":"القطر الخارجي"},{"k":"t","label":"التخانة"}]},{"id":"rect","name":"علبة مربعة / مستطيلة","fields":[{"k":"a","label":"الضلع A"},{"k":"b","label":"الضلع B"},{"k":"t","label":"التخانة"}],"note":"زوايا حادة؛ العلب الحقيقية ذات الزوايا المستديرة أخف بحوالي 2–4 %."},{"id":"angle","name":"زاوية (L)","fields":[{"k":"a","label":"الجناح A"},{"k":"b","label":"الجناح B"},{"k":"t","label":"السمك"}],"note":"بدون استدارة الزوايا؛ النتيجة في حدود 1–2 %."},{"id":"channel","name":"مجرى (U)","fields":[{"k":"h","label":"الارتفاع"},{"k":"b","label":"الجناح"},{"k":"t","label":"السمك"}],"note":"سمك منتظم (مجرى مثني). للمجاري المدرفلة ذات الأجنحة المائلة استخدم جدول المصنع."}],"example":{"shape":"rect","rho":7.85,"dims":{"a":40,"b":40,"t":2},"len":6,"qty":10,"price":""},"strings":{"needDensity":"اكتب الكثافة.","needSizes":"اكتب كل المقاسات.","needLength":"اكتب الطول.","wallTooThick":"التخانة أو السمك أكبر من اللازم لهذه المقاسات.","formula":"المقطع {area} × {len} × {rho} جم/سم³ × {qty} قطعة.","pricePerKg":"سعر الكيلو (اختياري)","pricePerLb":"سعر الرطل (اختياري)","copied":"تم نسخ الرابط"}}</script>
 <script src="/assets/calc/metal.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
 </body>
 </html>

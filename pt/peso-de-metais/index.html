@@ -8,8 +8,12 @@
 <link rel="canonical" href="https://0xstudioapps.github.io/pt/peso-de-metais/">
 <link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/metal-weight-calculator/">
 <link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/metal-weight-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/gewichtsrechner-metall/">
 <link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-peso-metal/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-poids-metal/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/metal-weight-calculator/">
 <link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/peso-de-metais/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-metalla/">
 <link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/metal-agirlik-hesaplama/">
 <link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/metal-weight-calculator/">
 <meta property="og:type" content="website">
@@ -29,7 +33,7 @@
 <main>
   <header class="top">
     <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
-    <nav class="langs" aria-label="Idioma"><a href="/en/metal-weight-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/metal-weight-calculator/" hreflang="ar" lang="ar">AR</a><a href="/es/calculadora-peso-metal/" hreflang="es" lang="es">ES</a><a href="/pt/peso-de-metais/" hreflang="pt" lang="pt" aria-current="page">PT</a><a href="/tr/metal-agirlik-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+    <nav class="langs" aria-label="Idioma"><a href="/en/metal-weight-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/metal-weight-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/gewichtsrechner-metall/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-peso-metal/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-poids-metal/" hreflang="fr" lang="fr">FR</a><a href="/hi/metal-weight-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/peso-de-metais/" hreflang="pt" lang="pt" aria-current="page">PT</a><a href="/ru/kalkulyator-metalla/" hreflang="ru" lang="ru">RU</a><a href="/tr/metal-agirlik-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
   </header>
 
   <h1>Calculadora de peso de metais</h1>
@@ -115,5 +119,6 @@
 </main>
 <script type="application/json" id="calc-config">{"unit":"mm","decimalComma":true,"materials":[{"id":"steel","name":"Aço","rho":7.85},{"id":"stainless","name":"Aço inox","rho":7.93},{"id":"aluminium","name":"Alumínio","rho":2.7},{"id":"copper","name":"Cobre","rho":8.96},{"id":"brass","name":"Latão","rho":8.5},{"id":"bronze","name":"Bronze","rho":8.8},{"id":"castiron","name":"Ferro fundido","rho":7.2},{"id":"titanium","name":"Titânio","rho":4.51},{"id":"zinc","name":"Zinco","rho":7.14},{"id":"lead","name":"Chumbo","rho":11.34},{"id":"custom","name":"Outro (digite a densidade)","rho":null}],"shapes":[{"id":"plate","name":"Chapa","fields":[{"k":"t","label":"Espessura"},{"k":"w","label":"Largura"},{"k":"l","label":"Comprimento"}]},{"id":"round","name":"Barra redonda","fields":[{"k":"d","label":"Diâmetro"}]},{"id":"square","name":"Barra quadrada","fields":[{"k":"a","label":"Lado"}]},{"id":"flat","name":"Barra chata","fields":[{"k":"w","label":"Largura"},{"k":"t","label":"Espessura"}]},{"id":"hex","name":"Barra sextavada","fields":[{"k":"s","label":"Entre faces"}]},{"id":"tube","name":"Tubo redondo","fields":[{"k":"d","label":"Diâmetro externo"},{"k":"t","label":"Parede"}]},{"id":"rect","name":"Tubo quadrado / metalon","fields":[{"k":"a","label":"Lado A"},{"k":"b","label":"Lado B"},{"k":"t","label":"Parede"}],"note":"Cantos vivos; tubos reais com cantos arredondados pesam cerca de 2–4% menos."},{"id":"angle","name":"Cantoneira (L)","fields":[{"k":"a","label":"Aba A"},{"k":"b","label":"Aba B"},{"k":"t","label":"Espessura"}],"note":"Sem raios de canto; o resultado fica dentro de 1–2%."},{"id":"channel","name":"Perfil U","fields":[{"k":"h","label":"Altura"},{"k":"b","label":"Aba"},{"k":"t","label":"Espessura"}],"note":"Espessura uniforme (perfil dobrado). Para perfis laminados com abas inclinadas, use a tabela do fabricante."}],"example":{"shape":"rect","rho":7.85,"dims":{"a":40,"b":40,"t":2},"len":6,"qty":10,"price":""},"strings":{"needDensity":"Digite a densidade.","needSizes":"Digite todas as medidas.","needLength":"Digite o comprimento.","wallTooThick":"A parede ou espessura é grande demais para estas medidas.","formula":"Seção {area} × {len} × {rho} g/cm³ × {qty} pç.","pricePerKg":"Preço por kg (opcional)","pricePerLb":"Preço por lb (opcional)","copied":"Link copiado"}}</script>
 <script src="/assets/calc/metal.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
 </body>
 </html>

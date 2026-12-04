@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calcul du poids des métaux – acier, inox, alu, tôle, tube, cornière et UPN | 0X Studio</title>
+<meta name="description" content="Calculateur de poids des métaux gratuit : acier, inox, aluminium, cuivre et laiton. Tôle, rond, carré, plat, tube rond, tube carré et rectangulaire, cornière et U. Poids par pièce, total, kg/m et coût. Fonctionne dans votre navigateur.">
+<link rel="canonical" href="https://0xstudioapps.github.io/fr/calcul-poids-metal/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/metal-weight-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/metal-weight-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/gewichtsrechner-metall/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-peso-metal/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-poids-metal/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/metal-weight-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/peso-de-metais/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-metalla/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/metal-agirlik-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/metal-weight-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Calcul du poids des métaux">
+<meta property="og:description" content="Calculateur de poids des métaux gratuit : acier, inox, aluminium, cuivre et laiton. Tôle, rond, carré, plat, tube rond, tube carré et rectangulaire, cornière et U. Poids par pièce, total, kg/m et coût. Fonctionne dans votre navigateur.">
+<meta property="og:url" content="https://0xstudioapps.github.io/fr/calcul-poids-metal/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calcul du poids des métaux", "url": "https://0xstudioapps.github.io/fr/calcul-poids-metal/", "description": "Calculateur de poids des métaux gratuit : acier, inox, aluminium, cuivre et laiton. Tôle, rond, carré, plat, tube rond, tube carré et rectangulaire, cornière et U. Poids par pièce, total, kg/m et coût. Fonctionne dans votre navigateur.", "inLanguage": "fr", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Langue"><a href="/en/metal-weight-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/metal-weight-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/gewichtsrechner-metall/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-peso-metal/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-poids-metal/" hreflang="fr" lang="fr" aria-current="page">FR</a><a href="/hi/metal-weight-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/peso-de-metais/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-metalla/" hreflang="ru" lang="ru">RU</a><a href="/tr/metal-agirlik-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Calcul du poids des métaux</h1>
+  <p class="lead">Choisissez la matière et le profil, saisissez les dimensions et voyez le poids d&#x27;une pièce, le total, le poids au mètre et, si vous voulez, le coût. Gratuit, sans inscription, et vos mesures restent sur votre appareil.</p>
+
+  <section class="card" aria-labelledby="mat-h">
+    <div class="card-title">
+      <h2 id="mat-h">Matière</h2>
+      <div class="seg" id="units" role="group" aria-label="Unité"><button type="button" data-unit="mm">mm · kg</button><button type="button" data-unit="in">in · lb</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Matière</span><select id="mat"></select></label>
+      <label class="f"><span>Masse volumique (g/cm³)</span><input type="text" id="dens" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="shape-h">
+    <div class="card-title"><h2 id="shape-h">Profil et dimensions</h2></div>
+    <div class="chips" id="shapes" role="group" aria-label="Profil et dimensions"></div>
+    <div class="opts" id="dims"></div>
+    <div class="opts">
+      <label class="f" id="len-f"><span>Longueur (<span id="len-u">m</span>)</span><input type="text" id="len" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Quantité</span><input type="text" id="qty" inputmode="numeric" autocomplete="off"></label>
+      <label class="f"><span id="price-l">Prix au kg (facultatif)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Poids</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-piece">–</b><span>Par pièce</span></div>
+      <div class="stat"><b id="r-total">–</b><span>Total</span></div>
+      <div class="stat"><b id="r-perlen">–</b><span id="r-perlen-l">kg/m</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Coût</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Ce calculateur a besoin de JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Partager ce calcul</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Vous coupez des barres, tubes ou profilés ?</h2><p>0X Cut, appli gratuite pour Android</p></div>
+    </div>
+    <ul><li>Liste de coupe depuis des barres de stock (6 m)</li><li>Trait de scie, chutes et le moins de barres possible</li><li>Coupe pas à pas avec repères depuis le bout de la barre</li><li>Fonctionne hors ligne</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dmetal_weight_fr">Télécharger sur Google Play</a>
+    <p class="fine">Gratuit, sans compte et sans publicité. Pro en option : stock de chutes, devis avec votre logo, étiquettes QR et module meubles.</p>
+  </section>
+
+  <article>
+<h2>Comment utiliser le calculateur de poids</h2>
+    <ol>
+      <li><b>Choisissez la matière.</b> Acier, inox, aluminium, cuivre, laiton et d'autres, ou saisissez votre masse volumique.</li>
+      <li><b>Choisissez le profil et saisissez les dimensions.</b> Tôle, rond, carré, plat ou hexagonal, tube rond, tube carré ou rectangulaire, cornière ou U.</li>
+      <li><b>Lisez le poids.</b> Une pièce, le total pour votre quantité, le poids au mètre et le coût si vous indiquez un prix.</li>
+    </ol>
+    <h2>La formule</h2>
+    <p>Poids = surface de la section × longueur × masse volumique. Un rond acier de 20 mm a une section de 314,16 mm², donc un mètre pèse 314,16 × 1 × 7,85 / 1000 = <b>2,47 kg</b>. Une tôle acier de 10 mm pèse 78,5 kg au mètre carré.</p>
+    <h2>Masses volumiques utilisées</h2>
+    <table>
+      <tr><th>Matière</th><th>g/cm³</th></tr>
+      <tr><td>Acier</td><td>7,85</td></tr>
+      <tr><td>Inox</td><td>7,93</td></tr>
+      <tr><td>Aluminium</td><td>2,70</td></tr>
+      <tr><td>Cuivre</td><td>8,96</td></tr>
+      <tr><td>Laiton</td><td>8,50</td></tr>
+      <tr><td>Bronze</td><td>8,80</td></tr>
+      <tr><td>Fonte</td><td>7,20</td></tr>
+      <tr><td>Titane</td><td>4,51</td></tr>
+    </table>
+    <h2>Questions</h2>
+    <dl>
+      <dt>Quelle précision pour les tubes et cornières ?</dt><dd>Très proche. Le calculateur prend des angles vifs. Les vrais tubes aux angles arrondis pèsent environ 2–4 % de moins ; les cornières sont à 1–2 % près. Pour les poutrelles et UPN laminés à ailes inclinées, utilisez la table du fabricant.</dd>
+      <dt>C'est gratuit ?</dt><dd>Oui. Sans inscription, sans publicité.</dd>
+      <dt>Mes mesures sont-elles envoyées quelque part ?</dt><dd>Non. Tout fonctionne dans votre navigateur.</dd>
+      <dt>Je dois aussi couper les barres.</dt><dd>Utilisez l'<a href="/fr/optimisation-coupe-barres/">optimisation de coupe de barres</a> : elle planifie les coupes avec le moins de barres possible, ou l'<a href="/fr/optimisation-decoupe-panneaux/">optimisation de découpe de panneaux</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Sans cookies ni pistage. Le calcul se fait dans votre navigateur ; vos mesures ne sont envoyées nulle part.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"mm","decimalComma":true,"materials":[{"id":"steel","name":"Acier","rho":7.85},{"id":"stainless","name":"Inox","rho":7.93},{"id":"aluminium","name":"Aluminium","rho":2.7},{"id":"copper","name":"Cuivre","rho":8.96},{"id":"brass","name":"Laiton","rho":8.5},{"id":"bronze","name":"Bronze","rho":8.8},{"id":"castiron","name":"Fonte","rho":7.2},{"id":"titanium","name":"Titane","rho":4.51},{"id":"zinc","name":"Zinc","rho":7.14},{"id":"lead","name":"Plomb","rho":11.34},{"id":"custom","name":"Autre (saisir la masse volumique)","rho":null}],"shapes":[{"id":"plate","name":"Tôle","fields":[{"k":"t","label":"Épaisseur"},{"k":"w","label":"Largeur"},{"k":"l","label":"Longueur"}]},{"id":"round","name":"Rond plein","fields":[{"k":"d","label":"Diamètre"}]},{"id":"square","name":"Carré plein","fields":[{"k":"a","label":"Côté"}]},{"id":"flat","name":"Plat","fields":[{"k":"w","label":"Largeur"},{"k":"t","label":"Épaisseur"}]},{"id":"hex","name":"Hexagonal","fields":[{"k":"s","label":"Sur plats"}]},{"id":"tube","name":"Tube rond","fields":[{"k":"d","label":"Diamètre extérieur"},{"k":"t","label":"Paroi"}]},{"id":"rect","name":"Tube carré / rectangulaire","fields":[{"k":"a","label":"Côté A"},{"k":"b","label":"Côté B"},{"k":"t","label":"Paroi"}],"note":"Angles vifs ; les vrais tubes aux angles arrondis pèsent environ 2–4 % de moins."},{"id":"angle","name":"Cornière (L)","fields":[{"k":"a","label":"Aile A"},{"k":"b","label":"Aile B"},{"k":"t","label":"Épaisseur"}],"note":"Sans rayons de congé ; le résultat est à 1–2 % près."},{"id":"channel","name":"U","fields":[{"k":"h","label":"Hauteur"},{"k":"b","label":"Aile"},{"k":"t","label":"Épaisseur"}],"note":"Épaisseur constante (U plié). Pour les UPN laminés à ailes inclinées, utilisez la table du fabricant."}],"example":{"shape":"rect","rho":7.85,"dims":{"a":40,"b":40,"t":2},"len":6,"qty":10,"price":""},"strings":{"needDensity":"Saisissez la masse volumique.","needSizes":"Saisissez toutes les dimensions.","needLength":"Saisissez la longueur.","wallTooThick":"La paroi ou l'épaisseur est trop grande pour ces dimensions.","formula":"Section {area} × {len} × {rho} g/cm³ × {qty} pcs.","pricePerKg":"Prix au kg (facultatif)","pricePerLb":"Prix à la livre (facultatif)","copied":"Lien copié"}}</script>
+<script src="/assets/calc/metal.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

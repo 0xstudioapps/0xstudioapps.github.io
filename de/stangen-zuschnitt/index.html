@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Längenzuschnitt online – Stangen, Rohre und Profile optimal ablängen | 0X Cut</title>
+<meta name="description" content="Kostenloser Längenzuschnitt-Rechner: Stangenlänge und benötigte Teile eingeben und sehen, wie viele Stangen Sie kaufen müssen und wo jede geschnitten wird. Stahl, Alu, PVC, Rohr, Holz.">
+<link rel="canonical" href="https://0xstudioapps.github.io/de/stangen-zuschnitt/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/linear-cut-optimizer/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/linear-cut-optimizer/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/stangen-zuschnitt/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/optimizador-de-corte-lineal/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/optimisation-coupe-barres/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/linear-cut-optimizer/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/corte-linear/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/lineyny-raskroy/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/profil-kesim-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/linear-cut-optimizer/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Längenzuschnitt">
+<meta property="og:description" content="Kostenloser Längenzuschnitt-Rechner: Stangenlänge und benötigte Teile eingeben und sehen, wie viele Stangen Sie kaufen müssen und wo jede geschnitten wird. Stahl, Alu, PVC, Rohr, Holz.">
+<meta property="og:url" content="https://0xstudioapps.github.io/de/stangen-zuschnitt/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Längenzuschnitt", "url": "https://0xstudioapps.github.io/de/stangen-zuschnitt/", "description": "Kostenloser Längenzuschnitt-Rechner: Stangenlänge und benötigte Teile eingeben und sehen, wie viele Stangen Sie kaufen müssen und wo jede geschnitten wird. Stahl, Alu, PVC, Rohr, Holz.", "inLanguage": "de", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Cut</span></a>
+    <nav class="langs" aria-label="Sprache"><a href="/en/linear-cut-optimizer/" hreflang="en" lang="en">EN</a><a href="/ar/linear-cut-optimizer/" hreflang="ar" lang="ar">AR</a><a href="/de/stangen-zuschnitt/" hreflang="de" lang="de" aria-current="page">DE</a><a href="/es/optimizador-de-corte-lineal/" hreflang="es" lang="es">ES</a><a href="/fr/optimisation-coupe-barres/" hreflang="fr" lang="fr">FR</a><a href="/hi/linear-cut-optimizer/" hreflang="hi" lang="hi">HI</a><a href="/pt/corte-linear/" hreflang="pt" lang="pt">PT</a><a href="/ru/lineyny-raskroy/" hreflang="ru" lang="ru">RU</a><a href="/tr/profil-kesim-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Längenzuschnitt</h1>
+  <p class="lead">Geben Sie die Stangenlänge und die benötigten Teile ein. Sehen Sie, wie viele Stangen Sie kaufen, wo jede geschnitten wird und was übrig bleibt. Kostenlos, ohne Anmeldung, und Ihre Maße bleiben auf Ihrem Gerät.</p>
+
+  <section class="card" aria-labelledby="sheet-h">
+    <div class="card-title">
+      <h2 id="sheet-h">Stange</h2>
+      <div class="seg" id="units" role="group" aria-label="Einheit"><button type="button" data-unit="mm">mm</button><button type="button" data-unit="cm">cm</button><button type="button" data-unit="in">in</button></div>
+    </div>
+    <div class="bar-dims">
+      <label class="f"><span>Stangenlänge (<span data-unit-label>mm</span>)</span><input type="text" id="bl" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    <div class="chips" id="presets" role="group" aria-label="Gängige Längen"></div>
+  </section>
+
+  <section class="card" aria-labelledby="parts-h">
+    <div class="card-title">
+      <h2 id="parts-h">Teile</h2>
+      <button type="button" class="btn ghost" id="clear" style="padding:5px 10px;font-size:13px">Leeren</button>
+    </div>
+    <div class="row head b3" aria-hidden="true"><span>Name</span><span>Länge</span><span>Anz.</span><span></span></div>
+    <div class="rows b3" id="rows"></div>
+    <div class="row-actions"><button type="button" class="btn ghost" id="add">+ Teil hinzufügen</button></div>
+    <p class="hint">Tipp: Sie können Zeilen aus Excel oder einer Nachricht einfügen (Name, Länge, Anzahl).</p>
+    <details class="more">
+      <summary>Sägeblatt, Enden kappen</summary>
+      <div class="opts">
+        <label class="f"><span>Schnittbreite (<span data-unit-label>mm</span>)</span><input type="text" id="kerf" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Stangenenden kappen (<span data-unit-label>mm</span>)</span><input type="text" id="trim" inputmode="decimal" autocomplete="off"></label>
+      </div>
+    </details>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Zuschnittplan</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-sheets">–</b><span>Stangen</span></div>
+      <div class="stat"><b id="r-used">–</b><span><i class="k-used"></i>Genutzt</span></div>
+      <div class="stat"><b id="r-off">–</b><span><i class="k-off"></i>Reststück</span></div>
+      <div class="stat"><b id="r-waste">–</b><span><i class="k-waste"></i>Verschnitt</span></div>
+    </div>
+    <div class="meter" id="meter" aria-hidden="true"><i class="k-used"></i><i class="k-off"></i><i class="k-waste"></i></div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Dieser Rechner braucht JavaScript.</p></noscript>
+    <div class="sheets" id="sheets"></div>
+    <div class="share"><button type="button" class="btn ghost" id="share">Diesen Plan teilen</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Nehmen Sie den Plan mit an die Säge</h2><p>0X Cut, kostenlose App für Android</p></div>
+    </div>
+    <ul><li>Mehrere Stangenlängen und Ihre Reststücke in einem Auftrag</li><li>Schnittliste pro Stange, PDF, Bilder für WhatsApp und Excel</li><li>Auch Zuschnittpläne für Spanplatte und MDF</li><li>Speichert Ihre Aufträge und funktioniert offline</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dlinear_cut_de">Bei Google Play laden</a>
+    <p class="fine">Kostenlos, ohne Konto und ohne Werbung. Pro optional: Reststück-Lager, Angebote mit Ihrem Logo, QR-Etiketten und Korpusmodul.</p>
+  </section>
+
+  <article>
+<h2>So nutzen Sie den Längenzuschnitt</h2>
+    <ol>
+      <li><b>Stangenlänge eingeben.</b> Die Länge, die Sie kaufen, oder eine gängige antippen: 6 m Stahl und Alu, 6,5 m PVC-Profil, 12 m Betonstahl, Holzlängen. mm, cm oder Zoll wählen.</li>
+      <li><b>Teile eingeben.</b> Eine Zeile pro Teilelänge, mit Anzahl. Der Name ist optional; Teile ohne Namen bekommen die Buchstaben A, B, C.</li>
+      <li><b>Plan lesen.</b> Er aktualisiert sich beim Tippen. Jede Stange ist maßstäblich gezeichnet, von links nach rechts in Schnittfolge.</li>
+    </ol>
+
+    <h2>Genutzt, Reststück und Verschnitt</h2>
+    <p>Was am Stangenende übrig bleibt, ist nicht immer Verschnitt. Ab 300 mm markiert der Plan es grün als Reststück für den nächsten Auftrag. Verschnitt ist die Schnittfuge plus kurze Enden, die niemand braucht. Brauchen zwei Pläne gleich viele Stangen, wählt der Rechner den mit den längsten Reststücken.</p>
+
+    <h2>Schnittbreite und Enden kappen</h2>
+    <p><b>Schnittbreite</b>: was das Blatt pro Schnitt wegnimmt: etwa 3 mm bei Trenn- oder Kappsäge, 1 bis 2 mm bei der Bandsäge. Der Rechner lässt sie zwischen den Teilen, Sie erhalten also genau die eingegebenen Längen.</p>
+    <p><b>Enden kappen</b>: schneidet zuerst etwas von beiden Enden jeder Stange. Sinnvoll, wenn die Enden verbogen, rostig oder nicht rechtwinklig sind.</p>
+
+    <h2>Fragen</h2>
+    <dl>
+      <dt>Ist das kostenlos?</dt>
+      <dd>Ja. Ohne Anmeldung, ohne Werbung und ohne Limit.</dd>
+      <dt>Was kann ich planen?</dt>
+      <dd>Alles, was von einer geraden Stange abgelängt wird: Stahlrohre und Winkel, Alu- und PVC-Fensterprofile, Rohre, Betonstahl, Holz, Gardinenstangen, Kabelrinnen.</dd>
+      <dt>Werden meine Maße irgendwohin gesendet?</dt>
+      <dd>Nein. Der Rechner läuft in Ihrem Browser. Der Link trägt die Maße hinter dem #-Zeichen, das Browser nicht an Server senden.</dd>
+      <dt>Rechnet die Seite wie die App?</dt>
+      <dd>Ja. Diese Seite nutzt dieselbe Zuschnitt-Engine wie die App 0X Cut.</dd>
+      <dt>Was fehlt der Webversion?</dt>
+      <dd>Die Seite plant eine Stangenlänge mit bis zu 500 Teilen. Die App kombiniert mehrere Längen und Ihre Reststücke in einem Auftrag, PDF und Bilder zum Teilen, und speichert Ihre Aufträge.</dd>
+      <dt>Ich schneide Platten, keine Stangen.</dt>
+      <dd>Nutzen Sie die <a href="/de/zuschnittoptimierung/">Zuschnittoptimierung für Spanplatte und MDF</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Keine Cookies, kein Tracking. Die Berechnung läuft in Ihrem Browser; Ihre Maße werden nirgendwohin gesendet.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"decimalComma":true,"unit":"mm","bar":6000,"kerf":3,"presets":[{"name":"Stahl / Alu","l":6000},{"name":"PVC-Profil","l":6500},{"name":"Betonstahl","l":12000},{"name":"Holz","l":2400},{"l":4800}],"presetsIn":[{"name":"20 ft","l":6096},{"name":"24 ft","l":7315.2},{"name":"8 ft","l":2438.4},{"name":"10 ft","l":3048},{"name":"12 ft","l":3657.6},{"name":"16 ft","l":4876.8}],"example":[{"name":"Oberer Riegel","l":1500,"q":2},{"name":"Seitlicher Riegel","l":700,"q":4},{"name":"Bein","l":750,"q":4},{"name":"Fachbodenriegel","l":1500,"q":2}],"strings":{"name":"Name","length":"Länge","qty":"Anz.","remove":"Teil entfernen","pct":"{n} %","needBar":"Geben Sie die Stangenlänge ein.","empty":"Geben Sie mindestens ein Teil mit Länge ein.","tooMany":"Die Webversion plant bis zu {max} Teile. Für größere Aufträge nutzen Sie die kostenlose App 0X Cut.","calculating":"Berechne…","error":"Etwas ist schiefgelaufen. Prüfen Sie die Maße und versuchen Sie es erneut.","tooLong":"{name} ×{n} ist länger als die Stange.","barOne":"Stange {i}","barRange":"Stangen {a}–{b} (×{n})","usedOf":"{p} genutzt","offcut":"Reststück","moreBars":"+{n} weitere Stangen (die App zeigt alle)","svgLabel":"{title}: {n} Teile, {p} genutzt","copied":"Link kopiert"}}</script>
+<script src="/assets/calc/bars.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fliesenrechner – wie viele Fliesen und Pakete brauche ich? | 0X Studio</title>
+<meta name="description" content="Kostenloser Fliesenrechner: Raum- und Fliesenmaß eingeben und sehen, wie viele Fliesen und Pakete Sie kaufen, die Schnittfliesen, Fliesenkleber und Fugenmörtel, mit Verlegeplan. Läuft im Browser.">
+<link rel="canonical" href="https://0xstudioapps.github.io/de/fliesenrechner/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/tile-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/tile-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/fliesenrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-ceramica/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-carrelage/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/tile-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-piso/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-plitki/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/fayans-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/tile-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Fliesenrechner">
+<meta property="og:description" content="Kostenloser Fliesenrechner: Raum- und Fliesenmaß eingeben und sehen, wie viele Fliesen und Pakete Sie kaufen, die Schnittfliesen, Fliesenkleber und Fugenmörtel, mit Verlegeplan. Läuft im Browser.">
+<meta property="og:url" content="https://0xstudioapps.github.io/de/fliesenrechner/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/layplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Fliesenrechner", "url": "https://0xstudioapps.github.io/de/fliesenrechner/", "description": "Kostenloser Fliesenrechner: Raum- und Fliesenmaß eingeben und sehen, wie viele Fliesen und Pakete Sie kaufen, die Schnittfliesen, Fliesenkleber und Fugenmörtel, mit Verlegeplan. Läuft im Browser.", "inLanguage": "de", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Tile</span></a>
+    <nav class="langs" aria-label="Sprache"><a href="/en/tile-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/tile-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/fliesenrechner/" hreflang="de" lang="de" aria-current="page">DE</a><a href="/es/calculadora-ceramica/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-carrelage/" hreflang="fr" lang="fr">FR</a><a href="/hi/tile-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-piso/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-plitki/" hreflang="ru" lang="ru">RU</a><a href="/tr/fayans-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Fliesenrechner</h1>
+  <p class="lead">Geben Sie das Raum- und das Fliesenmaß ein. Sehen Sie, wie viele Fliesen und Pakete Sie kaufen, welche geschnitten werden und wo jede liegt. Kostenlos, ohne Anmeldung, und Ihre Maße bleiben auf Ihrem Gerät.</p>
+
+  <section class="card" aria-labelledby="room-h">
+    <div class="card-title">
+      <h2 id="room-h">Fläche (Boden oder Wand)</h2>
+      <div class="seg" id="units" role="group" aria-label="Einheit"><button type="button" data-unit="mm">mm</button><button type="button" data-unit="cm">cm</button><button type="button" data-unit="in">in</button></div>
+    </div>
+    <div class="sheet-dims">
+      <label class="f"><span>Länge (<span data-unit-label>cm</span>)</span><input type="text" id="rl" inputmode="decimal" autocomplete="off"></label>
+      <span class="x">×</span>
+      <label class="f"><span>Breite (<span data-unit-label>cm</span>)</span><input type="text" id="rw" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="tile-h">
+    <div class="card-title"><h2 id="tile-h">Fliese</h2></div>
+    <div class="sheet-dims">
+      <label class="f"><span>Länge (<span data-unit-label>cm</span>)</span><input type="text" id="tl" inputmode="decimal" autocomplete="off"></label>
+      <span class="x">×</span>
+      <label class="f"><span>Breite (<span data-unit-label>cm</span>)</span><input type="text" id="tw" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    <div class="chips" id="presets" role="group" aria-label="Gängige Formate"></div>
+    <div class="opts">
+      <label class="f"><span>Verlegemuster</span><select id="pattern"><option value="straight">Kreuzfuge</option><option value="half">Halbverband</option><option value="third">Drittelverband</option></select></label>
+      <label class="f"><span>Start</span><select id="start"><option value="auto">Automatisch (ohne schmale Streifen)</option><option value="corner">Aus der Ecke</option><option value="center">Aus der Mitte</option></select></label>
+      <label class="f"><span>Fuge (mm)</span><input type="text" id="joint" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Fliesen pro Paket</span><input type="text" id="perbox" inputmode="numeric" autocomplete="off"></label>
+      <label class="f"><span>Zuschlag (%)</span><input type="text" id="breakage" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Ergebnis</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-buy">–</b><span>Fliesen kaufen</span></div>
+      <div class="stat"><b id="r-boxes">–</b><span>Pakete</span></div>
+      <div class="stat"><b id="r-area">–</b><span id="r-area-l">m²</span></div>
+      <div class="stat"><b id="r-cut">–</b><span>Schnittfliesen</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Dieser Rechner braucht JavaScript.</p></noscript>
+    <div class="sheets" id="plan"></div>
+    <p class="list" id="extra"></p>
+    <div class="share"><button type="button" class="btn ghost" id="share">Diesen Plan teilen</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/layplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">0X Tile kommt bald für Android</h2><p>Von den Machern von 0X Cut</p></div>
+    </div>
+    <ul><li>L-förmige Räume, Türen, Fenster und Duschtassen</li><li>Pakete inklusive Wiederverwendung von Reststücken</li><li>Fliesenkleber, Fugenmörtel und Kosten</li><li>Funktioniert offline und speichert Ihre Aufträge</li></ul>
+    <a class="btn" href="https://www.instagram.com/0xstudioapps/">Folgen Sie uns zum Start</a>
+    <p class="fine">Bis dahin macht die kostenlose App 0X Cut Zuschnittpläne für Spanplatte und MDF.</p>
+  </section>
+
+  <article>
+<h2>So nutzen Sie den Fliesenrechner</h2>
+    <ol>
+      <li><b>Fläche eingeben.</b> Länge und Breite von Boden oder Wand, in cm, mm oder Zoll.</li>
+      <li><b>Fliese eingeben.</b> Ihr Maß oder ein gängiges Format antippen; dann Verlegemuster und Start wählen.</li>
+      <li><b>Ergebnis lesen.</b> Fliesen und Pakete zum Kaufen, die Schnittfliesen, Kleber und Fugenmörtel, und ein Plan jeder Fliese.</li>
+    </ol>
+    <h2>Warum weniger als Fläche geteilt durch Fliese</h2>
+    <p>Geschnittene Fliesen an einer Wand hinterlassen Reststücke, die oft für die Schnitte an der gegenüberliegenden Wand passen. Der Rechner ordnet sie zu, Sie kaufen also weniger als bei einer einfachen Flächenteilung und bekommen trotzdem Ihren Bruchzuschlag dazu.</p>
+    <h2>Verlegemuster, Start und Zuschlag</h2>
+    <p><b>Automatischer Start</b> verschiebt das Raster, damit an der Wand kein schmaler Streifen bleibt. Der <b>Verband</b> versetzt jede Reihe um eine halbe oder eine Drittel Fliese. Rechnen Sie etwa 5 % Zuschlag bei Kreuzfuge und 10 % im Verband oder bei Großformat.</p>
+    <h2>Fragen</h2>
+    <dl>
+      <dt>Ist das kostenlos?</dt><dd>Ja. Ohne Anmeldung, ohne Werbung.</dd>
+      <dt>Werden meine Maße irgendwohin gesendet?</dt><dd>Nein. Alles läuft in Ihrem Browser.</dd>
+      <dt>Ich schneide Spanplatte, keine Fliesen.</dt><dd>Nutzen Sie die <a href="/de/zuschnittoptimierung/">Zuschnittoptimierung</a> oder den <a href="/de/stangen-zuschnitt/">Längenzuschnitt</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Keine Cookies, kein Tracking. Die Berechnung läuft in Ihrem Browser; Ihre Maße werden nirgendwohin gesendet.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"presets":[{"l":600,"w":600},{"l":300,"w":600},{"l":600,"w":1200},{"l":450,"w":450},{"l":300,"w":300},{"l":200,"w":200}],"presetsIn":[{"l":304.8,"w":304.8},{"l":304.8,"w":609.6},{"l":609.6,"w":609.6},{"l":152.4,"w":609.6}],"example":{"room":[3600,2800],"tile":[600,600],"joint":2,"pattern":"straight","start":"auto","perBox":4,"breakage":5},"decimalComma":true,"unit":"cm","strings":{"needRoom":"Geben Sie Länge und Breite der Fläche ein.","needTile":"Geben Sie Länge und Breite der Fliese ein.","tooBig":"Mehr als 20.000 Fliesen. Prüfen Sie die Einheit.","error":"Etwas ist schiefgelaufen. Prüfen Sie die Maße und versuchen Sie es erneut.","notched":"(mit Ausklinkung)","summary":"{full} ganze und {cut} geschnittene Fliesen; Sie brauchen {need}, kaufen Sie {buy} mit {b} % Zuschlag.","reuse":"Reststücke einer Kante decken die Schnitte der gegenüberliegenden Kante.","materials":"Fliesenkleber etwa {adh} kg, Fugenmörtel etwa {grout} kg (Schätzung).","cutList":"Schnitte:","planLabel":"Verlegeplan","partial":"Nur ein Teil des Verlegeplans ist gezeichnet.","legendFull":"ganze Fliese","legendCut":"geschnittene Fliese","copied":"Link kopiert"}}</script>
+<script src="/assets/calc/tile.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>
