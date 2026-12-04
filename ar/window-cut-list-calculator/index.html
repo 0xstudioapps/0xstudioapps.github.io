@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حاسبة تقطيع الشبابيك – ألوميتال وPVC ومقاسات الزجاج | 0X Frame</title>
+<meta name="description" content="حاسبة مجانية لتقطيع الشبابيك: اختر القطاع (جامبو، PS، PVC)، اكتب المقاسات، واحصل على قائمة التقطيع والأعواد المطلوب شراؤها ومقاسات الزجاج والإكسسوار.">
+<link rel="canonical" href="https://0xstudioapps.github.io/ar/window-cut-list-calculator/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/window-cut-list-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/window-cut-list-calculator/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/despiece-de-ventanas/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/pencere-kesim-listesi/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/window-cut-list-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="حاسبة تقطيع الشبابيك">
+<meta property="og:description" content="حاسبة مجانية لتقطيع الشبابيك: اختر القطاع (جامبو، PS، PVC)، اكتب المقاسات، واحصل على قائمة التقطيع والأعواد المطلوب شراؤها ومقاسات الزجاج والإكسسوار.">
+<meta property="og:url" content="https://0xstudioapps.github.io/ar/window-cut-list-calculator/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/frame.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<style>
+  .fr-sys { width: 100%; font: inherit; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--card); color: var(--ink); }
+  .fr-meta { margin: 8px 2px 0; font-size: 13px; color: var(--muted); }
+  .fr-meta .bad { color: var(--warn-ink); font-weight: 600; }
+  .fr-out .stats { grid-template-columns: repeat(3, 1fr); }
+  .row.fr { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, .6fr) 32px; }
+  .row.fr .type { grid-column: 1 / -2; margin-top: -2px; }
+  .row.fr select { width: 100%; font: inherit; font-size: 13px; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--ink); }
+  .row.fr .type select { border-style: dashed; }
+  .fr-out h3 { margin: 18px 2px 8px; font-size: 15px; }
+  .fr-buy { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
+  .fr-buy li, .fr-table li { display: flex; justify-content: space-between; gap: 10px; padding: 9px 12px; border-radius: 10px; background: var(--line-soft); font-size: 14px; }
+  .fr-buy b, .fr-table b { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .fr-table { display: grid; gap: 4px; margin: 0; padding: 0; list-style: none; }
+  .fr-table small { display: block; color: var(--muted); font-size: 12px; }
+  .fr-table .q { color: var(--muted); font-weight: 500; margin-inline-start: 6px; }
+  .fr-prof { margin: 14px 2px 6px; font-weight: 600; font-size: 14px; }
+  .fr-note { font-size: 12.5px; color: var(--muted); margin: 6px 2px; }
+  .fr-caution { margin: 10px 0 0; padding: 10px 12px; border-radius: 10px; background: var(--warn-bg); color: var(--warn-ink); font-size: 13px; }
+  .fr-caution ul { margin: 4px 0 0; padding-inline-start: 18px; }
+  .fr-caution.bad { font-weight: 500; }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "حاسبة تقطيع الشبابيك", "url": "https://0xstudioapps.github.io/ar/window-cut-list-calculator/", "description": "حاسبة مجانية لتقطيع الشبابيك: اختر القطاع (جامبو، PS، PVC)، اكتب المقاسات، واحصل على قائمة التقطيع والأعواد المطلوب شراؤها ومقاسات الزجاج والإكسسوار.", "inLanguage": "ar", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Frame</span></a>
+    <nav class="langs" aria-label="اللغة"><a href="/en/window-cut-list-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/window-cut-list-calculator/" hreflang="ar" lang="ar" aria-current="page">AR</a><a href="/es/despiece-de-ventanas/" hreflang="es" lang="es">ES</a><a href="/tr/pencere-kesim-listesi/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>حاسبة تقطيع الشبابيك</h1>
+  <p class="lead">اختر القطاع واكتب مقاسات الشبابيك. تظهر كل قطعة بزاويتها، والأعواد المطلوب شراؤها، وطلبية الزجاج، والإكسسوار. مجانًا، بدون تسجيل، ومقاساتك لا تخرج من جهازك.</p>
+
+  <section class="card" aria-labelledby="sys-h">
+    <div class="card-title">
+      <h2 id="sys-h">القطاع</h2>
+      <div class="seg" id="units" role="group" aria-label="الوحدة"><button type="button" data-unit="mm">mm</button><button type="button" data-unit="cm">cm</button></div>
+    </div>
+    <select class="fr-sys" id="system" aria-label="القطاع"></select>
+    <p class="fr-meta" id="sys-meta"></p>
+  </section>
+
+  <section class="card" aria-labelledby="win-h">
+    <div class="card-title">
+      <h2 id="win-h">الشبابيك</h2>
+      <button type="button" class="btn ghost" id="clear" style="padding:5px 10px;font-size:13px">مسح</button>
+    </div>
+    <p class="fr-note" id="size-note"></p>
+    <div class="row head fr" aria-hidden="true"><span>الاسم</span><span>العرض</span><span>الارتفاع</span><span>العدد</span><span></span></div>
+    <div class="rows" id="rows"></div>
+    <div class="row-actions"><button type="button" class="btn ghost" id="add">+ إضافة شباك</button></div>
+    <p class="hint">نصيحة: يمكنك لصق صفوف من Excel أو من رسالة (الاسم، العرض، الارتفاع، العدد).</p>
+    <details class="more">
+      <summary>سمك المنشار، أطراف العود، خلوص التركيب، اللحام</summary>
+      <div class="opts">
+        <label class="f"><span>سمك المنشار (<span data-unit-label>mm</span>)</span><input type="text" id="kerf" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>ما يُقص من كل طرف عود (<span data-unit-label>mm</span>)</span><input type="text" id="trim" inputmode="decimal" autocomplete="off"></label>
+        <label class="f" id="gap-f"><span>خلوص التركيب لكل جانب (<span data-unit-label>mm</span>)</span><input type="text" id="gap" inputmode="decimal" autocomplete="off"></label>
+        <label class="f" id="weld-f"><span>فاقد اللحام لكل طرف (<span data-unit-label>mm</span>)</span><input type="text" id="weld" inputmode="decimal" autocomplete="off"></label>
+      </div>
+    </details>
+  </section>
+
+  <section class="card fr-out" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">قائمة التقطيع</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-bars">–</b><span>أعواد للشراء</span></div>
+      <div class="stat"><b id="r-win">–</b><span>الشبابيك</span></div>
+      <div class="stat"><b id="r-glass">–</b><span>الزجاج</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <div id="cautions"></div>
+    <noscript><p class="warn">هذه الحاسبة تحتاج إلى JavaScript.</p></noscript>
+    <div id="out"></div>
+    <div class="share"><button type="button" class="btn ghost" id="share">مشاركة القائمة</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/frame.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">تطبيق 0X Frame</h2><p>في اختبار مغلق، قريبًا على Google Play</p></div>
+    </div>
+    <ul><li>يحفظ كل شغل ويعمل بدون إنترنت</li><li>قيم ورشتك: صحّح المقاس مرة واحدة وكل شغل يستخدمه</li><li>قائمة التقطيع وطلبية الزجاج PDF للمنشار ولمحل الزجاج</li><li>عروض أسعار لزبونك</li></ul>
+    <a class="btn" href="https://www.instagram.com/0xstudioapps/">أخبرني عند الإطلاق</a>
+    <p class="fine">مجاني للبدء، بدون حساب، بدون إعلانات. التطبيق يستخدم نفس حساب هذه الصفحة.</p>
+  </section>
+
+  <article>
+<h2>كيف تُحسب قائمة تقطيع الشباك</h2>
+<p>كل قطعة في الشباك معادلة بسيطة من العرض والارتفاع: الحلق بطول الارتفاع، والسكة بالعرض ناقص الخصم، والضلفة نصف العرض مع التراكب، والزجاج أصغر من الضلفة. هذه هي تخصيمات القطاع. الحاسبة تستخدم تخصيمات القطاع الذي تختاره، ثم ترتّب كل القطع على الأعواد مع سمك المنشار بينها، حتى تشتري أقل عدد من الأعواد.</p>
+<h2>مقاس الحلق أم مقاس الفتحة؟</h2>
+<p>في قطاعات الألوميتال السحاب يكون المقاس هو المقاس الخارجي للحلق، كما تقيس أغلب الورش. في PVC يمكنك كتابة فتحة الحائط: يُخصم خلوص التركيب من كل جانب قبل حساب الحلق. يمكنك تغيير الخلوص واللحام وسمك المنشار من الخيارات.</p>
+<h2>راجع قبل أن تقص الطلبية كلها</h2>
+<p>الكتالوجات تعطي التخصيمات، لكن كل ورشة تقص بطريقة مختلفة قليلًا. اقطع شباكًا تجريبيًا أولًا وقِسه وقارن. القطاعات غير المراجَعة بالكامل مع مصدرها عليها علامة: لا تطلب خامات بقائمة غير مراجَعة وحدها. تطبيق 0X Frame يتذكر القيم التي صحّحتها للشغل التالي.</p>
+  </article>
+
+  <footer>لا كوكيز ولا تتبع. الحساب يتم في متصفحك؛ مقاساتك لا تُرسل إلى أي مكان.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"decimalComma":false,"unit":"cm","kerf":4,"example":{"system":"eg-jumbo","unit":"cm","openings":[{"name":"صالة","w":1600,"h":1300,"q":2,"type":"slide2"},{"name":"مطبخ","w":1200,"h":1100,"q":1,"type":"slide2"},{"name":"غرفة نوم","w":2400,"h":1400,"q":1,"type":"slide3"},{"name":"حمام","w":800,"h":600,"q":1,"type":"slide2"}]},"systems":{"mx-s50":"سيري 50 سحاب (متوافق مع Cuprum)","mx-s70":"سيري 70 سحاب (متوافق مع Cuprum)","eg-jumbo":"جامبو سحاب (Alumetal)","eg-ps":"PS صغير سحاب (Alumetal)","pvc-k88":"PVC 76 مم (متوافق مع Kömmerling 88plus)"},"types":{"slide2":"سحاب، ضلفتين","slide3":"سحاب، 3 ضلف","slide4":"سحاب، 4 ضلف","casement1":"مفصلي، ضلفة واحدة","casement2":"مفصلي، ضلفتين وعارضة"},"terms":{"Kasa yatay":"حلق، أفقي","Kasa dikey":"حلق، رأسي","Kasa sacı yatay":"حديد تقوية الحلق، أفقي","Kasa sacı dikey":"حديد تقوية الحلق، رأسي","Kanat yatay":"ضلفة، أفقي","Kanat dikey":"ضلفة، رأسي","Kanat sacı yatay":"حديد تقوية الضلفة، أفقي","Kanat sacı dikey":"حديد تقوية الضلفة، رأسي","Cam çıtası yatay":"خرزة، أفقي","Cam çıtası dikey":"خرزة، رأسي","Orta kayıt":"عارضة","Orta kayıt sacı":"حديد تقوية العارضة","Kasa 6201":"حلق 6201","Kanat 6211":"ضلفة 6211","Orta kayıt 6221.1":"عارضة 6221.1","Cam çıtası":"خرزة","Takviye sacı V026/V046":"حديد تقوية V026/V046","Kasa sacı V025/V045 (orta kayıtlı)":"حديد تقوية الحلق V025/V045 (مع عارضة)","Orta kayıt sacı V128":"حديد تقوية العارضة V128","Cam":"زجاج","Menteşe":"مفصلة"},"cautions":{"WIND_LOAD_LIMIT":"أقصى مقاس يعتمد أيضاً على منطقة الرياح. راجع منحنى المقاومة في الكتالوج.","MAX_SIZE_FROM_DIAGRAM":"أقصى مقاس للضلفة من رسومات المصنّع ولا يُراجَع هنا.","WELD_ALLOWANCE_VARIES":"فاقد اللحام يختلف من ماكينة لأخرى. قِس ماكينتك واكتبه في الخيارات بالأعلى.","INSTALL_GAP_ASSUMED":"خلوص التركيب قيمة شائعة وليس قاعدة. اكتب قيمتك في الخيارات بالأعلى.","BAR_LENGTH_ASSUMED":"طول العود مفترض. تأكد منه مع المورّد.","FOILED_END_TRIM":"القطاعات المكسوّة بالفويل: اقطع 15 مم على الأقل من كل طرف للعود (الخيارات بالأعلى).","CUT_ANGLE_ASSUMED":"زوايا القطع مفترضة لأن المصدر لا يذكرها.","INCOMPLETE_PIECES":"قائمة القطع قد تكون ناقصة (مثلاً قطاع السكينة)."},"unitNames":{"mm":"مم","cm":"سم"},"strings":{"remove":"حذف الشباك","type":"نوع الشباك","error":"حدث خطأ. راجع المقاسات وحاول مرة أخرى.","layoutsTitle":"كيف تقص الأعواد","barOne":"عود {i}","barRange":"أعواد {a}–{b} (×{n})","usedOf":"مستخدم {p}","offcut":"بواقي","moreBars":"+{n} أعواد أخرى (التطبيق يعرضها كلها)","copied":"تم نسخ الرابط","badgeVerified":"التخصيمات مراجَعة على الجدول المنشور","badgeUnverified":"غير مراجَع: المصدر ناقص","brandNote":"أسماء الماركات للتوافق فقط. لا علاقة لنا بالمصنّعين.","sizesAreFrames":"اكتب مقاس الحلق من الخارج بالـ {u}","sizesAreOpenings":"اكتب مقاس فتحة الحائط بالـ {u}. يُخصم خلوص التركيب.","problemSmall":"{a}: صغير جداً، الحد الأدنى {b}. غير داخل في القائمة.","problemLarge":"{a}: كبير جداً، الحد الأقصى {b}. غير داخل في القائمة.","problemQuantity":"{a}: العدد ناقص، غير داخل في القائمة.","problemPiece":"{a}: {b} يطلع صفر أو أقل. غير داخل في القائمة.","problemSeries":"{a}: هذا النوع غير موجود في القطاع. غير داخل في القائمة.","rowIncomplete":"{a}: العرض أو الارتفاع ناقص، غير داخل في القائمة.","unplaced":"{a} × {b} لا تكفي في عود واحد.","barsToBuy":"الأعواد المطلوب شراؤها","cutsTitle":"التقطيع","cutsNote":"مقاسات التقطيع بالـ {u}. قطعة 45° تُقاس من الضلع الطويل.","weldIncluded":"شامل فاقد اللحام.","glassTitle":"الزجاج","glassNote":"العرض × الارتفاع بالـ {u}","noGlass":"هذا القطاع ليس له قاعدة للزجاج.","hardwareTitle":"الإكسسوار","noHardware":"هذا القطاع ليس له قائمة إكسسوار.","meters":"{a} م","checkBeforeCutting":"راجع قبل التقطيع","notVerified":"غير مراجَع: لا تطلب خامات بهذه القائمة وحدها","cautionTestPiece":"قطّع شباك تجربة وقِسه قبل الكمية كلها.","m2":"م²","calculating":"جارٍ الحساب…","needSizes":"اكتب العرض والارتفاع","name":"الاسم","width":"العرض","height":"الارتفاع","qty":"العدد"}}</script>
+<script src="/assets/calc/frame.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

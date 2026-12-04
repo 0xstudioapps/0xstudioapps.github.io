@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pencere Kesim Listesi Hesaplama – PVC ve Alüminyum, Cam Ölçüsü | 0X Frame</title>
+<meta name="description" content="Ücretsiz pencere kesim listesi: profil serini seç, pencere ölçülerini yaz; kesim listesi, alınacak profil boyu, cam ölçüleri ve aksesuar çıksın. PVC ve alüminyum sürme pencere.">
+<link rel="canonical" href="https://0xstudioapps.github.io/tr/pencere-kesim-listesi/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/window-cut-list-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/window-cut-list-calculator/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/despiece-de-ventanas/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/pencere-kesim-listesi/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/window-cut-list-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Pencere Kesim Listesi Hesaplama">
+<meta property="og:description" content="Ücretsiz pencere kesim listesi: profil serini seç, pencere ölçülerini yaz; kesim listesi, alınacak profil boyu, cam ölçüleri ve aksesuar çıksın. PVC ve alüminyum sürme pencere.">
+<meta property="og:url" content="https://0xstudioapps.github.io/tr/pencere-kesim-listesi/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/frame.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<style>
+  .fr-sys { width: 100%; font: inherit; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--card); color: var(--ink); }
+  .fr-meta { margin: 8px 2px 0; font-size: 13px; color: var(--muted); }
+  .fr-meta .bad { color: var(--warn-ink); font-weight: 600; }
+  .fr-out .stats { grid-template-columns: repeat(3, 1fr); }
+  .row.fr { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, .6fr) 32px; }
+  .row.fr .type { grid-column: 1 / -2; margin-top: -2px; }
+  .row.fr select { width: 100%; font: inherit; font-size: 13px; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--ink); }
+  .row.fr .type select { border-style: dashed; }
+  .fr-out h3 { margin: 18px 2px 8px; font-size: 15px; }
+  .fr-buy { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
+  .fr-buy li, .fr-table li { display: flex; justify-content: space-between; gap: 10px; padding: 9px 12px; border-radius: 10px; background: var(--line-soft); font-size: 14px; }
+  .fr-buy b, .fr-table b { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .fr-table { display: grid; gap: 4px; margin: 0; padding: 0; list-style: none; }
+  .fr-table small { display: block; color: var(--muted); font-size: 12px; }
+  .fr-table .q { color: var(--muted); font-weight: 500; margin-inline-start: 6px; }
+  .fr-prof { margin: 14px 2px 6px; font-weight: 600; font-size: 14px; }
+  .fr-note { font-size: 12.5px; color: var(--muted); margin: 6px 2px; }
+  .fr-caution { margin: 10px 0 0; padding: 10px 12px; border-radius: 10px; background: var(--warn-bg); color: var(--warn-ink); font-size: 13px; }
+  .fr-caution ul { margin: 4px 0 0; padding-inline-start: 18px; }
+  .fr-caution.bad { font-weight: 500; }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Pencere Kesim Listesi Hesaplama", "url": "https://0xstudioapps.github.io/tr/pencere-kesim-listesi/", "description": "Ücretsiz pencere kesim listesi: profil serini seç, pencere ölçülerini yaz; kesim listesi, alınacak profil boyu, cam ölçüleri ve aksesuar çıksın. PVC ve alüminyum sürme pencere.", "inLanguage": "tr", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Frame</span></a>
+    <nav class="langs" aria-label="Dil"><a href="/en/window-cut-list-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/window-cut-list-calculator/" hreflang="ar" lang="ar">AR</a><a href="/es/despiece-de-ventanas/" hreflang="es" lang="es">ES</a><a href="/tr/pencere-kesim-listesi/" hreflang="tr" lang="tr" aria-current="page">TR</a></nav>
+  </header>
+
+  <h1>Pencere Kesim Listesi Hesaplama</h1>
+  <p class="lead">Profil serini seç, pencere ölçülerini yaz. Her kesim açısıyla, alınacak boylar, cam siparişi ve aksesuarlar çıksın. Ücretsiz, üyelik yok; ölçülerin cihazından çıkmaz.</p>
+
+  <section class="card" aria-labelledby="sys-h">
+    <div class="card-title">
+      <h2 id="sys-h">Profil serisi</h2>
+      <div class="seg" id="units" role="group" aria-label="Birim"><button type="button" data-unit="mm">mm</button><button type="button" data-unit="cm">cm</button></div>
+    </div>
+    <select class="fr-sys" id="system" aria-label="Profil serisi"></select>
+    <p class="fr-meta" id="sys-meta"></p>
+  </section>
+
+  <section class="card" aria-labelledby="win-h">
+    <div class="card-title">
+      <h2 id="win-h">Pencereler</h2>
+      <button type="button" class="btn ghost" id="clear" style="padding:5px 10px;font-size:13px">Temizle</button>
+    </div>
+    <p class="fr-note" id="size-note"></p>
+    <div class="row head fr" aria-hidden="true"><span>Ad</span><span>En</span><span>Boy</span><span>Adet</span><span></span></div>
+    <div class="rows" id="rows"></div>
+    <div class="row-actions"><button type="button" class="btn ghost" id="add">+ Pencere ekle</button></div>
+    <p class="hint">İpucu: Excel’den ya da mesajdan satırları yapıştırabilirsin (ad, en, boy, adet).</p>
+    <details class="more">
+      <summary>Testere, boy uçları, montaj boşluğu, kaynak payı</summary>
+      <div class="opts">
+        <label class="f"><span>Testere kalınlığı (<span data-unit-label>mm</span>)</span><input type="text" id="kerf" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Her boy ucundan atılan (<span data-unit-label>mm</span>)</span><input type="text" id="trim" inputmode="decimal" autocomplete="off"></label>
+        <label class="f" id="gap-f"><span>Montaj boşluğu, kenar başına (<span data-unit-label>mm</span>)</span><input type="text" id="gap" inputmode="decimal" autocomplete="off"></label>
+        <label class="f" id="weld-f"><span>Kaynak payı, uç başına (<span data-unit-label>mm</span>)</span><input type="text" id="weld" inputmode="decimal" autocomplete="off"></label>
+      </div>
+    </details>
+  </section>
+
+  <section class="card fr-out" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Kesim listesi</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-bars">–</b><span>Alınacak boy</span></div>
+      <div class="stat"><b id="r-win">–</b><span>Pencere</span></div>
+      <div class="stat"><b id="r-glass">–</b><span>Cam</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <div id="cautions"></div>
+    <noscript><p class="warn">Bu hesap için JavaScript gerekiyor.</p></noscript>
+    <div id="out"></div>
+    <div class="share"><button type="button" class="btn ghost" id="share">Listeyi paylaş</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/frame.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">0X Frame uygulaması</h2><p>Kapalı testte, yakında Google Play’de</p></div>
+    </div>
+    <ul><li>Her işi saklar, internetsiz çalışır</li><li>Atölye değerlerin: bir boyu bir kez düzelt, her iş onu kullansın</li><li>Testere için kesim listesi, camcı için cam siparişi PDF</li><li>Müşterine teklif</li></ul>
+    <a class="btn" href="https://www.instagram.com/0xstudioapps/">Çıkınca haber al</a>
+    <p class="fine">Başlamak ücretsiz, hesap yok, reklam yok. Uygulama bu sayfayla aynı hesabı kullanır.</p>
+  </section>
+
+  <article>
+<h2>Pencere kesim listesi nasıl hesaplanır</h2>
+<p>Pencerenin her parçası en ve boyun basit bir formülüdür: kasa üstü en kadar, kanat en eksi bindirme, cam da kanattan çıta ve oturma payı kadar küçük. Ustalar bunlara düşme der. Hesap, seçtiğin serinin yayımlanmış düşme tablosunu kullanır, PVC’de kaynakla birleşen parçalara kaynak payını ekler, sonra bütün kesimleri araya testere kalınlığını koyarak 6 metrelik boylara yerleştirir; böylece en az boyu alırsın.</p>
+<h2>Kasa ölçüsü mü, duvar boşluğu mu?</h2>
+<p>Alüminyum sürme serilerde ölçü, çoğu atölyenin ölçtüğü gibi kasanın dış ölçüsüdür. PVC’de duvar boşluğunu yazabilirsin: kasa hesaplanmadan önce her kenardan montaj boşluğu düşülür. Boşluğu, kaynak payını ve testere kalınlığını seçeneklerden değiştirebilirsin.</p>
+<h2>Bütün siparişi kesmeden önce kontrol et</h2>
+<p>Kataloglar düşmeleri verir ama her atölye biraz farklı keser. Önce bir deneme penceresi kes, ölç ve karşılaştır. Kaynağıyla tam kontrol edilmemiş seriler işaretlidir; kontrol edilmemiş listeyle tek başına malzeme sipariş etme. 0X Frame uygulaması düzelttiğin değerleri sonraki işler için hatırlar.</p>
+  </article>
+
+  <footer>Çerez yok, takip yok. Hesap tarayıcında yapılır; ölçülerin hiçbir yere gönderilmez.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"decimalComma":true,"unit":"mm","kerf":4,"example":{"system":"pvc-k88","unit":"mm","openings":[{"name":"Salon","w":1400,"h":1500,"q":2,"type":"casement2"},{"name":"Mutfak","w":1200,"h":1300,"q":1,"type":"casement1"},{"name":"Yatak odası","w":1500,"h":1400,"q":2,"type":"casement2"},{"name":"Banyo","w":700,"h":800,"q":1,"type":"casement1"}]},"systems":{"mx-s50":"Serie 50 sürme (Cuprum uyumlu)","mx-s70":"Serie 70 sürme (Cuprum uyumlu)","eg-jumbo":"Jumbo sürme · جامبو (Alumetal)","eg-ps":"PS küçük sürme · PS صغير (Alumetal)","pvc-k88":"PVC 76 mm (Kömmerling 88plus uyumlu)"},"types":{"slide2":"Sürme, 2 kanat","slide3":"Sürme, 3 kanat","slide4":"Sürme, 4 kanat","casement1":"Açılır, tek kanat","casement2":"Açılır, çift kanat + orta kayıt"},"terms":{"Kasa yatay":"Kasa yatay","Kasa dikey":"Kasa dikey","Kasa sacı yatay":"Kasa sacı yatay","Kasa sacı dikey":"Kasa sacı dikey","Kanat yatay":"Kanat yatay","Kanat dikey":"Kanat dikey","Kanat sacı yatay":"Kanat sacı yatay","Kanat sacı dikey":"Kanat sacı dikey","Cam çıtası yatay":"Cam çıtası yatay","Cam çıtası dikey":"Cam çıtası dikey","Orta kayıt":"Orta kayıt","Orta kayıt sacı":"Orta kayıt sacı","Kasa 6201":"Kasa 6201","Kanat 6211":"Kanat 6211","Orta kayıt 6221.1":"Orta kayıt 6221.1","Cam çıtası":"Cam çıtası","Takviye sacı V026/V046":"Takviye sacı V026/V046","Kasa sacı V025/V045 (orta kayıtlı)":"Kasa sacı V025/V045 (orta kayıtlı)","Orta kayıt sacı V128":"Orta kayıt sacı V128","Cam":"Cam","Menteşe":"Menteşe"},"cautions":{"WIND_LOAD_LIMIT":"En büyük ölçü rüzgâr bölgesine de bağlı. Katalogdaki dayanım grafiğine bak.","MAX_SIZE_FROM_DIAGRAM":"En büyük kanat ölçüsü üreticinin diyagramında. Burada denetlenmiyor.","WELD_ALLOWANCE_VARIES":"Kaynak payı makineye göre değişir. Kendi makineni ölçüp yukarıdaki seçeneklere yaz.","INSTALL_GAP_ASSUMED":"Montaj boşluğu yaygın bir değerdir, kural değildir. Yukarıdaki seçeneklerden değiştir.","BAR_LENGTH_ASSUMED":"Profil boyu varsayımdır. Satıcına sor.","FOILED_END_TRIM":"Folyolu profilde boyun her ucundan en az 15 mm at (yukarıdaki seçenekler).","CUT_ANGLE_ASSUMED":"Kesim açıları kaynakta yok, varsayıldı.","INCOMPLETE_PIECES":"Parça listesi eksik olabilir (ör. kenet profili)."},"unitNames":{"mm":"mm","cm":"cm"},"strings":{"remove":"Pencereyi sil","type":"Pencere tipi","error":"Bir şey ters gitti. Ölçüleri kontrol edip tekrar dene.","layoutsTitle":"Boylar nasıl kesilir","barOne":"boy {i}","barRange":"boy {a}–{b} (×{n})","usedOf":"{p} kullanıldı","offcut":"artık","moreBars":"+{n} boy daha (uygulama hepsini gösterir)","copied":"Bağlantı kopyalandı","badgeVerified":"Düşme değerleri yayımlanmış tabloyla karşılaştırıldı","badgeUnverified":"Doğrulanmadı: kaynak eksik","brandNote":"Marka adları yalnızca uyumu gösterir. Üreticilerle bağımız yoktur.","sizesAreFrames":"Kasanın dış ölçüsünü {u} olarak yaz","sizesAreOpenings":"Duvar boşluğunu {u} olarak yaz. Montaj boşluğu düşülür.","problemSmall":"{a}: çok küçük, en az {b}. Listeye girmedi.","problemLarge":"{a}: çok büyük, en fazla {b}. Listeye girmedi.","problemQuantity":"{a}: adet eksik, listeye girmedi.","problemPiece":"{a}: {b} sıfır ya da eksi çıkıyor. Listeye girmedi.","problemSeries":"{a}: bu tip seride yok. Listeye girmedi.","rowIncomplete":"{a}: en ya da boy eksik, listeye girmedi.","unplaced":"{a} × {b} bir boya sığmıyor.","barsToBuy":"Alınacak profil","cutsTitle":"Kesim","cutsNote":"Testere boyu, {u}. 45° parçayı uzun kenarından ölç.","weldIncluded":"Kaynak payı içinde.","glassTitle":"Cam","glassNote":"En × boy, {u}","noGlass":"Bu seride cam kuralı yok.","hardwareTitle":"Aksesuar","noHardware":"Bu seride aksesuar listesi yok.","meters":"{a} m","checkBeforeCutting":"Kesmeden önce bak","notVerified":"Doğrulanmadı: yalnız bu listeyle malzeme sipariş etme","cautionTestPiece":"Seriye geçmeden bir deneme penceresi kes ve ölç.","m2":"m²","calculating":"Hesaplanıyor…","needSizes":"En ve boyu yaz","name":"Ad","width":"En","height":"Boy","qty":"Adet"}}</script>
+<script src="/assets/calc/frame.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

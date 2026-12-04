@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Window Cut List Calculator – PVC &amp; Aluminium Windows, Glass Sizes | 0X Frame</title>
+<meta name="description" content="Free window cut list calculator: pick your profile series, type the window sizes and get the cut list, the bars to buy, the glass sizes and the hardware. PVC and aluminium sliding windows.">
+<link rel="canonical" href="https://0xstudioapps.github.io/en/window-cut-list-calculator/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/window-cut-list-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/window-cut-list-calculator/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/despiece-de-ventanas/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/pencere-kesim-listesi/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/window-cut-list-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Window Cut List Calculator">
+<meta property="og:description" content="Free window cut list calculator: pick your profile series, type the window sizes and get the cut list, the bars to buy, the glass sizes and the hardware. PVC and aluminium sliding windows.">
+<meta property="og:url" content="https://0xstudioapps.github.io/en/window-cut-list-calculator/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/frame.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<style>
+  .fr-sys { width: 100%; font: inherit; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--card); color: var(--ink); }
+  .fr-meta { margin: 8px 2px 0; font-size: 13px; color: var(--muted); }
+  .fr-meta .bad { color: var(--warn-ink); font-weight: 600; }
+  .fr-out .stats { grid-template-columns: repeat(3, 1fr); }
+  .row.fr { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, .6fr) 32px; }
+  .row.fr .type { grid-column: 1 / -2; margin-top: -2px; }
+  .row.fr select { width: 100%; font: inherit; font-size: 13px; padding: 6px 8px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--ink); }
+  .row.fr .type select { border-style: dashed; }
+  .fr-out h3 { margin: 18px 2px 8px; font-size: 15px; }
+  .fr-buy { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; }
+  .fr-buy li, .fr-table li { display: flex; justify-content: space-between; gap: 10px; padding: 9px 12px; border-radius: 10px; background: var(--line-soft); font-size: 14px; }
+  .fr-buy b, .fr-table b { font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .fr-table { display: grid; gap: 4px; margin: 0; padding: 0; list-style: none; }
+  .fr-table small { display: block; color: var(--muted); font-size: 12px; }
+  .fr-table .q { color: var(--muted); font-weight: 500; margin-inline-start: 6px; }
+  .fr-prof { margin: 14px 2px 6px; font-weight: 600; font-size: 14px; }
+  .fr-note { font-size: 12.5px; color: var(--muted); margin: 6px 2px; }
+  .fr-caution { margin: 10px 0 0; padding: 10px 12px; border-radius: 10px; background: var(--warn-bg); color: var(--warn-ink); font-size: 13px; }
+  .fr-caution ul { margin: 4px 0 0; padding-inline-start: 18px; }
+  .fr-caution.bad { font-weight: 500; }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Window Cut List Calculator", "url": "https://0xstudioapps.github.io/en/window-cut-list-calculator/", "description": "Free window cut list calculator: pick your profile series, type the window sizes and get the cut list, the bars to buy, the glass sizes and the hardware. PVC and aluminium sliding windows.", "inLanguage": "en", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Frame</span></a>
+    <nav class="langs" aria-label="Language"><a href="/en/window-cut-list-calculator/" hreflang="en" lang="en" aria-current="page">EN</a><a href="/ar/window-cut-list-calculator/" hreflang="ar" lang="ar">AR</a><a href="/es/despiece-de-ventanas/" hreflang="es" lang="es">ES</a><a href="/tr/pencere-kesim-listesi/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Window Cut List Calculator</h1>
+  <p class="lead">Pick your profile series and type the window sizes. Get every cut with its angle, the bars to buy, the glass order and the hardware. Free, no sign-up, and your sizes never leave your device.</p>
+
+  <section class="card" aria-labelledby="sys-h">
+    <div class="card-title">
+      <h2 id="sys-h">Profile series</h2>
+      <div class="seg" id="units" role="group" aria-label="Unit"><button type="button" data-unit="mm">mm</button><button type="button" data-unit="cm">cm</button></div>
+    </div>
+    <select class="fr-sys" id="system" aria-label="Profile series"></select>
+    <p class="fr-meta" id="sys-meta"></p>
+  </section>
+
+  <section class="card" aria-labelledby="win-h">
+    <div class="card-title">
+      <h2 id="win-h">Windows</h2>
+      <button type="button" class="btn ghost" id="clear" style="padding:5px 10px;font-size:13px">Clear</button>
+    </div>
+    <p class="fr-note" id="size-note"></p>
+    <div class="row head fr" aria-hidden="true"><span>Name</span><span>Width</span><span>Height</span><span>Qty</span><span></span></div>
+    <div class="rows" id="rows"></div>
+    <div class="row-actions"><button type="button" class="btn ghost" id="add">+ Add window</button></div>
+    <p class="hint">Tip: you can paste rows from Excel or a message (name, width, height, quantity).</p>
+    <details class="more">
+      <summary>Saw blade, bar ends, fitting gap, weld loss</summary>
+      <div class="opts">
+        <label class="f"><span>Saw blade (<span data-unit-label>mm</span>)</span><input type="text" id="kerf" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Trim at each bar end (<span data-unit-label>mm</span>)</span><input type="text" id="trim" inputmode="decimal" autocomplete="off"></label>
+        <label class="f" id="gap-f"><span>Fitting gap, each side (<span data-unit-label>mm</span>)</span><input type="text" id="gap" inputmode="decimal" autocomplete="off"></label>
+        <label class="f" id="weld-f"><span>Weld loss, each end (<span data-unit-label>mm</span>)</span><input type="text" id="weld" inputmode="decimal" autocomplete="off"></label>
+      </div>
+    </details>
+  </section>
+
+  <section class="card fr-out" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Cut list</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-bars">–</b><span>Bars to buy</span></div>
+      <div class="stat"><b id="r-win">–</b><span>Windows</span></div>
+      <div class="stat"><b id="r-glass">–</b><span>Glass</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <div id="cautions"></div>
+    <noscript><p class="warn">This calculator needs JavaScript.</p></noscript>
+    <div id="out"></div>
+    <div class="share"><button type="button" class="btn ghost" id="share">Share this list</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/frame.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">0X Frame, the app</h2><p>In closed testing, coming to Google Play</p></div>
+    </div>
+    <ul><li>Saves every job and works offline</li><li>Your workshop values: fix a length once, every job uses it</li><li>Cut list and glass order as PDF for the saw and the glass shop</li><li>Quotes for your customer</li></ul>
+    <a class="btn" href="https://www.instagram.com/0xstudioapps/">Get notified at launch</a>
+    <p class="fine">Free to start, no account, no ads. The app uses the same calculation as this page.</p>
+  </section>
+
+  <article>
+<h2>How the window cut list is calculated</h2>
+<p>Every piece of a window is a simple formula of its width and height: the frame top is the width, the sash is the width minus the overlap, the glass is smaller than the sash by the bead and the rebate. Workshops call these numbers deductions. The calculator uses the published deduction table of the series you pick, adds the weld loss for PVC pieces that are welded, and then places every cut on the 6 m bars with the saw blade between them, so you buy the fewest bars.</p>
+<h2>Frame sizes or wall openings?</h2>
+<p>For sliding aluminium series the sizes are the outside frame sizes, as most workshops measure. For PVC you can enter the wall opening: the fitting gap is taken off each side before the frame is calculated. You can change the gap, the weld loss and the saw blade under the options.</p>
+<h2>Check before you cut a whole order</h2>
+<p>Catalogues give the deductions, but every workshop cuts a little differently. Cut one test window, measure it and compare. Series that are not fully checked against their source are marked, so you never order material from an unchecked list alone. The 0X Frame app remembers your own corrected values for the next jobs.</p>
+  </article>
+
+  <footer>No cookies, no tracking. The calculation runs in your browser; your sizes are not sent anywhere.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"decimalComma":false,"unit":"mm","kerf":4,"example":{"system":"pvc-k88","unit":"mm","openings":[{"name":"Living room","w":1400,"h":1500,"q":2,"type":"casement2"},{"name":"Kitchen","w":1200,"h":1300,"q":1,"type":"casement1"},{"name":"Bedroom","w":1500,"h":1400,"q":2,"type":"casement2"},{"name":"Bathroom","w":700,"h":800,"q":1,"type":"casement1"}]},"systems":{"mx-s50":"Serie 50 sliding (Cuprum compatible)","mx-s70":"Serie 70 sliding (Cuprum compatible)","eg-jumbo":"Jumbo sliding · جامبو (Alumetal)","eg-ps":"PS small sliding · PS صغير (Alumetal)","pvc-k88":"PVC 76 mm (Kömmerling 88plus compatible)"},"types":{"slide2":"Sliding, 2 sashes","slide3":"Sliding, 3 sashes","slide4":"Sliding, 4 sashes","casement1":"Casement, 1 sash","casement2":"Casement, 2 sashes and mullion"},"terms":{"Kasa yatay":"Frame, horizontal","Kasa dikey":"Frame, vertical","Kasa sacı yatay":"Frame steel, horizontal","Kasa sacı dikey":"Frame steel, vertical","Kanat yatay":"Sash, horizontal","Kanat dikey":"Sash, vertical","Kanat sacı yatay":"Sash steel, horizontal","Kanat sacı dikey":"Sash steel, vertical","Cam çıtası yatay":"Glazing bead, horizontal","Cam çıtası dikey":"Glazing bead, vertical","Orta kayıt":"Mullion","Orta kayıt sacı":"Mullion steel","Kasa 6201":"Frame 6201","Kanat 6211":"Sash 6211","Orta kayıt 6221.1":"Mullion 6221.1","Cam çıtası":"Glazing bead","Takviye sacı V026/V046":"Steel V026/V046","Kasa sacı V025/V045 (orta kayıtlı)":"Frame steel V025/V045 (with mullion)","Orta kayıt sacı V128":"Mullion steel V128","Cam":"Glass","Menteşe":"Hinge"},"cautions":{"WIND_LOAD_LIMIT":"The maximum size also depends on the wind zone. See the resistance chart in the catalogue.","MAX_SIZE_FROM_DIAGRAM":"The maximum sash size comes from the maker's diagrams and is not checked here.","WELD_ALLOWANCE_VARIES":"Weld loss differs by machine. Measure yours and set it in the options above.","INSTALL_GAP_ASSUMED":"The fitting gap is a common value, not a rule. Set your own in the options above.","BAR_LENGTH_ASSUMED":"The bar length is assumed. Check it with your supplier.","FOILED_END_TRIM":"Foiled profiles: trim at least 15 mm from each bar end (options above).","CUT_ANGLE_ASSUMED":"Cut angles are assumed because the source does not give them.","INCOMPLETE_PIECES":"The piece list may be incomplete (for example the interlock profile)."},"unitNames":{"mm":"mm","cm":"cm"},"strings":{"remove":"Remove window","type":"Window type","error":"Something went wrong. Check the sizes and try again.","layoutsTitle":"How to cut the bars","barOne":"bar {i}","barRange":"bars {a}–{b} (×{n})","usedOf":"{p} used","offcut":"offcut","moreBars":"+{n} more bars (the app shows them all)","copied":"Link copied","badgeVerified":"Deductions checked against the published table","badgeUnverified":"Not verified: incomplete source","brandNote":"Brand names only show compatibility. No link with the makers.","sizesAreFrames":"Enter outside frame sizes, in {u}","sizesAreOpenings":"Enter wall openings, in {u}. The fitting gap is deducted.","problemSmall":"{a}: too small, minimum {b}. Not in the list.","problemLarge":"{a}: too large, maximum {b}. Not in the list.","problemQuantity":"{a}: quantity is missing, so it is not in the list.","problemPiece":"{a}: {b} comes out at zero or less. Not in the list.","problemSeries":"{a}: this type is not in the series. Not in the list.","rowIncomplete":"{a}: width or height is missing, so it is not in the list.","unplaced":"{a} × {b} does not fit in a bar.","barsToBuy":"Bars to buy","cutsTitle":"Cuts","cutsNote":"Saw lengths in {u}. Measure 45° pieces on the long side.","weldIncluded":"Weld loss is included.","glassTitle":"Glass","glassNote":"Width × height in {u}","noGlass":"This series has no glass rule.","hardwareTitle":"Parts","noHardware":"This series has no hardware list.","meters":"{a} m","checkBeforeCutting":"Check before cutting","notVerified":"Not verified: do not order material from this list alone","cautionTestPiece":"Cut one test window and measure it before the whole batch.","m2":"m²","calculating":"Calculating…","needSizes":"Enter width and height","name":"Name","width":"Width","height":"Height","qty":"Qty"}}</script>
+<script src="/assets/calc/frame.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>
