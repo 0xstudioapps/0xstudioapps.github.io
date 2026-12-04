@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حاسبة وزن الحديد والمعادن – صاج، مواسير، زوايا وقطاعات | 0X Studio</title>
+<meta name="description" content="حاسبة وزن الحديد والمعادن مجانية: حديد، ستانلس، ألومنيوم، نحاس وبرونز. صاج، حديد مدور ومبطط، مواسير، علب، زوايا ومجاري. وزن القطعة، الإجمالي، كجم/متر والتكلفة. تعمل داخل متصفحك.">
+<link rel="canonical" href="https://0xstudioapps.github.io/ar/metal-weight-calculator/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/metal-weight-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/metal-weight-calculator/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-peso-metal/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/peso-de-metais/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/metal-agirlik-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/metal-weight-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="حاسبة وزن الحديد والمعادن">
+<meta property="og:description" content="حاسبة وزن الحديد والمعادن مجانية: حديد، ستانلس، ألومنيوم، نحاس وبرونز. صاج، حديد مدور ومبطط، مواسير، علب، زوايا ومجاري. وزن القطعة، الإجمالي، كجم/متر والتكلفة. تعمل داخل متصفحك.">
+<meta property="og:url" content="https://0xstudioapps.github.io/ar/metal-weight-calculator/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "حاسبة وزن الحديد والمعادن", "url": "https://0xstudioapps.github.io/ar/metal-weight-calculator/", "description": "حاسبة وزن الحديد والمعادن مجانية: حديد، ستانلس، ألومنيوم، نحاس وبرونز. صاج، حديد مدور ومبطط، مواسير، علب، زوايا ومجاري. وزن القطعة، الإجمالي، كجم/متر والتكلفة. تعمل داخل متصفحك.", "inLanguage": "ar", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="اللغة"><a href="/en/metal-weight-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/metal-weight-calculator/" hreflang="ar" lang="ar" aria-current="page">AR</a><a href="/es/calculadora-peso-metal/" hreflang="es" lang="es">ES</a><a href="/pt/peso-de-metais/" hreflang="pt" lang="pt">PT</a><a href="/tr/metal-agirlik-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>حاسبة وزن الحديد والمعادن</h1>
+  <p class="lead">اختر الخامة والقطاع، اكتب المقاسات واعرف وزن القطعة، الإجمالي، الوزن لكل متر، والتكلفة إذا أردت. مجانية، بدون تسجيل، ومقاساتك لا تخرج من جهازك.</p>
+
+  <section class="card" aria-labelledby="mat-h">
+    <div class="card-title">
+      <h2 id="mat-h">الخامة</h2>
+      <div class="seg" id="units" role="group" aria-label="الوحدة"><button type="button" data-unit="mm">mm · kg</button><button type="button" data-unit="in">in · lb</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>الخامة</span><select id="mat"></select></label>
+      <label class="f"><span>الكثافة (g/cm³)</span><input type="text" id="dens" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="shape-h">
+    <div class="card-title"><h2 id="shape-h">القطاع والمقاسات</h2></div>
+    <div class="chips" id="shapes" role="group" aria-label="القطاع والمقاسات"></div>
+    <div class="opts" id="dims"></div>
+    <div class="opts">
+      <label class="f" id="len-f"><span>الطول (<span id="len-u">m</span>)</span><input type="text" id="len" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>العدد</span><input type="text" id="qty" inputmode="numeric" autocomplete="off"></label>
+      <label class="f"><span id="price-l">سعر الكيلو (اختياري)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">الوزن</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-piece">–</b><span>للقطعة</span></div>
+      <div class="stat"><b id="r-total">–</b><span>الإجمالي</span></div>
+      <div class="stat"><b id="r-perlen">–</b><span id="r-perlen-l">kg/m</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>التكلفة</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">هذه الحاسبة تحتاج إلى JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">مشاركة هذا الحساب</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">تقطع أعواد أو مواسير أو بروفيلات؟</h2><p>0X Cut، تطبيق مجاني لأندرويد</p></div>
+    </div>
+    <ul><li>قائمة تقطيع من أعواد المخزن (6 م)</li><li>سمك المنشار، البواقي، وأقل عدد من الأعواد</li><li>تقطيع خطوة بخطوة بعلامات من طرف العود</li><li>يعمل بدون إنترنت</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dmetal_weight_ar">حمّله من Google Play</a>
+    <p class="fine">مجاني، بدون حساب وبدون إعلانات. نسخة Pro اختيارية: مخزن البواقي، عروض أسعار بشعارك، ملصقات QR ووحدة الدواليب والمطابخ.</p>
+  </section>
+
+  <article>
+<h2>طريقة استخدام حاسبة وزن الحديد</h2>
+    <ol>
+      <li><b>اختر الخامة.</b> حديد، ستانلس، ألومنيوم، نحاس وغيرها، أو اكتب الكثافة بنفسك.</li>
+      <li><b>اختر القطاع واكتب المقاسات.</b> صاج، حديد مدور أو مربع أو مبطط أو سداسي، ماسورة، علبة مربعة أو مستطيلة، زاوية أو مجرى.</li>
+      <li><b>اقرأ الوزن.</b> وزن القطعة، الإجمالي لعددك، الوزن لكل متر، والتكلفة إذا كتبت السعر.</li>
+    </ol>
+    <h2>المعادلة</h2>
+    <p>الوزن = مساحة المقطع × الطول × الكثافة. حديد مدور 20 مم مقطعه 314.16 مم²، فالمتر منه يزن 314.16 × 1 × 7.85 / 1000 = <b>2.47 كجم</b>. وصاج حديد 10 مم يزن 78.5 كجم للمتر المربع.</p>
+    <h2>الكثافات المستخدمة</h2>
+    <table>
+      <tr><th>الخامة</th><th>جم/سم³</th></tr>
+      <tr><td>حديد (صلب)</td><td>7.85</td></tr>
+      <tr><td>ستانلس ستيل</td><td>7.93</td></tr>
+      <tr><td>ألومنيوم</td><td>2.70</td></tr>
+      <tr><td>نحاس أحمر</td><td>8.96</td></tr>
+      <tr><td>نحاس أصفر</td><td>8.50</td></tr>
+      <tr><td>برونز</td><td>8.80</td></tr>
+      <tr><td>زهر</td><td>7.20</td></tr>
+      <tr><td>تيتانيوم</td><td>4.51</td></tr>
+    </table>
+    <h2>أسئلة</h2>
+    <dl>
+      <dt>ما دقة الحساب للعلب والزوايا؟</dt><dd>قريبة جداً. الحاسبة تفترض زوايا حادة. العلب الحقيقية ذات الزوايا المستديرة أخف بحوالي 2–4 %، والزوايا في حدود 1–2 %. للكمرات والمجاري المدرفلة ذات الأجنحة المائلة استخدم جدول المصنع.</dd>
+      <dt>هل هي مجانية؟</dt><dd>نعم. بدون تسجيل، بدون إعلانات.</dd>
+      <dt>هل تُرسل مقاساتي إلى أي مكان؟</dt><dd>لا. كل شيء يعمل داخل متصفحك.</dd>
+      <dt>أحتاج أيضاً تقطيع الأعواد.</dt><dd>استخدم <a href="/ar/linear-cut-optimizer/">حاسبة تقطيع الأعواد</a>: تخطط القطع من أعواد المخزن بأقل عدد من الأعواد، أو <a href="/ar/cut-list-optimizer/">برنامج تقطيع الألواح</a> للألواح.</dd>
+    </dl>
+  </article>
+
+  <footer>بدون كوكيز وبدون تتبع. الحساب يتم داخل متصفحك، ومقاساتك لا تُرسل إلى أي مكان.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"mm","decimalComma":false,"materials":[{"id":"steel","name":"حديد (صلب)","rho":7.85},{"id":"stainless","name":"ستانلس ستيل","rho":7.93},{"id":"aluminium","name":"ألومنيوم","rho":2.7},{"id":"copper","name":"نحاس أحمر","rho":8.96},{"id":"brass","name":"نحاس أصفر","rho":8.5},{"id":"bronze","name":"برونز","rho":8.8},{"id":"castiron","name":"زهر","rho":7.2},{"id":"titanium","name":"تيتانيوم","rho":4.51},{"id":"zinc","name":"زنك","rho":7.14},{"id":"lead","name":"رصاص","rho":11.34},{"id":"custom","name":"أخرى (اكتب الكثافة)","rho":null}],"shapes":[{"id":"plate","name":"صاج / لوح","fields":[{"k":"t","label":"السمك"},{"k":"w","label":"العرض"},{"k":"l","label":"الطول"}]},{"id":"round","name":"حديد مدور","fields":[{"k":"d","label":"القطر"}]},{"id":"square","name":"حديد مربع مصمت","fields":[{"k":"a","label":"الضلع"}]},{"id":"flat","name":"حديد مبطط (شريط)","fields":[{"k":"w","label":"العرض"},{"k":"t","label":"السمك"}]},{"id":"hex","name":"حديد سداسي","fields":[{"k":"s","label":"بين الوجهين"}]},{"id":"tube","name":"ماسورة مدورة","fields":[{"k":"d","label":"القطر الخارجي"},{"k":"t","label":"التخانة"}]},{"id":"rect","name":"علبة مربعة / مستطيلة","fields":[{"k":"a","label":"الضلع A"},{"k":"b","label":"الضلع B"},{"k":"t","label":"التخانة"}],"note":"زوايا حادة؛ العلب الحقيقية ذات الزوايا المستديرة أخف بحوالي 2–4 %."},{"id":"angle","name":"زاوية (L)","fields":[{"k":"a","label":"الجناح A"},{"k":"b","label":"الجناح B"},{"k":"t","label":"السمك"}],"note":"بدون استدارة الزوايا؛ النتيجة في حدود 1–2 %."},{"id":"channel","name":"مجرى (U)","fields":[{"k":"h","label":"الارتفاع"},{"k":"b","label":"الجناح"},{"k":"t","label":"السمك"}],"note":"سمك منتظم (مجرى مثني). للمجاري المدرفلة ذات الأجنحة المائلة استخدم جدول المصنع."}],"example":{"shape":"rect","rho":7.85,"dims":{"a":40,"b":40,"t":2},"len":6,"qty":10,"price":""},"strings":{"needDensity":"اكتب الكثافة.","needSizes":"اكتب كل المقاسات.","needLength":"اكتب الطول.","wallTooThick":"التخانة أو السمك أكبر من اللازم لهذه المقاسات.","formula":"المقطع {area} × {len} × {rho} جم/سم³ × {qty} قطعة.","pricePerKg":"سعر الكيلو (اختياري)","pricePerLb":"سعر الرطل (اختياري)","copied":"تم نسخ الرابط"}}</script>
+<script src="/assets/calc/metal.js" defer></script>
+</body>
+</html>

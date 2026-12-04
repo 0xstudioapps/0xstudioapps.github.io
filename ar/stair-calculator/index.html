@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حاسبة السلالم – عدد الدرجات، القائمة، النائمة والكمرة | 0X Studio</title>
+<meta name="description" content="حاسبة سلالم مجانية: اكتب الارتفاع بين الدورين واحصل على عدد الدرجات، ارتفاع القائمة بالضبط، الطول الكلي، الزاوية، رسم جانبي وقائمة تقطيع النائمات والقوائم والكمرات. تعمل داخل متصفحك.">
+<link rel="canonical" href="https://0xstudioapps.github.io/ar/stair-calculator/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/stair-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/stair-calculator/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-escaleras/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-escada/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/merdiven-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/stair-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="حاسبة السلالم">
+<meta property="og:description" content="حاسبة سلالم مجانية: اكتب الارتفاع بين الدورين واحصل على عدد الدرجات، ارتفاع القائمة بالضبط، الطول الكلي، الزاوية، رسم جانبي وقائمة تقطيع النائمات والقوائم والكمرات. تعمل داخل متصفحك.">
+<meta property="og:url" content="https://0xstudioapps.github.io/ar/stair-calculator/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "حاسبة السلالم", "url": "https://0xstudioapps.github.io/ar/stair-calculator/", "description": "حاسبة سلالم مجانية: اكتب الارتفاع بين الدورين واحصل على عدد الدرجات، ارتفاع القائمة بالضبط، الطول الكلي، الزاوية، رسم جانبي وقائمة تقطيع النائمات والقوائم والكمرات. تعمل داخل متصفحك.", "inLanguage": "ar", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="اللغة"><a href="/en/stair-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/stair-calculator/" hreflang="ar" lang="ar" aria-current="page">AR</a><a href="/es/calculadora-escaleras/" hreflang="es" lang="es">ES</a><a href="/pt/calculadora-de-escada/" hreflang="pt" lang="pt">PT</a><a href="/tr/merdiven-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>حاسبة السلالم</h1>
+  <p class="lead">اكتب الارتفاع الكلي والدرجة التي تريدها. اعرف كم درجة تحتاج، ارتفاع القائمة بالضبط، الطول الكلي والزاوية، مع رسم جانبي وقائمة تقطيع. مجانية، بدون تسجيل، ومقاساتك لا تخرج من جهازك.</p>
+
+  <section class="card" aria-labelledby="in-h">
+    <div class="card-title">
+      <h2 id="in-h">السلم</h2>
+      <div class="seg" id="units" role="group" aria-label="الوحدة"><button type="button" data-unit="mm">mm</button><button type="button" data-unit="cm">cm</button><button type="button" data-unit="in">in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>الارتفاع الكلي (من أرضية لأرضية) (<span data-unit-label>mm</span>)</span><input type="text" id="rise" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>ارتفاع القائمة المطلوب (<span data-unit-label>mm</span>)</span><input type="text" id="riser" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>النائمة (عمق الدرجة) (<span data-unit-label>mm</span>)</span><input type="text" id="going" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>عرض السلم (<span data-unit-label>mm</span>)</span><input type="text" id="width" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>بروز الدرجة (<span data-unit-label>mm</span>)</span><input type="text" id="nosing" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>القوائم</span><select id="closed"><option value="1">مقفول (بلوح قائمة)</option><option value="0">مفتوح (بدون قائمة)</option></select></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">النتيجة</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-n">–</b><span>القوائم (الدرجات)</span></div>
+      <div class="stat"><b id="r-h">–</b><span>ارتفاع القائمة</span></div>
+      <div class="stat"><b id="r-run">–</b><span>الطول الكلي</span></div>
+      <div class="stat"><b id="r-angle">–</b><span>الزاوية</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">هذه الحاسبة تحتاج إلى JavaScript.</p></noscript>
+    <div class="sheets" id="plan"></div>
+    <p class="list" id="cuts"></p>
+    <div class="share"><button type="button" class="btn ghost" id="share">مشاركة هذا السلم</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">اقطع النائمات والقوائم بأقل هالك</h2><p>0X Cut، تطبيق مجاني لأندرويد</p></div>
+    </div>
+    <ul><li>النائمات والقوائم في مخطط تقطيع ألواح أو أخشاب</li><li>أقل عدد من الألواح، سمك المنشار والعروق</li><li>تقطيع خطوة بخطوة وPDF للورشة</li><li>يعمل بدون إنترنت</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dstair_ar">حمّله من Google Play</a>
+    <p class="fine">مجاني، بدون حساب وبدون إعلانات. نسخة Pro اختيارية: مخزن البواقي، عروض أسعار بشعارك، ملصقات QR ووحدة الدواليب والمطابخ.</p>
+  </section>
+
+  <article>
+<h2>طريقة استخدام حاسبة السلالم</h2>
+    <ol>
+      <li><b>قس الارتفاع الكلي.</b> من الأرضية النهائية تحت إلى الأرضية النهائية فوق.</li>
+      <li><b>اكتب الدرجة التي تريدها.</b> ارتفاع القائمة المطلوب والنائمة. الحاسبة تقرّب لعدد صحيح من القوائم وتعطي الارتفاع بالضبط.</li>
+      <li><b>اقرأ النتيجة.</b> عدد الدرجات، القائمة، الطول الكلي، الزاوية، رسم جانبي، وقائمة تقطيع النائمات والقوائم والكمرات.</li>
+    </ol>
+    <h2>قواعد عملية</h2>
+    <p><b>قاعدة بلونديل:</b> 2 × القائمة + النائمة يجب أن تكون 60–65 سم. السلالم بين 30° و37° مريحة. في البيوت تكون القائمة عادة 15–18 سم والنائمة 25–30 سم. راجع دائماً اشتراطات البناء في منطقتك.</p>
+    <h2>أسئلة</h2>
+    <dl>
+      <dt>لماذا عدد النائمات أقل من القوائم بواحدة؟</dt><dd>القائمة الأخيرة تنتهي عند أرضية الدور العلوي، وهي تعمل كآخر درجة. لذلك 16 قائمة تحتاج 15 نائمة.</dd>
+      <dt>هل هي مجانية؟</dt><dd>نعم. بدون تسجيل، بدون إعلانات.</dd>
+      <dt>هل تُرسل مقاساتي إلى أي مكان؟</dt><dd>لا. كل شيء يعمل داخل متصفحك.</dd>
+      <dt>كيف أقطع النائمات من لوح؟</dt><dd>استخدم <a href="/ar/cut-list-optimizer/">برنامج تقطيع الألواح</a>: يرتب القطع على الألواح بأقل هالك.</dd>
+    </dl>
+  </article>
+
+  <footer>بدون كوكيز وبدون تتبع. الحساب يتم داخل متصفحك، ومقاساتك لا تُرسل إلى أي مكان.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"mm","decimalComma":false,"limits":{"riserMax":190,"riserMin":140,"goingMin":240},"limitsUS":{"riserMax":196.85,"riserMin":101.6,"goingMin":254},"example":{"rise":2800,"riser":175,"going":270,"width":900,"nosing":20,"closed":true},"strings":{"needRise":"اكتب الارتفاع الكلي (من أرضية لأرضية).","needStep":"اكتب ارتفاع القائمة المطلوب والنائمة.","tooMany":"أكثر من 200 درجة. راجع الوحدة.","summary":"{treads} نائمة؛ 2 × القائمة + النائمة = {comfort}؛ خط الكمرة {diag}.","altLead":"اختيارات أخرى:","alt":"{n} قائمة بارتفاع {h}","riserHigh":"القائمة أعلى من {max}، وهو الحد المعتاد.","riserLow":"القائمة أقل من {min}؛ الدرجات الواطية جداً تسبب التعثر.","goingShort":"النائمة أقل من {min}؛ القدم قد لا تدخل على الدرجة.","comfortOut":"2 × القائمة + النائمة = {v}؛ المدى المريح من {a} إلى {b} (قاعدة بلونديل).","tooSteep":"أكثر من 42°: هذا أقرب لسلم خشبي متنقل.","cutTreads":"نائمات {n} × {w} × {d}","cutRisers":"قوائم {n} × {w} × {h}","cutStringers":"كمرات 2 × بطول حوالي {l}","cutNote":"المقاسات بدون خصم سمك اللوح؛ عدّلها حسب طريقة التجميع.","drawing":"رسم جانبي","riseLabel":"ارتفاع {v}","runLabel":"طول {v}","copied":"تم نسخ الرابط"}}</script>
+<script src="/assets/calc/stair.js" defer></script>
+</body>
+</html>

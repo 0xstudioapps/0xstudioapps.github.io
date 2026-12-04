@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حاسبة السيراميك والبورسلين – كم بلاطة وكم كرتونة أحتاج؟ | 0X Studio</title>
+<meta name="description" content="حاسبة سيراميك مجانية: اكتب مقاس الغرفة ومقاس البلاطة واعرف كم بلاطة وكم كرتونة تشتري، البلاطات المقطوعة، اللاصق والترويبة، مع رسم للتركيب. تعمل داخل متصفحك.">
+<link rel="canonical" href="https://0xstudioapps.github.io/ar/tile-calculator/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/tile-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/tile-calculator/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-ceramica/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-piso/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/fayans-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/tile-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="حاسبة السيراميك والبورسلين">
+<meta property="og:description" content="حاسبة سيراميك مجانية: اكتب مقاس الغرفة ومقاس البلاطة واعرف كم بلاطة وكم كرتونة تشتري، البلاطات المقطوعة، اللاصق والترويبة، مع رسم للتركيب. تعمل داخل متصفحك.">
+<meta property="og:url" content="https://0xstudioapps.github.io/ar/tile-calculator/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/layplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "حاسبة السيراميك والبورسلين", "url": "https://0xstudioapps.github.io/ar/tile-calculator/", "description": "حاسبة سيراميك مجانية: اكتب مقاس الغرفة ومقاس البلاطة واعرف كم بلاطة وكم كرتونة تشتري، البلاطات المقطوعة، اللاصق والترويبة، مع رسم للتركيب. تعمل داخل متصفحك.", "inLanguage": "ar", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Tile</span></a>
+    <nav class="langs" aria-label="اللغة"><a href="/en/tile-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/tile-calculator/" hreflang="ar" lang="ar" aria-current="page">AR</a><a href="/es/calculadora-ceramica/" hreflang="es" lang="es">ES</a><a href="/pt/calculadora-de-piso/" hreflang="pt" lang="pt">PT</a><a href="/tr/fayans-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>حاسبة السيراميك والبورسلين</h1>
+  <p class="lead">اكتب مقاس الغرفة ومقاس البلاطة. اعرف كم بلاطة وكم كرتونة تشتري، أي البلاطات تحتاج قطع، وأين توضع كل واحدة. مجانية، بدون تسجيل، ومقاساتك لا تخرج من جهازك.</p>
+
+  <section class="card" aria-labelledby="room-h">
+    <div class="card-title">
+      <h2 id="room-h">المكان (أرضية أو حائط)</h2>
+      <div class="seg" id="units" role="group" aria-label="الوحدة"><button type="button" data-unit="mm">mm</button><button type="button" data-unit="cm">cm</button><button type="button" data-unit="in">in</button></div>
+    </div>
+    <div class="sheet-dims">
+      <label class="f"><span>الطول (<span data-unit-label>cm</span>)</span><input type="text" id="rl" inputmode="decimal" autocomplete="off"></label>
+      <span class="x">×</span>
+      <label class="f"><span>العرض (<span data-unit-label>cm</span>)</span><input type="text" id="rw" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="tile-h">
+    <div class="card-title"><h2 id="tile-h">البلاطة</h2></div>
+    <div class="sheet-dims">
+      <label class="f"><span>الطول (<span data-unit-label>cm</span>)</span><input type="text" id="tl" inputmode="decimal" autocomplete="off"></label>
+      <span class="x">×</span>
+      <label class="f"><span>العرض (<span data-unit-label>cm</span>)</span><input type="text" id="tw" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    <div class="chips" id="presets" role="group" aria-label="مقاسات شائعة"></div>
+    <div class="opts">
+      <label class="f"><span>طريقة التركيب</span><select id="pattern"><option value="straight">مستقيم</option><option value="half">متخالف بالنصف</option><option value="third">متخالف بالثلث</option></select></label>
+      <label class="f"><span>البداية</span><select id="start"><option value="auto">تلقائي (بدون شرائح رفيعة)</option><option value="corner">من الركن</option><option value="center">من المنتصف</option></select></label>
+      <label class="f"><span>العراميس (mm)</span><input type="text" id="joint" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>بلاطات في الكرتونة</span><input type="text" id="perbox" inputmode="numeric" autocomplete="off"></label>
+      <label class="f"><span>زيادة (%)</span><input type="text" id="breakage" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">النتيجة</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-buy">–</b><span>بلاطات للشراء</span></div>
+      <div class="stat"><b id="r-boxes">–</b><span>كراتين</span></div>
+      <div class="stat"><b id="r-area">–</b><span id="r-area-l">m²</span></div>
+      <div class="stat"><b id="r-cut">–</b><span>بلاطات مقطوعة</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">هذه الحاسبة تحتاج إلى JavaScript.</p></noscript>
+    <div class="sheets" id="plan"></div>
+    <p class="list" id="extra"></p>
+    <div class="share"><button type="button" class="btn ghost" id="share">مشاركة هذا المخطط</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/layplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">0X Tile قريباً على أندرويد</h2><p>من صناع 0X Cut</p></div>
+    </div>
+    <ul><li>غرف على شكل L، أبواب، شبابيك وقواعد دُش</li><li>الكراتين مع حساب إعادة استخدام البواقي</li><li>اللاصق والترويبة والتكلفة</li><li>يعمل بدون إنترنت ويحفظ شغلك</li></ul>
+    <a class="btn" href="https://www.instagram.com/0xstudioapps/">تابعنا لموعد الإطلاق</a>
+    <p class="fine">حتى ذلك الحين، تطبيق 0X Cut المجاني يعمل مخططات تقطيع ألواح MDF والميلامين.</p>
+  </section>
+
+  <article>
+<h2>طريقة استخدام حاسبة السيراميك</h2>
+    <ol>
+      <li><b>اكتب المكان.</b> طول وعرض الأرضية أو الحائط، بالسنتيمتر أو الملليمتر أو البوصة.</li>
+      <li><b>اكتب البلاطة.</b> مقاسها أو اضغط على مقاس شائع؛ ثم اختر طريقة التركيب ومن أين تبدأ.</li>
+      <li><b>اقرأ النتيجة.</b> البلاطات والكراتين التي تشتريها، المقطوعة، اللاصق والترويبة، ورسم لكل بلاطة.</li>
+    </ol>
+    <h2>لماذا العدد أقل من المساحة مقسومة على البلاطة</h2>
+    <p>البلاطات المقطوعة عند حائط تترك بواقي كثيراً ما تنفع لقطع الحائط المقابل. الحاسبة تطابقها، فتشتري بلاطات أقل من القسمة البسيطة للمساحات، ومع ذلك تضيف زيادتك للكسر.</p>
+    <h2>طريقة التركيب والبداية والزيادة</h2>
+    <p><b>البداية التلقائية</b> تحرك الشبكة حتى لا تبقى شريحة رفيعة بجانب الحائط. التركيب <b>المتخالف</b> يزيح كل صف بنصف بلاطة أو ثلثها. أضف حوالي 5 % زيادة في التركيب المستقيم و10 % في المتخالف أو البلاطات الكبيرة.</p>
+    <h2>أسئلة</h2>
+    <dl>
+      <dt>هل هي مجانية؟</dt><dd>نعم. بدون تسجيل، بدون إعلانات.</dd>
+      <dt>هل تُرسل مقاساتي إلى أي مكان؟</dt><dd>لا. كل شيء يعمل داخل متصفحك.</dd>
+      <dt>أنا أقطع ميلامين وليس سيراميك.</dt><dd>استخدم <a href="/ar/cut-list-optimizer/">برنامج تقطيع الألواح</a> أو <a href="/ar/linear-cut-optimizer/">حاسبة تقطيع الأعواد</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>بدون كوكيز وبدون تتبع. الحساب يتم داخل متصفحك، ومقاساتك لا تُرسل إلى أي مكان.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"presets":[{"l":600,"w":600},{"l":300,"w":600},{"l":600,"w":1200},{"l":450,"w":450},{"l":300,"w":300},{"l":200,"w":200}],"presetsIn":[{"l":304.8,"w":304.8},{"l":304.8,"w":609.6},{"l":609.6,"w":609.6},{"l":152.4,"w":609.6}],"example":{"room":[3600,2800],"tile":[600,600],"joint":2,"pattern":"straight","start":"auto","perBox":4,"breakage":5},"decimalComma":false,"unit":"cm","strings":{"needRoom":"اكتب طول وعرض المكان.","needTile":"اكتب طول وعرض البلاطة.","tooBig":"أكثر من 20,000 بلاطة. راجع الوحدة.","error":"حدث خطأ. راجع المقاسات وحاول مرة أخرى.","notched":"(بتفريغ)","summary":"{full} بلاطة كاملة و{cut} مقطوعة؛ تحتاج {need}، اشترِ {buy} مع زيادة {b} %.","reuse":"بواقي حافة تغطي قطع الحافة المقابلة.","materials":"لاصق حوالي {adh} كجم، ترويبة حوالي {grout} كجم (تقديري).","cutList":"القطع:","planLabel":"رسم التركيب","partial":"يُرسم جزء من التركيب فقط.","legendFull":"بلاطة كاملة","legendCut":"بلاطة مقطوعة","copied":"تم نسخ الرابط"}}</script>
+<script src="/assets/calc/tile.js" defer></script>
+</body>
+</html>

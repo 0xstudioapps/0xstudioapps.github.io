@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>برنامج تقطيع الالواح – مخطط تقطيع الخشب MDF والميلامين مجانا | 0X Cut</title>
+<meta name="description" content="برنامج تقطيع الألواح مجاني على الإنترنت: اكتب مقاس اللوح ومقاسات القطع واحصل على مخطط التقطيع في ثوانٍ. MDF وميلامين وخشب حبيبي وأبلكاش، بالملليمتر أو السنتيمتر أو البوصة. يعمل داخل متصفحك.">
+<link rel="canonical" href="https://0xstudioapps.github.io/ar/cut-list-optimizer/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/cut-list-optimizer/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/cut-list-optimizer/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/optimizador-de-cortes/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/plano-de-corte/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/sunta-mdf-kesim-plani/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/cut-list-optimizer/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="برنامج تقطيع الألواح">
+<meta property="og:description" content="برنامج تقطيع الألواح مجاني على الإنترنت: اكتب مقاس اللوح ومقاسات القطع واحصل على مخطط التقطيع في ثوانٍ. MDF وميلامين وخشب حبيبي وأبلكاش، بالملليمتر أو السنتيمتر أو البوصة. يعمل داخل متصفحك.">
+<meta property="og:url" content="https://0xstudioapps.github.io/ar/cut-list-optimizer/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "برنامج تقطيع الألواح", "url": "https://0xstudioapps.github.io/ar/cut-list-optimizer/", "description": "برنامج تقطيع الألواح مجاني على الإنترنت: اكتب مقاس اللوح ومقاسات القطع واحصل على مخطط التقطيع في ثوانٍ. MDF وميلامين وخشب حبيبي وأبلكاش، بالملليمتر أو السنتيمتر أو البوصة. يعمل داخل متصفحك.", "inLanguage": "ar", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Cut</span></a>
+    <nav class="langs" aria-label="اللغة"><a href="/en/cut-list-optimizer/" hreflang="en" lang="en">EN</a><a href="/ar/cut-list-optimizer/" hreflang="ar" lang="ar" aria-current="page">AR</a><a href="/es/optimizador-de-cortes/" hreflang="es" lang="es">ES</a><a href="/pt/plano-de-corte/" hreflang="pt" lang="pt">PT</a><a href="/tr/sunta-mdf-kesim-plani/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>برنامج تقطيع الألواح</h1>
+  <p class="lead">اكتب مقاس اللوح ومقاسات القطع. اعرف كم لوحاً تحتاج وأين توضع كل قطعة. مجاني، بدون تسجيل، ومقاساتك لا تخرج من جهازك.</p>
+
+  <section class="card" aria-labelledby="sheet-h">
+    <div class="card-title">
+      <h2 id="sheet-h">اللوح</h2>
+      <div class="seg" id="units" role="group" aria-label="الوحدة"><button type="button" data-unit="mm">mm</button><button type="button" data-unit="cm">cm</button><button type="button" data-unit="in">in</button></div>
+    </div>
+    <div class="sheet-dims">
+      <label class="f"><span>الطول (<span data-unit-label>mm</span>)</span><input type="text" id="sl" inputmode="decimal" autocomplete="off"></label>
+      <span class="x">×</span>
+      <label class="f"><span>العرض (<span data-unit-label>mm</span>)</span><input type="text" id="sw" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    <div class="chips" id="presets" role="group" aria-label="مقاسات ألواح شائعة"></div>
+  </section>
+
+  <section class="card" aria-labelledby="parts-h">
+    <div class="card-title">
+      <h2 id="parts-h">القطع</h2>
+      <button type="button" class="btn ghost" id="clear" style="padding:5px 10px;font-size:13px">مسح</button>
+    </div>
+    <div class="row head" aria-hidden="true"><span>الاسم</span><span>الطول</span><span>العرض</span><span>العدد</span><span></span></div>
+    <div class="rows" id="rows"></div>
+    <div class="row-actions"><button type="button" class="btn ghost" id="add">+ إضافة قطعة</button></div>
+    <p class="hint">نصيحة: يمكنك لصق صفوف من Excel أو من رسالة (الاسم، الطول، العرض، العدد).</p>
+    <details class="more">
+      <summary>المنشار، تشذيب الحواف، العروق</summary>
+      <div class="opts">
+        <label class="f"><span>سمك المنشار (<span data-unit-label>mm</span>)</span><input type="text" id="kerf" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>تشذيب حافة اللوح (<span data-unit-label>mm</span>)</span><input type="text" id="trim" inputmode="decimal" autocomplete="off"></label>
+        <label class="check"><input type="checkbox" id="grain"><span>اللوح له عروق: كل قطعة يبقى طولها في اتجاه طول اللوح</span></label>
+      </div>
+    </details>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">مخطط التقطيع</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-sheets">–</b><span>ألواح</span></div>
+      <div class="stat"><b id="r-used">–</b><span><i class="k-used"></i>مستخدم</span></div>
+      <div class="stat"><b id="r-off">–</b><span><i class="k-off"></i>بواقي</span></div>
+      <div class="stat"><b id="r-waste">–</b><span><i class="k-waste"></i>هالك</span></div>
+    </div>
+    <div class="meter" id="meter" aria-hidden="true"><i class="k-used"></i><i class="k-off"></i><i class="k-waste"></i></div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">هذه الحاسبة تحتاج إلى JavaScript.</p></noscript>
+    <div class="sheets" id="sheets"></div>
+    <div class="share"><button type="button" class="btn ghost" id="share">مشاركة هذا المخطط</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">خذ المخطط إلى المنشار</h2><p>0X Cut، تطبيق مجاني لأندرويد</p></div>
+    </div>
+    <ul><li>كل قطع بترتيب الورشة، مع عرض الشريحة لمنشارك</li><li>PDF بمقاس A4 أو Letter، صور للواتساب، Excel وملصقات للقطع</li><li>أكثر من خامة في شغلانة واحدة، شريط الحرف، مثلثات ودوائر</li><li>يحفظ شغلك ويعمل بدون إنترنت</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dcut_list_ar">حمّله من Google Play</a>
+    <p class="fine">مجاني، بدون حساب وبدون إعلانات. نسخة Pro اختيارية: مخزن البواقي، عروض أسعار بشعارك، ملصقات QR ووحدة الدواليب والمطابخ.</p>
+  </section>
+
+  <article>
+<h2>طريقة استخدام برنامج تقطيع الألواح</h2>
+    <ol>
+      <li><b>اختر اللوح.</b> اكتب طوله وعرضه أو اضغط على مقاس شائع. اختر ملليمتر أو سنتيمتر أو بوصة؛ بالبوصة يمكنك كتابة كسور مثل 23 1/2.</li>
+      <li><b>اكتب القطع.</b> صف لكل مقاس قطعة مع العدد. الاسم اختياري؛ القطع بدون اسم تأخذ الحروف A وB وC.</li>
+      <li><b>اقرأ المخطط.</b> يتحدث وأنت تكتب. كل لوح مرسوم بمقياس رسم مع أسماء القطع ومقاساتها.</li>
+    </ol>
+
+    <h2>المستخدم والبواقي والهالك ليسوا شيئاً واحداً</h2>
+    <p>لوح مستخدم بنسبة 84 % ليس فيه 16 % هالك. جزء مما يتبقى غالباً قطعة نظيفة تنفع في الشغلانة القادمة: قاع درج، رف، ظهر دولاب صغير. هذه الحاسبة تعتبر بواقي كل قطعة لا تقل عن 200 × 100 مم وتظهرها باللون الأخضر. الهالك هو فقط ما يذهب للزبالة: نشارة المنشار والشرائح الصغيرة جداً.</p>
+    <p>عندما يحتاج مخططان نفس عدد الألواح، يختار البرنامج الذي يترك أكبر قطعة بواقي.</p>
+
+    <h2>المنشار وتشذيب الحواف والعروق</h2>
+    <p><b>سمك المنشار</b>: ما تحوله الشفرة إلى نشارة في كل قطع، عادة من 3 إلى 4 مم. البرنامج يتركه بين القطع، فالمقاسات التي تكتبها هي التي تحصل عليها.</p>
+    <p><b>تشذيب الحواف</b>: يقص أولاً شريحة من كل حافة للوح. استخدمه عندما تكون حواف المصنع مضروبة.</p>
+    <p><b>العروق</b>: في الألواح القشرة أو الميلامين بنقشة خشب، فعّل العروق ليبقى طول كل قطعة في اتجاه طول اللوح. بدون عروق يمكن تدوير القطع لاستغلال أفضل.</p>
+
+    <h2>أسئلة</h2>
+    <dl>
+      <dt>هل هو مجاني؟</dt>
+      <dd>نعم. بدون تسجيل، بدون إعلانات، وبدون حد للاستخدام.</dd>
+      <dt>هل تُرسل مقاساتي إلى أي مكان؟</dt>
+      <dd>لا. البرنامج يعمل داخل متصفحك. رابط المشاركة يحمل المقاسات بعد علامة #، وهو جزء من العنوان لا ترسله المتصفحات إلى الخوادم.</dd>
+      <dt>هل هو نفس حساب التطبيق؟</dt>
+      <dd>نعم. هذه الصفحة تستخدم نفس محرك التقطيع الموجود في تطبيق 0X Cut.</dd>
+      <dt>ما الذي لا تقدمه النسخة على الإنترنت؟</dt>
+      <dd>الصفحة تخطط مقاس لوح واحد حتى 300 قطعة. التطبيق يجمع أكثر من خامة ومقاس في شغلانة واحدة، يعيد استخدام البواقي، يعطي ترتيب القطع لمنشارك، PDF وملصقات، ويحفظ شغلك.</dd>
+      <dt>هل يصلح للـ MDF والميلامين والخشب الحبيبي؟</dt>
+      <dd>نعم، ولأي لوح مستطيل مثل الزجاج والأكريليك والكلادينج، طالما كل قطع يعبر القطعة من جانب لجانب كما في منشار الترابيزة أو المنشار الجرار.</dd>
+      <dt>أنا أقطع أعواد وليس ألواح.</dt>
+      <dd>استخدم <a href="/ar/linear-cut-optimizer/">حاسبة تقطيع الأعواد والمواسير والبروفيلات</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>بدون كوكيز وبدون تتبع. الحساب يتم داخل متصفحك، ومقاساتك لا تُرسل إلى أي مكان.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"decimalComma":false,"unit":"mm","sheet":[2440,1220],"kerf":3.2,"presets":[{"name":"MDF / ميلامين","l":2440,"w":1220},{"l":2440,"w":1830},{"l":2750,"w":1830},{"l":2800,"w":2070}],"presetsIn":[{"name":"8×4 ft","l":2438.4,"w":1219.2},{"name":"10×5 ft","l":3048,"w":1524},{"name":"5×5 ft","l":1524,"w":1524}],"example":[{"name":"جنب","l":2100,"w":560,"q":2},{"name":"سقف/أرضية","l":864,"w":560,"q":2},{"name":"رف","l":864,"w":540,"q":3},{"name":"ضلفة","l":2096,"w":446,"q":2}],"strings":{"name":"الاسم","length":"الطول","width":"العرض","qty":"العدد","remove":"حذف القطعة","pct":"{n} %","needSheet":"اكتب طول وعرض اللوح.","empty":"اكتب قطعة واحدة على الأقل بطولها وعرضها.","tooMany":"النسخة على الإنترنت تخطط حتى {max} قطعة. للشغل الأكبر استخدم تطبيق 0X Cut المجاني.","calculating":"جارٍ الحساب…","error":"حدث خطأ. راجع المقاسات وحاول مرة أخرى.","tooLarge":"{name} ×{n} لا تدخل في هذا اللوح.","sheetOne":"لوح {i}","sheetRange":"ألواح {a}–{b} (×{n})","usedOf":"{p} مستخدم","offcut":"بواقي","moreSheets":"+{n} ألواح أخرى (التطبيق يعرضها كلها)","svgLabel":"{title}: {n} قطعة، {p} مستخدم","copied":"تم نسخ الرابط"}}</script>
+<script src="/assets/calc/cut.js" defer></script>
+</body>
+</html>
