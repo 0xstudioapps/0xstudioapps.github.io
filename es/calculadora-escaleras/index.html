@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de escaleras – Número de escalones, contrahuella, huella y zanca | 0X Studio</title>
+<meta name="description" content="Calculadora de escaleras gratis: escribe la altura entre pisos y obtén el número de escalones, la contrahuella exacta, el largo total, el ángulo, una vista lateral y la lista de corte de huellas, contrahuellas y zancas. Funciona en tu navegador.">
+<link rel="canonical" href="https://0xstudioapps.github.io/es/calculadora-escaleras/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/stair-calculator/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-escaleras/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-escada/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/merdiven-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/stair-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Calculadora de escaleras">
+<meta property="og:description" content="Calculadora de escaleras gratis: escribe la altura entre pisos y obtén el número de escalones, la contrahuella exacta, el largo total, el ángulo, una vista lateral y la lista de corte de huellas, contrahuellas y zancas. Funciona en tu navegador.">
+<meta property="og:url" content="https://0xstudioapps.github.io/es/calculadora-escaleras/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de escaleras", "url": "https://0xstudioapps.github.io/es/calculadora-escaleras/", "description": "Calculadora de escaleras gratis: escribe la altura entre pisos y obtén el número de escalones, la contrahuella exacta, el largo total, el ángulo, una vista lateral y la lista de corte de huellas, contrahuellas y zancas. Funciona en tu navegador.", "inLanguage": "es", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Idioma"><a href="/en/stair-calculator/" hreflang="en" lang="en">EN</a><a href="/es/calculadora-escaleras/" hreflang="es" lang="es" aria-current="page">ES</a><a href="/pt/calculadora-de-escada/" hreflang="pt" lang="pt">PT</a><a href="/tr/merdiven-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Calculadora de escaleras</h1>
+  <p class="lead">Escribe la altura total y el escalón que quieres. Mira cuántos escalones necesitas, la contrahuella exacta, el largo total y el ángulo, con vista lateral y lista de corte. Gratis, sin registro, y tus medidas no salen de tu dispositivo.</p>
+
+  <section class="card" aria-labelledby="in-h">
+    <div class="card-title">
+      <h2 id="in-h">Escalera</h2>
+      <div class="seg" id="units" role="group" aria-label="Unidad"><button type="button" data-unit="mm">mm</button><button type="button" data-unit="cm">cm</button><button type="button" data-unit="in">in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Altura total (de piso a piso) (<span data-unit-label>mm</span>)</span><input type="text" id="rise" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Contrahuella deseada (<span data-unit-label>mm</span>)</span><input type="text" id="riser" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Huella (profundidad del escalón) (<span data-unit-label>mm</span>)</span><input type="text" id="going" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Ancho de la escalera (<span data-unit-label>mm</span>)</span><input type="text" id="width" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Vuelo (nariz) (<span data-unit-label>mm</span>)</span><input type="text" id="nosing" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Contrahuellas</span><select id="closed"><option value="1">Cerrada (con tabla de contrahuella)</option><option value="0">Abierta (sin contrahuella)</option></select></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Resultado</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-n">–</b><span>Contrahuellas (escalones)</span></div>
+      <div class="stat"><b id="r-h">–</b><span>Altura de contrahuella</span></div>
+      <div class="stat"><b id="r-run">–</b><span>Largo total</span></div>
+      <div class="stat"><b id="r-angle">–</b><span>Ángulo</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Esta calculadora necesita JavaScript.</p></noscript>
+    <div class="sheets" id="plan"></div>
+    <p class="list" id="cuts"></p>
+    <div class="share"><button type="button" class="btn ghost" id="share">Compartir esta escalera</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Corta huellas y contrahuellas con menos desperdicio</h2><p>0X Cut, app gratis para Android</p></div>
+    </div>
+    <ul><li>Huellas y contrahuellas a un plan de corte de tableros o tablas</li><li>La menor cantidad de tableros, disco y veta</li><li>Corte paso a paso y PDF para el taller</li><li>Funciona sin internet</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dstair_es">Descárgala en Google Play</a>
+    <p class="fine">Gratis, sin cuenta y sin anuncios. Pro opcional: inventario de sobrantes, presupuestos con tu logo, etiquetas QR y el módulo de muebles.</p>
+  </section>
+
+  <article>
+<h2>Cómo usar la calculadora de escaleras</h2>
+    <ol>
+      <li><b>Mide la altura total.</b> Del piso terminado de abajo al piso terminado de arriba.</li>
+      <li><b>Escribe el escalón que quieres.</b> Una contrahuella deseada y la huella. La calculadora redondea a un número entero de contrahuellas y da la altura exacta.</li>
+      <li><b>Lee el resultado.</b> Número de escalones, contrahuella, largo total, ángulo, vista lateral y la lista de corte de huellas, contrahuellas y zancas.</li>
+    </ol>
+    <h2>Reglas prácticas</h2>
+    <p><b>Regla de Blondel:</b> 2 × contrahuella + huella debe dar 60–65 cm. Las escaleras entre 30° y 37° son cómodas. En vivienda se suele usar contrahuella de 15–18 cm y huella de 25–30 cm. Revisa siempre el reglamento de construcción de tu zona.</p>
+    <h2>Preguntas</h2>
+    <dl>
+      <dt>¿Por qué hay una huella menos que contrahuellas?</dt><dd>La última contrahuella termina en el piso de arriba, que hace de último escalón. Por eso 16 contrahuellas necesitan 15 huellas.</dd>
+      <dt>¿Es gratis?</dt><dd>Sí. Sin registro, sin anuncios.</dd>
+      <dt>¿Se envían mis medidas a algún lado?</dt><dd>No. Todo funciona en tu navegador.</dd>
+      <dt>¿Cómo corto las huellas de un tablero?</dt><dd>Usa el <a href="/es/optimizador-de-cortes/">optimizador de cortes</a>: acomoda las piezas en los tableros con el menor desperdicio.</dd>
+    </dl>
+  </article>
+
+  <footer>Sin cookies ni seguimiento. El cálculo se hace en tu navegador; tus medidas no se envían a ningún lado.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"mm","decimalComma":true,"limits":{"riserMax":190,"riserMin":140,"goingMin":240},"limitsUS":{"riserMax":196.85,"riserMin":101.6,"goingMin":254},"example":{"rise":2800,"riser":175,"going":270,"width":900,"nosing":20,"closed":true},"strings":{"needRise":"Escribe la altura total (de piso a piso).","needStep":"Escribe la contrahuella deseada y la huella.","tooMany":"Son más de 200 escalones. Revisa la unidad.","summary":"{treads} huellas; 2 × contrahuella + huella = {comfort}; línea de zanca {diag}.","altLead":"Otras opciones:","alt":"{n} contrahuellas de {h}","riserHigh":"La contrahuella supera {max}, el máximo habitual.","riserLow":"La contrahuella es menor que {min}; los escalones muy bajos hacen tropezar.","goingShort":"La huella es menor que {min}; el pie puede no entrar en el escalón.","comfortOut":"2 × contrahuella + huella es {v}; el rango cómodo va de {a} a {b} (regla de Blondel).","tooSteep":"Más de 42°: esto se parece más a una escalera de mano.","cutTreads":"Huellas {n} × {w} × {d}","cutRisers":"Contrahuellas {n} × {w} × {h}","cutStringers":"Zancas 2 × unos {l} de largo","cutNote":"Medidas sin descontar el espesor de la tabla; ajústalas a tus uniones.","drawing":"Vista lateral","riseLabel":"altura {v}","runLabel":"largo {v}","copied":"Enlace copiado"}}</script>
+<script src="/assets/calc/stair.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Otimizador de corte linear grátis – Plano de corte de barras, tubos e perfis | 0X Cut</title>
+<meta name="description" content="Otimizador de corte linear grátis: digite o comprimento da barra e as peças que você precisa, e veja quantas barras comprar e onde cortar cada uma. Aço, alumínio, PVC, tubo, madeira.">
+<link rel="canonical" href="https://0xstudioapps.github.io/pt/corte-linear/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/linear-cut-optimizer/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/optimizador-de-corte-lineal/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/corte-linear/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/profil-kesim-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/linear-cut-optimizer/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Otimizador de corte linear">
+<meta property="og:description" content="Otimizador de corte linear grátis: digite o comprimento da barra e as peças que você precisa, e veja quantas barras comprar e onde cortar cada uma. Aço, alumínio, PVC, tubo, madeira.">
+<meta property="og:url" content="https://0xstudioapps.github.io/pt/corte-linear/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Otimizador de corte linear", "url": "https://0xstudioapps.github.io/pt/corte-linear/", "description": "Otimizador de corte linear grátis: digite o comprimento da barra e as peças que você precisa, e veja quantas barras comprar e onde cortar cada uma. Aço, alumínio, PVC, tubo, madeira.", "inLanguage": "pt", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Cut</span></a>
+    <nav class="langs" aria-label="Idioma"><a href="/en/linear-cut-optimizer/" hreflang="en" lang="en">EN</a><a href="/es/optimizador-de-corte-lineal/" hreflang="es" lang="es">ES</a><a href="/pt/corte-linear/" hreflang="pt" lang="pt" aria-current="page">PT</a><a href="/tr/profil-kesim-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Otimizador de corte linear</h1>
+  <p class="lead">Digite o comprimento da barra e as peças que você precisa. Veja quantas barras comprar, onde cortar cada uma e o que sobra. Grátis, sem cadastro, e suas medidas não saem do seu aparelho.</p>
+
+  <section class="card" aria-labelledby="sheet-h">
+    <div class="card-title">
+      <h2 id="sheet-h">Barra</h2>
+      <div class="seg" id="units" role="group" aria-label="Unidade"><button type="button" data-unit="mm">mm</button><button type="button" data-unit="cm">cm</button><button type="button" data-unit="in">in</button></div>
+    </div>
+    <div class="bar-dims">
+      <label class="f"><span>Comprimento da barra (<span data-unit-label>mm</span>)</span><input type="text" id="bl" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    <div class="chips" id="presets" role="group" aria-label="Comprimentos comuns"></div>
+  </section>
+
+  <section class="card" aria-labelledby="parts-h">
+    <div class="card-title">
+      <h2 id="parts-h">Peças</h2>
+      <button type="button" class="btn ghost" id="clear" style="padding:5px 10px;font-size:13px">Limpar</button>
+    </div>
+    <div class="row head b3" aria-hidden="true"><span>Nome</span><span>Comprimento</span><span>Qtd.</span><span></span></div>
+    <div class="rows b3" id="rows"></div>
+    <div class="row-actions"><button type="button" class="btn ghost" id="add">+ Adicionar peça</button></div>
+    <p class="hint">Dica: você pode colar linhas do Excel ou de uma mensagem (nome, comprimento, quantidade).</p>
+    <details class="more">
+      <summary>Serra, destopo</summary>
+      <div class="opts">
+        <label class="f"><span>Espessura da serra (<span data-unit-label>mm</span>)</span><input type="text" id="kerf" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Destopo das pontas (<span data-unit-label>mm</span>)</span><input type="text" id="trim" inputmode="decimal" autocomplete="off"></label>
+      </div>
+    </details>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Plano de corte</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-sheets">–</b><span>Barras</span></div>
+      <div class="stat"><b id="r-used">–</b><span><i class="k-used"></i>Usado</span></div>
+      <div class="stat"><b id="r-off">–</b><span><i class="k-off"></i>Sobra</span></div>
+      <div class="stat"><b id="r-waste">–</b><span><i class="k-waste"></i>Perda</span></div>
+    </div>
+    <div class="meter" id="meter" aria-hidden="true"><i class="k-used"></i><i class="k-off"></i><i class="k-waste"></i></div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Esta calculadora precisa de JavaScript.</p></noscript>
+    <div class="sheets" id="sheets"></div>
+    <div class="share"><button type="button" class="btn ghost" id="share">Compartilhar este plano</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Leve o plano para a serra</h2><p>0X Cut, app grátis para Android</p></div>
+    </div>
+    <ul><li>Vários comprimentos de barra e seu estoque de sobras num projeto</li><li>Lista de corte por barra, PDF, imagens para WhatsApp e Excel</li><li>Também plano de corte de chapas de MDF e compensado</li><li>Salva seus projetos e funciona sem internet</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dlinear_cut_pt">Baixe no Google Play</a>
+    <p class="fine">Grátis, sem conta e sem anúncios. Pro opcional: estoque de sobras, orçamentos com sua logo, etiquetas QR e o módulo de armários.</p>
+  </section>
+
+  <article>
+<h2>Como usar o otimizador de corte linear</h2>
+    <ol>
+      <li><b>Defina o comprimento da barra.</b> Digite o comprimento que você compra ou toque num comum: 6 m aço e alumínio, 6,5 m perfil de PVC, 12 m vergalhão, madeira. Escolha mm, cm ou polegadas.</li>
+      <li><b>Liste as peças.</b> Uma linha por comprimento, com a quantidade. O nome é opcional; peças sem nome recebem as letras A, B, C.</li>
+      <li><b>Leia o plano.</b> Ele se atualiza enquanto você digita. Cada barra é desenhada em escala, da esquerda para a direita na ordem de corte.</li>
+    </ol>
+
+    <h2>Usado, sobra e perda</h2>
+    <p>O que fica no fim de uma barra nem sempre é perda. Se tiver 300 mm ou mais, o plano marca em verde como sobra para o próximo serviço. Perda é o que a serra transforma em cavaco mais as pontas curtas que ninguém usa. Quando dois planos precisam do mesmo número de barras, o otimizador fica com o que deixa as sobras mais compridas.</p>
+
+    <h2>Serra e destopo</h2>
+    <p><b>Espessura da serra</b>: o material que o disco tira em cada corte: cerca de 3 mm numa policorte ou serra de esquadria, 1 a 2 mm numa serra fita. O otimizador deixa esse espaço entre as peças.</p>
+    <p><b>Destopo</b>: corta primeiro um pouco das duas pontas de cada barra. Use quando as pontas vêm tortas, enferrujadas ou fora de esquadro.</p>
+
+    <h2>Perguntas</h2>
+    <dl>
+      <dt>É grátis?</dt>
+      <dd>Sim. Sem cadastro, sem anúncios e sem limite de uso.</dd>
+      <dt>O que dá para planejar?</dt>
+      <dd>Tudo o que se corta no comprimento a partir de barra reta: tubo e cantoneira de aço, metalon, perfis de alumínio e PVC para esquadrias, cano, vergalhão, madeira, trilhos de cortina, eletrocalhas.</dd>
+      <dt>Minhas medidas são enviadas para algum lugar?</dt>
+      <dd>Não. O otimizador roda no seu navegador. O link leva as medidas depois do sinal #, que os navegadores não enviam aos servidores.</dd>
+      <dt>É o mesmo cálculo do app?</dt>
+      <dd>Sim. Esta página usa o mesmo otimizador de corte do app 0X Cut.</dd>
+      <dt>O que a versão web não tem?</dt>
+      <dd>A página planeja um comprimento de barra com até 500 peças. O app soma vários comprimentos e seu estoque de sobras num projeto, PDF e imagens para compartilhar, e salva seus projetos.</dd>
+      <dt>Eu corto chapas, não barras.</dt>
+      <dd>Use o <a href="/pt/plano-de-corte/">plano de corte de chapas de MDF e compensado</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Sem cookies e sem rastreamento. O cálculo roda no seu navegador; suas medidas não são enviadas para lugar nenhum.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"decimalComma":true,"unit":"mm","bar":6000,"kerf":3,"presets":[{"name":"Aço / alumínio","l":6000},{"name":"Perfil PVC","l":6500},{"name":"Vergalhão","l":12000},{"name":"Madeira","l":2400},{"l":4800}],"presetsIn":[{"name":"20 ft","l":6096},{"name":"24 ft","l":7315.2},{"name":"8 ft","l":2438.4},{"name":"10 ft","l":3048},{"name":"12 ft","l":3657.6},{"name":"16 ft","l":4876.8}],"example":[{"name":"Travessa superior","l":1500,"q":2},{"name":"Travessa lateral","l":700,"q":4},{"name":"Pé","l":750,"q":4},{"name":"Travessa da prateleira","l":1500,"q":2}],"strings":{"name":"Nome","length":"Comprimento","qty":"Qtd.","remove":"Remover peça","pct":"{n}%","needBar":"Digite o comprimento da barra.","empty":"Digite pelo menos uma peça com comprimento.","tooMany":"A versão web planeja até {max} peças. Para projetos maiores, use o app grátis 0X Cut.","calculating":"Calculando…","error":"Algo deu errado. Confira as medidas e tente de novo.","tooLong":"{name} ×{n} é mais comprida que a barra.","barOne":"Barra {i}","barRange":"Barras {a}–{b} (×{n})","usedOf":"{p} usado","offcut":"sobra","moreBars":"+{n} barras (o app mostra todas)","svgLabel":"{title}: {n} peças, {p} usado","copied":"Link copiado"}}</script>
+<script src="/assets/calc/bars.js" defer></script>
+</body>
+</html>

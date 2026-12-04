@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de escada – Número de degraus, espelho, piso e longarina | 0X Studio</title>
+<meta name="description" content="Calculadora de escada grátis: digite a altura entre pisos e veja o número de degraus, a altura exata do espelho, o comprimento total, o ângulo, uma vista lateral e a lista de corte de pisos, espelhos e longarinas. Roda no seu navegador.">
+<link rel="canonical" href="https://0xstudioapps.github.io/pt/calculadora-de-escada/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/stair-calculator/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-escaleras/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-escada/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/merdiven-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/stair-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Calculadora de escada">
+<meta property="og:description" content="Calculadora de escada grátis: digite a altura entre pisos e veja o número de degraus, a altura exata do espelho, o comprimento total, o ângulo, uma vista lateral e a lista de corte de pisos, espelhos e longarinas. Roda no seu navegador.">
+<meta property="og:url" content="https://0xstudioapps.github.io/pt/calculadora-de-escada/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de escada", "url": "https://0xstudioapps.github.io/pt/calculadora-de-escada/", "description": "Calculadora de escada grátis: digite a altura entre pisos e veja o número de degraus, a altura exata do espelho, o comprimento total, o ângulo, uma vista lateral e a lista de corte de pisos, espelhos e longarinas. Roda no seu navegador.", "inLanguage": "pt", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Idioma"><a href="/en/stair-calculator/" hreflang="en" lang="en">EN</a><a href="/es/calculadora-escaleras/" hreflang="es" lang="es">ES</a><a href="/pt/calculadora-de-escada/" hreflang="pt" lang="pt" aria-current="page">PT</a><a href="/tr/merdiven-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Calculadora de escada</h1>
+  <p class="lead">Digite a altura total e o degrau que você quer. Veja quantos degraus precisa, a altura exata do espelho, o comprimento total e o ângulo, com vista lateral e lista de corte. Grátis, sem cadastro, e suas medidas não saem do seu aparelho.</p>
+
+  <section class="card" aria-labelledby="in-h">
+    <div class="card-title">
+      <h2 id="in-h">Escada</h2>
+      <div class="seg" id="units" role="group" aria-label="Unidade"><button type="button" data-unit="mm">mm</button><button type="button" data-unit="cm">cm</button><button type="button" data-unit="in">in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Altura total (de piso a piso) (<span data-unit-label>mm</span>)</span><input type="text" id="rise" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Altura do espelho desejada (<span data-unit-label>mm</span>)</span><input type="text" id="riser" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Piso (profundidade do degrau) (<span data-unit-label>mm</span>)</span><input type="text" id="going" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Largura da escada (<span data-unit-label>mm</span>)</span><input type="text" id="width" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Bocel (<span data-unit-label>mm</span>)</span><input type="text" id="nosing" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Espelhos</span><select id="closed"><option value="1">Fechada (com espelho)</option><option value="0">Vazada (sem espelho)</option></select></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Resultado</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-n">–</b><span>Espelhos (degraus)</span></div>
+      <div class="stat"><b id="r-h">–</b><span>Altura do espelho</span></div>
+      <div class="stat"><b id="r-run">–</b><span>Comprimento total</span></div>
+      <div class="stat"><b id="r-angle">–</b><span>Ângulo</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Esta calculadora precisa de JavaScript.</p></noscript>
+    <div class="sheets" id="plan"></div>
+    <p class="list" id="cuts"></p>
+    <div class="share"><button type="button" class="btn ghost" id="share">Compartilhar esta escada</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Corte pisos e espelhos com menos perda</h2><p>0X Cut, app grátis para Android</p></div>
+    </div>
+    <ul><li>Pisos e espelhos num plano de corte de chapas ou tábuas</li><li>O menor número de chapas, serra e veio</li><li>Corte passo a passo e PDF para a oficina</li><li>Funciona sem internet</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dstair_pt">Baixe no Google Play</a>
+    <p class="fine">Grátis, sem conta e sem anúncios. Pro opcional: estoque de sobras, orçamentos com sua logo, etiquetas QR e o módulo de armários.</p>
+  </section>
+
+  <article>
+<h2>Como usar a calculadora de escada</h2>
+    <ol>
+      <li><b>Meça a altura total.</b> Do piso acabado de baixo até o piso acabado de cima.</li>
+      <li><b>Digite o degrau que você quer.</b> Uma altura de espelho desejada e o piso. A calculadora arredonda para um número inteiro de espelhos e dá a altura exata.</li>
+      <li><b>Leia o resultado.</b> Número de degraus, espelho, comprimento total, ângulo, vista lateral e a lista de corte de pisos, espelhos e longarinas.</li>
+    </ol>
+    <h2>Regras práticas</h2>
+    <p><b>Regra de Blondel:</b> 2 × espelho + piso deve dar 60–65 cm. Escadas entre 30° e 37° são confortáveis. Em residências é comum espelho de 16–18 cm e piso de 25–30 cm. Confira sempre a norma e o código de obras da sua cidade.</p>
+    <h2>Perguntas</h2>
+    <dl>
+      <dt>Por que há um piso a menos que espelhos?</dt><dd>O último espelho termina no piso de cima, que faz o papel do último degrau. Por isso 16 espelhos precisam de 15 pisos.</dd>
+      <dt>É grátis?</dt><dd>Sim. Sem cadastro, sem anúncios.</dd>
+      <dt>Minhas medidas são enviadas para algum lugar?</dt><dd>Não. Tudo roda no seu navegador.</dd>
+      <dt>Como corto os pisos de uma chapa?</dt><dd>Use o <a href="/pt/plano-de-corte/">plano de corte</a>: ele coloca as peças nas chapas com a menor perda.</dd>
+    </dl>
+  </article>
+
+  <footer>Sem cookies e sem rastreamento. O cálculo roda no seu navegador; suas medidas não são enviadas para lugar nenhum.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"mm","decimalComma":true,"limits":{"riserMax":190,"riserMin":140,"goingMin":240},"limitsUS":{"riserMax":196.85,"riserMin":101.6,"goingMin":254},"example":{"rise":2800,"riser":175,"going":270,"width":900,"nosing":20,"closed":true},"strings":{"needRise":"Digite a altura total (de piso a piso).","needStep":"Digite a altura do espelho desejada e o piso.","tooMany":"São mais de 200 degraus. Confira a unidade.","summary":"{treads} pisos; 2 × espelho + piso = {comfort}; linha da longarina {diag}.","altLead":"Outras opções:","alt":"{n} espelhos de {h}","riserHigh":"O espelho passa de {max}, o máximo usual.","riserLow":"O espelho tem menos de {min}; degraus muito baixos fazem tropeçar.","goingShort":"O piso tem menos de {min}; o pé pode não caber no degrau.","comfortOut":"2 × espelho + piso dá {v}; a faixa confortável vai de {a} a {b} (regra de Blondel).","tooSteep":"Mais de 42°: isso está mais para uma escada de marinheiro.","cutTreads":"Pisos {n} × {w} × {d}","cutRisers":"Espelhos {n} × {w} × {h}","cutStringers":"Longarinas 2 × cerca de {l} de comprimento","cutNote":"Medidas sem descontar a espessura da tábua; ajuste às suas emendas.","drawing":"Vista lateral","riseLabel":"altura {v}","runLabel":"comprimento {v}","copied":"Link copiado"}}</script>
+<script src="/assets/calc/stair.js" defer></script>
+</body>
+</html>

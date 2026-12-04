@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de peso de metales – Acero, aluminio, tubo, perfil y chapa | 0X Studio</title>
+<meta name="description" content="Calculadora de peso de metales gratis: acero, inoxidable, aluminio, cobre y bronce. Chapa, barra redonda y planchuela, tubo, perfil cuadrado, ángulo y canal. Peso por pieza, total, kg/m y costo. Funciona en tu navegador.">
+<link rel="canonical" href="https://0xstudioapps.github.io/es/calculadora-peso-metal/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/metal-weight-calculator/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-peso-metal/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/peso-de-metais/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/metal-agirlik-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/metal-weight-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Calculadora de peso de metales">
+<meta property="og:description" content="Calculadora de peso de metales gratis: acero, inoxidable, aluminio, cobre y bronce. Chapa, barra redonda y planchuela, tubo, perfil cuadrado, ángulo y canal. Peso por pieza, total, kg/m y costo. Funciona en tu navegador.">
+<meta property="og:url" content="https://0xstudioapps.github.io/es/calculadora-peso-metal/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de peso de metales", "url": "https://0xstudioapps.github.io/es/calculadora-peso-metal/", "description": "Calculadora de peso de metales gratis: acero, inoxidable, aluminio, cobre y bronce. Chapa, barra redonda y planchuela, tubo, perfil cuadrado, ángulo y canal. Peso por pieza, total, kg/m y costo. Funciona en tu navegador.", "inLanguage": "es", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Idioma"><a href="/en/metal-weight-calculator/" hreflang="en" lang="en">EN</a><a href="/es/calculadora-peso-metal/" hreflang="es" lang="es" aria-current="page">ES</a><a href="/pt/peso-de-metais/" hreflang="pt" lang="pt">PT</a><a href="/tr/metal-agirlik-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Calculadora de peso de metales</h1>
+  <p class="lead">Elige el material y el perfil, escribe las medidas y mira el peso de una pieza, el total, el peso por metro y, si quieres, el costo. Gratis, sin registro, y tus medidas no salen de tu dispositivo.</p>
+
+  <section class="card" aria-labelledby="mat-h">
+    <div class="card-title">
+      <h2 id="mat-h">Material</h2>
+      <div class="seg" id="units" role="group" aria-label="Unidad"><button type="button" data-unit="mm">mm · kg</button><button type="button" data-unit="in">in · lb</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Material</span><select id="mat"></select></label>
+      <label class="f"><span>Densidad (g/cm³)</span><input type="text" id="dens" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="shape-h">
+    <div class="card-title"><h2 id="shape-h">Perfil y medidas</h2></div>
+    <div class="chips" id="shapes" role="group" aria-label="Perfil y medidas"></div>
+    <div class="opts" id="dims"></div>
+    <div class="opts">
+      <label class="f" id="len-f"><span>Largo (<span id="len-u">m</span>)</span><input type="text" id="len" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Cantidad</span><input type="text" id="qty" inputmode="numeric" autocomplete="off"></label>
+      <label class="f"><span id="price-l">Precio por kg (opcional)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Peso</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-piece">–</b><span>Por pieza</span></div>
+      <div class="stat"><b id="r-total">–</b><span>Total</span></div>
+      <div class="stat"><b id="r-perlen">–</b><span id="r-perlen-l">kg/m</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Costo</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Esta calculadora necesita JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Compartir este cálculo</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">¿Cortas barras, tubos o perfiles?</h2><p>0X Cut, app gratis para Android</p></div>
+    </div>
+    <ul><li>Lista de corte desde barras de stock (6 m)</li><li>Disco, sobrantes y la menor cantidad de barras</li><li>Corte paso a paso con marcas desde la punta de la barra</li><li>Funciona sin internet</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dmetal_weight_es">Descárgala en Google Play</a>
+    <p class="fine">Gratis, sin cuenta y sin anuncios. Pro opcional: inventario de sobrantes, presupuestos con tu logo, etiquetas QR y el módulo de muebles.</p>
+  </section>
+
+  <article>
+<h2>Cómo usar la calculadora de peso de metales</h2>
+    <ol>
+      <li><b>Elige el material.</b> Acero, inoxidable, aluminio, cobre, latón y más, o escribe tu propia densidad.</li>
+      <li><b>Elige el perfil y escribe las medidas.</b> Chapa, barra redonda, cuadrada, planchuela o hexagonal, tubo, tubo cuadrado o rectangular, ángulo o canal.</li>
+      <li><b>Lee el peso.</b> Una pieza, el total para tu cantidad, el peso por metro y el costo si escribes un precio.</li>
+    </ol>
+    <h2>La fórmula</h2>
+    <p>Peso = área de la sección × largo × densidad. Una barra redonda de acero de 20 mm tiene 314,16 mm² de sección, así que un metro pesa 314,16 × 1 × 7,85 / 1000 = <b>2,47 kg</b>. Una chapa de acero de 10 mm pesa 78,5 kg por metro cuadrado.</p>
+    <h2>Densidades usadas</h2>
+    <table>
+      <tr><th>Material</th><th>g/cm³</th></tr>
+      <tr><td>Acero</td><td>7,85</td></tr>
+      <tr><td>Acero inoxidable</td><td>7,93</td></tr>
+      <tr><td>Aluminio</td><td>2,70</td></tr>
+      <tr><td>Cobre</td><td>8,96</td></tr>
+      <tr><td>Latón</td><td>8,50</td></tr>
+      <tr><td>Bronce</td><td>8,80</td></tr>
+      <tr><td>Hierro fundido</td><td>7,20</td></tr>
+      <tr><td>Titanio</td><td>4,51</td></tr>
+    </table>
+    <h2>Preguntas</h2>
+    <dl>
+      <dt>¿Qué tan exacto es para tubos y ángulos?</dt><dd>Muy cercano. La calculadora usa esquinas vivas. Los tubos reales tienen esquinas redondeadas y pesan cerca de 2–4 % menos; los ángulos quedan dentro de 1–2 %. Para vigas y canales laminados con alas inclinadas, usa la tabla del fabricante.</dd>
+      <dt>¿Es gratis?</dt><dd>Sí. Sin registro, sin anuncios.</dd>
+      <dt>¿Se envían mis medidas a algún lado?</dt><dd>No. Todo funciona en tu navegador.</dd>
+      <dt>También necesito cortar las barras.</dt><dd>Usa el <a href="/es/optimizador-de-corte-lineal/">optimizador de corte lineal</a>: planifica los cortes desde barras de stock con la menor cantidad de barras, o el <a href="/es/optimizador-de-cortes/">optimizador de cortes</a> para tableros.</dd>
+    </dl>
+  </article>
+
+  <footer>Sin cookies ni seguimiento. El cálculo se hace en tu navegador; tus medidas no se envían a ningún lado.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"mm","decimalComma":true,"materials":[{"id":"steel","name":"Acero","rho":7.85},{"id":"stainless","name":"Acero inoxidable","rho":7.93},{"id":"aluminium","name":"Aluminio","rho":2.7},{"id":"copper","name":"Cobre","rho":8.96},{"id":"brass","name":"Latón","rho":8.5},{"id":"bronze","name":"Bronce","rho":8.8},{"id":"castiron","name":"Hierro fundido","rho":7.2},{"id":"titanium","name":"Titanio","rho":4.51},{"id":"zinc","name":"Zinc","rho":7.14},{"id":"lead","name":"Plomo","rho":11.34},{"id":"custom","name":"Otro (escribe la densidad)","rho":null}],"shapes":[{"id":"plate","name":"Chapa / plancha","fields":[{"k":"t","label":"Espesor"},{"k":"w","label":"Ancho"},{"k":"l","label":"Largo"}]},{"id":"round","name":"Barra redonda","fields":[{"k":"d","label":"Diámetro"}]},{"id":"square","name":"Barra cuadrada","fields":[{"k":"a","label":"Lado"}]},{"id":"flat","name":"Planchuela / platina","fields":[{"k":"w","label":"Ancho"},{"k":"t","label":"Espesor"}]},{"id":"hex","name":"Barra hexagonal","fields":[{"k":"s","label":"Entre caras"}]},{"id":"tube","name":"Tubo redondo / caño","fields":[{"k":"d","label":"Diámetro exterior"},{"k":"t","label":"Pared"}]},{"id":"rect","name":"Tubo cuadrado / rectangular","fields":[{"k":"a","label":"Lado A"},{"k":"b","label":"Lado B"},{"k":"t","label":"Pared"}],"note":"Esquinas vivas; los tubos reales con esquinas redondeadas pesan cerca de 2–4 % menos."},{"id":"angle","name":"Ángulo (L)","fields":[{"k":"a","label":"Ala A"},{"k":"b","label":"Ala B"},{"k":"t","label":"Espesor"}],"note":"Sin radios de esquina; el resultado queda dentro de 1–2 %."},{"id":"channel","name":"Canal (U)","fields":[{"k":"h","label":"Alto"},{"k":"b","label":"Ala"},{"k":"t","label":"Espesor"}],"note":"Espesor uniforme (canal plegado). Para canales laminados con alas inclinadas, usa la tabla del fabricante."}],"example":{"shape":"rect","rho":7.85,"dims":{"a":40,"b":40,"t":2},"len":6,"qty":10,"price":""},"strings":{"needDensity":"Escribe la densidad.","needSizes":"Escribe todas las medidas.","needLength":"Escribe el largo.","wallTooThick":"La pared o el espesor es demasiado grande para estas medidas.","formula":"Sección {area} × {len} × {rho} g/cm³ × {qty} pzas.","pricePerKg":"Precio por kg (opcional)","pricePerLb":"Precio por lb (opcional)","copied":"Enlace copiado"}}</script>
+<script src="/assets/calc/metal.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plano de corte grátis – Otimizador de corte de chapas de MDF e compensado | 0X Cut</title>
+<meta name="description" content="Plano de corte grátis: digite a medida da chapa e das peças e veja o plano de corte em segundos. MDF, MDP, compensado; mm, cm ou polegadas. Roda no seu navegador.">
+<link rel="canonical" href="https://0xstudioapps.github.io/pt/plano-de-corte/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/cut-list-optimizer/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/optimizador-de-cortes/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/plano-de-corte/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/sunta-mdf-kesim-plani/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/cut-list-optimizer/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Plano de corte de chapas">
+<meta property="og:description" content="Plano de corte grátis: digite a medida da chapa e das peças e veja o plano de corte em segundos. MDF, MDP, compensado; mm, cm ou polegadas. Roda no seu navegador.">
+<meta property="og:url" content="https://0xstudioapps.github.io/pt/plano-de-corte/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Plano de corte de chapas", "url": "https://0xstudioapps.github.io/pt/plano-de-corte/", "description": "Plano de corte grátis: digite a medida da chapa e das peças e veja o plano de corte em segundos. MDF, MDP, compensado; mm, cm ou polegadas. Roda no seu navegador.", "inLanguage": "pt", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Cut</span></a>
+    <nav class="langs" aria-label="Idioma"><a href="/en/cut-list-optimizer/" hreflang="en" lang="en">EN</a><a href="/es/optimizador-de-cortes/" hreflang="es" lang="es">ES</a><a href="/pt/plano-de-corte/" hreflang="pt" lang="pt" aria-current="page">PT</a><a href="/tr/sunta-mdf-kesim-plani/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Plano de corte de chapas</h1>
+  <p class="lead">Digite a medida da chapa e das peças. Veja quantas chapas você precisa e onde vai cada peça. Grátis, sem cadastro, e suas medidas não saem do seu aparelho.</p>
+
+  <section class="card" aria-labelledby="sheet-h">
+    <div class="card-title">
+      <h2 id="sheet-h">Chapa</h2>
+      <div class="seg" id="units" role="group" aria-label="Unidade"><button type="button" data-unit="mm">mm</button><button type="button" data-unit="cm">cm</button><button type="button" data-unit="in">in</button></div>
+    </div>
+    <div class="sheet-dims">
+      <label class="f"><span>Comprimento (<span data-unit-label>mm</span>)</span><input type="text" id="sl" inputmode="decimal" autocomplete="off"></label>
+      <span class="x">×</span>
+      <label class="f"><span>Largura (<span data-unit-label>mm</span>)</span><input type="text" id="sw" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    <div class="chips" id="presets" role="group" aria-label="Medidas comuns de chapa"></div>
+  </section>
+
+  <section class="card" aria-labelledby="parts-h">
+    <div class="card-title">
+      <h2 id="parts-h">Peças</h2>
+      <button type="button" class="btn ghost" id="clear" style="padding:5px 10px;font-size:13px">Limpar</button>
+    </div>
+    <div class="row head" aria-hidden="true"><span>Nome</span><span>Comprimento</span><span>Largura</span><span>Qtd.</span><span></span></div>
+    <div class="rows" id="rows"></div>
+    <div class="row-actions"><button type="button" class="btn ghost" id="add">+ Adicionar peça</button></div>
+    <p class="hint">Dica: você pode colar linhas do Excel ou de uma mensagem (nome, comprimento, largura, quantidade).</p>
+    <details class="more">
+      <summary>Serra, refilo, veio</summary>
+      <div class="opts">
+        <label class="f"><span>Espessura da serra (<span data-unit-label>mm</span>)</span><input type="text" id="kerf" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Refilo da borda (<span data-unit-label>mm</span>)</span><input type="text" id="trim" inputmode="decimal" autocomplete="off"></label>
+        <label class="check"><input type="checkbox" id="grain"><span>A chapa tem veio: cada peça mantém o comprimento no sentido do comprimento da chapa</span></label>
+      </div>
+    </details>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Plano de corte</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-sheets">–</b><span>Chapas</span></div>
+      <div class="stat"><b id="r-used">–</b><span><i class="k-used"></i>Usado</span></div>
+      <div class="stat"><b id="r-off">–</b><span><i class="k-off"></i>Sobra</span></div>
+      <div class="stat"><b id="r-waste">–</b><span><i class="k-waste"></i>Perda</span></div>
+    </div>
+    <div class="meter" id="meter" aria-hidden="true"><i class="k-used"></i><i class="k-off"></i><i class="k-waste"></i></div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Esta calculadora precisa de JavaScript.</p></noscript>
+    <div class="sheets" id="sheets"></div>
+    <div class="share"><button type="button" class="btn ghost" id="share">Compartilhar este plano</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Leve o plano para a serra</h2><p>0X Cut, app grátis para Android</p></div>
+    </div>
+    <ul><li>Cada corte na ordem da oficina, com a largura da tira para ajustar a serra</li><li>PDF em A4 ou Carta, imagens para WhatsApp, Excel e etiquetas de peças</li><li>Vários materiais num projeto, fita de borda, triângulos e círculos</li><li>Salva seus projetos e funciona sem internet</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dcut_list_pt">Baixe no Google Play</a>
+    <p class="fine">Grátis, sem conta e sem anúncios. Pro opcional: estoque de sobras, orçamentos com sua logo, etiquetas QR e o módulo de armários.</p>
+  </section>
+
+  <article>
+<h2>Como usar o plano de corte</h2>
+    <ol>
+      <li><b>Escolha a chapa.</b> Digite o comprimento e a largura ou toque numa medida comum. Escolha mm, cm ou polegadas.</li>
+      <li><b>Liste as peças.</b> Uma linha por medida de peça, com a quantidade. O nome é opcional; peças sem nome recebem as letras A, B, C.</li>
+      <li><b>Leia o plano.</b> Ele se atualiza enquanto você digita. Cada chapa é desenhada em escala com os nomes e as medidas das peças.</li>
+    </ol>
+
+    <h2>Usado, sobra e perda não são a mesma coisa</h2>
+    <p>Uma chapa 84% usada não tem 16% de perda. Parte do que sobra costuma ser uma sobra limpa para o próximo projeto: um fundo de gaveta, uma prateleira, o fundo de um armário pequeno. Esta calculadora conta como sobra as peças de pelo menos 200 × 100 mm e mostra em verde. Perda é só o que vai para o lixo: o corte da serra e as tiras pequenas demais.</p>
+    <p>Quando dois planos precisam do mesmo número de chapas, o otimizador fica com o que deixa a maior sobra.</p>
+
+    <h2>Serra, refilo e veio</h2>
+    <p><b>Espessura da serra</b>: o material que o disco transforma em pó em cada corte, normalmente 3 a 4 mm. O otimizador deixa esse espaço entre as peças, então as medidas que você digita são as que você recebe.</p>
+    <p><b>Refilo</b>: corta primeiro uma tira de cada borda da chapa. Use quando as bordas de fábrica vêm danificadas.</p>
+    <p><b>Veio</b>: em chapas com padrão de madeira, ligue o veio e cada peça mantém o comprimento no sentido da chapa. Sem veio, as peças podem girar para aproveitar melhor.</p>
+
+    <h2>Perguntas</h2>
+    <dl>
+      <dt>É grátis?</dt>
+      <dd>Sim. Sem cadastro, sem anúncios e sem limite de uso.</dd>
+      <dt>Minhas medidas são enviadas para algum lugar?</dt>
+      <dd>Não. O otimizador roda no seu navegador. O link para compartilhar leva as medidas depois do sinal #, uma parte do endereço que os navegadores não enviam aos servidores.</dd>
+      <dt>É o mesmo cálculo do app?</dt>
+      <dd>Sim. Esta página usa o mesmo otimizador de corte do app 0X Cut.</dd>
+      <dt>O que a versão web não tem?</dt>
+      <dd>A página planeja uma medida de chapa com até 300 peças. O app soma vários materiais e medidas num projeto, reaproveita sobras, dá a ordem de corte para a sua serra, PDF e etiquetas, e salva seus projetos.</dd>
+      <dt>Serve para MDF, MDP e compensado?</dt>
+      <dd>Sim, e para qualquer chapa retangular como vidro, acrílico ou ACM, desde que cada corte atravesse a peça de lado a lado, como numa esquadrejadeira ou serra de bancada.</dd>
+      <dt>Eu corto barras, não chapas.</dt>
+      <dd>Use o <a href="/pt/corte-linear/">otimizador de corte linear para barras, tubos e perfis</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Sem cookies e sem rastreamento. O cálculo roda no seu navegador; suas medidas não são enviadas para lugar nenhum.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"decimalComma":true,"unit":"mm","sheet":[2750,1850],"kerf":3.2,"presets":[{"name":"MDF","l":2750,"w":1850},{"l":2750,"w":1830},{"l":2440,"w":1220},{"l":2200,"w":1600}],"presetsIn":[{"name":"8×4 ft","l":2438.4,"w":1219.2},{"name":"10×5 ft","l":3048,"w":1524},{"name":"5×5 ft","l":1524,"w":1524}],"example":[{"name":"Lateral","l":2100,"w":560,"q":2},{"name":"Tampo/base","l":864,"w":560,"q":2},{"name":"Prateleira","l":864,"w":540,"q":3},{"name":"Porta","l":2096,"w":446,"q":2}],"strings":{"name":"Nome","length":"Comprimento","width":"Largura","qty":"Qtd.","remove":"Remover peça","pct":"{n}%","needSheet":"Digite o comprimento e a largura da chapa.","empty":"Digite pelo menos uma peça com comprimento e largura.","tooMany":"A versão web planeja até {max} peças. Para projetos maiores, use o app grátis 0X Cut.","calculating":"Calculando…","error":"Algo deu errado. Confira as medidas e tente de novo.","tooLarge":"{name} ×{n} não cabe nesta chapa.","sheetOne":"Chapa {i}","sheetRange":"Chapas {a}–{b} (×{n})","usedOf":"{p} usado","offcut":"sobra","moreSheets":"+{n} chapas (o app mostra todas)","svgLabel":"{title}: {n} peças, {p} usado","copied":"Link copiado"}}</script>
+<script src="/assets/calc/cut.js" defer></script>
+</body>
+</html>

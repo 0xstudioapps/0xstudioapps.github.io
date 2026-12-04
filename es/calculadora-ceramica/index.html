@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de cerámica y porcelanato – ¿Cuántas piezas y cajas necesito? | 0X Studio</title>
+<meta name="description" content="Calculadora de cerámica gratis: escribe la medida del ambiente y de la pieza y obtén cuántas piezas y cajas comprar, las piezas cortadas, el adhesivo y la pastina, con un dibujo de la colocación. Funciona en tu navegador.">
+<link rel="canonical" href="https://0xstudioapps.github.io/es/calculadora-ceramica/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/tile-calculator/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-ceramica/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-piso/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/fayans-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/tile-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Calculadora de cerámica y porcelanato">
+<meta property="og:description" content="Calculadora de cerámica gratis: escribe la medida del ambiente y de la pieza y obtén cuántas piezas y cajas comprar, las piezas cortadas, el adhesivo y la pastina, con un dibujo de la colocación. Funciona en tu navegador.">
+<meta property="og:url" content="https://0xstudioapps.github.io/es/calculadora-ceramica/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/layplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de cerámica y porcelanato", "url": "https://0xstudioapps.github.io/es/calculadora-ceramica/", "description": "Calculadora de cerámica gratis: escribe la medida del ambiente y de la pieza y obtén cuántas piezas y cajas comprar, las piezas cortadas, el adhesivo y la pastina, con un dibujo de la colocación. Funciona en tu navegador.", "inLanguage": "es", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Tile</span></a>
+    <nav class="langs" aria-label="Idioma"><a href="/en/tile-calculator/" hreflang="en" lang="en">EN</a><a href="/es/calculadora-ceramica/" hreflang="es" lang="es" aria-current="page">ES</a><a href="/pt/calculadora-de-piso/" hreflang="pt" lang="pt">PT</a><a href="/tr/fayans-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Calculadora de cerámica y porcelanato</h1>
+  <p class="lead">Escribe la medida del ambiente y de la pieza. Mira cuántas piezas y cajas comprar, cuáles hay que cortar y dónde va cada una. Gratis, sin registro, y tus medidas no salen de tu dispositivo.</p>
+
+  <section class="card" aria-labelledby="room-h">
+    <div class="card-title">
+      <h2 id="room-h">Ambiente (piso o pared)</h2>
+      <div class="seg" id="units" role="group" aria-label="Unidad"><button type="button" data-unit="mm">mm</button><button type="button" data-unit="cm">cm</button><button type="button" data-unit="in">in</button></div>
+    </div>
+    <div class="sheet-dims">
+      <label class="f"><span>Largo (<span data-unit-label>cm</span>)</span><input type="text" id="rl" inputmode="decimal" autocomplete="off"></label>
+      <span class="x">×</span>
+      <label class="f"><span>Ancho (<span data-unit-label>cm</span>)</span><input type="text" id="rw" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="tile-h">
+    <div class="card-title"><h2 id="tile-h">Pieza</h2></div>
+    <div class="sheet-dims">
+      <label class="f"><span>Largo (<span data-unit-label>cm</span>)</span><input type="text" id="tl" inputmode="decimal" autocomplete="off"></label>
+      <span class="x">×</span>
+      <label class="f"><span>Ancho (<span data-unit-label>cm</span>)</span><input type="text" id="tw" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    <div class="chips" id="presets" role="group" aria-label="Medidas comunes"></div>
+    <div class="opts">
+      <label class="f"><span>Colocación</span><select id="pattern"><option value="straight">Recta</option><option value="half">Trabada a 1/2</option><option value="third">Trabada a 1/3</option></select></label>
+      <label class="f"><span>Inicio</span><select id="start"><option value="auto">Automático (sin tiras finas)</option><option value="corner">Desde una esquina</option><option value="center">Desde el centro</option></select></label>
+      <label class="f"><span>Junta (mm)</span><input type="text" id="joint" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Piezas por caja</span><input type="text" id="perbox" inputmode="numeric" autocomplete="off"></label>
+      <label class="f"><span>Extra (%)</span><input type="text" id="breakage" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Resultado</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-buy">–</b><span>Piezas a comprar</span></div>
+      <div class="stat"><b id="r-boxes">–</b><span>Cajas</span></div>
+      <div class="stat"><b id="r-area">–</b><span id="r-area-l">m²</span></div>
+      <div class="stat"><b id="r-cut">–</b><span>Piezas cortadas</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Esta calculadora necesita JavaScript.</p></noscript>
+    <div class="sheets" id="plan"></div>
+    <p class="list" id="extra"></p>
+    <div class="share"><button type="button" class="btn ghost" id="share">Compartir este plan</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/layplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">0X Tile llega pronto a Android</h2><p>De los creadores de 0X Cut</p></div>
+    </div>
+    <ul><li>Ambientes en L, puertas, ventanas y platos de ducha</li><li>Cajas contando el reuso de recortes</li><li>Adhesivo, pastina y costo</li><li>Funciona sin internet y guarda tus trabajos</li></ul>
+    <a class="btn" href="https://www.instagram.com/0xstudioapps/">Síguenos para el lanzamiento</a>
+    <p class="fine">Mientras tanto, la app gratis 0X Cut hace planes de corte de melamina y MDF.</p>
+  </section>
+
+  <article>
+<h2>Cómo usar la calculadora de cerámica</h2>
+    <ol>
+      <li><b>Escribe el ambiente.</b> Largo y ancho del piso o de la pared, en cm, mm o pulgadas.</li>
+      <li><b>Escribe la pieza.</b> Su medida o toca una común; luego elige la colocación y dónde empezar.</li>
+      <li><b>Lee el resultado.</b> Piezas y cajas a comprar, las cortadas, el adhesivo y la pastina, y un dibujo de cada pieza.</li>
+    </ol>
+    <h2>Por qué da menos que área dividida por pieza</h2>
+    <p>Las piezas cortadas en una pared dejan recortes que muchas veces sirven para los cortes de la pared opuesta. La calculadora los empareja, así que compras menos piezas que con una simple división de áreas, y aun así suma tu extra por roturas.</p>
+    <h2>Colocación, inicio y extra</h2>
+    <p><b>Inicio automático</b> corre la grilla para que no quede una tira fina junto a la pared. La colocación <b>trabada</b> desplaza cada fila media pieza o un tercio. Suma cerca de 5 % de extra en colocación recta y 10 % en trabada o piezas grandes.</p>
+    <h2>Preguntas</h2>
+    <dl>
+      <dt>¿Es gratis?</dt><dd>Sí. Sin registro, sin anuncios.</dd>
+      <dt>¿Se envían mis medidas a algún lado?</dt><dd>No. Todo funciona en tu navegador.</dd>
+      <dt>Yo corto melamina, no cerámica.</dt><dd>Usa el <a href="/es/optimizador-de-cortes/">optimizador de cortes para tableros</a> o el <a href="/es/optimizador-de-corte-lineal/">optimizador de corte lineal para barras</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Sin cookies ni seguimiento. El cálculo se hace en tu navegador; tus medidas no se envían a ningún lado.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"presets":[{"l":600,"w":600},{"l":300,"w":600},{"l":600,"w":1200},{"l":450,"w":450},{"l":300,"w":300},{"l":200,"w":200}],"presetsIn":[{"l":304.8,"w":304.8},{"l":304.8,"w":609.6},{"l":609.6,"w":609.6},{"l":152.4,"w":609.6}],"example":{"room":[3600,2800],"tile":[600,600],"joint":2,"pattern":"straight","start":"auto","perBox":4,"breakage":5},"decimalComma":true,"unit":"cm","strings":{"needRoom":"Escribe el largo y el ancho del ambiente.","needTile":"Escribe el largo y el ancho de la pieza.","tooBig":"Son más de 20.000 piezas. Revisa la unidad.","error":"Algo salió mal. Revisa las medidas e inténtalo de nuevo.","notched":"(con muesca)","summary":"{full} piezas enteras y {cut} cortadas; se necesitan {need}, comprar {buy} con {b} % extra.","reuse":"Los recortes de un borde cubren los cortes del borde opuesto.","materials":"Adhesivo unos {adh} kg, pastina unos {grout} kg (estimado).","cutList":"Cortes:","planLabel":"Dibujo de la colocación","partial":"Solo se dibuja una parte de la colocación.","legendFull":"pieza entera","legendCut":"pieza cortada","copied":"Enlace copiado"}}</script>
+<script src="/assets/calc/tile.js" defer></script>
+</body>
+</html>

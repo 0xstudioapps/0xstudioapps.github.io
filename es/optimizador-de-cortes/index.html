@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Optimizador de cortes – Plan de corte gratis para melamina, MDF y tableros | 0X Cut</title>
+<meta name="description" content="Optimizador de cortes gratis: escribe la medida del tablero y de las piezas y obtén el plan de corte en segundos. Melamina, MDF, aglomerado y triplay; mm, cm o pulgadas. Funciona en tu navegador.">
+<link rel="canonical" href="https://0xstudioapps.github.io/es/optimizador-de-cortes/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/cut-list-optimizer/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/optimizador-de-cortes/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/plano-de-corte/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/sunta-mdf-kesim-plani/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/cut-list-optimizer/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Optimizador de cortes">
+<meta property="og:description" content="Optimizador de cortes gratis: escribe la medida del tablero y de las piezas y obtén el plan de corte en segundos. Melamina, MDF, aglomerado y triplay; mm, cm o pulgadas. Funciona en tu navegador.">
+<meta property="og:url" content="https://0xstudioapps.github.io/es/optimizador-de-cortes/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Optimizador de cortes", "url": "https://0xstudioapps.github.io/es/optimizador-de-cortes/", "description": "Optimizador de cortes gratis: escribe la medida del tablero y de las piezas y obtén el plan de corte en segundos. Melamina, MDF, aglomerado y triplay; mm, cm o pulgadas. Funciona en tu navegador.", "inLanguage": "es", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Cut</span></a>
+    <nav class="langs" aria-label="Idioma"><a href="/en/cut-list-optimizer/" hreflang="en" lang="en">EN</a><a href="/es/optimizador-de-cortes/" hreflang="es" lang="es" aria-current="page">ES</a><a href="/pt/plano-de-corte/" hreflang="pt" lang="pt">PT</a><a href="/tr/sunta-mdf-kesim-plani/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Optimizador de cortes</h1>
+  <p class="lead">Escribe la medida del tablero y de las piezas. Mira cuántos tableros necesitas y dónde va cada pieza. Gratis, sin registro, y tus medidas no salen de tu dispositivo.</p>
+
+  <section class="card" aria-labelledby="sheet-h">
+    <div class="card-title">
+      <h2 id="sheet-h">Tablero</h2>
+      <div class="seg" id="units" role="group" aria-label="Unidad"><button type="button" data-unit="mm">mm</button><button type="button" data-unit="cm">cm</button><button type="button" data-unit="in">in</button></div>
+    </div>
+    <div class="sheet-dims">
+      <label class="f"><span>Largo (<span data-unit-label>mm</span>)</span><input type="text" id="sl" inputmode="decimal" autocomplete="off"></label>
+      <span class="x">×</span>
+      <label class="f"><span>Ancho (<span data-unit-label>mm</span>)</span><input type="text" id="sw" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    <div class="chips" id="presets" role="group" aria-label="Medidas comunes de tablero"></div>
+  </section>
+
+  <section class="card" aria-labelledby="parts-h">
+    <div class="card-title">
+      <h2 id="parts-h">Piezas</h2>
+      <button type="button" class="btn ghost" id="clear" style="padding:5px 10px;font-size:13px">Borrar</button>
+    </div>
+    <div class="row head" aria-hidden="true"><span>Nombre</span><span>Largo</span><span>Ancho</span><span>Cant.</span><span></span></div>
+    <div class="rows" id="rows"></div>
+    <div class="row-actions"><button type="button" class="btn ghost" id="add">+ Agregar pieza</button></div>
+    <p class="hint">Consejo: puedes pegar filas de Excel o de un mensaje (nombre, largo, ancho, cantidad).</p>
+    <details class="more">
+      <summary>Disco, refilado, veta</summary>
+      <div class="opts">
+        <label class="f"><span>Espesor del disco (<span data-unit-label>mm</span>)</span><input type="text" id="kerf" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Refilado del borde (<span data-unit-label>mm</span>)</span><input type="text" id="trim" inputmode="decimal" autocomplete="off"></label>
+        <label class="check"><input type="checkbox" id="grain"><span>El tablero tiene veta: cada pieza mantiene su largo a lo largo del tablero</span></label>
+      </div>
+    </details>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Plan de corte</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-sheets">–</b><span>Tableros</span></div>
+      <div class="stat"><b id="r-used">–</b><span><i class="k-used"></i>Usado</span></div>
+      <div class="stat"><b id="r-off">–</b><span><i class="k-off"></i>Sobrante</span></div>
+      <div class="stat"><b id="r-waste">–</b><span><i class="k-waste"></i>Desperdicio</span></div>
+    </div>
+    <div class="meter" id="meter" aria-hidden="true"><i class="k-used"></i><i class="k-off"></i><i class="k-waste"></i></div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Esta calculadora necesita JavaScript.</p></noscript>
+    <div class="sheets" id="sheets"></div>
+    <div class="share"><button type="button" class="btn ghost" id="share">Compartir este plan</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Lleva el plan a la sierra</h2><p>0X Cut, app gratis para Android</p></div>
+    </div>
+    <ul><li>Cada corte en orden de taller, con el ancho de tira para tu sierra</li><li>PDF en A4 o Carta, imágenes para WhatsApp, Excel y etiquetas de piezas</li><li>Varios materiales en un trabajo, canto, triángulos y círculos</li><li>Guarda tus trabajos y funciona sin internet</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dcut_list_es">Descárgala en Google Play</a>
+    <p class="fine">Gratis, sin cuenta y sin anuncios. Pro opcional: inventario de sobrantes, presupuestos con tu logo, etiquetas QR y el módulo de muebles.</p>
+  </section>
+
+  <article>
+<h2>Cómo usar el optimizador de cortes</h2>
+    <ol>
+      <li><b>Elige el tablero.</b> Escribe su largo y ancho o toca una medida común. Elige mm, cm o pulgadas; en pulgadas puedes usar fracciones como 23 1/2.</li>
+      <li><b>Anota las piezas.</b> Una fila por medida de pieza, con la cantidad. El nombre es opcional; las piezas sin nombre reciben las letras A, B, C.</li>
+      <li><b>Lee el plan.</b> Se actualiza mientras escribes. Cada tablero se dibuja a escala con los nombres y medidas de las piezas.</li>
+    </ol>
+
+    <h2>Usado, sobrante y desperdicio no son lo mismo</h2>
+    <p>Un tablero usado al 84 % no tiene 16 % de desperdicio. Parte de lo que queda suele ser un sobrante limpio para el próximo trabajo: un fondo de cajón, una repisa, la espalda de un mueble pequeño. Esta calculadora cuenta como sobrante las piezas de al menos 200 × 100 mm y las muestra en verde. Desperdicio es solo lo que va a la basura: el corte del disco y las tiras demasiado pequeñas.</p>
+    <p>Cuando dos planes necesitan los mismos tableros, el optimizador elige el que deja el sobrante más grande.</p>
+
+    <h2>Disco, refilado y veta</h2>
+    <p><b>Espesor del disco</b>: el material que la hoja convierte en aserrín en cada corte, normalmente 3 a 4 mm. El optimizador lo deja entre las piezas, así que las medidas que escribes son las que obtienes.</p>
+    <p><b>Refilado</b>: corta primero una tira de cada borde del tablero. Úsalo cuando los bordes de fábrica vienen dañados.</p>
+    <p><b>Veta</b>: en tableros enchapados o melamina con diseño de madera, activa la veta y cada pieza mantiene su largo a lo largo del tablero. Sin veta, las piezas pueden girarse para aprovechar mejor.</p>
+
+    <h2>Preguntas</h2>
+    <dl>
+      <dt>¿Es gratis?</dt>
+      <dd>Sí. Sin registro, sin anuncios y sin límite de uso.</dd>
+      <dt>¿Se envían mis medidas a algún lado?</dt>
+      <dd>No. El optimizador funciona en tu navegador. El enlace para compartir lleva las medidas después del signo #, una parte de la dirección que los navegadores no envían a los servidores.</dd>
+      <dt>¿Es el mismo cálculo que la app?</dt>
+      <dd>Sí. Esta página usa el mismo optimizador de cortes que la app 0X Cut.</dd>
+      <dt>¿Qué no tiene la versión web?</dt>
+      <dd>La página planifica una medida de tablero con hasta 300 piezas. La app suma varios materiales y medidas en un trabajo, reutiliza sobrantes, da el orden de corte para tu sierra, PDF y etiquetas, y guarda tus trabajos.</dd>
+      <dt>¿Sirve para melamina, MDF y aglomerado?</dt>
+      <dd>Sí, y para cualquier tablero rectangular como vidrio, acrílico o aluminio compuesto, siempre que cada corte atraviese la pieza de lado a lado, como en una escuadradora o una sierra de mesa.</dd>
+      <dt>Yo corto barras, no tableros.</dt>
+      <dd>Usa el <a href="/es/optimizador-de-corte-lineal/">optimizador de corte lineal para barras, tubos y perfiles</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Sin cookies ni seguimiento. El cálculo se hace en tu navegador; tus medidas no se envían a ningún lado.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"decimalComma":true,"unit":"mm","sheet":[2440,1830],"kerf":3.2,"presets":[{"name":"Melamina","l":2440,"w":1830},{"l":2440,"w":1220},{"l":2750,"w":1830},{"l":2850,"w":2100}],"presetsIn":[{"name":"8×4 ft","l":2438.4,"w":1219.2},{"name":"10×5 ft","l":3048,"w":1524},{"name":"5×5 ft","l":1524,"w":1524}],"example":[{"name":"Lateral","l":2100,"w":560,"q":2},{"name":"Techo/piso","l":864,"w":560,"q":2},{"name":"Repisa","l":864,"w":540,"q":3},{"name":"Puerta","l":2096,"w":446,"q":2}],"strings":{"name":"Nombre","length":"Largo","width":"Ancho","qty":"Cant.","remove":"Quitar pieza","pct":"{n} %","needSheet":"Escribe el largo y el ancho del tablero.","empty":"Escribe al menos una pieza con largo y ancho.","tooMany":"La versión web planifica hasta {max} piezas. Para trabajos más grandes, usa la app gratis 0X Cut.","calculating":"Calculando…","error":"Algo salió mal. Revisa las medidas e inténtalo de nuevo.","tooLarge":"{name} ×{n} no entra en este tablero.","sheetOne":"Tablero {i}","sheetRange":"Tableros {a}–{b} (×{n})","usedOf":"{p} usado","offcut":"sobrante","moreSheets":"+{n} tableros más (la app los muestra todos)","svgLabel":"{title}: {n} piezas, {p} usado","copied":"Enlace copiado"}}</script>
+<script src="/assets/calc/cut.js" defer></script>
+</body>
+</html>

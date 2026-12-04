@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de piso e porcelanato – Quantas peças e caixas comprar? | 0X Studio</title>
+<meta name="description" content="Calculadora de piso grátis: digite a medida do ambiente e da peça e veja quantas peças e caixas comprar, as peças cortadas, a argamassa e o rejunte, com um desenho da paginação. Roda no seu navegador.">
+<link rel="canonical" href="https://0xstudioapps.github.io/pt/calculadora-de-piso/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/tile-calculator/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-ceramica/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-piso/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/fayans-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/tile-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Calculadora de piso e revestimento">
+<meta property="og:description" content="Calculadora de piso grátis: digite a medida do ambiente e da peça e veja quantas peças e caixas comprar, as peças cortadas, a argamassa e o rejunte, com um desenho da paginação. Roda no seu navegador.">
+<meta property="og:url" content="https://0xstudioapps.github.io/pt/calculadora-de-piso/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/layplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de piso e revestimento", "url": "https://0xstudioapps.github.io/pt/calculadora-de-piso/", "description": "Calculadora de piso grátis: digite a medida do ambiente e da peça e veja quantas peças e caixas comprar, as peças cortadas, a argamassa e o rejunte, com um desenho da paginação. Roda no seu navegador.", "inLanguage": "pt", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Tile</span></a>
+    <nav class="langs" aria-label="Idioma"><a href="/en/tile-calculator/" hreflang="en" lang="en">EN</a><a href="/es/calculadora-ceramica/" hreflang="es" lang="es">ES</a><a href="/pt/calculadora-de-piso/" hreflang="pt" lang="pt" aria-current="page">PT</a><a href="/tr/fayans-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Calculadora de piso e revestimento</h1>
+  <p class="lead">Digite a medida do ambiente e da peça. Veja quantas peças e caixas comprar, quais precisam de corte e onde vai cada uma. Grátis, sem cadastro, e suas medidas não saem do seu aparelho.</p>
+
+  <section class="card" aria-labelledby="room-h">
+    <div class="card-title">
+      <h2 id="room-h">Ambiente (piso ou parede)</h2>
+      <div class="seg" id="units" role="group" aria-label="Unidade"><button type="button" data-unit="mm">mm</button><button type="button" data-unit="cm">cm</button><button type="button" data-unit="in">in</button></div>
+    </div>
+    <div class="sheet-dims">
+      <label class="f"><span>Comprimento (<span data-unit-label>cm</span>)</span><input type="text" id="rl" inputmode="decimal" autocomplete="off"></label>
+      <span class="x">×</span>
+      <label class="f"><span>Largura (<span data-unit-label>cm</span>)</span><input type="text" id="rw" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="tile-h">
+    <div class="card-title"><h2 id="tile-h">Peça</h2></div>
+    <div class="sheet-dims">
+      <label class="f"><span>Comprimento (<span data-unit-label>cm</span>)</span><input type="text" id="tl" inputmode="decimal" autocomplete="off"></label>
+      <span class="x">×</span>
+      <label class="f"><span>Largura (<span data-unit-label>cm</span>)</span><input type="text" id="tw" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    <div class="chips" id="presets" role="group" aria-label="Medidas comuns"></div>
+    <div class="opts">
+      <label class="f"><span>Paginação</span><select id="pattern"><option value="straight">Reta</option><option value="half">Amarração 1/2</option><option value="third">Amarração 1/3</option></select></label>
+      <label class="f"><span>Início</span><select id="start"><option value="auto">Automático (sem tiras finas)</option><option value="corner">De um canto</option><option value="center">Do centro</option></select></label>
+      <label class="f"><span>Junta (mm)</span><input type="text" id="joint" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Peças por caixa</span><input type="text" id="perbox" inputmode="numeric" autocomplete="off"></label>
+      <label class="f"><span>Extra (%)</span><input type="text" id="breakage" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Resultado</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-buy">–</b><span>Peças a comprar</span></div>
+      <div class="stat"><b id="r-boxes">–</b><span>Caixas</span></div>
+      <div class="stat"><b id="r-area">–</b><span id="r-area-l">m²</span></div>
+      <div class="stat"><b id="r-cut">–</b><span>Peças cortadas</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Esta calculadora precisa de JavaScript.</p></noscript>
+    <div class="sheets" id="plan"></div>
+    <p class="list" id="extra"></p>
+    <div class="share"><button type="button" class="btn ghost" id="share">Compartilhar este plano</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/layplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">0X Tile chega em breve ao Android</h2><p>Dos criadores do 0X Cut</p></div>
+    </div>
+    <ul><li>Ambientes em L, portas, janelas e boxes</li><li>Caixas contando o reaproveitamento de recortes</li><li>Argamassa, rejunte e custo</li><li>Funciona sem internet e salva seus projetos</li></ul>
+    <a class="btn" href="https://www.instagram.com/0xstudioapps/">Siga para saber do lançamento</a>
+    <p class="fine">Enquanto isso, o app grátis 0X Cut faz planos de corte de MDF e compensado.</p>
+  </section>
+
+  <article>
+<h2>Como usar a calculadora de piso</h2>
+    <ol>
+      <li><b>Digite o ambiente.</b> Comprimento e largura do piso ou da parede, em cm, mm ou polegadas.</li>
+      <li><b>Digite a peça.</b> A medida ou toque numa comum; depois escolha a paginação e onde começar.</li>
+      <li><b>Leia o resultado.</b> Peças e caixas a comprar, as cortadas, a argamassa e o rejunte, e um desenho de cada peça.</li>
+    </ol>
+    <h2>Por que dá menos que área dividida por peça</h2>
+    <p>As peças cortadas numa parede deixam recortes que muitas vezes servem para os cortes da parede oposta. A calculadora junta esses pares, então você compra menos peças do que numa simples divisão de áreas, e ainda soma o seu extra para quebras.</p>
+    <h2>Paginação, início e extra</h2>
+    <p><b>Início automático</b> desloca a grade para não sobrar tira fina junto à parede. A paginação em <b>amarração</b> desloca cada fileira meia peça ou um terço. Some cerca de 5% de extra na paginação reta e 10% na amarração ou em peças grandes.</p>
+    <h2>Perguntas</h2>
+    <dl>
+      <dt>É grátis?</dt><dd>Sim. Sem cadastro, sem anúncios.</dd>
+      <dt>Minhas medidas são enviadas para algum lugar?</dt><dd>Não. Tudo roda no seu navegador.</dd>
+      <dt>Eu corto MDF, não piso.</dt><dd>Use o <a href="/pt/plano-de-corte/">plano de corte de chapas</a> ou o <a href="/pt/corte-linear/">otimizador de corte linear para barras</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Sem cookies e sem rastreamento. O cálculo roda no seu navegador; suas medidas não são enviadas para lugar nenhum.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"presets":[{"l":600,"w":600},{"l":300,"w":600},{"l":600,"w":1200},{"l":450,"w":450},{"l":300,"w":300},{"l":200,"w":200}],"presetsIn":[{"l":304.8,"w":304.8},{"l":304.8,"w":609.6},{"l":609.6,"w":609.6},{"l":152.4,"w":609.6}],"example":{"room":[3600,2800],"tile":[600,600],"joint":2,"pattern":"straight","start":"auto","perBox":4,"breakage":5},"decimalComma":true,"unit":"cm","strings":{"needRoom":"Digite o comprimento e a largura do ambiente.","needTile":"Digite o comprimento e a largura da peça.","tooBig":"São mais de 20.000 peças. Confira a unidade.","error":"Algo deu errado. Confira as medidas e tente de novo.","notched":"(com recorte)","summary":"{full} peças inteiras e {cut} cortadas; precisa de {need}, comprar {buy} com {b}% extra.","reuse":"Os recortes de uma borda cobrem os cortes da borda oposta.","materials":"Argamassa cerca de {adh} kg, rejunte cerca de {grout} kg (estimativa).","cutList":"Cortes:","planLabel":"Desenho da paginação","partial":"Só uma parte da paginação é desenhada.","legendFull":"peça inteira","legendCut":"peça cortada","copied":"Link copiado"}}</script>
+<script src="/assets/calc/tile.js" defer></script>
+</body>
+</html>
