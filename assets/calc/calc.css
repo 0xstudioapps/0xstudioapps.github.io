@@ -96,6 +96,7 @@ details.more summary { cursor: pointer; color: var(--muted); font-size: 14px; }
 .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
 .stat { display: flex; flex-direction: column; }
 .stat b { font-size: 24px; line-height: 1.15; font-variant-numeric: tabular-nums; }
+.stats.six { grid-template-columns: repeat(3, 1fr); }
 .stat span { font-size: 12px; color: var(--muted); display: flex; align-items: center; gap: 5px; }
 .stat i { width: 9px; height: 9px; border-radius: 2px; display: inline-block; flex: none; }
 .k-used { background: var(--accent); }
@@ -144,7 +145,7 @@ footer a { color: var(--ink); }
 
 @media (max-width: 520px) {
   h1 { font-size: 24px; }
-  .stats { grid-template-columns: repeat(2, 1fr); row-gap: 10px; }
+  .stats, .stats.six { grid-template-columns: repeat(2, 1fr); row-gap: 10px; }
   .opts { grid-template-columns: 1fr; }
   .row { grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr) minmax(0, 1fr) minmax(0, .62fr) 30px; gap: 4px; }
   .del { width: 30px; }
@@ -169,3 +170,5 @@ figure.bar svg { display: block; width: 100%; height: auto; }
 /* Sağdan sola diller (ar): çizimler ve ölçüler soldan sağa kalır */
 svg { direction: ltr; }
 [dir=rtl] input { unicode-bidi: plaintext; }
+/* Sonuç rakamları birimiyle soldan sağa okunur ("1.26 m³", "m³ 1.26" değil), hücrede sağa yaslı. */
+[dir=rtl] .stat b { direction: ltr; unicode-bidi: isolate; text-align: right; }

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concrete Calculator – Volume, Cement Bags, Sand and Gravel for Slabs, Footings and Columns | 0X Studio</title>
+<meta name="description" content="Free concrete calculator: slab, footing, beam, wall or round column. Volume in m³ or cubic yards with waste, cement bags, sand, gravel and water for 1:2:4 and other mixes, plus cost. Runs in your browser.">
+<link rel="canonical" href="https://0xstudioapps.github.io/en/concrete-calculator/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/concrete-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/concrete-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/betonrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-concreto/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-beton/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/concrete-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-concreto/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-betona/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/beton-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/concrete-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Concrete Calculator">
+<meta property="og:description" content="Free concrete calculator: slab, footing, beam, wall or round column. Volume in m³ or cubic yards with waste, cement bags, sand, gravel and water for 1:2:4 and other mixes, plus cost. Runs in your browser.">
+<meta property="og:url" content="https://0xstudioapps.github.io/en/concrete-calculator/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Concrete Calculator", "url": "https://0xstudioapps.github.io/en/concrete-calculator/", "description": "Free concrete calculator: slab, footing, beam, wall or round column. Volume in m³ or cubic yards with waste, cement bags, sand, gravel and water for 1:2:4 and other mixes, plus cost. Runs in your browser.", "inLanguage": "en", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Language"><a href="/en/concrete-calculator/" hreflang="en" lang="en" aria-current="page">EN</a><a href="/ar/concrete-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/betonrechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-concreto/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-beton/" hreflang="fr" lang="fr">FR</a><a href="/hi/concrete-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-concreto/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-betona/" hreflang="ru" lang="ru">RU</a><a href="/tr/beton-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Concrete Calculator</h1>
+  <p class="lead">Pick the shape, type the sizes and see how much concrete you need, with waste included. Choose a mix to get cement bags, sand, gravel and water. Free, no sign-up, and your sizes never leave your device.</p>
+
+  <section class="card" aria-labelledby="shape-h">
+    <div class="card-title">
+      <h2 id="shape-h">Shape and size</h2>
+      <div class="seg" id="units" role="group" aria-label="Unit"><button type="button" data-unit="m">m · kg</button><button type="button" data-unit="ft">ft · lb</button></div>
+    </div>
+    <div class="chips" id="shapes" role="group" aria-label="Shape and size"></div>
+    <div class="opts" id="dims"></div>
+    <div class="opts">
+      <label class="f"><span>Quantity</span><input type="text" id="qty" inputmode="numeric" autocomplete="off"></label>
+      <label class="f"><span>Waste (%)</span><input type="text" id="waste" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="mix-h">
+    <div class="card-title"><h2 id="mix-h">Mix and cost</h2></div>
+    <div class="opts">
+      <label class="f"><span>Mix (cement : sand : gravel)</span><select id="mix"></select></label>
+      <label class="f"><span>Cement bag</span><select id="bag"></select></label>
+      <label class="f"><span id="price-l">Price per m³ (optional)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Materials</h2></div>
+    <div class="stats six" aria-live="polite">
+      <div class="stat"><b id="r-vol">–</b><span id="r-vol-l">m³</span></div>
+      <div class="stat"><b id="r-cem">–</b><span id="r-cem-l">Cement bags</span></div>
+      <div class="stat"><b id="r-sand">–</b><span>Sand</span></div>
+      <div class="stat"><b id="r-gravel">–</b><span>Gravel</span></div>
+      <div class="stat"><b id="r-water">–</b><span id="r-water-l">L</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Cost</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">This calculator needs JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Share this calculation</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Cutting rebar or formwork plywood?</h2><p>0X Cut, a free app for Android</p></div>
+    </div>
+    <ul><li>Rebar cut list from 12 m (40 ft) bars, fewest bars to buy</li><li>Formwork plywood cut plans on 2440 × 1220 or 8 × 4 sheets</li><li>Saw kerf, offcuts and step-by-step cutting</li><li>Works offline</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dconcrete_en">Get it on Google Play</a>
+    <p class="fine">Free, no account, no ads. Optional Pro adds offcut inventory, quotes with your logo, QR labels and the cabinet module.</p>
+  </section>
+
+  <article>
+<h2>How to use the concrete calculator</h2>
+    <ol>
+      <li><b>Pick the shape.</b> A slab or floor, a beam, footing or wall, or a round column.</li>
+      <li><b>Type the sizes and the quantity.</b> Length in meters, thickness, width and diameter in centimeters (feet and inches in ft mode). Keep 5–10% for waste.</li>
+      <li><b>Pick the mix and the bag size.</b> You get the concrete volume, cement bags, sand, gravel and water, and the cost if you enter a price per m³.</li>
+    </ol>
+    <h2>The formula, with an example</h2>
+    <p>Volume = length × width × thickness. A 4 m × 3 m slab, 10 cm thick, is 1.20 m³; with 5% waste, <b>1.26 m³</b>. For a site mix the dry materials take about 1.54 times the wet volume. With a 1:2:4 mix that is 399 kg of cement (<b>8 bags of 50 kg</b>), 0.55 m³ of sand (0.89 t), 1.11 m³ of gravel (1.66 t) and about 200 liters of water.</p>
+    <h2>Materials for 1 m³ of concrete</h2>
+    <table>
+      <tr><th>Mix</th><th>Cement, kg</th><th>Bags (50 kg)</th><th>Sand, m³</th><th>Gravel, m³</th></tr>
+      <tr><td>1:3:6 (≈ C10)</td><td>222</td><td>4.4</td><td>0.46</td><td>0.92</td></tr>
+      <tr><td>1:2:4 (≈ C15)</td><td>317</td><td>6.3</td><td>0.44</td><td>0.88</td></tr>
+      <tr><td>1:1.5:3 (≈ C20)</td><td>403</td><td>8.1</td><td>0.42</td><td>0.84</td></tr>
+      <tr><td>1:1:2 (≈ C25)</td><td>554</td><td>11.1</td><td>0.39</td><td>0.77</td></tr>
+    </table>
+    <p>Nominal volume mixes for site work. For structural concrete follow the engineer's mix design or order ready-mix of the specified strength.</p>
+    <h2>Questions</h2>
+    <dl>
+      <dt>How much waste should I add?</dt><dd>5% for slabs on a flat base, up to 10% for footings in soil or uneven ground.</dd>
+      <dt>Can I use 25 kg or 94 lb bags?</dt><dd>Yes. Pick the bag size; in ft mode the calculator also shows 80 lb and 60 lb pre-mixed bags.</dd>
+      <dt>Is it free?</dt><dd>Yes. No sign-up, no ads, and your sizes stay in your browser.</dd>
+      <dt>I also need the rebar.</dt><dd>Use the <a href="/en/metal-weight-calculator/#u=mm&amp;m=steel&amp;r=7.85&amp;s=round&amp;v=12&amp;l=12&amp;q=1">metal weight calculator</a> for rebar weight and the <a href="/en/linear-cut-optimizer/">linear cut optimizer</a> to cut it from 12 m bars.</dd>
+    </dl>
+  </article>
+
+  <footer>No cookies, no tracking. The calculation runs in your browser; your sizes are not sent anywhere.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"m","decimalComma":false,"shapes":[{"id":"slab","name":"Slab / floor","fields":[{"k":"l","label":"Length"},{"k":"w","label":"Width"},{"k":"t","label":"Thickness","small":true}]},{"id":"rect","name":"Beam, footing or wall","fields":[{"k":"l","label":"Length"},{"k":"w","label":"Width","small":true},{"k":"h","label":"Height","small":true}]},{"id":"round","name":"Round column","fields":[{"k":"d","label":"Diameter","small":true},{"k":"h","label":"Height"}]}],"mixes":[{"id":"m10","name":"1:3:6 (≈ C10)","c":1,"s":3,"g":6},{"id":"m15","name":"1:2:4 (≈ C15)","c":1,"s":2,"g":4},{"id":"m20","name":"1:1.5:3 (≈ C20)","c":1,"s":1.5,"g":3},{"id":"m25","name":"1:1:2 (≈ C25)","c":1,"s":1,"g":2}],"bags":[25,35,40,42.5,50],"example":{"shape":"slab","dims":{"l":4,"w":3,"t":10},"qty":1,"waste":5,"mix":"m15","bag":50,"price":""},"strings":{"needSizes":"Enter all sizes.","thickWarn":"Check the thickness: it is entered in cm (inches in ft mode).","formula":"Net {net} for {qty} pcs, plus {waste}% waste. Mix {mix}; dry volume = wet × 1.54.","premix":"Pre-mixed bags: {b80} × 80 lb or {b60} × 60 lb.","pricePerM3":"Price per m³ (optional)","pricePerYd3":"Price per cubic yard (optional)","volumeM3":"Concrete, m³","volumeYd3":"Concrete, cubic yards","waterL":"Water, liters","waterGal":"Water, gallons","cementBags":"Cement bags ({size})","copied":"Link copied"},"imperialExample":{"shape":"slab","dims":{"l":12,"w":10,"t":4},"qty":1,"waste":5,"mix":"m15","bag":94,"price":""}}</script>
+<script src="/assets/calc/concrete.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de concreto – m³, bultos de cemento, arena y grava para losas, zapatas y columnas | 0X Studio</title>
+<meta name="description" content="Calculadora de concreto (hormigón) gratis: losa, zapata, viga, muro o columna redonda. Volumen en m³ con desperdicio, bultos de cemento, arena, grava y agua para 1:2:4 y otras mezclas, y el costo. Funciona en tu navegador.">
+<link rel="canonical" href="https://0xstudioapps.github.io/es/calculadora-de-concreto/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/concrete-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/concrete-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/betonrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-concreto/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-beton/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/concrete-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-concreto/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-betona/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/beton-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/concrete-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Calculadora de concreto">
+<meta property="og:description" content="Calculadora de concreto (hormigón) gratis: losa, zapata, viga, muro o columna redonda. Volumen en m³ con desperdicio, bultos de cemento, arena, grava y agua para 1:2:4 y otras mezclas, y el costo. Funciona en tu navegador.">
+<meta property="og:url" content="https://0xstudioapps.github.io/es/calculadora-de-concreto/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de concreto", "url": "https://0xstudioapps.github.io/es/calculadora-de-concreto/", "description": "Calculadora de concreto (hormigón) gratis: losa, zapata, viga, muro o columna redonda. Volumen en m³ con desperdicio, bultos de cemento, arena, grava y agua para 1:2:4 y otras mezclas, y el costo. Funciona en tu navegador.", "inLanguage": "es", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Idioma"><a href="/en/concrete-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/concrete-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/betonrechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-concreto/" hreflang="es" lang="es" aria-current="page">ES</a><a href="/fr/calcul-beton/" hreflang="fr" lang="fr">FR</a><a href="/hi/concrete-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-concreto/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-betona/" hreflang="ru" lang="ru">RU</a><a href="/tr/beton-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Calculadora de concreto</h1>
+  <p class="lead">Elige la forma, escribe las medidas y mira cuánto concreto necesitas, con el desperdicio incluido. Elige la mezcla y obtén bultos de cemento, arena, grava y agua. Gratis, sin registro, y tus medidas no salen de tu dispositivo.</p>
+
+  <section class="card" aria-labelledby="shape-h">
+    <div class="card-title">
+      <h2 id="shape-h">Forma y medidas</h2>
+      <div class="seg" id="units" role="group" aria-label="Unidad"><button type="button" data-unit="m">m · kg</button><button type="button" data-unit="ft">ft · lb</button></div>
+    </div>
+    <div class="chips" id="shapes" role="group" aria-label="Forma y medidas"></div>
+    <div class="opts" id="dims"></div>
+    <div class="opts">
+      <label class="f"><span>Cantidad</span><input type="text" id="qty" inputmode="numeric" autocomplete="off"></label>
+      <label class="f"><span>Desperdicio (%)</span><input type="text" id="waste" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="mix-h">
+    <div class="card-title"><h2 id="mix-h">Mezcla y costo</h2></div>
+    <div class="opts">
+      <label class="f"><span>Mezcla (cemento : arena : grava)</span><select id="mix"></select></label>
+      <label class="f"><span>Bulto de cemento</span><select id="bag"></select></label>
+      <label class="f"><span id="price-l">Precio por m³ (opcional)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Materiales</h2></div>
+    <div class="stats six" aria-live="polite">
+      <div class="stat"><b id="r-vol">–</b><span id="r-vol-l">m³</span></div>
+      <div class="stat"><b id="r-cem">–</b><span id="r-cem-l">Bultos de cemento</span></div>
+      <div class="stat"><b id="r-sand">–</b><span>Arena</span></div>
+      <div class="stat"><b id="r-gravel">–</b><span>Grava</span></div>
+      <div class="stat"><b id="r-water">–</b><span id="r-water-l">L</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Costo</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Esta calculadora necesita JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Compartir este cálculo</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">¿Cortas varilla o triplay para cimbra?</h2><p>0X Cut, una app gratis para Android</p></div>
+    </div>
+    <ul><li>Lista de corte de varilla de 12 m, con el menor número de varillas</li><li>Planes de corte de triplay para cimbra en hojas de 2440 × 1220</li><li>Ancho de sierra, sobrantes y corte paso a paso</li><li>Funciona sin internet</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dconcrete_es">Descárgala en Google Play</a>
+    <p class="fine">Gratis, sin cuenta, sin anuncios. Pro opcional: inventario de sobrantes, cotizaciones con tu logo, etiquetas QR y módulo de muebles.</p>
+  </section>
+
+  <article>
+<h2>Cómo usar la calculadora de concreto</h2>
+    <ol>
+      <li><b>Elige la forma.</b> Losa o piso, viga, zapata o muro, o columna redonda.</li>
+      <li><b>Escribe las medidas y la cantidad.</b> Largo en metros; espesor, ancho y diámetro en centímetros. Deja un 5–10% de desperdicio.</li>
+      <li><b>Elige la mezcla y el tamaño del bulto.</b> Obtienes el volumen, los bultos de cemento, la arena, la grava y el agua, y el costo si escribes el precio por m³.</li>
+    </ol>
+    <h2>La fórmula, con un ejemplo</h2>
+    <p>Volumen = largo × ancho × espesor. Una losa de 4 m × 3 m y 10 cm de espesor son 1,20 m³; con 5% de desperdicio, <b>1,26 m³</b>. En una mezcla hecha en obra, los materiales secos ocupan unas 1,54 veces el volumen húmedo. Con mezcla 1:2:4 son 399 kg de cemento (<b>8 bultos de 50 kg</b>), 0,55 m³ de arena (0,89 t), 1,11 m³ de grava (1,66 t) y unos 200 litros de agua.</p>
+    <h2>Materiales para 1 m³ de concreto</h2>
+    <table>
+      <tr><th>Mezcla</th><th>Cemento, kg</th><th>Bultos (50 kg)</th><th>Arena, m³</th><th>Grava, m³</th></tr>
+      <tr><td>1:3:6 (≈ C10)</td><td>222</td><td>4,4</td><td>0,46</td><td>0,92</td></tr>
+      <tr><td>1:2:4 (≈ C15)</td><td>317</td><td>6,3</td><td>0,44</td><td>0,88</td></tr>
+      <tr><td>1:1,5:3 (≈ C20)</td><td>403</td><td>8,1</td><td>0,42</td><td>0,84</td></tr>
+      <tr><td>1:1:2 (≈ C25)</td><td>554</td><td>11,1</td><td>0,39</td><td>0,77</td></tr>
+    </table>
+    <p>Mezclas por volumen para obra. Para concreto estructural sigue el diseño de mezcla del ingeniero o pide concreto premezclado de la resistencia indicada.</p>
+    <h2>Preguntas</h2>
+    <dl>
+      <dt>¿Cuánto desperdicio debo sumar?</dt><dd>5% en losas sobre base plana; hasta 10% en zapatas en tierra o terreno irregular.</dd>
+      <dt>¿Sirve para hormigón?</dt><dd>Sí, es lo mismo: concreto en México y Latinoamérica, hormigón en España, Argentina y Chile.</dd>
+      <dt>¿Es gratis?</dt><dd>Sí. Sin registro ni anuncios, y tus medidas se quedan en tu navegador.</dd>
+      <dt>También necesito la varilla.</dt><dd>Usa la <a href="/es/calculadora-peso-metal/">calculadora de peso de metales</a> para el peso y el <a href="/es/optimizador-de-corte-lineal/">optimizador de corte lineal</a> para cortarla de varillas de 12 m.</dd>
+    </dl>
+  </article>
+
+  <footer>Sin cookies ni rastreo. El cálculo se hace en tu navegador; tus medidas no se envían a ningún sitio.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"m","decimalComma":true,"shapes":[{"id":"slab","name":"Losa / piso","fields":[{"k":"l","label":"Largo"},{"k":"w","label":"Ancho"},{"k":"t","label":"Espesor","small":true}]},{"id":"rect","name":"Viga, zapata o muro","fields":[{"k":"l","label":"Largo"},{"k":"w","label":"Ancho","small":true},{"k":"h","label":"Alto","small":true}]},{"id":"round","name":"Columna redonda","fields":[{"k":"d","label":"Diámetro","small":true},{"k":"h","label":"Alto"}]}],"mixes":[{"id":"m10","name":"1:3:6 (≈ C10)","c":1,"s":3,"g":6},{"id":"m15","name":"1:2:4 (≈ C15)","c":1,"s":2,"g":4},{"id":"m20","name":"1:1,5:3 (≈ C20)","c":1,"s":1.5,"g":3},{"id":"m25","name":"1:1:2 (≈ C25)","c":1,"s":1,"g":2}],"bags":[25,35,40,42.5,50],"example":{"shape":"slab","dims":{"l":4,"w":3,"t":10},"qty":1,"waste":5,"mix":"m15","bag":50,"price":""},"strings":{"needSizes":"Escribe todas las medidas.","thickWarn":"Revisa el espesor: se escribe en centímetros (pulgadas en modo ft).","formula":"Neto {net} para {qty} pzas, más {waste}% de desperdicio. Mezcla {mix}; volumen seco = húmedo × 1,54.","premix":"Bultos premezclados: {b80} × 80 lb o {b60} × 60 lb.","pricePerM3":"Precio por m³ (opcional)","pricePerYd3":"Precio por yarda³ (opcional)","volumeM3":"Concreto, m³","volumeYd3":"Concreto, yardas³","waterL":"Agua, litros","waterGal":"Agua, galones","cementBags":"Bultos de cemento ({size})","copied":"Enlace copiado"}}</script>
+<script src="/assets/calc/concrete.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

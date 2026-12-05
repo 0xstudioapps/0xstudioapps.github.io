@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beton Hesaplama – Döşeme, Temel, Kiriş ve Kolon İçin m³, Çimento Torbası, Kum, Çakıl | 0X Studio</title>
+<meta name="description" content="Ücretsiz beton hesaplama: döşeme, temel, kiriş, perde ya da yuvarlak kolon. Fire dahil m³, 1:2:4 ve diğer karışımlara göre çimento torbası, kum, çakıl ve su, isterseniz maliyet. Tarayıcıda çalışır.">
+<link rel="canonical" href="https://0xstudioapps.github.io/tr/beton-hesaplama/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/concrete-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/concrete-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/betonrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-concreto/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-beton/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/concrete-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-concreto/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-betona/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/beton-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/concrete-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Beton Hesaplama">
+<meta property="og:description" content="Ücretsiz beton hesaplama: döşeme, temel, kiriş, perde ya da yuvarlak kolon. Fire dahil m³, 1:2:4 ve diğer karışımlara göre çimento torbası, kum, çakıl ve su, isterseniz maliyet. Tarayıcıda çalışır.">
+<meta property="og:url" content="https://0xstudioapps.github.io/tr/beton-hesaplama/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Beton Hesaplama", "url": "https://0xstudioapps.github.io/tr/beton-hesaplama/", "description": "Ücretsiz beton hesaplama: döşeme, temel, kiriş, perde ya da yuvarlak kolon. Fire dahil m³, 1:2:4 ve diğer karışımlara göre çimento torbası, kum, çakıl ve su, isterseniz maliyet. Tarayıcıda çalışır.", "inLanguage": "tr", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Dil"><a href="/en/concrete-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/concrete-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/betonrechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-concreto/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-beton/" hreflang="fr" lang="fr">FR</a><a href="/hi/concrete-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-concreto/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-betona/" hreflang="ru" lang="ru">RU</a><a href="/tr/beton-hesaplama/" hreflang="tr" lang="tr" aria-current="page">TR</a></nav>
+  </header>
+
+  <h1>Beton Hesaplama</h1>
+  <p class="lead">Biçimi seçin, ölçüleri yazın; fire dahil kaç m³ beton gerektiğini görün. Karışımı seçince çimento torbası, kum, çakıl ve su da çıkar. Ücretsiz, üyelik yok, ölçüleriniz cihazınızdan çıkmaz.</p>
+
+  <section class="card" aria-labelledby="shape-h">
+    <div class="card-title">
+      <h2 id="shape-h">Biçim ve ölçüler</h2>
+      <div class="seg" id="units" role="group" aria-label="Birim"><button type="button" data-unit="m">m · kg</button><button type="button" data-unit="ft">ft · lb</button></div>
+    </div>
+    <div class="chips" id="shapes" role="group" aria-label="Biçim ve ölçüler"></div>
+    <div class="opts" id="dims"></div>
+    <div class="opts">
+      <label class="f"><span>Adet</span><input type="text" id="qty" inputmode="numeric" autocomplete="off"></label>
+      <label class="f"><span>Fire (%)</span><input type="text" id="waste" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="mix-h">
+    <div class="card-title"><h2 id="mix-h">Karışım ve maliyet</h2></div>
+    <div class="opts">
+      <label class="f"><span>Karışım (çimento : kum : çakıl)</span><select id="mix"></select></label>
+      <label class="f"><span>Çimento torbası</span><select id="bag"></select></label>
+      <label class="f"><span id="price-l">m³ fiyatı (isteğe bağlı)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Malzeme</h2></div>
+    <div class="stats six" aria-live="polite">
+      <div class="stat"><b id="r-vol">–</b><span id="r-vol-l">m³</span></div>
+      <div class="stat"><b id="r-cem">–</b><span id="r-cem-l">Çimento torbası</span></div>
+      <div class="stat"><b id="r-sand">–</b><span>Kum</span></div>
+      <div class="stat"><b id="r-gravel">–</b><span>Çakıl</span></div>
+      <div class="stat"><b id="r-water">–</b><span id="r-water-l">L</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Maliyet</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Bu hesaplayıcı JavaScript ister.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Bu hesabı paylaş</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">İnşaat demiri ya da kalıp kontrplağı mı kesiyorsunuz?</h2><p>0X Cut, Android için ücretsiz uygulama</p></div>
+    </div>
+    <ul><li>12 metrelik demirden kesim listesi, en az demirle</li><li>2440 × 1220 levhada kalıp kontrplağı kesim planı</li><li>Testere payı, artık parçalar ve adım adım kesim</li><li>İnternetsiz çalışır</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dconcrete_tr">Google Play&#x27;den indirin</a>
+    <p class="fine">Ücretsiz, hesap yok, reklam yok. İsteğe bağlı Pro: artık parça stoğu, logolu teklif, QR etiket ve dolap modülü.</p>
+  </section>
+
+  <article>
+<h2>Beton hesaplama nasıl yapılır?</h2>
+    <ol>
+      <li><b>Biçimi seçin.</b> Döşeme ya da zemin, kiriş, temel ya da perde duvar, veya yuvarlak kolon.</li>
+      <li><b>Ölçüleri ve adedi yazın.</b> Uzunluk metre; kalınlık, genişlik ve çap santimetre. Fire için %5–10 bırakın.</li>
+      <li><b>Karışımı ve torba boyunu seçin.</b> Beton hacmi, çimento torbası, kum, çakıl ve su çıkar; m³ fiyatı yazarsanız maliyet de.</li>
+    </ol>
+    <h2>Formül ve örnek</h2>
+    <p>Hacim = uzunluk × genişlik × kalınlık. 4 m × 3 m, 10 cm kalınlığında bir döşeme 1,20 m³ eder; %5 fireyle <b>1,26 m³</b>. Şantiye karışımında kuru malzeme yaş hacmin yaklaşık 1,54 katıdır. 1:2:4 karışımla 399 kg çimento (<b>50 kg'lık 8 torba</b>), 0,55 m³ kum (0,89 ton), 1,11 m³ çakıl (1,66 ton) ve yaklaşık 200 litre su gerekir.</p>
+    <h2>1 m³ beton için malzeme</h2>
+    <table>
+      <tr><th>Karışım</th><th>Çimento, kg</th><th>Torba (50 kg)</th><th>Kum, m³</th><th>Çakıl, m³</th></tr>
+      <tr><td>1:3:6 (≈ C10)</td><td>222</td><td>4,4</td><td>0,46</td><td>0,92</td></tr>
+      <tr><td>1:2:4 (≈ C15)</td><td>317</td><td>6,3</td><td>0,44</td><td>0,88</td></tr>
+      <tr><td>1:1,5:3 (≈ C20)</td><td>403</td><td>8,1</td><td>0,42</td><td>0,84</td></tr>
+      <tr><td>1:1:2 (≈ C25)</td><td>554</td><td>11,1</td><td>0,39</td><td>0,77</td></tr>
+    </table>
+    <p>Şantiye işleri için hacimsel karışımlardır. Taşıyıcı betonda mühendisin karışım hesabına uyun ya da istenen sınıfta hazır beton alın.</p>
+    <h2>Sorular</h2>
+    <dl>
+      <dt>Ne kadar fire eklemeliyim?</dt><dd>Düz zemine dökülen döşemede %5, toprağa açılan temelde ya da bozuk zeminde %10'a kadar.</dd>
+      <dt>25 kg'lık torba kullanabilir miyim?</dt><dd>Evet. Torba boyunu seçmeniz yeterli.</dd>
+      <dt>Ücretsiz mi?</dt><dd>Evet. Üyelik yok, reklam yok; ölçüleriniz tarayıcınızda kalır.</dd>
+      <dt>Demiri de hesaplamam lazım.</dt><dd>Demir ağırlığı için <a href="/tr/metal-agirlik-hesaplama/#u=mm&amp;m=steel&amp;r=7.85&amp;s=round&amp;v=12&amp;l=12&amp;q=1">metal ağırlık hesaplama</a>, 12 metrelik demirden kesim için <a href="/tr/profil-kesim-hesaplama/">profil kesim hesaplama</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Çerez yok, takip yok. Hesap tarayıcınızda yapılır; ölçüleriniz hiçbir yere gönderilmez.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"m","decimalComma":true,"shapes":[{"id":"slab","name":"Döşeme / zemin","fields":[{"k":"l","label":"Uzunluk"},{"k":"w","label":"Genişlik"},{"k":"t","label":"Kalınlık","small":true}]},{"id":"rect","name":"Kiriş, temel veya perde","fields":[{"k":"l","label":"Uzunluk"},{"k":"w","label":"Genişlik","small":true},{"k":"h","label":"Yükseklik","small":true}]},{"id":"round","name":"Yuvarlak kolon","fields":[{"k":"d","label":"Çap","small":true},{"k":"h","label":"Yükseklik"}]}],"mixes":[{"id":"m10","name":"1:3:6 (≈ C10)","c":1,"s":3,"g":6},{"id":"m15","name":"1:2:4 (≈ C15)","c":1,"s":2,"g":4},{"id":"m20","name":"1:1,5:3 (≈ C20)","c":1,"s":1.5,"g":3},{"id":"m25","name":"1:1:2 (≈ C25)","c":1,"s":1,"g":2}],"bags":[25,35,40,42.5,50],"example":{"shape":"slab","dims":{"l":4,"w":3,"t":10},"qty":1,"waste":5,"mix":"m15","bag":50,"price":""},"strings":{"needSizes":"Bütün ölçüleri girin.","thickWarn":"Kalınlığı kontrol edin: santimetre (ft modunda inç) olarak girilir.","formula":"{qty} adet için net {net}, üstüne %{waste} fire. Karışım {mix}; kuru hacim = yaş hacim × 1,54.","premix":"Hazır torba: {b80} × 80 lb ya da {b60} × 60 lb.","pricePerM3":"m³ fiyatı (isteğe bağlı)","pricePerYd3":"Yarda³ fiyatı (isteğe bağlı)","volumeM3":"Beton, m³","volumeYd3":"Beton, yarda³","waterL":"Su, litre","waterGal":"Su, galon","cementBags":"Çimento torbası ({size})","copied":"Bağlantı kopyalandı"}}</script>
+<script src="/assets/calc/concrete.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>
