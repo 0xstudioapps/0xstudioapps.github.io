@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حاسبة حديد التسليح – الوزن وجدول التشريح وكام سيخ 12 م | 0X Studio</title>
+<meta name="description" content="حاسبة حديد تسليح مجانية: القطر وطول القص وعدد القطع. الوزن لكل قطر (ق²/162 كجم/م)، إجمالي الحديد بالكيلو أو الطن، كام سيخ 12 م تشتري بأقل هالك، والتكلفة. بتشتغل في المتصفح.">
+<link rel="canonical" href="https://0xstudioapps.github.io/ar/rebar-calculator/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/rebar-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/rebar-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/bewehrungsrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-varilla/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-ferraillage/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/rebar-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-vergalhao/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-armatury/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/demir-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/rebar-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="حاسبة حديد التسليح">
+<meta property="og:description" content="حاسبة حديد تسليح مجانية: القطر وطول القص وعدد القطع. الوزن لكل قطر (ق²/162 كجم/م)، إجمالي الحديد بالكيلو أو الطن، كام سيخ 12 م تشتري بأقل هالك، والتكلفة. بتشتغل في المتصفح.">
+<meta property="og:url" content="https://0xstudioapps.github.io/ar/rebar-calculator/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "حاسبة حديد التسليح", "url": "https://0xstudioapps.github.io/ar/rebar-calculator/", "description": "حاسبة حديد تسليح مجانية: القطر وطول القص وعدد القطع. الوزن لكل قطر (ق²/162 كجم/م)، إجمالي الحديد بالكيلو أو الطن، كام سيخ 12 م تشتري بأقل هالك، والتكلفة. بتشتغل في المتصفح.", "inLanguage": "ar", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="اللغة"><a href="/en/rebar-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/rebar-calculator/" hreflang="ar" lang="ar" aria-current="page">AR</a><a href="/de/bewehrungsrechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-varilla/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-ferraillage/" hreflang="fr" lang="fr">FR</a><a href="/hi/rebar-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-vergalhao/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-armatury/" hreflang="ru" lang="ru">RU</a><a href="/tr/demir-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>حاسبة حديد التسليح</h1>
+  <p class="lead">اكتب الحديد بالقطر وطول القص والعدد، زي جدول التشريح. شوف الوزن، وكام سيخ 12 م تشتري بأقل هالك، والتكلفة. مجاني، من غير تسجيل.</p>
+
+  <section class="card" aria-labelledby="bars-h">
+    <div class="card-title"><h2 id="bars-h">الحديد</h2></div>
+    <div class="rhead" aria-hidden="true"><span>القطر (mm)</span><span>طول القص (m)</span><span>العدد</span><span></span></div>
+    <div id="rows"></div>
+    <button type="button" class="btn ghost" id="add">+ أضف سطر</button>
+  </section>
+
+  <section class="card" aria-labelledby="stock-h">
+    <div class="card-title"><h2 id="stock-h">طول السيخ والسعر</h2></div>
+    <div class="opts">
+      <label class="f"><span>طول السيخ (m)</span><input type="text" id="stock" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>سعر الكيلو (اختياري)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">الحديد</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-kg">–</b><span>الوزن</span></div>
+      <div class="stat"><b id="r-bars">–</b><span>أسياخ للشراء</span></div>
+      <div class="stat"><b id="r-waste">–</b><span>الهالك</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>التكلفة</span></div>
+    </div>
+    <table class="rtable"><thead><tr><th>القطر</th><th>القطع</th><th>الطول الكلي</th><th>الوزن</th><th>أسياخ للشراء</th><th>الهالك</th></tr></thead><tbody id="res-body"></tbody></table>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">الحاسبة دي محتاجة JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">شارك الحساب ده</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">محتاج ترتيب القص لكل سيخ؟</h2><p>0X Cut، تطبيق مجاني لأندرويد</p></div>
+    </div>
+    <ul><li>قوايم قص للحديد والقطاعات</li><li>أقل عدد أسياخ وبواقي ينفع تستخدمها</li><li>خطط تقطيع خشب الشدة</li><li>بيشتغل من غير نت</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Drebar_ar">نزّله من Google Play</a>
+    <p class="fine">مجاني، من غير حساب، من غير إعلانات. قوايم قص من أسياخ 12 م خطوة بخطوة، وخطط تقطيع خشب الشدة.</p>
+  </section>
+
+  <article>
+<h2>إزاي تستخدم حاسبة الحديد</h2>
+    <ol>
+      <li><b>اكتب الحديد.</b> لكل نوع: القطر، طول القص بالمتر وعدد القطع، زي جدول التشريح.</li>
+      <li><b>راجع طول السيخ.</b> الحديد غالبًا بيتباع أسياخ 12 م؛ غيّره لو التاجر عنده طول تاني.</li>
+      <li><b>اقرا النتيجة.</b> الوزن لكل قطر، كام سيخ كامل تشتري (القطع بتترص في الأسياخ بأقل هالك) والتكلفة.</li>
+    </ol>
+    <h2>المعادلة بمثال</h2>
+    <p>وزن المتر = ق² ÷ 162 (ق بالمللي)؛ يعني حديد 12 مم وزنه 0.889 كجم/م. مثال: 24 قطعة Ø12 × 3.2 م، و150 كانة Ø8 × 1.1 م، و12 قطعة Ø16 × 5.6 م وزنهم 239.6 كجم. لما تترص في أسياخ 12 م تحتاج <b>29 سيخ</b> (270.2 كجم تشتريهم، هالك 11.2%).</p>
+    <h2>جدول أوزان الحديد</h2>
+    <table>
+      <tr><th>القطر</th><th>كجم للمتر</th><th>كجم للسيخ 12 م</th></tr>
+      <tr><td>Ø6 mm</td><td>0.222</td><td>2.67</td></tr>
+      <tr><td>Ø8 mm</td><td>0.395</td><td>4.74</td></tr>
+      <tr><td>Ø10 mm</td><td>0.617</td><td>7.41</td></tr>
+      <tr><td>Ø12 mm</td><td>0.889</td><td>10.67</td></tr>
+      <tr><td>Ø14 mm</td><td>1.210</td><td>14.52</td></tr>
+      <tr><td>Ø16 mm</td><td>1.580</td><td>18.96</td></tr>
+      <tr><td>Ø18 mm</td><td>2.000</td><td>24.00</td></tr>
+      <tr><td>Ø20 mm</td><td>2.469</td><td>29.63</td></tr>
+      <tr><td>Ø22 mm</td><td>2.988</td><td>35.85</td></tr>
+      <tr><td>Ø25 mm</td><td>3.858</td><td>46.30</td></tr>
+      <tr><td>Ø28 mm</td><td>4.840</td><td>58.07</td></tr>
+      <tr><td>Ø32 mm</td><td>6.321</td><td>75.85</td></tr>
+    </table>
+    <h2>أسئلة</h2>
+    <dl>
+      <dt>ليه ق² ÷ 162؟</dt><dd>الحديد كثافته 7850 كجم/م³؛ مساحة مقطع السيخ في الكثافة دي تدي ق² × 0.00617 كجم/م، يعني ق² ÷ 162.</dd>
+      <dt>والوصلات والجنشات؟</dt><dd>زودها على طول القص (مثلًا 50 × ق للوصلة)؛ القطعة الأطول من السيخ بتتحسب أسياخ كاملة.</dd>
+      <dt>هي مجانية؟</dt><dd>أيوه. من غير تسجيل ولا إعلانات؛ مقاساتك بتفضل في المتصفح.</dd>
+      <dt>والخرسانة كمان؟</dt><dd>استخدم <a href="/ar/concrete-calculator/">حاسبة الخرسانة</a>؛ وللقطاعات التانية <a href="/ar/linear-cut-optimizer/">حاسبة القص الطولي</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>من غير كوكيز ومن غير تتبع. الحساب بيتعمل في متصفحك؛ مقاساتك مش بتتبعت لأي مكان.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"decimalComma":false,"diameters":[6,8,10,12,14,16,18,20,22,25,28,32],"example":{"stock":12.0,"price":"","rows":[{"d":12,"l":3.2,"n":24},{"d":8,"l":1.1,"n":150},{"d":16,"l":5.6,"n":12}]},"strings":{"pct":"{v}%","needStock":"اكتب طول السيخ.","needRows":"أضف حديد واحد على الأقل: القطر وطول القص والعدد.","longWarn":"{n} قطعة أطول من السيخ {stock} م ومحتاجة وصلة (تراكب)؛ اتحسبت أسياخ كاملة.","formula":"الحديد في القطع {kg} كجم. تشتري {bars} سيخ طول {stock} م = {bought} كجم.","copied":"اتنسخ اللينك","diameter":"القطر","cutLength":"طول القص (م)","qty":"العدد","remove":"امسح السطر"}}</script>
+<script src="/assets/calc/rebar.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

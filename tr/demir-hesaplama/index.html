@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>İnşaat Demiri Hesaplama – Ağırlık, Kesim Listesi ve Kaç 12 m Çubuk | 0X Studio</title>
+<meta name="description" content="Ücretsiz demir hesaplama: çap, kesim boyu ve adet girin. Çapa göre ağırlık (d²/162 kg/m), toplam demir kg ya da ton, en az fireyle kaç 12 m çubuk alınacağı ve maliyet. Tarayıcıda çalışır.">
+<link rel="canonical" href="https://0xstudioapps.github.io/tr/demir-hesaplama/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/rebar-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/rebar-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/bewehrungsrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-varilla/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-ferraillage/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/rebar-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-vergalhao/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-armatury/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/demir-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/rebar-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="İnşaat Demiri Hesaplama">
+<meta property="og:description" content="Ücretsiz demir hesaplama: çap, kesim boyu ve adet girin. Çapa göre ağırlık (d²/162 kg/m), toplam demir kg ya da ton, en az fireyle kaç 12 m çubuk alınacağı ve maliyet. Tarayıcıda çalışır.">
+<meta property="og:url" content="https://0xstudioapps.github.io/tr/demir-hesaplama/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "İnşaat Demiri Hesaplama", "url": "https://0xstudioapps.github.io/tr/demir-hesaplama/", "description": "Ücretsiz demir hesaplama: çap, kesim boyu ve adet girin. Çapa göre ağırlık (d²/162 kg/m), toplam demir kg ya da ton, en az fireyle kaç 12 m çubuk alınacağı ve maliyet. Tarayıcıda çalışır.", "inLanguage": "tr", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Dil"><a href="/en/rebar-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/rebar-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/bewehrungsrechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-varilla/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-ferraillage/" hreflang="fr" lang="fr">FR</a><a href="/hi/rebar-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-vergalhao/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-armatury/" hreflang="ru" lang="ru">RU</a><a href="/tr/demir-hesaplama/" hreflang="tr" lang="tr" aria-current="page">TR</a></nav>
+  </header>
+
+  <h1>İnşaat Demiri Hesaplama</h1>
+  <p class="lead">Demirleri çap, kesim boyu ve adetle yazın, demir metrajı gibi. Toplam ağırlığı, en az fireyle kaç 12 m çubuk almanız gerektiğini ve maliyeti görün. Ücretsiz, üyelik yok.</p>
+
+  <section class="card" aria-labelledby="bars-h">
+    <div class="card-title"><h2 id="bars-h">Demirler</h2></div>
+    <div class="rhead" aria-hidden="true"><span>Çap (mm)</span><span>Kesim boyu (m)</span><span>Adet</span><span></span></div>
+    <div id="rows"></div>
+    <button type="button" class="btn ghost" id="add">+ Satır ekle</button>
+  </section>
+
+  <section class="card" aria-labelledby="stock-h">
+    <div class="card-title"><h2 id="stock-h">Çubuk boyu ve fiyat</h2></div>
+    <div class="opts">
+      <label class="f"><span>Çubuk boyu (m)</span><input type="text" id="stock" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Kilo fiyatı (isteğe bağlı)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Demir</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-kg">–</b><span>Ağırlık</span></div>
+      <div class="stat"><b id="r-bars">–</b><span>Alınacak çubuk</span></div>
+      <div class="stat"><b id="r-waste">–</b><span>Fire</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Maliyet</span></div>
+    </div>
+    <table class="rtable"><thead><tr><th>Çap</th><th>Parça</th><th>Toplam boy</th><th>Ağırlık</th><th>Alınacak çubuk</th><th>Fire</th></tr></thead><tbody id="res-body"></tbody></table>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Bu hesaplayıcı JavaScript ister.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Bu hesabı paylaş</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Her çubuğun kesim sırası da mı lazım?</h2><p>0X Cut, Android için ücretsiz uygulama</p></div>
+    </div>
+    <ul><li>Demir ve profil için boydan kesim listesi</li><li>En az çubuk, tekrar kullanılabilir artıklar</li><li>Kalıp kontrplağı için kesim planı</li><li>İnternetsiz çalışır</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Drebar_tr">Google Play&#x27;den indir</a>
+    <p class="fine">Ücretsiz, hesap yok, reklam yok. 12 m çubuklardan adım adım kesim listesi ve kalıp kontrplağı için kesim planı.</p>
+  </section>
+
+  <article>
+<h2>Demir hesaplama nasıl yapılır?</h2>
+    <ol>
+      <li><b>Demirleri yazın.</b> Her tür için çap, metre cinsinden kesim boyu ve adet; demir metrajı (donatı açılımı) gibi.</li>
+      <li><b>Çubuk boyunu kontrol edin.</b> İnşaat demiri genelde 12 m çubukla satılır; tedarikçiniz farklıysa değiştirin.</li>
+      <li><b>Sonucu okuyun.</b> Çapa göre ağırlık, kaç tam çubuk alınacağı (parçalar çubuklara en az fireyle yerleştirilir) ve maliyet.</li>
+    </ol>
+    <h2>Formül ve örnek</h2>
+    <p>Metre ağırlığı = d² ÷ 162 (d mm); Ø12 demir 0,889 kg/m gelir. Örnek: 24 adet Ø12 × 3,2 m, 150 adet Ø8 × 1,1 m etriye ve 12 adet Ø16 × 5,6 m toplam 239,6 kg. 12 m çubuklara yerleştirilince <b>29 çubuk</b> gerekir (270,2 kg alınır, fire %11,2).</p>
+    <h2>Demir ağırlık tablosu</h2>
+    <table>
+      <tr><th>Çap</th><th>Metre ağırlığı (kg)</th><th>12 m çubuk (kg)</th></tr>
+      <tr><td>Ø6 mm</td><td>0,222</td><td>2,67</td></tr>
+      <tr><td>Ø8 mm</td><td>0,395</td><td>4,74</td></tr>
+      <tr><td>Ø10 mm</td><td>0,617</td><td>7,41</td></tr>
+      <tr><td>Ø12 mm</td><td>0,889</td><td>10,67</td></tr>
+      <tr><td>Ø14 mm</td><td>1,210</td><td>14,52</td></tr>
+      <tr><td>Ø16 mm</td><td>1,580</td><td>18,96</td></tr>
+      <tr><td>Ø18 mm</td><td>2,000</td><td>24,00</td></tr>
+      <tr><td>Ø20 mm</td><td>2,469</td><td>29,63</td></tr>
+      <tr><td>Ø22 mm</td><td>2,988</td><td>35,85</td></tr>
+      <tr><td>Ø25 mm</td><td>3,858</td><td>46,30</td></tr>
+      <tr><td>Ø28 mm</td><td>4,840</td><td>58,07</td></tr>
+      <tr><td>Ø32 mm</td><td>6,321</td><td>75,85</td></tr>
+    </table>
+    <h2>Sorular</h2>
+    <dl>
+      <dt>Neden d² ÷ 162?</dt><dd>Çeliğin yoğunluğu 7850 kg/m³; yuvarlak çubuğun kesit alanı bu yoğunlukla çarpılınca d² × 0,00617 kg/m, yani d² ÷ 162 olur.</dd>
+      <dt>Bindirme ve kanca?</dt><dd>Kesim boyuna ekleyin (örneğin bindirme için 50 × d); çubuktan uzun parça tam çubuklarla sayılır.</dd>
+      <dt>Ücretsiz mi?</dt><dd>Evet. Üyelik ve reklam yok; ölçüleriniz tarayıcıda kalır.</dd>
+      <dt>Beton da mı lazım?</dt><dd><a href="/tr/beton-hesaplama/">Beton hesaplama</a>; profil ve diğer çubuklar için <a href="/tr/profil-kesim-hesaplama/">profil kesim hesaplama</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Çerez yok, takip yok. Hesap tarayıcınızda yapılır; ölçüleriniz hiçbir yere gönderilmez.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"decimalComma":true,"diameters":[6,8,10,12,14,16,18,20,22,25,28,32],"example":{"stock":12.0,"price":"","rows":[{"d":12,"l":3.2,"n":24},{"d":8,"l":1.1,"n":150},{"d":16,"l":5.6,"n":12}]},"strings":{"pct":"%{v}","needStock":"Çubuk boyunu yazın.","needRows":"En az bir demir ekleyin: çap, kesim boyu ve adet.","longWarn":"{n} parça {stock} m çubuktan uzun, bindirme gerekir; tam çubuklar sayıldı.","formula":"Parçalardaki demir {kg} kg. {stock} m çubuktan {bars} adet = {bought} kg alınır.","copied":"Bağlantı kopyalandı","diameter":"Çap","cutLength":"Kesim boyu (m)","qty":"Adet","remove":"Satırı sil"}}</script>
+<script src="/assets/calc/rebar.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

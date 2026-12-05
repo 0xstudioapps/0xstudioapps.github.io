@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rebar Calculator – Weight, Bar Bending Schedule and 12 m Bars to Buy | 0X Studio</title>
+<meta name="description" content="Free rebar calculator: enter bar diameter, cut length and number of pieces. Weight per diameter (d²/162 kg/m), total steel in kg or tonnes, how many 12 m bars to buy with the least waste, and the cost. Runs in your browser.">
+<link rel="canonical" href="https://0xstudioapps.github.io/en/rebar-calculator/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/rebar-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/rebar-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/bewehrungsrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-varilla/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-ferraillage/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/rebar-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-vergalhao/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-armatury/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/demir-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/rebar-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Rebar Calculator">
+<meta property="og:description" content="Free rebar calculator: enter bar diameter, cut length and number of pieces. Weight per diameter (d²/162 kg/m), total steel in kg or tonnes, how many 12 m bars to buy with the least waste, and the cost. Runs in your browser.">
+<meta property="og:url" content="https://0xstudioapps.github.io/en/rebar-calculator/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Rebar Calculator", "url": "https://0xstudioapps.github.io/en/rebar-calculator/", "description": "Free rebar calculator: enter bar diameter, cut length and number of pieces. Weight per diameter (d²/162 kg/m), total steel in kg or tonnes, how many 12 m bars to buy with the least waste, and the cost. Runs in your browser.", "inLanguage": "en", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Language"><a href="/en/rebar-calculator/" hreflang="en" lang="en" aria-current="page">EN</a><a href="/ar/rebar-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/bewehrungsrechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-varilla/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-ferraillage/" hreflang="fr" lang="fr">FR</a><a href="/hi/rebar-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-vergalhao/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-armatury/" hreflang="ru" lang="ru">RU</a><a href="/tr/demir-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Rebar Calculator</h1>
+  <p class="lead">List your bars by diameter, cut length and count, like a bar bending schedule. See the steel weight, how many 12 m bars to buy with the least waste, and the cost. Free, no sign-up.</p>
+
+  <section class="card" aria-labelledby="bars-h">
+    <div class="card-title"><h2 id="bars-h">Bars</h2></div>
+    <div class="rhead" aria-hidden="true"><span>Diameter (mm)</span><span>Cut length (m)</span><span>Pieces</span><span></span></div>
+    <div id="rows"></div>
+    <button type="button" class="btn ghost" id="add">+ Add a row</button>
+  </section>
+
+  <section class="card" aria-labelledby="stock-h">
+    <div class="card-title"><h2 id="stock-h">Stock bars and price</h2></div>
+    <div class="opts">
+      <label class="f"><span>Stock bar length (m)</span><input type="text" id="stock" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Price per kg (optional)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Steel</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-kg">–</b><span>Weight</span></div>
+      <div class="stat"><b id="r-bars">–</b><span>Bars to buy</span></div>
+      <div class="stat"><b id="r-waste">–</b><span>Waste</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Cost</span></div>
+    </div>
+    <table class="rtable"><thead><tr><th>Diameter</th><th>Pieces</th><th>Total length</th><th>Weight</th><th>Bars to buy</th><th>Waste</th></tr></thead><tbody id="res-body"></tbody></table>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">This calculator needs JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Share this calculation</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Want the cutting order for every bar?</h2><p>0X Cut, a free app for Android</p></div>
+    </div>
+    <ul><li>Rebar and profile cut lists from stock lengths</li><li>Fewest bars to buy, offcuts you can reuse</li><li>Formwork plywood cut plans on 8 × 4 sheets</li><li>Works offline</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Drebar_en">Get it on Google Play</a>
+    <p class="fine">Free, no account, no ads. Cut lists from 12 m (40 ft) bars, step by step, plus plywood cut plans for formwork.</p>
+  </section>
+
+  <article>
+<h2>How to use the rebar calculator</h2>
+    <ol>
+      <li><b>List the bars.</b> For each type: diameter, cut length in meters and number of pieces, as in a bar bending schedule (BBS).</li>
+      <li><b>Check the stock length.</b> Most rebar is sold in 12 m bars; change it if your supplier uses another length.</li>
+      <li><b>Read the result.</b> Weight per diameter, how many full bars to buy (the pieces are fitted into the bars with the least waste) and the cost.</li>
+    </ol>
+    <h2>The formula, with an example</h2>
+    <p>Weight per meter = d² ÷ 162 (d in mm), so a 12 mm bar weighs 0.889 kg/m. Example: 24 pieces of Ø12 × 3.2 m, 150 stirrups of Ø8 × 1.1 m and 12 pieces of Ø16 × 5.6 m weigh 239.6 kg. Fitted into 12 m bars they need <b>29 bars</b> (270.2 kg to buy, 11.2% waste).</p>
+    <h2>Rebar weight chart</h2>
+    <table>
+      <tr><th>Diameter</th><th>kg per meter</th><th>kg per 12 m bar</th></tr>
+      <tr><td>Ø6 mm</td><td>0.222</td><td>2.67</td></tr>
+      <tr><td>Ø8 mm</td><td>0.395</td><td>4.74</td></tr>
+      <tr><td>Ø10 mm</td><td>0.617</td><td>7.41</td></tr>
+      <tr><td>Ø12 mm</td><td>0.889</td><td>10.67</td></tr>
+      <tr><td>Ø14 mm</td><td>1.210</td><td>14.52</td></tr>
+      <tr><td>Ø16 mm</td><td>1.580</td><td>18.96</td></tr>
+      <tr><td>Ø18 mm</td><td>2.000</td><td>24.00</td></tr>
+      <tr><td>Ø20 mm</td><td>2.469</td><td>29.63</td></tr>
+      <tr><td>Ø22 mm</td><td>2.988</td><td>35.85</td></tr>
+      <tr><td>Ø25 mm</td><td>3.858</td><td>46.30</td></tr>
+      <tr><td>Ø28 mm</td><td>4.840</td><td>58.07</td></tr>
+      <tr><td>Ø32 mm</td><td>6.321</td><td>75.85</td></tr>
+    </table>
+    <h2>Questions</h2>
+    <dl>
+      <dt>Why d² ÷ 162?</dt><dd>Steel weighs 7850 kg/m³; the area of a round bar times this density gives d² × 0.00617 kg/m, which is d² ÷ 162.</dd>
+      <dt>What about laps and hooks?</dt><dd>Add them to the cut length (for example 50 × d for a lap); a piece longer than the stock bar is counted with full bars.</dd>
+      <dt>Is it free?</dt><dd>Yes. No sign-up, no ads, and your sizes stay in your browser.</dd>
+      <dt>The concrete too?</dt><dd>Use the <a href="/en/concrete-calculator/">concrete calculator</a>; for profiles and other bars, the <a href="/en/linear-cut-optimizer/">linear cut optimizer</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>No cookies, no tracking. The calculation runs in your browser; your sizes are not sent anywhere.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"decimalComma":false,"diameters":[6,8,10,12,14,16,18,20,22,25,28,32],"example":{"stock":12.0,"price":"","rows":[{"d":12,"l":3.2,"n":24},{"d":8,"l":1.1,"n":150},{"d":16,"l":5.6,"n":12}]},"strings":{"pct":"{v}%","needStock":"Enter the stock bar length.","needRows":"Add at least one bar: diameter, cut length and pieces.","longWarn":"{n} piece(s) are longer than the {stock} m bar and need a lap splice; full bars are counted.","formula":"Steel in the pieces: {kg} kg. Buy {bars} bars of {stock} m = {bought} kg.","copied":"Link copied","diameter":"Diameter","cutLength":"Cut length (m)","qty":"Pieces","remove":"Remove row"}}</script>
+<script src="/assets/calc/rebar.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

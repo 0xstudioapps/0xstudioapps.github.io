@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calcul Ferraillage – Poids des Aciers, Nomenclature et Barres de 12 m | 0X Studio</title>
+<meta name="description" content="Calcul de ferraillage gratuit : diamètre, longueur de coupe et nombre de pièces. Poids par diamètre (d²/162 kg/m), acier total en kg ou tonnes, combien de barres de 12 m acheter avec le moins de chutes, et le coût. Fonctionne dans le navigateur.">
+<link rel="canonical" href="https://0xstudioapps.github.io/fr/calcul-ferraillage/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/rebar-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/rebar-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/bewehrungsrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-varilla/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-ferraillage/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/rebar-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-vergalhao/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-armatury/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/demir-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/rebar-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Calcul Ferraillage">
+<meta property="og:description" content="Calcul de ferraillage gratuit : diamètre, longueur de coupe et nombre de pièces. Poids par diamètre (d²/162 kg/m), acier total en kg ou tonnes, combien de barres de 12 m acheter avec le moins de chutes, et le coût. Fonctionne dans le navigateur.">
+<meta property="og:url" content="https://0xstudioapps.github.io/fr/calcul-ferraillage/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calcul Ferraillage", "url": "https://0xstudioapps.github.io/fr/calcul-ferraillage/", "description": "Calcul de ferraillage gratuit : diamètre, longueur de coupe et nombre de pièces. Poids par diamètre (d²/162 kg/m), acier total en kg ou tonnes, combien de barres de 12 m acheter avec le moins de chutes, et le coût. Fonctionne dans le navigateur.", "inLanguage": "fr", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Langue"><a href="/en/rebar-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/rebar-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/bewehrungsrechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-varilla/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-ferraillage/" hreflang="fr" lang="fr" aria-current="page">FR</a><a href="/hi/rebar-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-vergalhao/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-armatury/" hreflang="ru" lang="ru">RU</a><a href="/tr/demir-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Calcul Ferraillage</h1>
+  <p class="lead">Saisissez vos aciers par diamètre, longueur de coupe et quantité, comme une nomenclature. Voyez le poids, combien de barres de 12 m acheter avec le moins de chutes, et le coût. Gratuit, sans inscription.</p>
+
+  <section class="card" aria-labelledby="bars-h">
+    <div class="card-title"><h2 id="bars-h">Aciers</h2></div>
+    <div class="rhead" aria-hidden="true"><span>Diamètre (mm)</span><span>Longueur de coupe (m)</span><span>Pièces</span><span></span></div>
+    <div id="rows"></div>
+    <button type="button" class="btn ghost" id="add">+ Ajouter une ligne</button>
+  </section>
+
+  <section class="card" aria-labelledby="stock-h">
+    <div class="card-title"><h2 id="stock-h">Barres du commerce et prix</h2></div>
+    <div class="opts">
+      <label class="f"><span>Longueur de barre (m)</span><input type="text" id="stock" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Prix au kg (facultatif)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Acier</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-kg">–</b><span>Poids</span></div>
+      <div class="stat"><b id="r-bars">–</b><span>Barres à acheter</span></div>
+      <div class="stat"><b id="r-waste">–</b><span>Chutes</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Coût</span></div>
+    </div>
+    <table class="rtable"><thead><tr><th>Diamètre</th><th>Pièces</th><th>Longueur totale</th><th>Poids</th><th>Barres à acheter</th><th>Chutes</th></tr></thead><tbody id="res-body"></tbody></table>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Ce calculateur a besoin de JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Partager ce calcul</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Besoin de l&#x27;ordre de coupe de chaque barre ?</h2><p>0X Cut, une app gratuite pour Android</p></div>
+    </div>
+    <ul><li>Débit de barres pour aciers et profilés</li><li>Moins de barres à acheter, chutes réutilisables</li><li>Découpe de contreplaqué de coffrage</li><li>Fonctionne hors ligne</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Drebar_fr">Disponible sur Google Play</a>
+    <p class="fine">Gratuit, sans compte, sans pub. Débits de barres de 12 m pas à pas et plans de découpe de contreplaqué de coffrage.</p>
+  </section>
+
+  <article>
+<h2>Comment utiliser le calcul de ferraillage</h2>
+    <ol>
+      <li><b>Saisissez les aciers.</b> Pour chaque type : diamètre, longueur de coupe en mètres et nombre de pièces, comme une nomenclature.</li>
+      <li><b>Vérifiez la longueur de barre.</b> Les aciers HA se vendent souvent en barres de 12 m ; changez-la si votre fournisseur en propose une autre.</li>
+      <li><b>Lisez le résultat.</b> Poids par diamètre, nombre de barres entières à acheter (les pièces sont placées avec le moins de chutes) et coût.</li>
+    </ol>
+    <h2>La formule, avec un exemple</h2>
+    <p>Poids au mètre = d² ÷ 162 (d en mm) ; un HA12 pèse 0,889 kg/m. Exemple : 24 pièces Ø12 × 3,2 m, 150 cadres Ø8 × 1,1 m et 12 pièces Ø16 × 5,6 m pèsent 239,6 kg. Placées dans des barres de 12 m, il faut <b>29 barres</b> (270,2 kg à acheter, 11,2 % de chutes).</p>
+    <h2>Tableau des poids d'acier</h2>
+    <table>
+      <tr><th>Diamètre</th><th>kg par mètre</th><th>kg par barre de 12 m</th></tr>
+      <tr><td>Ø6 mm</td><td>0,222</td><td>2,67</td></tr>
+      <tr><td>Ø8 mm</td><td>0,395</td><td>4,74</td></tr>
+      <tr><td>Ø10 mm</td><td>0,617</td><td>7,41</td></tr>
+      <tr><td>Ø12 mm</td><td>0,889</td><td>10,67</td></tr>
+      <tr><td>Ø14 mm</td><td>1,210</td><td>14,52</td></tr>
+      <tr><td>Ø16 mm</td><td>1,580</td><td>18,96</td></tr>
+      <tr><td>Ø18 mm</td><td>2,000</td><td>24,00</td></tr>
+      <tr><td>Ø20 mm</td><td>2,469</td><td>29,63</td></tr>
+      <tr><td>Ø22 mm</td><td>2,988</td><td>35,85</td></tr>
+      <tr><td>Ø25 mm</td><td>3,858</td><td>46,30</td></tr>
+      <tr><td>Ø28 mm</td><td>4,840</td><td>58,07</td></tr>
+      <tr><td>Ø32 mm</td><td>6,321</td><td>75,85</td></tr>
+    </table>
+    <h2>Questions</h2>
+    <dl>
+      <dt>Pourquoi d² ÷ 162 ?</dt><dd>L'acier pèse 7850 kg/m³ ; la section d'une barre ronde multipliée par cette densité donne d² × 0,00617 kg/m, soit d² ÷ 162.</dd>
+      <dt>Et les recouvrements et crochets ?</dt><dd>Ajoutez-les à la longueur de coupe (par exemple 50 × d pour un recouvrement) ; une pièce plus longue que la barre compte des barres entières.</dd>
+      <dt>C'est gratuit ?</dt><dd>Oui. Sans inscription ni pub ; vos mesures restent dans le navigateur.</dd>
+      <dt>Le béton aussi ?</dt><dd>Utilisez le <a href="/fr/calcul-beton/">calcul de béton</a> ; pour les profilés et autres barres, le <a href="/fr/optimisation-coupe-barres/">débit de barres</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Sans cookies ni suivi. Le calcul se fait dans votre navigateur ; vos mesures ne sont envoyées nulle part.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"decimalComma":true,"diameters":[6,8,10,12,14,16,18,20,22,25,28,32],"example":{"stock":12.0,"price":"","rows":[{"d":12,"l":3.2,"n":24},{"d":8,"l":1.1,"n":150},{"d":16,"l":5.6,"n":12}]},"strings":{"pct":"{v} %","needStock":"Saisissez la longueur de barre.","needRows":"Ajoutez au moins un acier : diamètre, longueur de coupe et pièces.","longWarn":"{n} pièce(s) dépassent la barre de {stock} m et demandent un recouvrement ; des barres entières sont comptées.","formula":"Acier dans les pièces : {kg} kg. Acheter {bars} barres de {stock} m = {bought} kg.","copied":"Lien copié","diameter":"Diamètre","cutLength":"Longueur de coupe (m)","qty":"Pièces","remove":"Supprimer la ligne"}}</script>
+<script src="/assets/calc/rebar.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

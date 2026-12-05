@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bewehrungsrechner – Stahlgewicht, Biegeliste und Stäbe à 12 m | 0X Studio</title>
+<meta name="description" content="Kostenloser Bewehrungsrechner: Durchmesser, Schnittlänge und Stückzahl. Gewicht je Durchmesser (d²/162 kg/m), Stahl gesamt in kg oder Tonnen, wie viele 12-m-Stäbe mit dem wenigsten Verschnitt und die Kosten. Läuft im Browser.">
+<link rel="canonical" href="https://0xstudioapps.github.io/de/bewehrungsrechner/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/rebar-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/rebar-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/bewehrungsrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-varilla/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-ferraillage/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/rebar-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-vergalhao/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-armatury/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/demir-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/rebar-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Bewehrungsrechner">
+<meta property="og:description" content="Kostenloser Bewehrungsrechner: Durchmesser, Schnittlänge und Stückzahl. Gewicht je Durchmesser (d²/162 kg/m), Stahl gesamt in kg oder Tonnen, wie viele 12-m-Stäbe mit dem wenigsten Verschnitt und die Kosten. Läuft im Browser.">
+<meta property="og:url" content="https://0xstudioapps.github.io/de/bewehrungsrechner/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Bewehrungsrechner", "url": "https://0xstudioapps.github.io/de/bewehrungsrechner/", "description": "Kostenloser Bewehrungsrechner: Durchmesser, Schnittlänge und Stückzahl. Gewicht je Durchmesser (d²/162 kg/m), Stahl gesamt in kg oder Tonnen, wie viele 12-m-Stäbe mit dem wenigsten Verschnitt und die Kosten. Läuft im Browser.", "inLanguage": "de", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Sprache"><a href="/en/rebar-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/rebar-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/bewehrungsrechner/" hreflang="de" lang="de" aria-current="page">DE</a><a href="/es/calculadora-de-varilla/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-ferraillage/" hreflang="fr" lang="fr">FR</a><a href="/hi/rebar-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-vergalhao/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-armatury/" hreflang="ru" lang="ru">RU</a><a href="/tr/demir-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Bewehrungsrechner</h1>
+  <p class="lead">Tragen Sie die Bewehrung nach Durchmesser, Schnittlänge und Stückzahl ein, wie in einer Biegeliste. Sehen Sie das Gewicht, wie viele 12-m-Stäbe Sie mit wenig Verschnitt brauchen und die Kosten. Kostenlos, ohne Anmeldung.</p>
+
+  <section class="card" aria-labelledby="bars-h">
+    <div class="card-title"><h2 id="bars-h">Bewehrung</h2></div>
+    <div class="rhead" aria-hidden="true"><span>Durchmesser (mm)</span><span>Schnittlänge (m)</span><span>Stück</span><span></span></div>
+    <div id="rows"></div>
+    <button type="button" class="btn ghost" id="add">+ Zeile hinzufügen</button>
+  </section>
+
+  <section class="card" aria-labelledby="stock-h">
+    <div class="card-title"><h2 id="stock-h">Lagerlänge und Preis</h2></div>
+    <div class="opts">
+      <label class="f"><span>Stablänge (m)</span><input type="text" id="stock" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Preis pro kg (optional)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Stahl</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-kg">–</b><span>Gewicht</span></div>
+      <div class="stat"><b id="r-bars">–</b><span>Stäbe kaufen</span></div>
+      <div class="stat"><b id="r-waste">–</b><span>Verschnitt</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Kosten</span></div>
+    </div>
+    <table class="rtable"><thead><tr><th>Durchmesser</th><th>Stück</th><th>Gesamtlänge</th><th>Gewicht</th><th>Stäbe kaufen</th><th>Verschnitt</th></tr></thead><tbody id="res-body"></tbody></table>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Dieser Rechner braucht JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Berechnung teilen</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Brauchen Sie die Schnittfolge für jeden Stab?</h2><p>0X Cut, eine kostenlose App für Android</p></div>
+    </div>
+    <ul><li>Stangenzuschnitt für Bewehrung und Profile</li><li>Weniger Stäbe kaufen, Reste wiederverwenden</li><li>Zuschnittpläne für Schalungsplatten</li><li>Funktioniert offline</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Drebar_de">Bei Google Play laden</a>
+    <p class="fine">Kostenlos, ohne Konto, ohne Werbung. Zuschnittlisten aus 12-m-Stäben Schritt für Schritt und Zuschnittpläne für Schalungsplatten.</p>
+  </section>
+
+  <article>
+<h2>So funktioniert der Bewehrungsrechner</h2>
+    <ol>
+      <li><b>Bewehrung eintragen.</b> Je Position Durchmesser, Schnittlänge in Metern und Stückzahl, wie in einer Biegeliste.</li>
+      <li><b>Stablänge prüfen.</b> Betonstahl kommt meist in 12-m-Stäben; ändern Sie sie, wenn Ihr Händler eine andere Länge liefert.</li>
+      <li><b>Ergebnis lesen.</b> Gewicht je Durchmesser, wie viele ganze Stäbe Sie kaufen (die Teile werden mit wenig Verschnitt verteilt) und die Kosten.</li>
+    </ol>
+    <h2>Formel und Beispiel</h2>
+    <p>Gewicht pro Meter = d² ÷ 162 (d in mm); ein Ø12 wiegt 0,889 kg/m. Beispiel: 24 Stück Ø12 × 3,2 m, 150 Bügel Ø8 × 1,1 m und 12 Stück Ø16 × 5,6 m wiegen 239,6 kg. Auf 12-m-Stäbe verteilt brauchen Sie <b>29 Stäbe</b> (270,2 kg Einkauf, 11,2 % Verschnitt).</p>
+    <h2>Gewichtstabelle Betonstahl</h2>
+    <table>
+      <tr><th>Durchmesser</th><th>kg pro Meter</th><th>kg pro 12-m-Stab</th></tr>
+      <tr><td>Ø6 mm</td><td>0,222</td><td>2,67</td></tr>
+      <tr><td>Ø8 mm</td><td>0,395</td><td>4,74</td></tr>
+      <tr><td>Ø10 mm</td><td>0,617</td><td>7,41</td></tr>
+      <tr><td>Ø12 mm</td><td>0,889</td><td>10,67</td></tr>
+      <tr><td>Ø14 mm</td><td>1,210</td><td>14,52</td></tr>
+      <tr><td>Ø16 mm</td><td>1,580</td><td>18,96</td></tr>
+      <tr><td>Ø18 mm</td><td>2,000</td><td>24,00</td></tr>
+      <tr><td>Ø20 mm</td><td>2,469</td><td>29,63</td></tr>
+      <tr><td>Ø22 mm</td><td>2,988</td><td>35,85</td></tr>
+      <tr><td>Ø25 mm</td><td>3,858</td><td>46,30</td></tr>
+      <tr><td>Ø28 mm</td><td>4,840</td><td>58,07</td></tr>
+      <tr><td>Ø32 mm</td><td>6,321</td><td>75,85</td></tr>
+    </table>
+    <h2>Fragen</h2>
+    <dl>
+      <dt>Warum d² ÷ 162?</dt><dd>Stahl wiegt 7850 kg/m³; Querschnitt eines Rundstabs mal Dichte ergibt d² × 0,00617 kg/m, also d² ÷ 162.</dd>
+      <dt>Und Übergreifungen und Haken?</dt><dd>Zur Schnittlänge addieren (zum Beispiel 50 × d für einen Stoß); ein Teil länger als der Stab zählt ganze Stäbe.</dd>
+      <dt>Ist das kostenlos?</dt><dd>Ja. Ohne Anmeldung und Werbung; Ihre Maße bleiben im Browser.</dd>
+      <dt>Auch Beton?</dt><dd>Nutzen Sie den <a href="/de/betonrechner/">Betonrechner</a>; für Profile und andere Stäbe den <a href="/de/stangen-zuschnitt/">Stangenzuschnitt</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Keine Cookies, kein Tracking. Die Berechnung läuft in Ihrem Browser; Ihre Maße werden nirgendwohin gesendet.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"decimalComma":true,"diameters":[6,8,10,12,14,16,18,20,22,25,28,32],"example":{"stock":12.0,"price":"","rows":[{"d":12,"l":3.2,"n":24},{"d":8,"l":1.1,"n":150},{"d":16,"l":5.6,"n":12}]},"strings":{"pct":"{v} %","needStock":"Bitte die Stablänge eingeben.","needRows":"Mindestens eine Zeile: Durchmesser, Schnittlänge und Stück.","longWarn":"{n} Teil(e) sind länger als der {stock}-m-Stab und brauchen einen Übergreifungsstoß; ganze Stäbe gezählt.","formula":"Stahl in den Teilen: {kg} kg. {bars} Stäbe à {stock} m kaufen = {bought} kg.","copied":"Link kopiert","diameter":"Durchmesser","cutLength":"Schnittlänge (m)","qty":"Stück","remove":"Zeile löschen"}}</script>
+<script src="/assets/calc/rebar.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

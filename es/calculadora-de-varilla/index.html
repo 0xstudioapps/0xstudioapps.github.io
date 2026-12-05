@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de Varilla – Peso, Despiece y Varillas de 12 m a Comprar | 0X Studio</title>
+<meta name="description" content="Calculadora de varilla corrugada gratis: diámetro, largo de corte y número de piezas. Peso por diámetro (d²/162 kg/m), acero total en kg o toneladas, cuántas varillas de 12 m comprar con el menor desperdicio y el costo. Funciona en tu navegador.">
+<link rel="canonical" href="https://0xstudioapps.github.io/es/calculadora-de-varilla/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/rebar-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/rebar-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/bewehrungsrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-varilla/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-ferraillage/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/rebar-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-vergalhao/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-armatury/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/demir-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/rebar-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Calculadora de Varilla">
+<meta property="og:description" content="Calculadora de varilla corrugada gratis: diámetro, largo de corte y número de piezas. Peso por diámetro (d²/162 kg/m), acero total en kg o toneladas, cuántas varillas de 12 m comprar con el menor desperdicio y el costo. Funciona en tu navegador.">
+<meta property="og:url" content="https://0xstudioapps.github.io/es/calculadora-de-varilla/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de Varilla", "url": "https://0xstudioapps.github.io/es/calculadora-de-varilla/", "description": "Calculadora de varilla corrugada gratis: diámetro, largo de corte y número de piezas. Peso por diámetro (d²/162 kg/m), acero total en kg o toneladas, cuántas varillas de 12 m comprar con el menor desperdicio y el costo. Funciona en tu navegador.", "inLanguage": "es", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Idioma"><a href="/en/rebar-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/rebar-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/bewehrungsrechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-varilla/" hreflang="es" lang="es" aria-current="page">ES</a><a href="/fr/calcul-ferraillage/" hreflang="fr" lang="fr">FR</a><a href="/hi/rebar-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-vergalhao/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-armatury/" hreflang="ru" lang="ru">RU</a><a href="/tr/demir-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Calculadora de Varilla</h1>
+  <p class="lead">Anota tus varillas por diámetro, largo de corte y cantidad, como un despiece de acero. Ve el peso, cuántas varillas de 12 m comprar con el menor desperdicio y el costo. Gratis, sin registro.</p>
+
+  <section class="card" aria-labelledby="bars-h">
+    <div class="card-title"><h2 id="bars-h">Varillas</h2></div>
+    <div class="rhead" aria-hidden="true"><span>Diámetro (mm)</span><span>Largo de corte (m)</span><span>Piezas</span><span></span></div>
+    <div id="rows"></div>
+    <button type="button" class="btn ghost" id="add">+ Agregar fila</button>
+  </section>
+
+  <section class="card" aria-labelledby="stock-h">
+    <div class="card-title"><h2 id="stock-h">Varilla comercial y precio</h2></div>
+    <div class="opts">
+      <label class="f"><span>Largo de la varilla (m)</span><input type="text" id="stock" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Precio por kg (opcional)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Acero</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-kg">–</b><span>Peso</span></div>
+      <div class="stat"><b id="r-bars">–</b><span>Varillas a comprar</span></div>
+      <div class="stat"><b id="r-waste">–</b><span>Desperdicio</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Costo</span></div>
+    </div>
+    <table class="rtable"><thead><tr><th>Diámetro</th><th>Piezas</th><th>Largo total</th><th>Peso</th><th>Varillas a comprar</th><th>Desperdicio</th></tr></thead><tbody id="res-body"></tbody></table>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Esta calculadora necesita JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Compartir este cálculo</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">¿Necesitas el orden de corte de cada varilla?</h2><p>0X Cut, una app gratis para Android</p></div>
+    </div>
+    <ul><li>Listas de corte de varilla y perfiles</li><li>Menos varillas a comprar, retazos reutilizables</li><li>Planos de corte de triplay para cimbra</li><li>Funciona sin internet</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Drebar_es">Descárgala en Google Play</a>
+    <p class="fine">Gratis, sin cuenta, sin anuncios. Listas de corte desde varillas de 12 m, paso a paso, y planos de corte de triplay para cimbra.</p>
+  </section>
+
+  <article>
+<h2>Cómo usar la calculadora de varilla</h2>
+    <ol>
+      <li><b>Anota las varillas.</b> Para cada tipo: diámetro, largo de corte en metros y número de piezas, como en un despiece.</li>
+      <li><b>Revisa el largo comercial.</b> La varilla suele venderse en 12 m; cámbialo si tu proveedor usa otro largo.</li>
+      <li><b>Lee el resultado.</b> Peso por diámetro, cuántas varillas completas comprar (las piezas se acomodan con el menor desperdicio) y el costo.</li>
+    </ol>
+    <h2>La fórmula, con un ejemplo</h2>
+    <p>Peso por metro = d² ÷ 162 (d en mm); una varilla de 12 mm pesa 0,889 kg/m. Ejemplo: 24 piezas de Ø12 × 3,2 m, 150 estribos de Ø8 × 1,1 m y 12 piezas de Ø16 × 5,6 m pesan 239,6 kg. Acomodadas en varillas de 12 m necesitan <b>29 varillas</b> (270,2 kg a comprar, 11,2% de desperdicio).</p>
+    <h2>Tabla de peso de varilla</h2>
+    <table>
+      <tr><th>Diámetro</th><th>kg por metro</th><th>kg por varilla de 12 m</th></tr>
+      <tr><td>Ø6 mm</td><td>0,222</td><td>2,67</td></tr>
+      <tr><td>Ø8 mm</td><td>0,395</td><td>4,74</td></tr>
+      <tr><td>Ø10 mm</td><td>0,617</td><td>7,41</td></tr>
+      <tr><td>Ø12 mm</td><td>0,889</td><td>10,67</td></tr>
+      <tr><td>Ø14 mm</td><td>1,210</td><td>14,52</td></tr>
+      <tr><td>Ø16 mm</td><td>1,580</td><td>18,96</td></tr>
+      <tr><td>Ø18 mm</td><td>2,000</td><td>24,00</td></tr>
+      <tr><td>Ø20 mm</td><td>2,469</td><td>29,63</td></tr>
+      <tr><td>Ø22 mm</td><td>2,988</td><td>35,85</td></tr>
+      <tr><td>Ø25 mm</td><td>3,858</td><td>46,30</td></tr>
+      <tr><td>Ø28 mm</td><td>4,840</td><td>58,07</td></tr>
+      <tr><td>Ø32 mm</td><td>6,321</td><td>75,85</td></tr>
+    </table>
+    <h2>Preguntas</h2>
+    <dl>
+      <dt>¿Por qué d² ÷ 162?</dt><dd>El acero pesa 7850 kg/m³; el área de la varilla por esa densidad da d² × 0,00617 kg/m, es decir d² ÷ 162.</dd>
+      <dt>¿Y los traslapes y ganchos?</dt><dd>Súmalos al largo de corte (por ejemplo 50 × d para un traslape); una pieza más larga que la varilla se cuenta con varillas completas.</dd>
+      <dt>¿Es gratis?</dt><dd>Sí. Sin registro ni anuncios; tus medidas se quedan en tu navegador.</dd>
+      <dt>¿También el concreto?</dt><dd>Usa la <a href="/es/calculadora-de-concreto/">calculadora de concreto</a>; para perfiles y otras barras, el <a href="/es/optimizador-de-corte-lineal/">optimizador de corte lineal</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Sin cookies ni rastreo. El cálculo se hace en tu navegador; tus medidas no se envían a ningún lado.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"decimalComma":true,"diameters":[6,8,10,12,14,16,18,20,22,25,28,32],"example":{"stock":12.0,"price":"","rows":[{"d":12,"l":3.2,"n":24},{"d":8,"l":1.1,"n":150},{"d":16,"l":5.6,"n":12}]},"strings":{"pct":"{v}%","needStock":"Escribe el largo de la varilla comercial.","needRows":"Agrega al menos una varilla: diámetro, largo de corte y piezas.","longWarn":"{n} pieza(s) son más largas que la varilla de {stock} m y necesitan traslape; se cuentan varillas completas.","formula":"Acero en las piezas: {kg} kg. Comprar {bars} varillas de {stock} m = {bought} kg.","copied":"Enlace copiado","diameter":"Diámetro","cutLength":"Largo de corte (m)","qty":"Piezas","remove":"Quitar fila"}}</script>
+<script src="/assets/calc/rebar.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

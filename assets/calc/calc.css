@@ -172,3 +172,14 @@ svg { direction: ltr; }
 [dir=rtl] input { unicode-bidi: plaintext; }
 /* Sonuç rakamları birimiyle soldan sağa okunur ("1.26 m³", "m³ 1.26" değil), hücrede sağa yaslı. */
 [dir=rtl] .stat b { direction: ltr; unicode-bidi: isolate; text-align: right; }
+
+/* Demir hesaplayıcısı: satır satır çap, kesim boyu, adet. */
+.rhead, .rrow { display: grid; grid-template-columns: 5.5rem 1fr 5.5rem 2.6rem; gap: 8px; align-items: center; }
+.rhead { font-size: 13px; color: var(--muted); margin-bottom: 4px; }
+.rrow { margin-bottom: 8px; }
+.rrow select { width: 100%; box-sizing: border-box; padding: 9px 6px; border-radius: 10px; border: 1px solid var(--faint); background: transparent; color: inherit; font: inherit; }
+.rrow input[type="text"] { width: 100%; box-sizing: border-box; }
+.rrow .del { padding: 6px 0; min-width: 0; }
+.rtable { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 14px; font-variant-numeric: tabular-nums; }
+.rtable th, .rtable td { text-align: start; padding: 4px 6px; border-bottom: 1px solid var(--faint); }
+.rtable th { color: var(--muted); font-weight: 600; font-size: 13px; }

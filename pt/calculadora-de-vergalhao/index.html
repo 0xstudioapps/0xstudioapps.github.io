@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="pt" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de Vergalhão – Peso, Lista de Corte e Barras de 12 m | 0X Studio</title>
+<meta name="description" content="Calculadora de vergalhão grátis: bitola, comprimento de corte e número de peças. Peso por bitola (d²/162 kg/m), aço total em kg ou toneladas, quantas barras de 12 m comprar com a menor perda e o custo. Funciona no navegador.">
+<link rel="canonical" href="https://0xstudioapps.github.io/pt/calculadora-de-vergalhao/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/rebar-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/rebar-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/bewehrungsrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-varilla/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-ferraillage/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/rebar-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-vergalhao/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-armatury/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/demir-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/rebar-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Calculadora de Vergalhão">
+<meta property="og:description" content="Calculadora de vergalhão grátis: bitola, comprimento de corte e número de peças. Peso por bitola (d²/162 kg/m), aço total em kg ou toneladas, quantas barras de 12 m comprar com a menor perda e o custo. Funciona no navegador.">
+<meta property="og:url" content="https://0xstudioapps.github.io/pt/calculadora-de-vergalhao/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de Vergalhão", "url": "https://0xstudioapps.github.io/pt/calculadora-de-vergalhao/", "description": "Calculadora de vergalhão grátis: bitola, comprimento de corte e número de peças. Peso por bitola (d²/162 kg/m), aço total em kg ou toneladas, quantas barras de 12 m comprar com a menor perda e o custo. Funciona no navegador.", "inLanguage": "pt", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Idioma"><a href="/en/rebar-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/rebar-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/bewehrungsrechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-varilla/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-ferraillage/" hreflang="fr" lang="fr">FR</a><a href="/hi/rebar-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-vergalhao/" hreflang="pt" lang="pt" aria-current="page">PT</a><a href="/ru/kalkulyator-armatury/" hreflang="ru" lang="ru">RU</a><a href="/tr/demir-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Calculadora de Vergalhão</h1>
+  <p class="lead">Liste os vergalhões por bitola, comprimento de corte e quantidade, como numa tabela de armação. Veja o peso, quantas barras de 12 m comprar com a menor perda e o custo. Grátis, sem cadastro.</p>
+
+  <section class="card" aria-labelledby="bars-h">
+    <div class="card-title"><h2 id="bars-h">Vergalhões</h2></div>
+    <div class="rhead" aria-hidden="true"><span>Bitola (mm)</span><span>Comprimento de corte (m)</span><span>Peças</span><span></span></div>
+    <div id="rows"></div>
+    <button type="button" class="btn ghost" id="add">+ Adicionar linha</button>
+  </section>
+
+  <section class="card" aria-labelledby="stock-h">
+    <div class="card-title"><h2 id="stock-h">Barra comercial e preço</h2></div>
+    <div class="opts">
+      <label class="f"><span>Comprimento da barra (m)</span><input type="text" id="stock" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Preço por kg (opcional)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Aço</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-kg">–</b><span>Peso</span></div>
+      <div class="stat"><b id="r-bars">–</b><span>Barras a comprar</span></div>
+      <div class="stat"><b id="r-waste">–</b><span>Perda</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Custo</span></div>
+    </div>
+    <table class="rtable"><thead><tr><th>Bitola</th><th>Peças</th><th>Comprimento total</th><th>Peso</th><th>Barras a comprar</th><th>Perda</th></tr></thead><tbody id="res-body"></tbody></table>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Esta calculadora precisa de JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Compartilhar este cálculo</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Precisa da ordem de corte de cada barra?</h2><p>0X Cut, um app grátis para Android</p></div>
+    </div>
+    <ul><li>Lista de corte de vergalhão e perfis</li><li>Menos barras a comprar, sobras reaproveitáveis</li><li>Plano de corte de compensado para fôrmas</li><li>Funciona offline</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Drebar_pt">Baixar no Google Play</a>
+    <p class="fine">Grátis, sem conta, sem anúncios. Listas de corte em barras de 12 m, passo a passo, e plano de corte de compensado para fôrmas.</p>
+  </section>
+
+  <article>
+<h2>Como usar a calculadora de vergalhão</h2>
+    <ol>
+      <li><b>Liste os vergalhões.</b> Para cada tipo: bitola, comprimento de corte em metros e número de peças, como numa tabela de armação.</li>
+      <li><b>Confira o comprimento comercial.</b> O vergalhão costuma ser vendido em barras de 12 m; mude se o fornecedor usar outro.</li>
+      <li><b>Leia o resultado.</b> Peso por bitola, quantas barras inteiras comprar (as peças são encaixadas com a menor perda) e o custo.</li>
+    </ol>
+    <h2>A fórmula, com um exemplo</h2>
+    <p>Peso por metro = d² ÷ 162 (d em mm); um vergalhão de 12 mm pesa 0,889 kg/m. Exemplo: 24 peças de Ø12 × 3,2 m, 150 estribos de Ø8 × 1,1 m e 12 peças de Ø16 × 5,6 m pesam 239,6 kg. Encaixadas em barras de 12 m precisam de <b>29 barras</b> (270,2 kg a comprar, 11,2% de perda).</p>
+    <h2>Tabela de peso de vergalhão</h2>
+    <table>
+      <tr><th>Bitola</th><th>kg por metro</th><th>kg por barra de 12 m</th></tr>
+      <tr><td>Ø6 mm</td><td>0,222</td><td>2,67</td></tr>
+      <tr><td>Ø8 mm</td><td>0,395</td><td>4,74</td></tr>
+      <tr><td>Ø10 mm</td><td>0,617</td><td>7,41</td></tr>
+      <tr><td>Ø12 mm</td><td>0,889</td><td>10,67</td></tr>
+      <tr><td>Ø14 mm</td><td>1,210</td><td>14,52</td></tr>
+      <tr><td>Ø16 mm</td><td>1,580</td><td>18,96</td></tr>
+      <tr><td>Ø18 mm</td><td>2,000</td><td>24,00</td></tr>
+      <tr><td>Ø20 mm</td><td>2,469</td><td>29,63</td></tr>
+      <tr><td>Ø22 mm</td><td>2,988</td><td>35,85</td></tr>
+      <tr><td>Ø25 mm</td><td>3,858</td><td>46,30</td></tr>
+      <tr><td>Ø28 mm</td><td>4,840</td><td>58,07</td></tr>
+      <tr><td>Ø32 mm</td><td>6,321</td><td>75,85</td></tr>
+    </table>
+    <h2>Perguntas</h2>
+    <dl>
+      <dt>Por que d² ÷ 162?</dt><dd>O aço pesa 7850 kg/m³; a área da barra vezes essa densidade dá d² × 0,00617 kg/m, ou seja, d² ÷ 162.</dd>
+      <dt>E os traspasses e ganchos?</dt><dd>Some-os ao comprimento de corte (por exemplo 50 × d para traspasse); peça maior que a barra conta barras inteiras.</dd>
+      <dt>É grátis?</dt><dd>Sim. Sem cadastro e sem anúncios; suas medidas ficam no navegador.</dd>
+      <dt>O concreto também?</dt><dd>Use a <a href="/pt/calculadora-de-concreto/">calculadora de concreto</a>; para perfis e outras barras, o <a href="/pt/corte-linear/">corte linear</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Sem cookies, sem rastreamento. O cálculo roda no seu navegador; suas medidas não são enviadas para lugar nenhum.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"decimalComma":true,"diameters":[6,8,10,12,14,16,18,20,22,25,28,32],"example":{"stock":12.0,"price":"","rows":[{"d":12,"l":3.2,"n":24},{"d":8,"l":1.1,"n":150},{"d":16,"l":5.6,"n":12}]},"strings":{"pct":"{v}%","needStock":"Digite o comprimento da barra comercial.","needRows":"Adicione pelo menos um vergalhão: bitola, comprimento de corte e peças.","longWarn":"{n} peça(s) são maiores que a barra de {stock} m e precisam de traspasse; contam-se barras inteiras.","formula":"Aço nas peças: {kg} kg. Comprar {bars} barras de {stock} m = {bought} kg.","copied":"Link copiado","diameter":"Bitola","cutLength":"Comprimento de corte (m)","qty":"Peças","remove":"Remover linha"}}</script>
+<script src="/assets/calc/rebar.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>
