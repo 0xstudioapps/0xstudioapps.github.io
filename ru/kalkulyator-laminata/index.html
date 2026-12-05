@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Калькулятор ламината – сколько упаковок, досок, плинтуса и подложки | 0X Studio</title>
+<meta name="description" content="Бесплатный калькулятор ламината: длина и ширина комнаты, размер доски и досок в упаковке. Упаковки с запасом для прямой, диагональной укладки и ёлочки, доски, плинтус, рулоны подложки и стоимость. Работает в браузере.">
+<link rel="canonical" href="https://0xstudioapps.github.io/ru/kalkulyator-laminata/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/laminate-flooring-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/laminate-flooring-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/laminatrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-piso-laminado/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-parquet-stratifie/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/laminate-flooring-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-piso-laminado/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-laminata/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/laminat-parke-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/laminate-flooring-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Калькулятор ламината">
+<meta property="og:description" content="Бесплатный калькулятор ламината: длина и ширина комнаты, размер доски и досок в упаковке. Упаковки с запасом для прямой, диагональной укладки и ёлочки, доски, плинтус, рулоны подложки и стоимость. Работает в браузере.">
+<meta property="og:url" content="https://0xstudioapps.github.io/ru/kalkulyator-laminata/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Калькулятор ламината", "url": "https://0xstudioapps.github.io/ru/kalkulyator-laminata/", "description": "Бесплатный калькулятор ламината: длина и ширина комнаты, размер доски и досок в упаковке. Упаковки с запасом для прямой, диагональной укладки и ёлочки, доски, плинтус, рулоны подложки и стоимость. Работает в браузере.", "inLanguage": "ru", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Язык"><a href="/en/laminate-flooring-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/laminate-flooring-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/laminatrechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-piso-laminado/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-parquet-stratifie/" hreflang="fr" lang="fr">FR</a><a href="/hi/laminate-flooring-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-piso-laminado/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-laminata/" hreflang="ru" lang="ru" aria-current="page">RU</a><a href="/tr/laminat-parke-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Калькулятор ламината</h1>
+  <p class="lead">Введите размер комнаты и упаковку ламината и узнайте, сколько упаковок купить с запасом, а также плинтус и подложку. Бесплатно, без регистрации, ваши размеры не покидают устройство.</p>
+
+  <section class="card" aria-labelledby="room-h">
+    <div class="card-title">
+      <h2 id="room-h">Комната</h2>
+      <div class="seg" id="units" role="group" aria-label="Единицы"><button type="button" data-unit="m">m · mm</button><button type="button" data-unit="ft">ft · in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Длина (<span data-u="big">m</span>)</span><input type="text" id="len" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Ширина (<span data-u="big">m</span>)</span><input type="text" id="wid" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Площадь без покрытия (встроенная мебель, лестница) (<span data-u="area">m²</span>)</span><input type="text" id="open" inputmode="decimal" autocomplete="off" placeholder="0"></label>
+      <label class="f"><span>Дверные проёмы, общая ширина (<span data-u="big">m</span>)</span><input type="text" id="doors" inputmode="decimal" autocomplete="off" placeholder="0"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="plank-h">
+    <div class="card-title"><h2 id="plank-h">Ламинат</h2></div>
+    <div class="opts">
+      <label class="f"><span>Упаковка</span><select id="plank"></select></label>
+      <label class="f"><span>Способ укладки</span><select id="pattern"></select></label>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Длина доски (<span data-u="small">mm</span>)</span><input type="text" id="pl" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Ширина доски (<span data-u="small">mm</span>)</span><input type="text" id="pw" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Досок в упаковке</span><input type="text" id="pn" inputmode="numeric" autocomplete="off"></label>
+      <label class="f"><span>Запас (%)</span><input type="text" id="waste" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="extra-h">
+    <div class="card-title"><h2 id="extra-h">Плинтус, подложка и стоимость</h2></div>
+    <div class="opts">
+      <label class="f"><span>Длина плинтуса (<span data-u="big">m</span>)</span><input type="text" id="skirt" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Рулон подложки покрывает (<span data-u="area">m²</span>)</span><input type="text" id="roll" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Цена за (/<span data-u="area">m²</span>)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Что купить</h2></div>
+    <div class="stats six" aria-live="polite">
+      <div class="stat"><b id="r-packs">–</b><span>Упаковки</span></div>
+      <div class="stat"><b id="r-area">–</b><span>Площадь в упаковках</span></div>
+      <div class="stat"><b id="r-planks">–</b><span>Доски</span></div>
+      <div class="stat"><b id="r-skirt">–</b><span>Плинтус</span></div>
+      <div class="stat"><b id="r-roll">–</b><span>Рулоны подложки</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Стоимость</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Для калькулятора нужен JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Поделиться расчётом</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Делаете ещё шкафы, полки или рамы?</h2><p>0X Cut — бесплатное приложение для Android</p></div>
+    </div>
+    <ul><li>Карта раскроя для ЛДСП, МДФ и фанеры</li><li>Линейный раскрой профиля, бруса и трубы</li><li>Пропил, обрезки и пошаговый раскрой</li><li>Работает без интернета</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dlaminate_ru">Скачать в Google Play</a>
+    <p class="fine">Бесплатно, без аккаунта и рекламы. Pro по желанию: склад обрезков, сметы с вашим логотипом, QR-этикетки и модуль шкафов.</p>
+  </section>
+
+  <article>
+<h2>Как пользоваться калькулятором ламината</h2>
+    <ol>
+      <li><b>Введите размер комнаты.</b> Длину и ширину; вычтите встроенную мебель или лестницу и укажите общую ширину дверей для плинтуса.</li>
+      <li><b>Выберите упаковку.</b> Или введите длину и ширину доски и сколько их в упаковке (указано на коробке). Способ укладки задаёт запас.</li>
+      <li><b>Смотрите результат.</b> Сколько упаковок купить, их площадь, доски, плинтус, рулоны подложки и стоимость.</li>
+    </ol>
+    <h2>Формула и пример</h2>
+    <p>Упаковки = (площадь пола × (1 + запас)) ÷ площадь одной упаковки, с округлением вверх. Комната 5 м × 4 м — это 20 м²; с запасом 5% — 21 м². Упаковка 1285 × 192 мм, 9 шт. в упаковке покрывает 2,220 м², значит нужно <b>10 упаковок</b> (90 досок).</p>
+    <h2>Сколько покрывает одна упаковка</h2>
+    <table>
+      <tr><th>Упаковка</th><th>Площадь</th><th>Упаковок на 20 м² (+5%)</th></tr>
+      <tr><td>1380 × 193 мм, 8 шт. в упаковке</td><td>2,131 m²</td><td>10</td></tr>
+      <tr><td>1285 × 192 мм, 9 шт. в упаковке</td><td>2,220 m²</td><td>10</td></tr>
+      <tr><td>1200 × 190 мм, 10 шт. в упаковке</td><td>2,280 m²</td><td>10</td></tr>
+      <tr><td>1218 × 198 мм, 8 шт. в упаковке</td><td>1,929 m²</td><td>11</td></tr>
+    </table>
+    <h2>Вопросы</h2>
+    <dl>
+      <dt>Какой запас добавить?</dt><dd>5% при прямой укладке, 10% при диагональной и около 15% для ёлочки или комнат со множеством углов.</dd>
+      <dt>Нужен ли зазор у стен?</dt><dd>Да, обычно 8–10 мм по периметру, чтобы пол мог расширяться; плинтус его закрывает. Следуйте инструкции производителя.</dd>
+      <dt>Это бесплатно?</dt><dd>Да. Без регистрации и рекламы; ваши размеры остаются в браузере.</dd>
+      <dt>Я кладу плитку.</dt><dd>Воспользуйтесь <a href="/ru/kalkulyator-plitki/">калькулятором плитки</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Без cookies и слежки. Расчёт идёт в вашем браузере; размеры никуда не отправляются.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"m","decimalComma":true,"planks":[{"id":"p1","l":1380,"w":193,"n":8,"name":"1380 × 193 мм, 8 шт. в упаковке (2,13 м²)"},{"id":"p2","l":1285,"w":192,"n":9,"name":"1285 × 192 мм, 9 шт. в упаковке (2,22 м²)"},{"id":"p3","l":1200,"w":190,"n":10,"name":"1200 × 190 мм, 10 шт. в упаковке (2,28 м²)"},{"id":"p4","l":1218,"w":198,"n":8,"name":"1218 × 198 мм, 8 шт. в упаковке (1,93 м²)"},{"id":"custom","l":null,"w":null,"n":null,"name":"Другой размер (введите ниже)"}],"patterns":[{"name":"Прямая (+5%)","waste":5},{"name":"Диагональ (+10%)","waste":10},{"name":"Ёлочка (+15%)","waste":15}],"example":{"len":5,"wid":4,"open":0,"doors":0.9,"plank":"p2","pattern":0,"waste":5,"skirt":2.4,"roll":10,"price":""},"strings":{"needRoom":"Введите длину и ширину комнаты.","needPlank":"Введите размер доски и число досок в упаковке.","openTooBig":"Площадь без покрытия больше комнаты.","plankWarn":"Проверьте размер доски: длина и ширина в мм (в дюймах в режиме ft).","formula":"Пол {area}, с запасом {waste}%: {need}. Одна упаковка — {pack}, значит {packs} упак.","copied":"Ссылка скопирована"}}</script>
+<script src="/assets/calc/laminate.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

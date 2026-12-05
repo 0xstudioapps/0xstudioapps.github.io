@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laminate Flooring Calculator – How Many Packs, Planks, Skirting and Underlay | 0X Studio</title>
+<meta name="description" content="Free laminate flooring calculator: room length and width, plank size and planks per pack. Packs with waste for straight, diagonal or herringbone laying, planks, skirting boards, underlay rolls and cost. Runs in your browser.">
+<link rel="canonical" href="https://0xstudioapps.github.io/en/laminate-flooring-calculator/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/laminate-flooring-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/laminate-flooring-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/laminatrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-piso-laminado/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-parquet-stratifie/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/laminate-flooring-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-piso-laminado/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-laminata/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/laminat-parke-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/laminate-flooring-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Laminate Flooring Calculator">
+<meta property="og:description" content="Free laminate flooring calculator: room length and width, plank size and planks per pack. Packs with waste for straight, diagonal or herringbone laying, planks, skirting boards, underlay rolls and cost. Runs in your browser.">
+<meta property="og:url" content="https://0xstudioapps.github.io/en/laminate-flooring-calculator/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Laminate Flooring Calculator", "url": "https://0xstudioapps.github.io/en/laminate-flooring-calculator/", "description": "Free laminate flooring calculator: room length and width, plank size and planks per pack. Packs with waste for straight, diagonal or herringbone laying, planks, skirting boards, underlay rolls and cost. Runs in your browser.", "inLanguage": "en", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Language"><a href="/en/laminate-flooring-calculator/" hreflang="en" lang="en" aria-current="page">EN</a><a href="/ar/laminate-flooring-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/laminatrechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-piso-laminado/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-parquet-stratifie/" hreflang="fr" lang="fr">FR</a><a href="/hi/laminate-flooring-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-piso-laminado/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-laminata/" hreflang="ru" lang="ru">RU</a><a href="/tr/laminat-parke-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Laminate Flooring Calculator</h1>
+  <p class="lead">Type the room size and your laminate pack, and see how many packs to buy with waste, plus skirting boards and underlay. Free, no sign-up, and your sizes never leave your device.</p>
+
+  <section class="card" aria-labelledby="room-h">
+    <div class="card-title">
+      <h2 id="room-h">Room</h2>
+      <div class="seg" id="units" role="group" aria-label="Unit"><button type="button" data-unit="m">m · mm</button><button type="button" data-unit="ft">ft · in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Length (<span data-u="big">m</span>)</span><input type="text" id="len" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Width (<span data-u="big">m</span>)</span><input type="text" id="wid" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Area not floored (fitted units, stairs) (<span data-u="area">m²</span>)</span><input type="text" id="open" inputmode="decimal" autocomplete="off" placeholder="0"></label>
+      <label class="f"><span>Door openings, total width (<span data-u="big">m</span>)</span><input type="text" id="doors" inputmode="decimal" autocomplete="off" placeholder="0"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="plank-h">
+    <div class="card-title"><h2 id="plank-h">Laminate</h2></div>
+    <div class="opts">
+      <label class="f"><span>Pack</span><select id="plank"></select></label>
+      <label class="f"><span>Laying pattern</span><select id="pattern"></select></label>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Plank length (<span data-u="small">mm</span>)</span><input type="text" id="pl" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Plank width (<span data-u="small">mm</span>)</span><input type="text" id="pw" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Planks per pack</span><input type="text" id="pn" inputmode="numeric" autocomplete="off"></label>
+      <label class="f"><span>Waste (%)</span><input type="text" id="waste" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="extra-h">
+    <div class="card-title"><h2 id="extra-h">Skirting, underlay and cost</h2></div>
+    <div class="opts">
+      <label class="f"><span>Skirting board length (<span data-u="big">m</span>)</span><input type="text" id="skirt" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>One underlay roll covers (<span data-u="area">m²</span>)</span><input type="text" id="roll" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Price per (/<span data-u="area">m²</span>)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">What to buy</h2></div>
+    <div class="stats six" aria-live="polite">
+      <div class="stat"><b id="r-packs">–</b><span>Packs</span></div>
+      <div class="stat"><b id="r-area">–</b><span>Area in the packs</span></div>
+      <div class="stat"><b id="r-planks">–</b><span>Planks</span></div>
+      <div class="stat"><b id="r-skirt">–</b><span>Skirting</span></div>
+      <div class="stat"><b id="r-roll">–</b><span>Underlay rolls</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Cost</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">This calculator needs JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Share this calculation</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Building cabinets, shelves or frames too?</h2><p>0X Cut, a free app for Android</p></div>
+    </div>
+    <ul><li>Cut plans for plywood, MDF and board sheets</li><li>Cut lists for bars, studs and profiles from stock lengths</li><li>Saw kerf, offcuts and step-by-step cutting</li><li>Works offline</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dlaminate_en">Get it on Google Play</a>
+    <p class="fine">Free, no account, no ads. Optional Pro adds offcut inventory, quotes with your logo, QR labels and the cabinet module.</p>
+  </section>
+
+  <article>
+<h2>How to use the laminate calculator</h2>
+    <ol>
+      <li><b>Type the room size.</b> Length and width; leave out fitted units or stairs, and add the total width of the doors for the skirting.</li>
+      <li><b>Pick the pack.</b> Or type the plank length and width and how many planks are in one pack (it is on the box). The laying pattern sets the waste.</li>
+      <li><b>Read the result.</b> Packs to buy, the area they cover, planks, skirting boards, underlay rolls and the cost.</li>
+    </ol>
+    <h2>The formula, with an example</h2>
+    <p>Packs = (floor area × (1 + waste)) ÷ area of one pack, rounded up. A room of 5 m × 4 m is 20 m²; with 5% waste that is 21 m². One pack of 1380 × 193 mm, 8 per pack covers 2.131 m², so you need <b>10 packs</b> (80 planks).</p>
+    <h2>How much one pack covers</h2>
+    <table>
+      <tr><th>Pack</th><th>Covers</th><th>Packs for 20 m² (+5%)</th></tr>
+      <tr><td>1380 × 193 mm, 8 per pack</td><td>2.131 m²</td><td>10</td></tr>
+      <tr><td>1285 × 192 mm, 9 per pack</td><td>2.220 m²</td><td>10</td></tr>
+      <tr><td>1200 × 190 mm, 10 per pack</td><td>2.280 m²</td><td>10</td></tr>
+      <tr><td>1218 × 198 mm, 8 per pack</td><td>1.929 m²</td><td>11</td></tr>
+    </table>
+    <h2>Questions</h2>
+    <dl>
+      <dt>How much waste should I add?</dt><dd>5% for straight laying, 10% for diagonal and about 15% for herringbone or rooms with many corners.</dd>
+      <dt>Do I leave a gap at the walls?</dt><dd>Yes, usually 8–10 mm all around so the floor can move; the skirting covers it. Follow the maker's instructions.</dd>
+      <dt>Is it free?</dt><dd>Yes. No sign-up, no ads, and your sizes stay in your browser.</dd>
+      <dt>I am laying tiles instead.</dt><dd>Use the <a href="/en/tile-calculator/">tile calculator</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>No cookies, no tracking. The calculation runs in your browser; your sizes are not sent anywhere.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"m","decimalComma":false,"planks":[{"id":"p1","l":1380,"w":193,"n":8,"name":"1380 × 193 mm, 8 per pack (2.13 m²)"},{"id":"p2","l":1285,"w":192,"n":9,"name":"1285 × 192 mm, 9 per pack (2.22 m²)"},{"id":"p3","l":1200,"w":190,"n":10,"name":"1200 × 190 mm, 10 per pack (2.28 m²)"},{"id":"p4","l":1218,"w":198,"n":8,"name":"1218 × 198 mm, 8 per pack (1.93 m²)"},{"id":"us","l":1284,"w":190,"n":8,"name":"50.55 × 7.48 in, 8 per box (21.0 ft²)"},{"id":"custom","l":null,"w":null,"n":null,"name":"Other size (type it below)"}],"patterns":[{"name":"Straight (+5%)","waste":5},{"name":"Diagonal (+10%)","waste":10},{"name":"Herringbone (+15%)","waste":15}],"example":{"len":5,"wid":4,"open":0,"doors":0.9,"plank":"p1","pattern":0,"waste":5,"skirt":2.4,"roll":10,"price":""},"strings":{"needRoom":"Enter the room length and width.","needPlank":"Enter the plank size and planks per pack.","openTooBig":"The area not floored is larger than the room.","plankWarn":"Check the plank size: length and width are in mm (inches in ft mode).","formula":"Floor {area}, plus {waste}% waste: {need}. One pack covers {pack}, so {packs} packs.","copied":"Link copied"},"imperialExample":{"len":16,"wid":13,"open":0,"doors":3,"plank":"us","pattern":0,"waste":5,"skirt":8,"roll":100,"price":""}}</script>
+<script src="/assets/calc/laminate.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

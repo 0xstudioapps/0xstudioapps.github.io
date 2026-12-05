@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calcul Parquet Stratifié – Combien de Paquets, Lames, Plinthes et Sous-couche | 0X Studio</title>
+<meta name="description" content="Calcul de parquet stratifié gratuit : longueur et largeur de la pièce, format de la lame et lames par paquet. Paquets avec chutes pour pose droite, diagonale ou à bâtons rompus, lames, plinthes, rouleaux de sous-couche et coût. Fonctionne dans le navigateur.">
+<link rel="canonical" href="https://0xstudioapps.github.io/fr/calcul-parquet-stratifie/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/laminate-flooring-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/laminate-flooring-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/laminatrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-piso-laminado/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-parquet-stratifie/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/laminate-flooring-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-piso-laminado/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-laminata/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/laminat-parke-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/laminate-flooring-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Calcul Parquet Stratifié">
+<meta property="og:description" content="Calcul de parquet stratifié gratuit : longueur et largeur de la pièce, format de la lame et lames par paquet. Paquets avec chutes pour pose droite, diagonale ou à bâtons rompus, lames, plinthes, rouleaux de sous-couche et coût. Fonctionne dans le navigateur.">
+<meta property="og:url" content="https://0xstudioapps.github.io/fr/calcul-parquet-stratifie/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calcul Parquet Stratifié", "url": "https://0xstudioapps.github.io/fr/calcul-parquet-stratifie/", "description": "Calcul de parquet stratifié gratuit : longueur et largeur de la pièce, format de la lame et lames par paquet. Paquets avec chutes pour pose droite, diagonale ou à bâtons rompus, lames, plinthes, rouleaux de sous-couche et coût. Fonctionne dans le navigateur.", "inLanguage": "fr", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Langue"><a href="/en/laminate-flooring-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/laminate-flooring-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/laminatrechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-piso-laminado/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-parquet-stratifie/" hreflang="fr" lang="fr" aria-current="page">FR</a><a href="/hi/laminate-flooring-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-piso-laminado/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-laminata/" hreflang="ru" lang="ru">RU</a><a href="/tr/laminat-parke-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Calcul Parquet Stratifié</h1>
+  <p class="lead">Saisissez la taille de la pièce et votre paquet de stratifié, et voyez combien de paquets acheter avec les chutes, ainsi que les plinthes et la sous-couche. Gratuit, sans inscription, vos mesures ne quittent pas votre appareil.</p>
+
+  <section class="card" aria-labelledby="room-h">
+    <div class="card-title">
+      <h2 id="room-h">Pièce</h2>
+      <div class="seg" id="units" role="group" aria-label="Unité"><button type="button" data-unit="m">m · mm</button><button type="button" data-unit="ft">ft · in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Longueur (<span data-u="big">m</span>)</span><input type="text" id="len" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Largeur (<span data-u="big">m</span>)</span><input type="text" id="wid" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Surface non posée (meubles fixes, escalier) (<span data-u="area">m²</span>)</span><input type="text" id="open" inputmode="decimal" autocomplete="off" placeholder="0"></label>
+      <label class="f"><span>Portes, largeur totale (<span data-u="big">m</span>)</span><input type="text" id="doors" inputmode="decimal" autocomplete="off" placeholder="0"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="plank-h">
+    <div class="card-title"><h2 id="plank-h">Stratifié</h2></div>
+    <div class="opts">
+      <label class="f"><span>Paquet</span><select id="plank"></select></label>
+      <label class="f"><span>Type de pose</span><select id="pattern"></select></label>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Longueur de lame (<span data-u="small">mm</span>)</span><input type="text" id="pl" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Largeur de lame (<span data-u="small">mm</span>)</span><input type="text" id="pw" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Lames par paquet</span><input type="text" id="pn" inputmode="numeric" autocomplete="off"></label>
+      <label class="f"><span>Chutes (%)</span><input type="text" id="waste" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="extra-h">
+    <div class="card-title"><h2 id="extra-h">Plinthes, sous-couche et coût</h2></div>
+    <div class="opts">
+      <label class="f"><span>Longueur de plinthe (<span data-u="big">m</span>)</span><input type="text" id="skirt" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Un rouleau de sous-couche couvre (<span data-u="area">m²</span>)</span><input type="text" id="roll" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Prix par (/<span data-u="area">m²</span>)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">À acheter</h2></div>
+    <div class="stats six" aria-live="polite">
+      <div class="stat"><b id="r-packs">–</b><span>Paquets</span></div>
+      <div class="stat"><b id="r-area">–</b><span>Surface des paquets</span></div>
+      <div class="stat"><b id="r-planks">–</b><span>Lames</span></div>
+      <div class="stat"><b id="r-skirt">–</b><span>Plinthes</span></div>
+      <div class="stat"><b id="r-roll">–</b><span>Rouleaux de sous-couche</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Coût</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Ce calculateur a besoin de JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Partager ce calcul</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Vous faites aussi des meubles, étagères ou cadres ?</h2><p>0X Cut, une app gratuite pour Android</p></div>
+    </div>
+    <ul><li>Plans de découpe pour mélaminé, MDF et contreplaqué</li><li>Débit de barres pour profilés, tasseaux et tubes</li><li>Trait de scie, chutes et découpe pas à pas</li><li>Fonctionne hors ligne</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dlaminate_fr">Disponible sur Google Play</a>
+    <p class="fine">Gratuit, sans compte, sans pub. Pro en option : stock de chutes, devis avec votre logo, étiquettes QR et module de caissons.</p>
+  </section>
+
+  <article>
+<h2>Comment utiliser le calcul de stratifié</h2>
+    <ol>
+      <li><b>Saisissez la taille de la pièce.</b> Longueur et largeur ; retirez les meubles fixes ou l'escalier et indiquez la largeur totale des portes pour les plinthes.</li>
+      <li><b>Choisissez le paquet.</b> Ou saisissez la longueur et la largeur de la lame et le nombre de lames par paquet (sur le carton). Le type de pose fixe les chutes.</li>
+      <li><b>Lisez le résultat.</b> Paquets à acheter, surface couverte, lames, plinthes, rouleaux de sous-couche et coût.</li>
+    </ol>
+    <h2>La formule, avec un exemple</h2>
+    <p>Paquets = (surface du sol × (1 + chutes)) ÷ surface d'un paquet, arrondi au-dessus. Une pièce de 5 m × 4 m fait 20 m² ; avec 5 % de chutes, 21 m². Un paquet de 1285 × 192 mm, 9 par paquet couvre 2,220 m², il faut donc <b>10 paquets</b> (90 lames).</p>
+    <h2>Combien couvre un paquet</h2>
+    <table>
+      <tr><th>Paquet</th><th>Couvre</th><th>Paquets pour 20 m² (+5 %)</th></tr>
+      <tr><td>1380 × 193 mm, 8 par paquet</td><td>2,131 m²</td><td>10</td></tr>
+      <tr><td>1285 × 192 mm, 9 par paquet</td><td>2,220 m²</td><td>10</td></tr>
+      <tr><td>1200 × 190 mm, 10 par paquet</td><td>2,280 m²</td><td>10</td></tr>
+      <tr><td>1218 × 198 mm, 8 par paquet</td><td>1,929 m²</td><td>11</td></tr>
+    </table>
+    <h2>Questions</h2>
+    <dl>
+      <dt>Combien de chutes prévoir ?</dt><dd>5 % en pose droite, 10 % en diagonale et environ 15 % à bâtons rompus ou dans une pièce avec beaucoup d'angles.</dd>
+      <dt>Faut-il un jeu le long des murs ?</dt><dd>Oui, en général 8 à 10 mm tout autour pour que le sol travaille ; la plinthe le cache. Suivez la notice du fabricant.</dd>
+      <dt>C'est gratuit ?</dt><dd>Oui. Sans inscription ni pub ; vos mesures restent dans le navigateur.</dd>
+      <dt>Je pose du carrelage.</dt><dd>Utilisez le <a href="/fr/calcul-carrelage/">calcul de carrelage</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Sans cookies ni suivi. Le calcul se fait dans votre navigateur ; vos mesures ne sont envoyées nulle part.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"m","decimalComma":true,"planks":[{"id":"p1","l":1380,"w":193,"n":8,"name":"1380 × 193 mm, 8 par paquet (2,13 m²)"},{"id":"p2","l":1285,"w":192,"n":9,"name":"1285 × 192 mm, 9 par paquet (2,22 m²)"},{"id":"p3","l":1200,"w":190,"n":10,"name":"1200 × 190 mm, 10 par paquet (2,28 m²)"},{"id":"p4","l":1218,"w":198,"n":8,"name":"1218 × 198 mm, 8 par paquet (1,93 m²)"},{"id":"custom","l":null,"w":null,"n":null,"name":"Autre format (à saisir ci-dessous)"}],"patterns":[{"name":"Droite (+5 %)","waste":5},{"name":"Diagonale (+10 %)","waste":10},{"name":"Bâtons rompus (+15 %)","waste":15}],"example":{"len":5,"wid":4,"open":0,"doors":0.9,"plank":"p2","pattern":0,"waste":5,"skirt":2.4,"roll":10,"price":""},"strings":{"needRoom":"Saisissez la longueur et la largeur de la pièce.","needPlank":"Saisissez le format de la lame et les lames par paquet.","openTooBig":"La surface non posée dépasse la pièce.","plankWarn":"Vérifiez le format : longueur et largeur en mm (pouces en mode ft).","formula":"Sol {area}, plus {waste} % de chutes : {need}. Un paquet couvre {pack}, donc {packs} paquets.","copied":"Lien copié"}}</script>
+<script src="/assets/calc/laminate.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>
