@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calcul Peinture – Combien de Litres pour une Pièce, Murs et Plafond | 0X Studio</title>
+<meta name="description" content="Calcul de peinture gratuit : longueur, largeur et hauteur de la pièce moins portes et fenêtres, murs ou plafond, nombre de couches et rendement. Litres de peinture et de sous-couche, les pots à acheter et le coût. Fonctionne dans le navigateur.">
+<link rel="canonical" href="https://0xstudioapps.github.io/fr/calcul-peinture/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/paint-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/paint-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/farbrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-pintura/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-peinture/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/paint-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-tinta/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-kraski/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/boya-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/paint-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Calcul Peinture">
+<meta property="og:description" content="Calcul de peinture gratuit : longueur, largeur et hauteur de la pièce moins portes et fenêtres, murs ou plafond, nombre de couches et rendement. Litres de peinture et de sous-couche, les pots à acheter et le coût. Fonctionne dans le navigateur.">
+<meta property="og:url" content="https://0xstudioapps.github.io/fr/calcul-peinture/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calcul Peinture", "url": "https://0xstudioapps.github.io/fr/calcul-peinture/", "description": "Calcul de peinture gratuit : longueur, largeur et hauteur de la pièce moins portes et fenêtres, murs ou plafond, nombre de couches et rendement. Litres de peinture et de sous-couche, les pots à acheter et le coût. Fonctionne dans le navigateur.", "inLanguage": "fr", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Langue"><a href="/en/paint-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/paint-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/farbrechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-pintura/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-peinture/" hreflang="fr" lang="fr" aria-current="page">FR</a><a href="/hi/paint-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-tinta/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-kraski/" hreflang="ru" lang="ru">RU</a><a href="/tr/boya-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Calcul Peinture</h1>
+  <p class="lead">Saisissez la taille de la pièce et voyez combien de peinture il faut pour les murs ou le plafond, avec les pots à acheter pour qu’il en reste le moins possible. Gratuit, sans inscription, vos mesures ne quittent pas votre appareil.</p>
+
+  <section class="card" aria-labelledby="room-h">
+    <div class="card-title">
+      <h2 id="room-h">Pièce</h2>
+      <div class="seg" id="units" role="group" aria-label="Unité"><button type="button" data-unit="m">m · L</button><button type="button" data-unit="ft">ft · gal</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Longueur (<span data-u="big">m</span>)</span><input type="text" id="len" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Largeur (<span data-u="big">m</span>)</span><input type="text" id="wid" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Hauteur sous plafond (<span data-u="big">m</span>)</span><input type="text" id="hgt" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Portes (<span id="door-size">0.9 × 2.1 m</span>)</span><input type="text" id="doors" inputmode="numeric" autocomplete="off" placeholder="0"></label>
+      <label class="f"><span>Fenêtres (<span id="win-size">1.2 × 1.2 m</span>)</span><input type="text" id="wins" inputmode="numeric" autocomplete="off" placeholder="0"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="paint-h">
+    <div class="card-title"><h2 id="paint-h">Peinture</h2></div>
+    <div class="opts">
+      <label class="f"><span>À peindre</span><select id="surface"><option value="walls">Murs</option><option value="both">Murs et plafond</option><option value="ceiling">Plafond seul</option></select></label>
+      <label class="f"><span>Couches</span><select id="coats"><option value="1">1</option><option value="2">2</option><option value="3">3</option></select></label>
+      <label class="f"><span>Rendement par couche (<span data-u="cov">m²/L</span>)</span><input type="text" id="cov" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Sous-couche</span><select id="primer"><option value="0">Sans sous-couche</option><option value="1">Une couche de sous-couche</option></select></label>
+      <label class="f"><span>Marge (%)</span><input type="text" id="waste" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Prix par (/<span data-u="vol">L</span>)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">À acheter</h2></div>
+    <div class="stats six" aria-live="polite">
+      <div class="stat"><b id="r-area">–</b><span>Surface à peindre</span></div>
+      <div class="stat"><b id="r-paint">–</b><span>Peinture</span></div>
+      <div class="stat"><b id="r-cans">–</b><span>Pots</span></div>
+      <div class="stat"><b id="r-primer">–</b><span>Sous-couche</span></div>
+      <div class="stat"><b id="r-primer-cans">–</b><span>Pots de sous-couche</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Coût de la peinture</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Ce calculateur a besoin de JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Partager ce calcul</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Vous faites aussi des meubles, étagères ou cadres ?</h2><p>0X Cut, une app gratuite pour Android</p></div>
+    </div>
+    <ul><li>Plans de découpe pour mélaminé, MDF et contreplaqué</li><li>Débit de barres pour profilés, tasseaux et tubes</li><li>Trait de scie, chutes et découpe pas à pas</li><li>Fonctionne hors ligne</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dpaint_fr">Disponible sur Google Play</a>
+    <p class="fine">Gratuit, sans compte, sans pub. Pro en option : stock de chutes, devis avec votre logo, étiquettes QR et module de caissons.</p>
+  </section>
+
+  <article>
+<h2>Comment utiliser le calcul de peinture</h2>
+    <ol>
+      <li><b>Saisissez la taille de la pièce.</b> Longueur, largeur et hauteur sous plafond, et le nombre de portes et fenêtres à déduire.</li>
+      <li><b>Choisissez ce qu'il faut peindre.</b> Murs, plafond ou les deux, le nombre de couches et le rendement du pot.</li>
+      <li><b>Lisez le résultat.</b> Litres de peinture et de sous-couche, les pots qui laissent le moins de reste et le coût.</li>
+    </ol>
+    <h2>La formule, avec un exemple</h2>
+    <p>Peinture = surface × couches ÷ rendement, avec une petite marge. Une pièce de 4 m × 3 m, 2,7 m sous plafond, une porte et une fenêtre a 34,47 m² de murs. Deux couches à 10 m² par litre plus 10 % font 7,6 litres : <b>1 × 5 L + 1 × 2,5 L + 1 × 0,5 L</b>.</p>
+    <h2>Peinture pour des pièces courantes</h2>
+    <table>
+      <tr><th>Pièce (hauteur 2,7 m, 1 porte, 1 fenêtre)</th><th>Murs</th><th>Peinture 2 couches</th><th>Pots</th></tr>
+      <tr><td>3 × 3 m</td><td>29,1 m²</td><td>6,4 L</td><td>1 × 5 L + 3 × 0,5 L</td></tr>
+      <tr><td>4 × 3 m</td><td>34,5 m²</td><td>7,6 L</td><td>1 × 5 L + 1 × 2,5 L + 1 × 0,5 L</td></tr>
+      <tr><td>5 × 4 m</td><td>45,3 m²</td><td>10,0 L</td><td>1 × 10 L</td></tr>
+      <tr><td>6 × 5 m</td><td>56,1 m²</td><td>12,3 L</td><td>1 × 10 L + 1 × 2,5 L</td></tr>
+    </table>
+    <h2>Questions</h2>
+    <dl>
+      <dt>Combien de couches ?</dt><dd>Deux couches pour une nouvelle couleur ou un enduit neuf ; une seule peut suffire pour rafraîchir la même couleur.</dd>
+      <dt>Quand faut-il une sous-couche ?</dt><dd>Sur enduit neuf, bois ou plaque de plâtre bruts, taches ou passage d'une couleur foncée à une claire.</dd>
+      <dt>C'est gratuit ?</dt><dd>Oui. Sans inscription ni pub ; vos mesures restent dans le navigateur.</dd>
+      <dt>Vous changez aussi le sol ?</dt><dd>Utilisez le <a href="/fr/calcul-parquet-stratifie/">calcul de parquet stratifié</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Sans cookies ni suivi. Le calcul se fait dans votre navigateur ; vos mesures ne sont envoyées nulle part.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"m","decimalComma":true,"cans":[10,5,2.5,0.5],"door":[0.9,2.1],"window":[1.2,1.2],"example":{"len":4,"wid":3,"hgt":2.7,"doors":1,"wins":1,"surface":"walls","coats":2,"cov":10,"primer":0,"waste":10,"price":""},"strings":{"needRoom":"Saisissez la longueur, la largeur et la hauteur de la pièce.","needCov":"Saisissez le rendement indiqué sur le pot.","openTooBig":"Les portes et fenêtres dépassent la surface des murs.","covWarn":"Vérifiez le rendement : une peinture murale couvre en général 8 à 14 m² par litre et par couche.","formula":"Murs {walls}, plafond {ceil}, {coats} couche(s) à {cov}, marge {waste} % : {paint}.","copied":"Lien copié"}}</script>
+<script src="/assets/calc/paint.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

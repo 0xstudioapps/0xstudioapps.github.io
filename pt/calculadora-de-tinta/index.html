@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="pt" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de Tinta – Quantos Litros para um Cômodo, Paredes e Teto | 0X Studio</title>
+<meta name="description" content="Calculadora de tinta grátis: comprimento, largura e pé-direito do cômodo menos portas e janelas, paredes ou teto, número de demãos e rendimento. Litros de tinta e selador, as latas e galões a comprar e o custo. Funciona no navegador.">
+<link rel="canonical" href="https://0xstudioapps.github.io/pt/calculadora-de-tinta/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/paint-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/paint-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/farbrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-pintura/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-peinture/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/paint-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-tinta/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-kraski/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/boya-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/paint-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Calculadora de Tinta">
+<meta property="og:description" content="Calculadora de tinta grátis: comprimento, largura e pé-direito do cômodo menos portas e janelas, paredes ou teto, número de demãos e rendimento. Litros de tinta e selador, as latas e galões a comprar e o custo. Funciona no navegador.">
+<meta property="og:url" content="https://0xstudioapps.github.io/pt/calculadora-de-tinta/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de Tinta", "url": "https://0xstudioapps.github.io/pt/calculadora-de-tinta/", "description": "Calculadora de tinta grátis: comprimento, largura e pé-direito do cômodo menos portas e janelas, paredes ou teto, número de demãos e rendimento. Litros de tinta e selador, as latas e galões a comprar e o custo. Funciona no navegador.", "inLanguage": "pt", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Idioma"><a href="/en/paint-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/paint-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/farbrechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-pintura/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-peinture/" hreflang="fr" lang="fr">FR</a><a href="/hi/paint-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-tinta/" hreflang="pt" lang="pt" aria-current="page">PT</a><a href="/ru/kalkulyator-kraski/" hreflang="ru" lang="ru">RU</a><a href="/tr/boya-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Calculadora de Tinta</h1>
+  <p class="lead">Digite a medida do cômodo e veja quanta tinta precisa para paredes ou teto, com as latas e galões que sobram menos. Grátis, sem cadastro, e suas medidas não saem do seu aparelho.</p>
+
+  <section class="card" aria-labelledby="room-h">
+    <div class="card-title">
+      <h2 id="room-h">Cômodo</h2>
+      <div class="seg" id="units" role="group" aria-label="Unidade"><button type="button" data-unit="m">m · L</button><button type="button" data-unit="ft">ft · gal</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Comprimento (<span data-u="big">m</span>)</span><input type="text" id="len" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Largura (<span data-u="big">m</span>)</span><input type="text" id="wid" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Pé-direito (<span data-u="big">m</span>)</span><input type="text" id="hgt" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Portas (<span id="door-size">0.9 × 2.1 m</span>)</span><input type="text" id="doors" inputmode="numeric" autocomplete="off" placeholder="0"></label>
+      <label class="f"><span>Janelas (<span id="win-size">1.2 × 1.2 m</span>)</span><input type="text" id="wins" inputmode="numeric" autocomplete="off" placeholder="0"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="paint-h">
+    <div class="card-title"><h2 id="paint-h">Tinta</h2></div>
+    <div class="opts">
+      <label class="f"><span>O que pintar</span><select id="surface"><option value="walls">Paredes</option><option value="both">Paredes e teto</option><option value="ceiling">Só o teto</option></select></label>
+      <label class="f"><span>Demãos</span><select id="coats"><option value="1">1</option><option value="2">2</option><option value="3">3</option></select></label>
+      <label class="f"><span>Rendimento por demão (<span data-u="cov">m²/L</span>)</span><input type="text" id="cov" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Selador</span><select id="primer"><option value="0">Sem selador</option><option value="1">Uma demão de selador</option></select></label>
+      <label class="f"><span>Extra (%)</span><input type="text" id="waste" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Preço por (/<span data-u="vol">L</span>)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">O que comprar</h2></div>
+    <div class="stats six" aria-live="polite">
+      <div class="stat"><b id="r-area">–</b><span>Área a pintar</span></div>
+      <div class="stat"><b id="r-paint">–</b><span>Tinta</span></div>
+      <div class="stat"><b id="r-cans">–</b><span>Latas</span></div>
+      <div class="stat"><b id="r-primer">–</b><span>Selador</span></div>
+      <div class="stat"><b id="r-primer-cans">–</b><span>Latas de selador</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Custo da tinta</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Esta calculadora precisa de JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Compartilhar este cálculo</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Também faz armários, prateleiras ou esquadrias?</h2><p>0X Cut, um app grátis para Android</p></div>
+    </div>
+    <ul><li>Plano de corte para MDF, MDP e compensado</li><li>Lista de corte para perfis, barras e metalon</li><li>Espessura da serra, sobras e corte passo a passo</li><li>Funciona offline</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dpaint_pt">Baixar no Google Play</a>
+    <p class="fine">Grátis, sem conta, sem anúncios. Pro opcional: estoque de sobras, orçamentos com sua logo, etiquetas QR e módulo de armários.</p>
+  </section>
+
+  <article>
+<h2>Como usar a calculadora de tinta</h2>
+    <ol>
+      <li><b>Digite a medida do cômodo.</b> Comprimento, largura e pé-direito, e quantas portas e janelas descontar.</li>
+      <li><b>Escolha o que pintar.</b> Paredes, teto ou os dois, o número de demãos e o rendimento da lata.</li>
+      <li><b>Leia o resultado.</b> Litros de tinta e selador, as latas que sobram menos e o custo.</li>
+    </ol>
+    <h2>A fórmula, com um exemplo</h2>
+    <p>Tinta = área × demãos ÷ rendimento, mais uma pequena sobra. Um cômodo de 4 m × 3 m com pé-direito de 2,7 m, uma porta e uma janela tem 34,47 m² de parede. Duas demãos a 10 m² por litro mais 10% dão 7,6 litros: <b>2 × 3,6 L + 1 × 0,9 L</b>.</p>
+    <h2>Tinta para cômodos comuns</h2>
+    <table>
+      <tr><th>Cômodo (pé-direito 2,7 m, 1 porta, 1 janela)</th><th>Paredes</th><th>Tinta 2 demãos</th><th>Latas</th></tr>
+      <tr><td>3 × 3 m</td><td>29,1 m²</td><td>6,4 L</td><td>2 × 3,6 L</td></tr>
+      <tr><td>4 × 3 m</td><td>34,5 m²</td><td>7,6 L</td><td>2 × 3,6 L + 1 × 0,9 L</td></tr>
+      <tr><td>5 × 4 m</td><td>45,3 m²</td><td>10,0 L</td><td>3 × 3,6 L</td></tr>
+      <tr><td>6 × 5 m</td><td>56,1 m²</td><td>12,3 L</td><td>3 × 3,6 L + 2 × 0,9 L</td></tr>
+    </table>
+    <h2>Perguntas</h2>
+    <dl>
+      <dt>Quantas demãos?</dt><dd>Duas demãos para cor nova ou reboco novo; uma pode bastar ao repintar a mesma cor.</dd>
+      <dt>Quando usar selador?</dt><dd>Em reboco novo, madeira ou drywall sem pintura, manchas ou uma mudança grande do escuro para o claro.</dd>
+      <dt>É grátis?</dt><dd>Sim. Sem cadastro e sem anúncios; suas medidas ficam no navegador.</dd>
+      <dt>Vai trocar o piso também?</dt><dd>Use a <a href="/pt/calculadora-de-piso-laminado/">calculadora de piso laminado</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Sem cookies, sem rastreamento. O cálculo roda no seu navegador; suas medidas não são enviadas para lugar nenhum.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"m","decimalComma":true,"cans":[18,3.6,0.9],"door":[0.9,2.1],"window":[1.2,1.2],"example":{"len":4,"wid":3,"hgt":2.7,"doors":1,"wins":1,"surface":"walls","coats":2,"cov":10,"primer":0,"waste":10,"price":""},"strings":{"needRoom":"Digite o comprimento, a largura e o pé-direito do cômodo.","needCov":"Digite o rendimento indicado na lata.","openTooBig":"As portas e janelas são maiores que as paredes.","covWarn":"Confira o rendimento: tintas de parede costumam render de 8 a 14 m² por litro por demão.","formula":"Paredes {walls}, teto {ceil}, {coats} demão(s) a {cov} mais {waste}%: {paint}.","copied":"Link copiado"}}</script>
+<script src="/assets/calc/paint.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

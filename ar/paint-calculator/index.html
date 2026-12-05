@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حاسبة الدهان – كام لتر دهان للأوضة والحيطان والسقف | 0X Studio</title>
+<meta name="description" content="حاسبة دهان مجانية: طول وعرض وارتفاع الأوضة ناقص الأبواب والشبابيك، الحيطان أو السقف، عدد الأوجه ونسبة الفرد. لترات الدهان والسيلر، الجرادل والجالونات اللي تشتريها والتكلفة. بتشتغل في المتصفح.">
+<link rel="canonical" href="https://0xstudioapps.github.io/ar/paint-calculator/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/paint-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/paint-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/farbrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-pintura/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-peinture/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/paint-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-tinta/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-kraski/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/boya-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/paint-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="حاسبة الدهان">
+<meta property="og:description" content="حاسبة دهان مجانية: طول وعرض وارتفاع الأوضة ناقص الأبواب والشبابيك، الحيطان أو السقف، عدد الأوجه ونسبة الفرد. لترات الدهان والسيلر، الجرادل والجالونات اللي تشتريها والتكلفة. بتشتغل في المتصفح.">
+<meta property="og:url" content="https://0xstudioapps.github.io/ar/paint-calculator/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "حاسبة الدهان", "url": "https://0xstudioapps.github.io/ar/paint-calculator/", "description": "حاسبة دهان مجانية: طول وعرض وارتفاع الأوضة ناقص الأبواب والشبابيك، الحيطان أو السقف، عدد الأوجه ونسبة الفرد. لترات الدهان والسيلر، الجرادل والجالونات اللي تشتريها والتكلفة. بتشتغل في المتصفح.", "inLanguage": "ar", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="اللغة"><a href="/en/paint-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/paint-calculator/" hreflang="ar" lang="ar" aria-current="page">AR</a><a href="/de/farbrechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-pintura/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-peinture/" hreflang="fr" lang="fr">FR</a><a href="/hi/paint-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-tinta/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-kraski/" hreflang="ru" lang="ru">RU</a><a href="/tr/boya-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>حاسبة الدهان</h1>
+  <p class="lead">اكتب مقاس الأوضة وشوف محتاج كام لتر دهان للحيطان أو السقف، ومعاها الجرادل اللي تشتريها من غير ما يفضل كتير. مجاني، من غير تسجيل، ومقاساتك مش بتخرج من جهازك.</p>
+
+  <section class="card" aria-labelledby="room-h">
+    <div class="card-title">
+      <h2 id="room-h">الأوضة</h2>
+      <div class="seg" id="units" role="group" aria-label="الوحدة"><button type="button" data-unit="m">m · L</button><button type="button" data-unit="ft">ft · gal</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>الطول (<span data-u="big">m</span>)</span><input type="text" id="len" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>العرض (<span data-u="big">m</span>)</span><input type="text" id="wid" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>ارتفاع الحيطة (<span data-u="big">m</span>)</span><input type="text" id="hgt" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>الأبواب (<span id="door-size">0.9 × 2.1 m</span>)</span><input type="text" id="doors" inputmode="numeric" autocomplete="off" placeholder="0"></label>
+      <label class="f"><span>الشبابيك (<span id="win-size">1.2 × 1.2 m</span>)</span><input type="text" id="wins" inputmode="numeric" autocomplete="off" placeholder="0"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="paint-h">
+    <div class="card-title"><h2 id="paint-h">الدهان</h2></div>
+    <div class="opts">
+      <label class="f"><span>هتدهن إيه</span><select id="surface"><option value="walls">الحيطان</option><option value="both">الحيطان والسقف</option><option value="ceiling">السقف بس</option></select></label>
+      <label class="f"><span>الأوجه</span><select id="coats"><option value="1">1</option><option value="2">2</option><option value="3">3</option></select></label>
+      <label class="f"><span>الفرد للوش الواحد (<span data-u="cov">m²/L</span>)</span><input type="text" id="cov" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>السيلر</span><select id="primer"><option value="0">من غير سيلر</option><option value="1">وش سيلر</option></select></label>
+      <label class="f"><span>زيادة (%)</span><input type="text" id="waste" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>السعر لكل (/<span data-u="vol">L</span>)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">المطلوب</h2></div>
+    <div class="stats six" aria-live="polite">
+      <div class="stat"><b id="r-area">–</b><span>المساحة</span></div>
+      <div class="stat"><b id="r-paint">–</b><span>الدهان</span></div>
+      <div class="stat"><b id="r-cans">–</b><span>العبوات</span></div>
+      <div class="stat"><b id="r-primer">–</b><span>السيلر</span></div>
+      <div class="stat"><b id="r-primer-cans">–</b><span>عبوات السيلر</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>تكلفة الدهان</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">الحاسبة دي محتاجة JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">شارك الحساب ده</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">بتعمل دواليب أو رفوف أو براويز كمان؟</h2><p>0X Cut، تطبيق مجاني لأندرويد</p></div>
+    </div>
+    <ul><li>خطة تقطيع للخشب الكونتر والـ MDF والـ HDF</li><li>قوايم تقطيع للقطاعات والمواسير والحديد</li><li>سُمك المنشار والبواقي والتقطيع خطوة بخطوة</li><li>بيشتغل من غير نت</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dpaint_ar">نزّله من Google Play</a>
+    <p class="fine">مجاني، من غير حساب، من غير إعلانات. Pro اختياري: مخزن البواقي، عروض أسعار بلوجو شغلك، ملصقات QR ووحدة الدواليب.</p>
+  </section>
+
+  <article>
+<h2>إزاي تستخدم حاسبة الدهان</h2>
+    <ol>
+      <li><b>اكتب مقاس الأوضة.</b> الطول والعرض وارتفاع الحيطة، وعدد الأبواب والشبابيك اللي هتتطرح.</li>
+      <li><b>اختار هتدهن إيه.</b> الحيطان أو السقف أو الاتنين، عدد الأوجه ونسبة الفرد المكتوبة على العبوة.</li>
+      <li><b>اقرا النتيجة.</b> لترات الدهان والسيلر، العبوات اللي يفضل منها أقل حاجة، والتكلفة.</li>
+    </ol>
+    <h2>المعادلة بمثال</h2>
+    <p>الدهان = المساحة × الأوجه ÷ نسبة الفرد، وزيادة بسيطة. أوضة 4 م × 3 م وحيطانها 2.7 م، فيها باب وشباك، مساحة حيطانها 34.47 م². وشين بفرد 10 م² للتر وزيادة 10% يبقوا 7.6 لتر: <b>2 × 3.6 L + 1 × 0.9 L</b>.</p>
+    <h2>الدهان لأوض مختلفة</h2>
+    <table>
+      <tr><th>الأوضة (ارتفاع 2.7 م، باب وشباك)</th><th>الحيطان</th><th>دهان وشين</th><th>العبوات</th></tr>
+      <tr><td>3 × 3 m</td><td>29.1 m²</td><td>6.4 L</td><td>2 × 3.6 L</td></tr>
+      <tr><td>4 × 3 m</td><td>34.5 m²</td><td>7.6 L</td><td>2 × 3.6 L + 1 × 0.9 L</td></tr>
+      <tr><td>5 × 4 m</td><td>45.3 m²</td><td>10.0 L</td><td>3 × 3.6 L</td></tr>
+      <tr><td>6 × 5 m</td><td>56.1 m²</td><td>12.3 L</td><td>3 × 3.6 L + 2 × 0.9 L</td></tr>
+    </table>
+    <h2>أسئلة</h2>
+    <dl>
+      <dt>كام وش؟</dt><dd>وشين للون جديد أو محارة جديدة؛ وش واحد ممكن يكفي لو بتجدد نفس اللون.</dd>
+      <dt>إمتى أحتاج سيلر؟</dt><dd>على المحارة الجديدة أو الخشب أو الجبس بورد الخام، أو البقع، أو تغيير كبير من غامق لفاتح.</dd>
+      <dt>هي مجانية؟</dt><dd>أيوه. من غير تسجيل ولا إعلانات؛ مقاساتك بتفضل في المتصفح.</dd>
+      <dt>هتغير الأرضية كمان؟</dt><dd>استخدم <a href="/ar/laminate-flooring-calculator/">حاسبة الباركيه اللامينيت</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>من غير كوكيز ومن غير تتبع. الحساب بيتعمل في متصفحك؛ مقاساتك مش بتتبعت لأي مكان.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"m","decimalComma":false,"cans":[18,3.6,0.9],"door":[0.9,2.1],"window":[1.2,1.2],"example":{"len":4,"wid":3,"hgt":2.7,"doors":1,"wins":1,"surface":"walls","coats":2,"cov":10,"primer":0,"waste":10,"price":""},"strings":{"needRoom":"اكتب طول وعرض الأوضة وارتفاع الحيطة.","needCov":"اكتب نسبة الفرد المكتوبة على العبوة.","openTooBig":"الأبواب والشبابيك أكبر من الحيطان.","covWarn":"راجع نسبة الفرد: دهان الحيطان عادة اللتر بيفرد من 8 لـ 14 م² للوش.","formula":"الحيطان {walls}، السقف {ceil}، {coats} وش بفرد {cov} وزيادة {waste}%: {paint}.","copied":"اتنسخ اللينك"}}</script>
+<script src="/assets/calc/paint.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

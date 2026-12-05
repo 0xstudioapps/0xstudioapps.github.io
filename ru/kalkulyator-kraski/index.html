@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Калькулятор краски – сколько литров на комнату, стены и потолок | 0X Studio</title>
+<meta name="description" content="Бесплатный калькулятор краски: длина, ширина и высота комнаты минус двери и окна, стены или потолок, число слоёв и расход. Литры краски и грунта, какие банки купить и стоимость. Работает в браузере.">
+<link rel="canonical" href="https://0xstudioapps.github.io/ru/kalkulyator-kraski/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/paint-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/paint-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/farbrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-pintura/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-peinture/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/paint-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-tinta/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-kraski/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/boya-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/paint-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Калькулятор краски">
+<meta property="og:description" content="Бесплатный калькулятор краски: длина, ширина и высота комнаты минус двери и окна, стены или потолок, число слоёв и расход. Литры краски и грунта, какие банки купить и стоимость. Работает в браузере.">
+<meta property="og:url" content="https://0xstudioapps.github.io/ru/kalkulyator-kraski/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Калькулятор краски", "url": "https://0xstudioapps.github.io/ru/kalkulyator-kraski/", "description": "Бесплатный калькулятор краски: длина, ширина и высота комнаты минус двери и окна, стены или потолок, число слоёв и расход. Литры краски и грунта, какие банки купить и стоимость. Работает в браузере.", "inLanguage": "ru", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Язык"><a href="/en/paint-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/paint-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/farbrechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-pintura/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-peinture/" hreflang="fr" lang="fr">FR</a><a href="/hi/paint-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-tinta/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-kraski/" hreflang="ru" lang="ru" aria-current="page">RU</a><a href="/tr/boya-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Калькулятор краски</h1>
+  <p class="lead">Введите размер комнаты и узнайте, сколько краски нужно на стены или потолок и какие банки купить, чтобы осталось меньше. Бесплатно, без регистрации, ваши размеры не покидают устройство.</p>
+
+  <section class="card" aria-labelledby="room-h">
+    <div class="card-title">
+      <h2 id="room-h">Комната</h2>
+      <div class="seg" id="units" role="group" aria-label="Единицы"><button type="button" data-unit="m">m · L</button><button type="button" data-unit="ft">ft · gal</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Длина (<span data-u="big">m</span>)</span><input type="text" id="len" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Ширина (<span data-u="big">m</span>)</span><input type="text" id="wid" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Высота стен (<span data-u="big">m</span>)</span><input type="text" id="hgt" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Двери (<span id="door-size">0.9 × 2.1 m</span>)</span><input type="text" id="doors" inputmode="numeric" autocomplete="off" placeholder="0"></label>
+      <label class="f"><span>Окна (<span id="win-size">1.2 × 1.2 m</span>)</span><input type="text" id="wins" inputmode="numeric" autocomplete="off" placeholder="0"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="paint-h">
+    <div class="card-title"><h2 id="paint-h">Краска</h2></div>
+    <div class="opts">
+      <label class="f"><span>Что красить</span><select id="surface"><option value="walls">Стены</option><option value="both">Стены и потолок</option><option value="ceiling">Только потолок</option></select></label>
+      <label class="f"><span>Слои</span><select id="coats"><option value="1">1</option><option value="2">2</option><option value="3">3</option></select></label>
+      <label class="f"><span>Укрывистость на слой (<span data-u="cov">m²/L</span>)</span><input type="text" id="cov" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Грунт</span><select id="primer"><option value="0">Без грунта</option><option value="1">Один слой грунта</option></select></label>
+      <label class="f"><span>Запас (%)</span><input type="text" id="waste" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Цена за (/<span data-u="vol">L</span>)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Что купить</h2></div>
+    <div class="stats six" aria-live="polite">
+      <div class="stat"><b id="r-area">–</b><span>Площадь окраски</span></div>
+      <div class="stat"><b id="r-paint">–</b><span>Краска</span></div>
+      <div class="stat"><b id="r-cans">–</b><span>Банки</span></div>
+      <div class="stat"><b id="r-primer">–</b><span>Грунт</span></div>
+      <div class="stat"><b id="r-primer-cans">–</b><span>Банки грунта</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Стоимость краски</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Для калькулятора нужен JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Поделиться расчётом</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Делаете ещё шкафы, полки или рамы?</h2><p>0X Cut — бесплатное приложение для Android</p></div>
+    </div>
+    <ul><li>Карта раскроя для ЛДСП, МДФ и фанеры</li><li>Линейный раскрой профиля, бруса и трубы</li><li>Пропил, обрезки и пошаговый раскрой</li><li>Работает без интернета</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dpaint_ru">Скачать в Google Play</a>
+    <p class="fine">Бесплатно, без аккаунта и рекламы. Pro по желанию: склад обрезков, сметы с вашим логотипом, QR-этикетки и модуль шкафов.</p>
+  </section>
+
+  <article>
+<h2>Как пользоваться калькулятором краски</h2>
+    <ol>
+      <li><b>Введите размер комнаты.</b> Длину, ширину и высоту стен, и сколько дверей и окон вычесть.</li>
+      <li><b>Выберите, что красить.</b> Стены, потолок или всё вместе, число слоёв и укрывистость с банки.</li>
+      <li><b>Смотрите результат.</b> Литры краски и грунта, банки с наименьшим остатком и стоимость.</li>
+    </ol>
+    <h2>Формула и пример</h2>
+    <p>Краска = площадь × слои ÷ укрывистость, плюс небольшой запас. Комната 4 м × 3 м со стенами 2,7 м, одной дверью и одним окном — это 34,47 м² стен. Два слоя по 10 м² на литр и 10% запаса — 7,6 л: <b>3 × 2,7 L</b>.</p>
+    <h2>Краска для типичных комнат</h2>
+    <table>
+      <tr><th>Комната (высота 2,7 м, 1 дверь, 1 окно)</th><th>Стены</th><th>Краска, 2 слоя</th><th>Банки</th></tr>
+      <tr><td>3 × 3 m</td><td>29,1 m²</td><td>6,4 L</td><td>2 × 2,7 L + 2 × 0,9 L</td></tr>
+      <tr><td>4 × 3 m</td><td>34,5 m²</td><td>7,6 L</td><td>3 × 2,7 L</td></tr>
+      <tr><td>5 × 4 m</td><td>45,3 m²</td><td>10,0 L</td><td>1 × 9 L + 2 × 0,9 L</td></tr>
+      <tr><td>6 × 5 m</td><td>56,1 m²</td><td>12,3 L</td><td>1 × 9 L + 1 × 2,7 L + 1 × 0,9 L</td></tr>
+    </table>
+    <h2>Вопросы</h2>
+    <dl>
+      <dt>Сколько слоёв?</dt><dd>Два слоя для нового цвета или свежей штукатурки; при обновлении того же цвета может хватить одного.</dd>
+      <dt>Когда нужен грунт?</dt><dd>На новой штукатурке, голом дереве или гипсокартоне, пятнах или при смене тёмного цвета на светлый.</dd>
+      <dt>Это бесплатно?</dt><dd>Да. Без регистрации и рекламы; ваши размеры остаются в браузере.</dd>
+      <dt>Меняете и пол?</dt><dd>Воспользуйтесь <a href="/ru/kalkulyator-laminata/">калькулятором ламината</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Без cookies и слежки. Расчёт идёт в вашем браузере; размеры никуда не отправляются.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"m","decimalComma":true,"cans":[9,2.7,0.9],"door":[0.9,2.1],"window":[1.2,1.2],"example":{"len":4,"wid":3,"hgt":2.7,"doors":1,"wins":1,"surface":"walls","coats":2,"cov":10,"primer":0,"waste":10,"price":""},"strings":{"needRoom":"Введите длину, ширину и высоту стен комнаты.","needCov":"Введите укрывистость с банки.","openTooBig":"Двери и окна больше стен.","covWarn":"Проверьте укрывистость: краска для стен обычно покрывает 8–14 м² литром за слой.","formula":"Стены {walls}, потолок {ceil}, {coats} сл., {cov}, запас {waste}%: {paint}.","copied":"Ссылка скопирована"}}</script>
+<script src="/assets/calc/paint.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

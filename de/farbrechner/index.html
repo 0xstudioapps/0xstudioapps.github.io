@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Farbrechner – Wie viel Wandfarbe für Raum, Wände und Decke | 0X Studio</title>
+<meta name="description" content="Kostenloser Farbrechner: Länge, Breite und Höhe des Raums minus Türen und Fenster, Wände oder Decke, Anzahl der Anstriche und Ergiebigkeit. Liter Farbe und Grundierung, die passenden Eimer und Kosten. Läuft im Browser.">
+<link rel="canonical" href="https://0xstudioapps.github.io/de/farbrechner/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/paint-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/paint-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/farbrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-pintura/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-peinture/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/paint-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-tinta/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-kraski/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/boya-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/paint-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Farbrechner">
+<meta property="og:description" content="Kostenloser Farbrechner: Länge, Breite und Höhe des Raums minus Türen und Fenster, Wände oder Decke, Anzahl der Anstriche und Ergiebigkeit. Liter Farbe und Grundierung, die passenden Eimer und Kosten. Läuft im Browser.">
+<meta property="og:url" content="https://0xstudioapps.github.io/de/farbrechner/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Farbrechner", "url": "https://0xstudioapps.github.io/de/farbrechner/", "description": "Kostenloser Farbrechner: Länge, Breite und Höhe des Raums minus Türen und Fenster, Wände oder Decke, Anzahl der Anstriche und Ergiebigkeit. Liter Farbe und Grundierung, die passenden Eimer und Kosten. Läuft im Browser.", "inLanguage": "de", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Sprache"><a href="/en/paint-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/paint-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/farbrechner/" hreflang="de" lang="de" aria-current="page">DE</a><a href="/es/calculadora-de-pintura/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-peinture/" hreflang="fr" lang="fr">FR</a><a href="/hi/paint-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-tinta/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-kraski/" hreflang="ru" lang="ru">RU</a><a href="/tr/boya-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Farbrechner</h1>
+  <p class="lead">Geben Sie die Raumgröße ein und sehen Sie, wie viel Farbe Sie für Wände oder Decke brauchen und welche Eimer am wenigsten übrig lassen. Kostenlos, ohne Anmeldung, Ihre Maße verlassen Ihr Gerät nicht.</p>
+
+  <section class="card" aria-labelledby="room-h">
+    <div class="card-title">
+      <h2 id="room-h">Raum</h2>
+      <div class="seg" id="units" role="group" aria-label="Einheit"><button type="button" data-unit="m">m · L</button><button type="button" data-unit="ft">ft · gal</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Länge (<span data-u="big">m</span>)</span><input type="text" id="len" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Breite (<span data-u="big">m</span>)</span><input type="text" id="wid" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Raumhöhe (<span data-u="big">m</span>)</span><input type="text" id="hgt" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Türen (<span id="door-size">0.9 × 2.1 m</span>)</span><input type="text" id="doors" inputmode="numeric" autocomplete="off" placeholder="0"></label>
+      <label class="f"><span>Fenster (<span id="win-size">1.2 × 1.2 m</span>)</span><input type="text" id="wins" inputmode="numeric" autocomplete="off" placeholder="0"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="paint-h">
+    <div class="card-title"><h2 id="paint-h">Farbe</h2></div>
+    <div class="opts">
+      <label class="f"><span>Was streichen</span><select id="surface"><option value="walls">Wände</option><option value="both">Wände und Decke</option><option value="ceiling">Nur Decke</option></select></label>
+      <label class="f"><span>Anstriche</span><select id="coats"><option value="1">1</option><option value="2">2</option><option value="3">3</option></select></label>
+      <label class="f"><span>Ergiebigkeit pro Anstrich (<span data-u="cov">m²/L</span>)</span><input type="text" id="cov" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Grundierung</span><select id="primer"><option value="0">Keine Grundierung</option><option value="1">Ein Anstrich Grundierung</option></select></label>
+      <label class="f"><span>Reserve (%)</span><input type="text" id="waste" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Preis pro (/<span data-u="vol">L</span>)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Einkaufsliste</h2></div>
+    <div class="stats six" aria-live="polite">
+      <div class="stat"><b id="r-area">–</b><span>Fläche</span></div>
+      <div class="stat"><b id="r-paint">–</b><span>Farbe</span></div>
+      <div class="stat"><b id="r-cans">–</b><span>Eimer</span></div>
+      <div class="stat"><b id="r-primer">–</b><span>Grundierung</span></div>
+      <div class="stat"><b id="r-primer-cans">–</b><span>Eimer Grundierung</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Farbkosten</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Dieser Rechner braucht JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Berechnung teilen</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Bauen Sie auch Schränke, Regale oder Rahmen?</h2><p>0X Cut, eine kostenlose App für Android</p></div>
+    </div>
+    <ul><li>Zuschnittpläne für Spanplatte, MDF und Sperrholz</li><li>Stangenzuschnitt für Profile, Latten und Stahl</li><li>Sägeblattstärke, Reste und Schnitt für Schnitt</li><li>Funktioniert offline</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dpaint_de">Bei Google Play laden</a>
+    <p class="fine">Kostenlos, ohne Konto, ohne Werbung. Optional Pro: Reststücklager, Angebote mit Ihrem Logo, QR-Etiketten und Korpusmodul.</p>
+  </section>
+
+  <article>
+<h2>So funktioniert der Farbrechner</h2>
+    <ol>
+      <li><b>Raummaß eingeben.</b> Länge, Breite und Raumhöhe sowie die Zahl der Türen und Fenster, die abgezogen werden.</li>
+      <li><b>Wählen, was gestrichen wird.</b> Wände, Decke oder beides, die Zahl der Anstriche und die Ergiebigkeit vom Eimer.</li>
+      <li><b>Ergebnis lesen.</b> Liter Farbe und Grundierung, die Eimer mit dem kleinsten Rest und die Kosten.</li>
+    </ol>
+    <h2>Formel und Beispiel</h2>
+    <p>Farbe = Fläche × Anstriche ÷ Ergiebigkeit, plus etwas Reserve. Ein Raum von 4 m × 3 m mit 2,7 m Höhe, einer Tür und einem Fenster hat 34,47 m² Wandfläche. Zwei Anstriche mit 10 m² pro Liter plus 10 % sind 7,6 Liter: <b>1 × 5 L + 1 × 2,5 L + 1 × 1 L</b>.</p>
+    <h2>Farbe für typische Räume</h2>
+    <table>
+      <tr><th>Raum (Höhe 2,7 m, 1 Tür, 1 Fenster)</th><th>Wände</th><th>Farbe 2 Anstriche</th><th>Eimer</th></tr>
+      <tr><td>3 × 3 m</td><td>29,1 m²</td><td>6,4 L</td><td>1 × 5 L + 2 × 1 L</td></tr>
+      <tr><td>4 × 3 m</td><td>34,5 m²</td><td>7,6 L</td><td>1 × 5 L + 1 × 2,5 L + 1 × 1 L</td></tr>
+      <tr><td>5 × 4 m</td><td>45,3 m²</td><td>10,0 L</td><td>1 × 10 L</td></tr>
+      <tr><td>6 × 5 m</td><td>56,1 m²</td><td>12,3 L</td><td>1 × 10 L + 1 × 2,5 L</td></tr>
+    </table>
+    <h2>Fragen</h2>
+    <dl>
+      <dt>Wie viele Anstriche?</dt><dd>Zwei für eine neue Farbe oder frischen Putz; beim Auffrischen derselben Farbe kann einer reichen.</dd>
+      <dt>Wann brauche ich Grundierung?</dt><dd>Auf neuem Putz, rohem Holz oder Gipskarton, Flecken oder bei einem großen Wechsel von dunkel zu hell.</dd>
+      <dt>Ist das kostenlos?</dt><dd>Ja. Ohne Anmeldung und Werbung; Ihre Maße bleiben im Browser.</dd>
+      <dt>Neuer Boden auch?</dt><dd>Nutzen Sie den <a href="/de/laminatrechner/">Laminatrechner</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Keine Cookies, kein Tracking. Die Berechnung läuft in Ihrem Browser; Ihre Maße werden nirgendwohin gesendet.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"m","decimalComma":true,"cans":[10,5,2.5,1],"door":[0.9,2.1],"window":[1.2,1.2],"example":{"len":4,"wid":3,"hgt":2.7,"doors":1,"wins":1,"surface":"walls","coats":2,"cov":10,"primer":0,"waste":10,"price":""},"strings":{"needRoom":"Bitte Länge, Breite und Höhe des Raums eingeben.","needCov":"Bitte die Ergiebigkeit vom Eimer eingeben.","openTooBig":"Türen und Fenster sind größer als die Wände.","covWarn":"Ergiebigkeit prüfen: Wandfarbe reicht pro Anstrich meist für 8 bis 14 m² je Liter.","formula":"Wände {walls}, Decke {ceil}, {coats} Anstrich(e) mit {cov}, Reserve {waste} %: {paint}.","copied":"Link kopiert"}}</script>
+<script src="/assets/calc/paint.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

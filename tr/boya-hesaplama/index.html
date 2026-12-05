@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boya Hesaplama – Oda, Duvar ve Tavan İçin Kaç Litre Boya, Kaç Kova | 0X Studio</title>
+<meta name="description" content="Ücretsiz boya hesaplama: oda uzunluğu, eni ve yüksekliği, kapı ve pencere boşlukları, duvar ya da tavan, kat sayısı ve yayılma oranı. Litre boya ve astar, en az artan kova takımı ve maliyet. Tarayıcıda çalışır.">
+<link rel="canonical" href="https://0xstudioapps.github.io/tr/boya-hesaplama/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/paint-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/paint-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/farbrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-pintura/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-peinture/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/paint-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-tinta/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-kraski/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/boya-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/paint-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Boya Hesaplama">
+<meta property="og:description" content="Ücretsiz boya hesaplama: oda uzunluğu, eni ve yüksekliği, kapı ve pencere boşlukları, duvar ya da tavan, kat sayısı ve yayılma oranı. Litre boya ve astar, en az artan kova takımı ve maliyet. Tarayıcıda çalışır.">
+<meta property="og:url" content="https://0xstudioapps.github.io/tr/boya-hesaplama/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Boya Hesaplama", "url": "https://0xstudioapps.github.io/tr/boya-hesaplama/", "description": "Ücretsiz boya hesaplama: oda uzunluğu, eni ve yüksekliği, kapı ve pencere boşlukları, duvar ya da tavan, kat sayısı ve yayılma oranı. Litre boya ve astar, en az artan kova takımı ve maliyet. Tarayıcıda çalışır.", "inLanguage": "tr", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Dil"><a href="/en/paint-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/paint-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/farbrechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-pintura/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-peinture/" hreflang="fr" lang="fr">FR</a><a href="/hi/paint-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-tinta/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-kraski/" hreflang="ru" lang="ru">RU</a><a href="/tr/boya-hesaplama/" hreflang="tr" lang="tr" aria-current="page">TR</a></nav>
+  </header>
+
+  <h1>Boya Hesaplama</h1>
+  <p class="lead">Oda ölçüsünü yazın; duvar ya da tavan için kaç litre boya gerektiğini ve en az artacak şekilde hangi kovaları almanız gerektiğini görün. Ücretsiz, üyelik yok, ölçüleriniz cihazınızdan çıkmaz.</p>
+
+  <section class="card" aria-labelledby="room-h">
+    <div class="card-title">
+      <h2 id="room-h">Oda</h2>
+      <div class="seg" id="units" role="group" aria-label="Birim"><button type="button" data-unit="m">m · L</button><button type="button" data-unit="ft">ft · gal</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Uzunluk (<span data-u="big">m</span>)</span><input type="text" id="len" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>En (<span data-u="big">m</span>)</span><input type="text" id="wid" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Duvar yüksekliği (<span data-u="big">m</span>)</span><input type="text" id="hgt" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Kapı sayısı (<span id="door-size">0.9 × 2.1 m</span>)</span><input type="text" id="doors" inputmode="numeric" autocomplete="off" placeholder="0"></label>
+      <label class="f"><span>Pencere sayısı (<span id="win-size">1.2 × 1.2 m</span>)</span><input type="text" id="wins" inputmode="numeric" autocomplete="off" placeholder="0"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="paint-h">
+    <div class="card-title"><h2 id="paint-h">Boya</h2></div>
+    <div class="opts">
+      <label class="f"><span>Boyanacak yer</span><select id="surface"><option value="walls">Duvarlar</option><option value="both">Duvarlar ve tavan</option><option value="ceiling">Yalnız tavan</option></select></label>
+      <label class="f"><span>Kat</span><select id="coats"><option value="1">1</option><option value="2">2</option><option value="3">3</option></select></label>
+      <label class="f"><span>Kat başına yayılma (<span data-u="cov">m²/L</span>)</span><input type="text" id="cov" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Astar</span><select id="primer"><option value="0">Astar yok</option><option value="1">Bir kat astar</option></select></label>
+      <label class="f"><span>Pay (%)</span><input type="text" id="waste" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Fiyat (/<span data-u="vol">L</span>)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Alınacaklar</h2></div>
+    <div class="stats six" aria-live="polite">
+      <div class="stat"><b id="r-area">–</b><span>Boyanacak alan</span></div>
+      <div class="stat"><b id="r-paint">–</b><span>Boya</span></div>
+      <div class="stat"><b id="r-cans">–</b><span>Kova</span></div>
+      <div class="stat"><b id="r-primer">–</b><span>Astar</span></div>
+      <div class="stat"><b id="r-primer-cans">–</b><span>Astar kovası</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Boya maliyeti</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Bu hesaplayıcı JavaScript ister.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Bu hesabı paylaş</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Dolap, raf ya da çerçeve de mi yapıyorsunuz?</h2><p>0X Cut, Android için ücretsiz uygulama</p></div>
+    </div>
+    <ul><li>Sunta, MDF ve kontrplak için kesim planı</li><li>Profil, çıta ve demir için boy kesim listesi</li><li>Testere payı, artıklar ve adım adım kesim</li><li>İnternetsiz çalışır</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dpaint_tr">Google Play&#x27;den indir</a>
+    <p class="fine">Ücretsiz, hesap yok, reklam yok. İsteğe bağlı Pro: artık stoğu, logolu teklif, QR etiket ve dolap modülü.</p>
+  </section>
+
+  <article>
+<h2>Boya hesaplama nasıl yapılır?</h2>
+    <ol>
+      <li><b>Oda ölçüsünü yazın.</b> Uzunluk, en ve duvar yüksekliği; düşülecek kapı ve pencere sayısı.</li>
+      <li><b>Boyanacak yeri seçin.</b> Duvarlar, tavan ya da ikisi; kat sayısı ve kovanın üstündeki yayılma oranı.</li>
+      <li><b>Sonucu okuyun.</b> Litre boya ve astar, en az artan kova takımı ve maliyet.</li>
+    </ol>
+    <h2>Formül ve örnek</h2>
+    <p>Boya = alan × kat ÷ yayılma oranı, üstüne biraz pay. 4 m × 3 m, duvarları 2,7 m, bir kapı ve bir pencereli odanın duvarı 34,47 m². Litresi 10 m² boyayan boyayla iki kat ve %10 pay 7,6 litre: <b>1 × 7,5 L + 1 × 2,5 L</b>.</p>
+    <h2>Odalara göre boya</h2>
+    <table>
+      <tr><th>Oda (yükseklik 2,7 m, 1 kapı, 1 pencere)</th><th>Duvar</th><th>2 kat boya</th><th>Kova</th></tr>
+      <tr><td>3 × 3 m</td><td>29,1 m²</td><td>6,4 L</td><td>1 × 7,5 L</td></tr>
+      <tr><td>4 × 3 m</td><td>34,5 m²</td><td>7,6 L</td><td>1 × 7,5 L + 1 × 2,5 L</td></tr>
+      <tr><td>5 × 4 m</td><td>45,3 m²</td><td>10,0 L</td><td>1 × 7,5 L + 1 × 2,5 L</td></tr>
+      <tr><td>6 × 5 m</td><td>56,1 m²</td><td>12,3 L</td><td>1 × 7,5 L + 2 × 2,5 L</td></tr>
+    </table>
+    <h2>Sorular</h2>
+    <dl>
+      <dt>Kaç kat boya?</dt><dd>Yeni renk ya da yeni sıva için iki kat; aynı rengi tazelemede tek kat yetebilir.</dd>
+      <dt>Astar ne zaman gerekir?</dt><dd>Yeni sıva, çıplak ahşap ya da alçıpan, leke ya da koyudan açığa büyük renk değişiminde.</dd>
+      <dt>Ücretsiz mi?</dt><dd>Evet. Üyelik ve reklam yok; ölçüleriniz tarayıcıda kalır.</dd>
+      <dt>Zemin de mi yenileniyor?</dt><dd><a href="/tr/laminat-parke-hesaplama/">Laminat parke hesaplama</a> sayfasını kullanın.</dd>
+    </dl>
+  </article>
+
+  <footer>Çerez yok, takip yok. Hesap tarayıcınızda yapılır; ölçüleriniz hiçbir yere gönderilmez.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"m","decimalComma":true,"cans":[15,7.5,2.5],"door":[0.9,2.1],"window":[1.2,1.2],"example":{"len":4,"wid":3,"hgt":2.7,"doors":1,"wins":1,"surface":"walls","coats":2,"cov":10,"primer":0,"waste":10,"price":""},"strings":{"needRoom":"Odanın uzunluğunu, enini ve duvar yüksekliğini yazın.","needCov":"Kovanın üstündeki yayılma oranını yazın.","openTooBig":"Kapı ve pencereler duvardan büyük.","covWarn":"Yayılma oranını kontrol edin: duvar boyaları kat başına genelde litresi 8–14 m² boyar.","formula":"Duvar {walls}, tavan {ceil}, {coats} kat, {cov}, %{waste} pay: {paint}.","copied":"Bağlantı kopyalandı"}}</script>
+<script src="/assets/calc/paint.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paint Calculator – How Much Paint for a Room, Walls and Ceiling, in Liters or Gallons | 0X Studio</title>
+<meta name="description" content="Free paint calculator: room length, width and height minus doors and windows, walls or ceiling, number of coats and coverage. Liters or gallons of paint and primer, the best set of cans and the cost. Runs in your browser.">
+<link rel="canonical" href="https://0xstudioapps.github.io/en/paint-calculator/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/paint-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/paint-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/farbrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-pintura/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-peinture/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/paint-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-tinta/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-kraski/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/boya-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/paint-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Paint Calculator">
+<meta property="og:description" content="Free paint calculator: room length, width and height minus doors and windows, walls or ceiling, number of coats and coverage. Liters or gallons of paint and primer, the best set of cans and the cost. Runs in your browser.">
+<meta property="og:url" content="https://0xstudioapps.github.io/en/paint-calculator/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Paint Calculator", "url": "https://0xstudioapps.github.io/en/paint-calculator/", "description": "Free paint calculator: room length, width and height minus doors and windows, walls or ceiling, number of coats and coverage. Liters or gallons of paint and primer, the best set of cans and the cost. Runs in your browser.", "inLanguage": "en", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Language"><a href="/en/paint-calculator/" hreflang="en" lang="en" aria-current="page">EN</a><a href="/ar/paint-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/farbrechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-pintura/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-peinture/" hreflang="fr" lang="fr">FR</a><a href="/hi/paint-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-tinta/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-kraski/" hreflang="ru" lang="ru">RU</a><a href="/tr/boya-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Paint Calculator</h1>
+  <p class="lead">Type the room size and see how much paint you need for the walls or ceiling, with the cans to buy and nothing left over that you do not need. Free, no sign-up, and your sizes never leave your device.</p>
+
+  <section class="card" aria-labelledby="room-h">
+    <div class="card-title">
+      <h2 id="room-h">Room</h2>
+      <div class="seg" id="units" role="group" aria-label="Unit"><button type="button" data-unit="m">m · L</button><button type="button" data-unit="ft">ft · gal</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Length (<span data-u="big">m</span>)</span><input type="text" id="len" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Width (<span data-u="big">m</span>)</span><input type="text" id="wid" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Wall height (<span data-u="big">m</span>)</span><input type="text" id="hgt" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Doors (<span id="door-size">0.9 × 2.1 m</span>)</span><input type="text" id="doors" inputmode="numeric" autocomplete="off" placeholder="0"></label>
+      <label class="f"><span>Windows (<span id="win-size">1.2 × 1.2 m</span>)</span><input type="text" id="wins" inputmode="numeric" autocomplete="off" placeholder="0"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="paint-h">
+    <div class="card-title"><h2 id="paint-h">Paint</h2></div>
+    <div class="opts">
+      <label class="f"><span>What to paint</span><select id="surface"><option value="walls">Walls</option><option value="both">Walls and ceiling</option><option value="ceiling">Ceiling only</option></select></label>
+      <label class="f"><span>Coats</span><select id="coats"><option value="1">1</option><option value="2">2</option><option value="3">3</option></select></label>
+      <label class="f"><span>Coverage per coat (<span data-u="cov">m²/L</span>)</span><input type="text" id="cov" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Primer</span><select id="primer"><option value="0">No primer</option><option value="1">One coat of primer</option></select></label>
+      <label class="f"><span>Extra (%)</span><input type="text" id="waste" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Price per (/<span data-u="vol">L</span>)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">What to buy</h2></div>
+    <div class="stats six" aria-live="polite">
+      <div class="stat"><b id="r-area">–</b><span>Area to paint</span></div>
+      <div class="stat"><b id="r-paint">–</b><span>Paint</span></div>
+      <div class="stat"><b id="r-cans">–</b><span>Cans</span></div>
+      <div class="stat"><b id="r-primer">–</b><span>Primer</span></div>
+      <div class="stat"><b id="r-primer-cans">–</b><span>Primer cans</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Paint cost</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">This calculator needs JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Share this calculation</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Building cabinets, shelves or frames too?</h2><p>0X Cut, a free app for Android</p></div>
+    </div>
+    <ul><li>Cut plans for plywood, MDF and board sheets</li><li>Cut lists for bars, studs and profiles from stock lengths</li><li>Saw kerf, offcuts and step-by-step cutting</li><li>Works offline</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dpaint_en">Get it on Google Play</a>
+    <p class="fine">Free, no account, no ads. Optional Pro adds offcut inventory, quotes with your logo, QR labels and the cabinet module.</p>
+  </section>
+
+  <article>
+<h2>How to use the paint calculator</h2>
+    <ol>
+      <li><b>Type the room size.</b> Length, width and wall height, and how many doors and windows to leave out.</li>
+      <li><b>Choose what to paint.</b> Walls, ceiling or both, the number of coats and the coverage printed on the can.</li>
+      <li><b>Read the result.</b> Liters of paint and primer, the set of cans that leaves the least over, and the cost.</li>
+    </ol>
+    <h2>The formula, with an example</h2>
+    <p>Paint = area × coats ÷ coverage, plus a little extra. A room of 4 m × 3 m with 2.7 m walls, one door and one window has 34.47 m² of wall. Two coats at 10 m² per liter plus 10% is 7.6 liters: <b>1 × 5 L + 1 × 2.5 L + 1 × 1 L</b>.</p>
+    <h2>Paint for common rooms</h2>
+    <table>
+      <tr><th>Room (height 2.7 m, 1 door, 1 window)</th><th>Walls</th><th>Paint for 2 coats</th><th>Cans</th></tr>
+      <tr><td>3 × 3 m</td><td>29.1 m²</td><td>6.4 L</td><td>1 × 5 L + 2 × 1 L</td></tr>
+      <tr><td>4 × 3 m</td><td>34.5 m²</td><td>7.6 L</td><td>1 × 5 L + 1 × 2.5 L + 1 × 1 L</td></tr>
+      <tr><td>5 × 4 m</td><td>45.3 m²</td><td>10.0 L</td><td>1 × 10 L</td></tr>
+      <tr><td>6 × 5 m</td><td>56.1 m²</td><td>12.3 L</td><td>1 × 10 L + 1 × 2.5 L</td></tr>
+    </table>
+    <h2>Questions</h2>
+    <dl>
+      <dt>How many coats?</dt><dd>Two coats for a new color or fresh plaster; one coat can be enough when you repaint the same color.</dd>
+      <dt>When do I need primer?</dt><dd>On new plaster, bare wood or board, stains, or a big change from dark to light.</dd>
+      <dt>Is it free?</dt><dd>Yes. No sign-up, no ads, and your sizes stay in your browser.</dd>
+      <dt>New floor too?</dt><dd>Use the <a href="/en/laminate-flooring-calculator/">laminate flooring calculator</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>No cookies, no tracking. The calculation runs in your browser; your sizes are not sent anywhere.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"m","decimalComma":false,"cans":[10,5,2.5,1],"door":[0.9,2.1],"window":[1.2,1.2],"example":{"len":4,"wid":3,"hgt":2.7,"doors":1,"wins":1,"surface":"walls","coats":2,"cov":10,"primer":0,"waste":10,"price":""},"strings":{"needRoom":"Enter the room length, width and wall height.","needCov":"Enter the coverage from the paint can.","openTooBig":"The doors and windows are larger than the walls.","covWarn":"Check the coverage: most wall paints cover 8 to 14 m² per liter (350 to 400 ft² per gallon) per coat.","formula":"Walls {walls}, ceiling {ceil}, {coats} coat(s) at {cov} plus {waste}%: {paint}.","copied":"Link copied"},"imperialExample":{"len":13,"wid":10,"hgt":8,"doors":1,"wins":1,"surface":"walls","coats":2,"cov":350,"primer":0,"waste":10,"price":""}}</script>
+<script src="/assets/calc/paint.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>
