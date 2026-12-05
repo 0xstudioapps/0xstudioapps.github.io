@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Калькулятор кирпича – сколько кирпича, блоков, раствора, цемента и песка на стену | 0X Studio</title>
+<meta name="description" content="Бесплатный калькулятор кирпича: длина и высота стены за вычетом окон и дверей, любой кирпич или блок и шов. Кирпич с запасом, штук на м², раствор, мешки цемента, песок и стоимость. Работает в браузере.">
+<link rel="canonical" href="https://0xstudioapps.github.io/ru/kalkulyator-kirpicha/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/brick-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/brick-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/ziegelrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-ladrillos/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-briques/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/brick-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-tijolos/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-kirpicha/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/tugla-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/brick-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Калькулятор кирпича">
+<meta property="og:description" content="Бесплатный калькулятор кирпича: длина и высота стены за вычетом окон и дверей, любой кирпич или блок и шов. Кирпич с запасом, штук на м², раствор, мешки цемента, песок и стоимость. Работает в браузере.">
+<meta property="og:url" content="https://0xstudioapps.github.io/ru/kalkulyator-kirpicha/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Калькулятор кирпича", "url": "https://0xstudioapps.github.io/ru/kalkulyator-kirpicha/", "description": "Бесплатный калькулятор кирпича: длина и высота стены за вычетом окон и дверей, любой кирпич или блок и шов. Кирпич с запасом, штук на м², раствор, мешки цемента, песок и стоимость. Работает в браузере.", "inLanguage": "ru", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Язык"><a href="/en/brick-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/brick-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/ziegelrechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-ladrillos/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-briques/" hreflang="fr" lang="fr">FR</a><a href="/hi/brick-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-tijolos/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-kirpicha/" hreflang="ru" lang="ru" aria-current="page">RU</a><a href="/tr/tugla-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Калькулятор кирпича</h1>
+  <p class="lead">Введите размер стены, выберите кирпич или блок и узнайте, сколько нужно с запасом, а также раствор, мешки цемента и песок. Бесплатно, без регистрации, размеры не покидают ваше устройство.</p>
+
+  <section class="card" aria-labelledby="wall-h">
+    <div class="card-title">
+      <h2 id="wall-h">Стена</h2>
+      <div class="seg" id="units" role="group" aria-label="Единицы"><button type="button" data-unit="m">m · mm</button><button type="button" data-unit="ft">ft · in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Длина (<span data-u="big">m</span>)</span><input type="text" id="len" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Высота (<span data-u="big">m</span>)</span><input type="text" id="hgt" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Окна и двери (<span data-u="area">m²</span>)</span><input type="text" id="open" inputmode="decimal" autocomplete="off" placeholder="0"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="brick-h">
+    <div class="card-title"><h2 id="brick-h">Кирпич или блок</h2></div>
+    <div class="opts">
+      <label class="f"><span>Кирпич</span><select id="brick"></select></label>
+      <label class="f"><span>Толщина стены</span><select id="wythes"><option value="1">В полкирпича (один ряд)</option><option value="2">В один кирпич (два ряда)</option></select></label>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Длина кирпича (<span data-u="small">mm</span>)</span><input type="text" id="bl" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Высота кирпича (<span data-u="small">mm</span>)</span><input type="text" id="bh" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Ширина кирпича (<span data-u="small">mm</span>)</span><input type="text" id="bw" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Шов (<span data-u="small">mm</span>)</span><input type="text" id="joint" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Запас (%)</span><input type="text" id="waste" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="mix-h">
+    <div class="card-title"><h2 id="mix-h">Раствор и стоимость</h2></div>
+    <div class="opts">
+      <label class="f"><span>Состав раствора (цемент : песок)</span><select id="ratio"></select></label>
+      <label class="f"><span>Мешок цемента</span><select id="bag"></select></label>
+      <label class="f"><span>Цена за штуку (по желанию)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Материалы</h2></div>
+    <div class="stats six" aria-live="polite">
+      <div class="stat"><b id="r-bricks">–</b><span>Кирпич с запасом</span></div>
+      <div class="stat"><b id="r-per">–</b><span id="r-per-l">Штук на м²</span></div>
+      <div class="stat"><b id="r-mortar">–</b><span>Раствор</span></div>
+      <div class="stat"><b id="r-cem">–</b><span id="r-cem-l">Мешки цемента</span></div>
+      <div class="stat"><b id="r-sand">–</b><span>Песок</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Стоимость</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Для калькулятора нужен JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Поделиться расчётом</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Делаете ещё шкафы, полки или рамы?</h2><p>0X Cut — бесплатное приложение для Android</p></div>
+    </div>
+    <ul><li>Раскрой ЛДСП, МДФ и фанеры</li><li>Линейный раскрой профиля, бруса и арматуры</li><li>Пропил, обрезки и пошаговый раскрой</li><li>Работает без интернета</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dbrick_ru">Скачать в Google Play</a>
+    <p class="fine">Бесплатно, без аккаунта и рекламы. Pro по желанию: склад обрезков, сметы с логотипом, QR-этикетки и модуль корпусной мебели.</p>
+  </section>
+
+  <article>
+<h2>Как пользоваться калькулятором кирпича</h2>
+    <ol>
+      <li><b>Введите размер стены.</b> Длину и высоту, и площадь окон и дверей, которую нужно вычесть.</li>
+      <li><b>Выберите кирпич или блок.</b> Или введите длину, высоту, ширину и шов (обычно 10 мм). Выберите кладку в полкирпича или в один кирпич.</li>
+      <li><b>Смотрите результат.</b> Кирпич с запасом, штук на м², раствор, мешки цемента и песок, а с ценой за штуку — и стоимость.</li>
+    </ol>
+    <h2>Формула и пример</h2>
+    <p>Штук на м² = 1 ÷ ((длина + шов) × (высота + шов)). Одинарный кирпич 250 × 65 × 120 со швом 10 мм даёт 51,3 шт. на м² в полкирпича. Стена 5 м × 2,5 м — это 12,50 м²: 641 шт., <b>674 с запасом 5%</b>. Раствор заполняет остальной объём: 0,250 м³; при составе 1:4 это 91 кг цемента (<b>2 мешков по 50 кг</b>) и 0,25 м³ песка.</p>
+    <h2>Кирпича на 1 м²</h2>
+    <table>
+      <tr><th>Кирпич или блок</th><th>Штук на м² (один ряд)</th><th>Раствор на м², литры</th></tr>
+      <tr><td>Одинарный кирпич 250 × 65 × 120</td><td>51,3</td><td>20</td></tr>
+      <tr><td>Полуторный кирпич 250 × 88 × 120</td><td>39,2</td><td>16</td></tr>
+      <tr><td>Двойной кирпич 250 × 138 × 120</td><td>26,0</td><td>12</td></tr>
+      <tr><td>Газобетонный блок 600 × 250 × 200</td><td>6,3</td><td>11</td></tr>
+      <tr><td>Керамзитоблок 390 × 188 × 190</td><td>12,6</td><td>14</td></tr>
+    </table>
+    <h2>Вопросы</h2>
+    <dl>
+      <dt>Какой запас добавить?</dt><dd>5% на целый кирпич, до 10% при большой подрезке или хрупком материале.</dd>
+      <dt>Какой раствор?</dt><dd>Для несущих стен обычно 1:3–1:4, для перегородок 1:5–1:6. Следуйте проекту и местной практике.</dd>
+      <dt>Это бесплатно?</dt><dd>Да. Без регистрации и рекламы, размеры остаются в браузере.</dd>
+      <dt>Ещё заливаю плиту или фундамент.</dt><dd>Используйте <a href="/ru/kalkulyator-betona/">калькулятор бетона</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Без cookie и слежки. Расчёт идёт в вашем браузере; размеры никуда не отправляются.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"m","decimalComma":true,"bricks":[{"id":"od","name":"Одинарный кирпич 250 × 65 × 120","l":250,"h":65,"w":120},{"id":"pol","name":"Полуторный кирпич 250 × 88 × 120","l":250,"h":88,"w":120},{"id":"dv","name":"Двойной кирпич 250 × 138 × 120","l":250,"h":138,"w":120},{"id":"gaz","name":"Газобетонный блок 600 × 250 × 200","l":600,"h":250,"w":200},{"id":"ker","name":"Керамзитоблок 390 × 188 × 190","l":390,"h":188,"w":190},{"id":"custom","name":"Другой размер (введите ниже)","l":null,"h":null,"w":null}],"ratios":[3,4,5,6],"bags":[25,35,40,42.5,50],"example":{"len":5,"hgt":2.5,"open":0,"brick":"od","joint":10,"rows":1,"waste":5,"ratio":4,"bag":50,"price":""},"strings":{"needWall":"Введите длину и высоту стены.","needBrick":"Введите размер кирпича.","openTooBig":"Окна и двери больше стены.","jointWarn":"Проверьте шов: в мм (в дюймах в режиме ft). Обычно 10 мм.","formula":"Чистая стена {area}, рядов: {rows}: {net} шт. плюс {waste}% запаса.","perM2":"Штук на м²","perFt2":"Штук на ft²","cementBags":"Мешки цемента ({size})","copied":"Ссылка скопирована"}}</script>
+<script src="/assets/calc/brick.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

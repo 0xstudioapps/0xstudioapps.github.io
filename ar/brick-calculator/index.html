@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حاسبة الطوب – كم طوبة وبلوك ومونة وأسمنت ورمل للحائط | 0X Studio</title>
+<meta name="description" content="حاسبة طوب مجانية: طول وارتفاع الحائط مع خصم الأبواب والشبابيك، أي مقاس طوب أو بلوك وعرض العراميس. عدد الطوب مع الهالك، الطوب في المتر المربع، المونة، شكاير الأسمنت، الرمل والتكلفة. تعمل في المتصفح.">
+<link rel="canonical" href="https://0xstudioapps.github.io/ar/brick-calculator/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/brick-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/brick-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/ziegelrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-ladrillos/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-briques/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/brick-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-tijolos/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-kirpicha/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/tugla-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/brick-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="حاسبة الطوب">
+<meta property="og:description" content="حاسبة طوب مجانية: طول وارتفاع الحائط مع خصم الأبواب والشبابيك، أي مقاس طوب أو بلوك وعرض العراميس. عدد الطوب مع الهالك، الطوب في المتر المربع، المونة، شكاير الأسمنت، الرمل والتكلفة. تعمل في المتصفح.">
+<meta property="og:url" content="https://0xstudioapps.github.io/ar/brick-calculator/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "حاسبة الطوب", "url": "https://0xstudioapps.github.io/ar/brick-calculator/", "description": "حاسبة طوب مجانية: طول وارتفاع الحائط مع خصم الأبواب والشبابيك، أي مقاس طوب أو بلوك وعرض العراميس. عدد الطوب مع الهالك، الطوب في المتر المربع، المونة، شكاير الأسمنت، الرمل والتكلفة. تعمل في المتصفح.", "inLanguage": "ar", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="اللغة"><a href="/en/brick-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/brick-calculator/" hreflang="ar" lang="ar" aria-current="page">AR</a><a href="/de/ziegelrechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-ladrillos/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-briques/" hreflang="fr" lang="fr">FR</a><a href="/hi/brick-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-tijolos/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-kirpicha/" hreflang="ru" lang="ru">RU</a><a href="/tr/tugla-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>حاسبة الطوب</h1>
+  <p class="lead">اكتب مقاس الحائط واختر الطوب أو البلوك لتعرف العدد المطلوب مع الهالك، وكمية المونة وشكاير الأسمنت والرمل. مجانًا، بدون تسجيل، ومقاساتك لا تغادر جهازك.</p>
+
+  <section class="card" aria-labelledby="wall-h">
+    <div class="card-title">
+      <h2 id="wall-h">الحائط</h2>
+      <div class="seg" id="units" role="group" aria-label="الوحدة"><button type="button" data-unit="m">m · mm</button><button type="button" data-unit="ft">ft · in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>الطول (<span data-u="big">m</span>)</span><input type="text" id="len" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>الارتفاع (<span data-u="big">m</span>)</span><input type="text" id="hgt" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>الأبواب والشبابيك (<span data-u="area">m²</span>)</span><input type="text" id="open" inputmode="decimal" autocomplete="off" placeholder="0"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="brick-h">
+    <div class="card-title"><h2 id="brick-h">الطوب أو البلوك</h2></div>
+    <div class="opts">
+      <label class="f"><span>الطوب</span><select id="brick"></select></label>
+      <label class="f"><span>سُمك الحائط</span><select id="wythes"><option value="1">نصف طوبة (صف واحد)</option><option value="2">طوبة كاملة (صفّان)</option></select></label>
+    </div>
+    <div class="opts">
+      <label class="f"><span>طول الطوبة (<span data-u="small">mm</span>)</span><input type="text" id="bl" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>ارتفاع الطوبة (<span data-u="small">mm</span>)</span><input type="text" id="bh" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>عرض الطوبة (<span data-u="small">mm</span>)</span><input type="text" id="bw" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>العرموس (<span data-u="small">mm</span>)</span><input type="text" id="joint" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>الهالك (%)</span><input type="text" id="waste" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="mix-h">
+    <div class="card-title"><h2 id="mix-h">المونة والتكلفة</h2></div>
+    <div class="opts">
+      <label class="f"><span>خلطة المونة (أسمنت : رمل)</span><select id="ratio"></select></label>
+      <label class="f"><span>شكارة الأسمنت</span><select id="bag"></select></label>
+      <label class="f"><span>سعر الطوبة (اختياري)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">المواد</h2></div>
+    <div class="stats six" aria-live="polite">
+      <div class="stat"><b id="r-bricks">–</b><span>الطوب مع الهالك</span></div>
+      <div class="stat"><b id="r-per">–</b><span id="r-per-l">طوب في المتر المربع</span></div>
+      <div class="stat"><b id="r-mortar">–</b><span>المونة</span></div>
+      <div class="stat"><b id="r-cem">–</b><span id="r-cem-l">شكاير الأسمنت</span></div>
+      <div class="stat"><b id="r-sand">–</b><span>رمل</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>التكلفة</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">هذه الحاسبة تحتاج إلى JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">مشاركة هذا الحساب</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">تصنع دواليب أو أرفف أو حلوق أيضًا؟</h2><p>0X Cut، تطبيق مجاني لأندرويد</p></div>
+    </div>
+    <ul><li>خطط تقطيع ألواح الخشب والـ MDF</li><li>قوائم قص القطاعات والأسياخ من الأطوال</li><li>سُمك المنشار والبواقي والقص خطوة بخطوة</li><li>يعمل بدون إنترنت</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dbrick_ar">حمّله من Google Play</a>
+    <p class="fine">مجاني، بدون حساب، بدون إعلانات. Pro اختياري: مخزون البواقي، عروض أسعار بشعارك، ملصقات QR ووحدة الدواليب.</p>
+  </section>
+
+  <article>
+<h2>طريقة استخدام حاسبة الطوب</h2>
+    <ol>
+      <li><b>اكتب مقاس الحائط.</b> الطول والارتفاع، ومساحة الأبواب والشبابيك لخصمها.</li>
+      <li><b>اختر الطوب أو البلوك.</b> أو اكتب الطول والارتفاع والعرض والعرموس (عادة 10 مم). اختر نصف طوبة أو طوبة كاملة.</li>
+      <li><b>اقرأ النتيجة.</b> الطوب مع الهالك، العدد في المتر المربع، المونة وشكاير الأسمنت والرمل، والتكلفة إذا كتبت سعر الطوبة.</li>
+    </ol>
+    <h2>المعادلة مع مثال</h2>
+    <p>الطوب في المتر المربع = 1 ÷ ((الطول + العرموس) × (الارتفاع + العرموس)). الطوب الأحمر 25 × 6 × 12 بعرموس 10 مم = 54.9 طوبة في المتر المربع لصف واحد. حائط 5 م × 2.5 م = 12.50 م²: 687 طوبة، <b>722 مع 5% هالك</b>. المونة تملأ باقي الحائط: 0.264 م³؛ بخلطة 1:4 تحتاج 96 كجم أسمنت (<b>2 شكارة 50 كجم</b>) و0.27 م³ رمل.</p>
+    <h2>الطوب في المتر المربع</h2>
+    <table>
+      <tr><th>الطوب أو البلوك</th><th>في المتر المربع (صف واحد)</th><th>مونة للمتر المربع، لتر</th></tr>
+      <tr><td>طوب أحمر 25 × 6 × 12</td><td>54.9</td><td>21</td></tr>
+      <tr><td>بلوك أسمنتي 40 × 20 × 20</td><td>11.6</td><td>14</td></tr>
+      <tr><td>بلوك أسمنتي 40 × 20 × 15</td><td>11.6</td><td>11</td></tr>
+      <tr><td>بلوك أسمنتي 40 × 20 × 10</td><td>11.6</td><td>7</td></tr>
+    </table>
+    <h2>أسئلة</h2>
+    <dl>
+      <dt>كم أضيف هالك؟</dt><dd>5% للطوب الكامل، وحتى 10% إذا كان القص كثيرًا أو الطوب يتكسر بسهولة.</dd>
+      <dt>أي خلطة مونة؟</dt><dd>1:4 إلى 1:5 شائعة للحوائط الحاملة و1:6 للحوائط الفاصلة. اتبع المتعارف عليه وتعليمات المهندس.</dd>
+      <dt>هل هي مجانية؟</dt><dd>نعم. بدون تسجيل ولا إعلانات، ومقاساتك تبقى في متصفحك.</dd>
+      <dt>سأصب سقفًا أو قاعدة أيضًا.</dt><dd>استخدم <a href="/ar/concrete-calculator/">حاسبة الخرسانة</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>لا ملفات تعريف ارتباط ولا تتبع. الحساب يتم في متصفحك؛ مقاساتك لا تُرسل إلى أي مكان.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"m","decimalComma":false,"bricks":[{"id":"ahmar","name":"طوب أحمر 25 × 6 × 12","l":250,"h":60,"w":120},{"id":"block20","name":"بلوك أسمنتي 40 × 20 × 20","l":400,"h":200,"w":200},{"id":"block15","name":"بلوك أسمنتي 40 × 20 × 15","l":400,"h":200,"w":150},{"id":"block10","name":"بلوك أسمنتي 40 × 20 × 10","l":400,"h":200,"w":100},{"id":"custom","name":"مقاس آخر (اكتبه بالأسفل)","l":null,"h":null,"w":null}],"ratios":[3,4,5,6],"bags":[25,35,40,42.5,50],"example":{"len":5,"hgt":2.5,"open":0,"brick":"ahmar","joint":10,"rows":1,"waste":5,"ratio":4,"bag":50,"price":""},"strings":{"needWall":"اكتب طول الحائط وارتفاعه.","needBrick":"اكتب مقاس الطوبة.","openTooBig":"الأبواب والشبابيك أكبر من الحائط.","jointWarn":"راجع العرموس: بالمليمتر (بالبوصة في وضع ft). المعتاد 10 مم.","formula":"صافي الحائط {area}، {rows} صف: {net} طوبة مع {waste}% هالك.","perM2":"طوب في المتر المربع","perFt2":"طوب في القدم المربع","cementBags":"شكاير أسمنت ({size})","copied":"تم نسخ الرابط"}}</script>
+<script src="/assets/calc/brick.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

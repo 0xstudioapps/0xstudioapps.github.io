@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brick Calculator – How Many Bricks, Blocks, Mortar, Cement and Sand for a Wall | 0X Studio</title>
+<meta name="description" content="Free brick calculator: wall length and height minus doors and windows, any brick or block size and joint. Bricks with waste, bricks per m² or ft², mortar, cement bags and sand, and cost. Runs in your browser.">
+<link rel="canonical" href="https://0xstudioapps.github.io/en/brick-calculator/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/brick-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/brick-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/ziegelrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-ladrillos/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-briques/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/brick-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-tijolos/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-kirpicha/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/tugla-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/brick-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Brick Calculator">
+<meta property="og:description" content="Free brick calculator: wall length and height minus doors and windows, any brick or block size and joint. Bricks with waste, bricks per m² or ft², mortar, cement bags and sand, and cost. Runs in your browser.">
+<meta property="og:url" content="https://0xstudioapps.github.io/en/brick-calculator/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Brick Calculator", "url": "https://0xstudioapps.github.io/en/brick-calculator/", "description": "Free brick calculator: wall length and height minus doors and windows, any brick or block size and joint. Bricks with waste, bricks per m² or ft², mortar, cement bags and sand, and cost. Runs in your browser.", "inLanguage": "en", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Language"><a href="/en/brick-calculator/" hreflang="en" lang="en" aria-current="page">EN</a><a href="/ar/brick-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/ziegelrechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-ladrillos/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-briques/" hreflang="fr" lang="fr">FR</a><a href="/hi/brick-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-tijolos/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-kirpicha/" hreflang="ru" lang="ru">RU</a><a href="/tr/tugla-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Brick Calculator</h1>
+  <p class="lead">Type the wall size, pick your brick or block and see how many you need with waste, plus the mortar, cement bags and sand. Free, no sign-up, and your sizes never leave your device.</p>
+
+  <section class="card" aria-labelledby="wall-h">
+    <div class="card-title">
+      <h2 id="wall-h">Wall</h2>
+      <div class="seg" id="units" role="group" aria-label="Unit"><button type="button" data-unit="m">m · mm</button><button type="button" data-unit="ft">ft · in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Length (<span data-u="big">m</span>)</span><input type="text" id="len" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Height (<span data-u="big">m</span>)</span><input type="text" id="hgt" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Doors and windows (<span data-u="area">m²</span>)</span><input type="text" id="open" inputmode="decimal" autocomplete="off" placeholder="0"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="brick-h">
+    <div class="card-title"><h2 id="brick-h">Brick or block</h2></div>
+    <div class="opts">
+      <label class="f"><span>Brick</span><select id="brick"></select></label>
+      <label class="f"><span>Wall thickness</span><select id="wythes"><option value="1">Single row (half brick)</option><option value="2">Double row (one brick)</option></select></label>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Brick length (<span data-u="small">mm</span>)</span><input type="text" id="bl" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Brick height (<span data-u="small">mm</span>)</span><input type="text" id="bh" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Brick width (<span data-u="small">mm</span>)</span><input type="text" id="bw" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Mortar joint (<span data-u="small">mm</span>)</span><input type="text" id="joint" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Waste (%)</span><input type="text" id="waste" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="mix-h">
+    <div class="card-title"><h2 id="mix-h">Mortar and cost</h2></div>
+    <div class="opts">
+      <label class="f"><span>Mortar mix (cement : sand)</span><select id="ratio"></select></label>
+      <label class="f"><span>Cement bag</span><select id="bag"></select></label>
+      <label class="f"><span>Price per brick (optional)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Materials</h2></div>
+    <div class="stats six" aria-live="polite">
+      <div class="stat"><b id="r-bricks">–</b><span>Bricks with waste</span></div>
+      <div class="stat"><b id="r-per">–</b><span id="r-per-l">Bricks per m²</span></div>
+      <div class="stat"><b id="r-mortar">–</b><span>Mortar</span></div>
+      <div class="stat"><b id="r-cem">–</b><span id="r-cem-l">Cement bags</span></div>
+      <div class="stat"><b id="r-sand">–</b><span>Sand</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Cost</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">This calculator needs JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Share this calculation</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Building cabinets, shelves or frames too?</h2><p>0X Cut, a free app for Android</p></div>
+    </div>
+    <ul><li>Cut plans for plywood, MDF and board sheets</li><li>Cut lists for bars, studs and profiles from stock lengths</li><li>Saw kerf, offcuts and step-by-step cutting</li><li>Works offline</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dbrick_en">Get it on Google Play</a>
+    <p class="fine">Free, no account, no ads. Optional Pro adds offcut inventory, quotes with your logo, QR labels and the cabinet module.</p>
+  </section>
+
+  <article>
+<h2>How to use the brick calculator</h2>
+    <ol>
+      <li><b>Type the wall size.</b> Length and height, and the area of doors and windows to leave out.</li>
+      <li><b>Pick the brick or block.</b> Or type its length, height and width, and the mortar joint (usually 10 mm or ⅜ in). Choose a single or double row.</li>
+      <li><b>Read the result.</b> Bricks with waste, bricks per m², mortar, cement bags and sand, and the cost if you enter a price per brick.</li>
+    </ol>
+    <h2>The formula, with an example</h2>
+    <p>Bricks per m² = 1 ÷ ((length + joint) × (height + joint)). A UK brick with a 10 mm joint gives 59.3 per m² in a single row. A wall of 5 m × 2.5 m is 12.50 m², so 741 bricks, or <b>778 with 5% waste</b>. The mortar fills the rest of the wall: 0.220 m³; with a 1:4 mix that is 81 kg of cement (<b>2 bags of 50 kg</b>) and 0.22 m³ of sand.</p>
+    <h2>Bricks per m²</h2>
+    <table>
+      <tr><th>Brick or block</th><th>Per m² (single row)</th><th>Mortar per m², liters</th></tr>
+      <tr><td>UK standard brick 215 × 65 × 102.5</td><td>59.3</td><td>18</td></tr>
+      <tr><td>US modular brick 7⅝ × 2¼ × 3⅝ in</td><td>73.1</td><td>18</td></tr>
+      <tr><td>Euro NF brick 240 × 71 × 115</td><td>49.4</td><td>18</td></tr>
+      <tr><td>Concrete block (CMU) 16 × 8 × 8 in</td><td>12.1</td><td>14</td></tr>
+      <tr><td>India modular brick 190 × 90 × 90</td><td>50.0</td><td>13</td></tr>
+    </table>
+    <h2>Questions</h2>
+    <dl>
+      <dt>How much waste should I add?</dt><dd>5% for whole bricks, up to 10% if you cut many bricks or they break easily.</dd>
+      <dt>Which mortar mix?</dt><dd>1:4 to 1:5 is common for load-bearing walls and 1:6 for partitions. Follow local practice and the engineer's notes.</dd>
+      <dt>Is it free?</dt><dd>Yes. No sign-up, no ads, and your sizes stay in your browser.</dd>
+      <dt>I also pour a slab or footing.</dt><dd>Use the <a href="/en/concrete-calculator/">concrete calculator</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>No cookies, no tracking. The calculation runs in your browser; your sizes are not sent anywhere.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"m","decimalComma":false,"bricks":[{"id":"uk","name":"UK standard brick 215 × 65 × 102.5","l":215,"h":65,"w":102.5},{"id":"us","name":"US modular brick 7⅝ × 2¼ × 3⅝ in","l":193.675,"h":57.15,"w":92.075},{"id":"nf","name":"Euro NF brick 240 × 71 × 115","l":240,"h":71,"w":115},{"id":"cmu","name":"Concrete block (CMU) 16 × 8 × 8 in","l":396.875,"h":193.675,"w":193.675},{"id":"in","name":"India modular brick 190 × 90 × 90","l":190,"h":90,"w":90},{"id":"custom","name":"Other size (type it below)","l":null,"h":null,"w":null}],"ratios":[3,4,5,6],"bags":[25,35,40,42.5,50],"example":{"len":5,"hgt":2.5,"open":0,"brick":"uk","joint":10,"rows":1,"waste":5,"ratio":4,"bag":50,"price":""},"strings":{"needWall":"Enter the wall length and height.","needBrick":"Enter the brick size.","openTooBig":"Doors and windows are larger than the wall.","jointWarn":"Check the joint: it is in mm (inches in ft mode). 10 mm is usual.","formula":"Net wall {area}, {rows} row(s): {net} bricks plus {waste}% waste.","perM2":"Bricks per m²","perFt2":"Bricks per ft²","cementBags":"Cement bags ({size})","copied":"Link copied"},"imperialExample":{"len":16,"hgt":8,"open":0,"brick":"us","joint":0.375,"rows":1,"waste":5,"ratio":4,"bag":94,"price":""}}</script>
+<script src="/assets/calc/brick.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

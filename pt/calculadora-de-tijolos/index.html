@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="pt" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de tijolos – quantos tijolos, blocos, argamassa, cimento e areia para uma parede | 0X Studio</title>
+<meta name="description" content="Calculadora de tijolos grátis: comprimento e altura da parede, menos portas e janelas, qualquer tijolo ou bloco e junta. Tijolos com perda, por m², argamassa, sacos de cimento, areia e custo. Funciona no navegador.">
+<link rel="canonical" href="https://0xstudioapps.github.io/pt/calculadora-de-tijolos/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/brick-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/brick-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/ziegelrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-ladrillos/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-briques/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/brick-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-tijolos/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-kirpicha/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/tugla-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/brick-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Calculadora de tijolos">
+<meta property="og:description" content="Calculadora de tijolos grátis: comprimento e altura da parede, menos portas e janelas, qualquer tijolo ou bloco e junta. Tijolos com perda, por m², argamassa, sacos de cimento, areia e custo. Funciona no navegador.">
+<meta property="og:url" content="https://0xstudioapps.github.io/pt/calculadora-de-tijolos/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de tijolos", "url": "https://0xstudioapps.github.io/pt/calculadora-de-tijolos/", "description": "Calculadora de tijolos grátis: comprimento e altura da parede, menos portas e janelas, qualquer tijolo ou bloco e junta. Tijolos com perda, por m², argamassa, sacos de cimento, areia e custo. Funciona no navegador.", "inLanguage": "pt", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Idioma"><a href="/en/brick-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/brick-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/ziegelrechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-ladrillos/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-briques/" hreflang="fr" lang="fr">FR</a><a href="/hi/brick-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-tijolos/" hreflang="pt" lang="pt" aria-current="page">PT</a><a href="/ru/kalkulyator-kirpicha/" hreflang="ru" lang="ru">RU</a><a href="/tr/tugla-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Calculadora de tijolos</h1>
+  <p class="lead">Digite o tamanho da parede, escolha o tijolo ou bloco e veja quantos precisa com a perda, e também a argamassa, os sacos de cimento e a areia. Grátis, sem cadastro, e suas medidas não saem do seu aparelho.</p>
+
+  <section class="card" aria-labelledby="wall-h">
+    <div class="card-title">
+      <h2 id="wall-h">Parede</h2>
+      <div class="seg" id="units" role="group" aria-label="Unidade"><button type="button" data-unit="m">m · mm</button><button type="button" data-unit="ft">ft · in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Comprimento (<span data-u="big">m</span>)</span><input type="text" id="len" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Altura (<span data-u="big">m</span>)</span><input type="text" id="hgt" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Portas e janelas (<span data-u="area">m²</span>)</span><input type="text" id="open" inputmode="decimal" autocomplete="off" placeholder="0"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="brick-h">
+    <div class="card-title"><h2 id="brick-h">Tijolo ou bloco</h2></div>
+    <div class="opts">
+      <label class="f"><span>Tijolo</span><select id="brick"></select></label>
+      <label class="f"><span>Espessura da parede</span><select id="wythes"><option value="1">Uma fiada (meia vez)</option><option value="2">Duas fiadas (uma vez)</option></select></label>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Comprimento do tijolo (<span data-u="small">mm</span>)</span><input type="text" id="bl" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Altura do tijolo (<span data-u="small">mm</span>)</span><input type="text" id="bh" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Largura do tijolo (<span data-u="small">mm</span>)</span><input type="text" id="bw" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Junta (<span data-u="small">mm</span>)</span><input type="text" id="joint" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Perda (%)</span><input type="text" id="waste" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="mix-h">
+    <div class="card-title"><h2 id="mix-h">Argamassa e custo</h2></div>
+    <div class="opts">
+      <label class="f"><span>Traço da argamassa (cimento : areia)</span><select id="ratio"></select></label>
+      <label class="f"><span>Saco de cimento</span><select id="bag"></select></label>
+      <label class="f"><span>Preço por tijolo (opcional)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Materiais</h2></div>
+    <div class="stats six" aria-live="polite">
+      <div class="stat"><b id="r-bricks">–</b><span>Tijolos com perda</span></div>
+      <div class="stat"><b id="r-per">–</b><span id="r-per-l">Tijolos por m²</span></div>
+      <div class="stat"><b id="r-mortar">–</b><span>Argamassa</span></div>
+      <div class="stat"><b id="r-cem">–</b><span id="r-cem-l">Sacos de cimento</span></div>
+      <div class="stat"><b id="r-sand">–</b><span>Areia</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Custo</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Esta calculadora precisa de JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Compartilhar este cálculo</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Também faz armários, prateleiras ou esquadrias?</h2><p>0X Cut, um app grátis para Android</p></div>
+    </div>
+    <ul><li>Plano de corte de MDF, MDP e compensado</li><li>Plano de corte de perfis e barras</li><li>Espessura da serra, sobras e corte passo a passo</li><li>Funciona sem internet</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dbrick_pt">Baixe no Google Play</a>
+    <p class="fine">Grátis, sem conta, sem anúncios. Pro opcional: estoque de sobras, orçamento com sua logo, etiquetas QR e módulo de móveis.</p>
+  </section>
+
+  <article>
+<h2>Como usar a calculadora de tijolos</h2>
+    <ol>
+      <li><b>Digite o tamanho da parede.</b> Comprimento e altura, e a área de portas e janelas que é descontada.</li>
+      <li><b>Escolha o tijolo ou bloco.</b> Ou digite comprimento, altura, largura e a junta (normalmente 10 mm). Escolha uma ou duas fiadas.</li>
+      <li><b>Veja o resultado.</b> Tijolos com perda, por m², argamassa, sacos de cimento e areia, e o custo se digitar o preço por peça.</li>
+    </ol>
+    <h2>A fórmula, com um exemplo</h2>
+    <p>Tijolos por m² = 1 ÷ ((comprimento + junta) × (altura + junta)). O tijolo baiano 19 × 19 × 9 com junta de 10 mm dá 25,0 por m² em uma fiada. Uma parede de 5 m × 2,5 m tem 12,50 m²: 312 tijolos, <b>329 com 5% de perda</b>. A argamassa preenche o resto: 0,110 m³; com traço 1:4 são 40 kg de cimento (<b>1 sacos de 50 kg</b>) e 0,11 m³ de areia.</p>
+    <h2>Tijolos por m²</h2>
+    <table>
+      <tr><th>Tijolo ou bloco</th><th>Por m² (uma fiada)</th><th>Argamassa por m², litros</th></tr>
+      <tr><td>Tijolo baiano 8 furos 19 × 19 × 9</td><td>25,0</td><td>9</td></tr>
+      <tr><td>Tijolo maciço 20 × 5 × 10</td><td>79,4</td><td>21</td></tr>
+      <tr><td>Bloco de concreto 39 × 19 × 14</td><td>12,5</td><td>10</td></tr>
+      <tr><td>Bloco de concreto 39 × 19 × 9</td><td>12,5</td><td>7</td></tr>
+      <tr><td>Tijolo 30 × 20 × 11 (Portugal)</td><td>15,4</td><td>9</td></tr>
+    </table>
+    <h2>Perguntas</h2>
+    <dl>
+      <dt>Quanto de perda somar?</dt><dd>5% com peças inteiras; até 10% se cortar muito ou se quebram fácil.</dd>
+      <dt>Qual traço de argamassa?</dt><dd>1:4 a 1:5 é comum em paredes estruturais e 1:6 em vedação. Siga a prática local e o engenheiro.</dd>
+      <dt>É grátis?</dt><dd>Sim. Sem cadastro nem anúncios, e suas medidas ficam no navegador.</dd>
+      <dt>Também vou fazer a laje.</dt><dd>Use a <a href="/pt/calculadora-de-concreto/">calculadora de concreto</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Sem cookies, sem rastreamento. O cálculo é feito no seu navegador; suas medidas não são enviadas para lugar nenhum.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"m","decimalComma":true,"bricks":[{"id":"baiano","name":"Tijolo baiano 8 furos 19 × 19 × 9","l":190,"h":190,"w":90},{"id":"macico","name":"Tijolo maciço 20 × 5 × 10","l":200,"h":50,"w":100},{"id":"bloco14","name":"Bloco de concreto 39 × 19 × 14","l":390,"h":190,"w":140},{"id":"bloco9","name":"Bloco de concreto 39 × 19 × 9","l":390,"h":190,"w":90},{"id":"pt30","name":"Tijolo 30 × 20 × 11 (Portugal)","l":300,"h":200,"w":110},{"id":"custom","name":"Outra medida (digite abaixo)","l":null,"h":null,"w":null}],"ratios":[3,4,5,6],"bags":[25,35,40,42.5,50],"example":{"len":5,"hgt":2.5,"open":0,"brick":"baiano","joint":10,"rows":1,"waste":5,"ratio":4,"bag":50,"price":""},"strings":{"needWall":"Digite o comprimento e a altura da parede.","needBrick":"Digite a medida do tijolo.","openTooBig":"As portas e janelas são maiores que a parede.","jointWarn":"Confira a junta: em mm (polegadas no modo ft). O normal é 10 mm.","formula":"Parede líquida {area}, {rows} fiada(s): {net} tijolos mais {waste}% de perda.","perM2":"Tijolos por m²","perFt2":"Tijolos por ft²","cementBags":"Sacos de cimento ({size})","copied":"Link copiado"}}</script>
+<script src="/assets/calc/brick.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

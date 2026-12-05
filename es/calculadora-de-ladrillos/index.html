@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de ladrillos – cuántos ladrillos, blocks, mortero, cemento y arena para un muro | 0X Studio</title>
+<meta name="description" content="Calculadora de ladrillos gratis: largo y alto del muro, menos puertas y ventanas, cualquier ladrillo o block y junta. Ladrillos con desperdicio, por m², mortero, bultos de cemento, arena y costo. Funciona en tu navegador.">
+<link rel="canonical" href="https://0xstudioapps.github.io/es/calculadora-de-ladrillos/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/brick-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/brick-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/ziegelrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-ladrillos/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-briques/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/brick-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-tijolos/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-kirpicha/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/tugla-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/brick-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Calculadora de ladrillos">
+<meta property="og:description" content="Calculadora de ladrillos gratis: largo y alto del muro, menos puertas y ventanas, cualquier ladrillo o block y junta. Ladrillos con desperdicio, por m², mortero, bultos de cemento, arena y costo. Funciona en tu navegador.">
+<meta property="og:url" content="https://0xstudioapps.github.io/es/calculadora-de-ladrillos/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de ladrillos", "url": "https://0xstudioapps.github.io/es/calculadora-de-ladrillos/", "description": "Calculadora de ladrillos gratis: largo y alto del muro, menos puertas y ventanas, cualquier ladrillo o block y junta. Ladrillos con desperdicio, por m², mortero, bultos de cemento, arena y costo. Funciona en tu navegador.", "inLanguage": "es", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Idioma"><a href="/en/brick-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/brick-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/ziegelrechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-ladrillos/" hreflang="es" lang="es" aria-current="page">ES</a><a href="/fr/calcul-briques/" hreflang="fr" lang="fr">FR</a><a href="/hi/brick-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-tijolos/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-kirpicha/" hreflang="ru" lang="ru">RU</a><a href="/tr/tugla-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Calculadora de ladrillos</h1>
+  <p class="lead">Escribe el tamaño del muro, elige tu ladrillo o block y mira cuántos necesitas con desperdicio, y también el mortero, los bultos de cemento y la arena. Gratis, sin registro, y tus medidas no salen de tu dispositivo.</p>
+
+  <section class="card" aria-labelledby="wall-h">
+    <div class="card-title">
+      <h2 id="wall-h">Muro</h2>
+      <div class="seg" id="units" role="group" aria-label="Unidad"><button type="button" data-unit="m">m · mm</button><button type="button" data-unit="ft">ft · in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Largo (<span data-u="big">m</span>)</span><input type="text" id="len" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Alto (<span data-u="big">m</span>)</span><input type="text" id="hgt" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Puertas y ventanas (<span data-u="area">m²</span>)</span><input type="text" id="open" inputmode="decimal" autocomplete="off" placeholder="0"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="brick-h">
+    <div class="card-title"><h2 id="brick-h">Ladrillo o block</h2></div>
+    <div class="opts">
+      <label class="f"><span>Ladrillo</span><select id="brick"></select></label>
+      <label class="f"><span>Espesor del muro</span><select id="wythes"><option value="1">Una hilada (soga)</option><option value="2">Dos hiladas (tizón)</option></select></label>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Largo del ladrillo (<span data-u="small">mm</span>)</span><input type="text" id="bl" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Alto del ladrillo (<span data-u="small">mm</span>)</span><input type="text" id="bh" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Ancho del ladrillo (<span data-u="small">mm</span>)</span><input type="text" id="bw" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Junta (<span data-u="small">mm</span>)</span><input type="text" id="joint" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Desperdicio (%)</span><input type="text" id="waste" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="mix-h">
+    <div class="card-title"><h2 id="mix-h">Mortero y costo</h2></div>
+    <div class="opts">
+      <label class="f"><span>Mezcla del mortero (cemento : arena)</span><select id="ratio"></select></label>
+      <label class="f"><span>Bulto de cemento</span><select id="bag"></select></label>
+      <label class="f"><span>Precio por ladrillo (opcional)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Materiales</h2></div>
+    <div class="stats six" aria-live="polite">
+      <div class="stat"><b id="r-bricks">–</b><span>Ladrillos con desperdicio</span></div>
+      <div class="stat"><b id="r-per">–</b><span id="r-per-l">Ladrillos por m²</span></div>
+      <div class="stat"><b id="r-mortar">–</b><span>Mortero</span></div>
+      <div class="stat"><b id="r-cem">–</b><span id="r-cem-l">Bultos de cemento</span></div>
+      <div class="stat"><b id="r-sand">–</b><span>Arena</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Costo</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Esta calculadora necesita JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Compartir este cálculo</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">¿También haces muebles, repisas o marcos?</h2><p>0X Cut, una app gratis para Android</p></div>
+    </div>
+    <ul><li>Planes de corte de melamina, MDF y triplay</li><li>Listas de corte de perfiles y varillas desde tramos</li><li>Ancho de sierra, sobrantes y corte paso a paso</li><li>Funciona sin internet</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dbrick_es">Descárgala en Google Play</a>
+    <p class="fine">Gratis, sin cuenta, sin anuncios. Pro opcional: inventario de sobrantes, cotizaciones con tu logo, etiquetas QR y módulo de muebles.</p>
+  </section>
+
+  <article>
+<h2>Cómo usar la calculadora de ladrillos</h2>
+    <ol>
+      <li><b>Escribe el tamaño del muro.</b> Largo y alto, y el área de puertas y ventanas que se descuenta.</li>
+      <li><b>Elige el ladrillo o block.</b> O escribe su largo, alto y ancho, y la junta (normalmente 10 mm). Elige una o dos hiladas.</li>
+      <li><b>Lee el resultado.</b> Ladrillos con desperdicio, por m², mortero, bultos de cemento y arena, y el costo si escribes el precio por pieza.</li>
+    </ol>
+    <h2>La fórmula, con un ejemplo</h2>
+    <p>Ladrillos por m² = 1 ÷ ((largo + junta) × (alto + junta)). Un tabique de 24 × 6 × 12 con junta de 10 mm da 57,1 por m² en una hilada. Un muro de 5 m × 2,5 m son 12,50 m²: 714 piezas, <b>750 con 5% de desperdicio</b>. El mortero llena el resto del muro: 0,266 m³; con mezcla 1:4 son 97 kg de cemento (<b>2 bultos de 50 kg</b>) y 0,27 m³ de arena.</p>
+    <h2>Ladrillos por m²</h2>
+    <table>
+      <tr><th>Ladrillo o block</th><th>Por m² (una hilada)</th><th>Mortero por m², litros</th></tr>
+      <tr><td>Tabique rojo 24 × 6 × 12 (México)</td><td>57,1</td><td>21</td></tr>
+      <tr><td>Ladrillo macizo 24 × 5 × 11,5 (España)</td><td>66,7</td><td>23</td></tr>
+      <tr><td>Ladrillo común 26 × 5 × 12,5 (Argentina)</td><td>61,7</td><td>25</td></tr>
+      <tr><td>Ladrillo tolete 24 × 6 × 12 (Colombia)</td><td>57,1</td><td>21</td></tr>
+      <tr><td>Block de concreto 40 × 20 × 15</td><td>11,6</td><td>11</td></tr>
+    </table>
+    <h2>Preguntas</h2>
+    <dl>
+      <dt>¿Cuánto desperdicio sumo?</dt><dd>5% con piezas enteras; hasta 10% si cortas mucho o se rompen fácil.</dd>
+      <dt>¿Qué mezcla de mortero?</dt><dd>1:4 a 1:5 es común en muros de carga y 1:6 en divisorios. Sigue la práctica local y las indicaciones del ingeniero.</dd>
+      <dt>¿Es gratis?</dt><dd>Sí. Sin registro ni anuncios, y tus medidas se quedan en tu navegador.</dd>
+      <dt>También voy a colar una losa.</dt><dd>Usa la <a href="/es/calculadora-de-concreto/">calculadora de concreto</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Sin cookies ni rastreo. El cálculo se hace en tu navegador; tus medidas no se envían a ningún sitio.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"m","decimalComma":true,"bricks":[{"id":"tabique","name":"Tabique rojo 24 × 6 × 12 (México)","l":240,"h":60,"w":120},{"id":"macizo","name":"Ladrillo macizo 24 × 5 × 11,5 (España)","l":240,"h":50,"w":115},{"id":"comun","name":"Ladrillo común 26 × 5 × 12,5 (Argentina)","l":260,"h":50,"w":125},{"id":"tolete","name":"Ladrillo tolete 24 × 6 × 12 (Colombia)","l":240,"h":60,"w":120},{"id":"block","name":"Block de concreto 40 × 20 × 15","l":400,"h":200,"w":150},{"id":"custom","name":"Otra medida (escríbela abajo)","l":null,"h":null,"w":null}],"ratios":[3,4,5,6],"bags":[25,35,40,42.5,50],"example":{"len":5,"hgt":2.5,"open":0,"brick":"tabique","joint":10,"rows":1,"waste":5,"ratio":4,"bag":50,"price":""},"strings":{"needWall":"Escribe el largo y el alto del muro.","needBrick":"Escribe la medida del ladrillo.","openTooBig":"Las puertas y ventanas son más grandes que el muro.","jointWarn":"Revisa la junta: va en mm (pulgadas en modo ft). Lo normal es 10 mm.","formula":"Muro neto {area}, {rows} hilada(s): {net} ladrillos más {waste}% de desperdicio.","perM2":"Ladrillos por m²","perFt2":"Ladrillos por ft²","cementBags":"Bultos de cemento ({size})","copied":"Enlace copiado"}}</script>
+<script src="/assets/calc/brick.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ziegelrechner – wie viele Ziegel, Steine, Mörtel, Zement und Sand für eine Wand | 0X Studio</title>
+<meta name="description" content="Kostenloser Ziegelrechner: Wandlänge und -höhe abzüglich Türen und Fenster, jedes Ziegel- oder Steinformat und Fuge. Steine mit Verlust, Stück pro m², Mörtel, Zementsäcke, Sand und Kosten. Läuft im Browser.">
+<link rel="canonical" href="https://0xstudioapps.github.io/de/ziegelrechner/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/brick-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/brick-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/ziegelrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-ladrillos/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-briques/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/brick-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-tijolos/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-kirpicha/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/tugla-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/brick-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Ziegelrechner">
+<meta property="og:description" content="Kostenloser Ziegelrechner: Wandlänge und -höhe abzüglich Türen und Fenster, jedes Ziegel- oder Steinformat und Fuge. Steine mit Verlust, Stück pro m², Mörtel, Zementsäcke, Sand und Kosten. Läuft im Browser.">
+<meta property="og:url" content="https://0xstudioapps.github.io/de/ziegelrechner/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Ziegelrechner", "url": "https://0xstudioapps.github.io/de/ziegelrechner/", "description": "Kostenloser Ziegelrechner: Wandlänge und -höhe abzüglich Türen und Fenster, jedes Ziegel- oder Steinformat und Fuge. Steine mit Verlust, Stück pro m², Mörtel, Zementsäcke, Sand und Kosten. Läuft im Browser.", "inLanguage": "de", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Sprache"><a href="/en/brick-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/brick-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/ziegelrechner/" hreflang="de" lang="de" aria-current="page">DE</a><a href="/es/calculadora-de-ladrillos/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-briques/" hreflang="fr" lang="fr">FR</a><a href="/hi/brick-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-tijolos/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-kirpicha/" hreflang="ru" lang="ru">RU</a><a href="/tr/tugla-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Ziegelrechner</h1>
+  <p class="lead">Wandmaß eingeben, Ziegel oder Stein wählen und sehen, wie viele Sie mit Verlust brauchen, dazu Mörtel, Zementsäcke und Sand. Kostenlos, ohne Anmeldung, Ihre Maße bleiben auf Ihrem Gerät.</p>
+
+  <section class="card" aria-labelledby="wall-h">
+    <div class="card-title">
+      <h2 id="wall-h">Wand</h2>
+      <div class="seg" id="units" role="group" aria-label="Einheit"><button type="button" data-unit="m">m · mm</button><button type="button" data-unit="ft">ft · in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Länge (<span data-u="big">m</span>)</span><input type="text" id="len" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Höhe (<span data-u="big">m</span>)</span><input type="text" id="hgt" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Türen und Fenster (<span data-u="area">m²</span>)</span><input type="text" id="open" inputmode="decimal" autocomplete="off" placeholder="0"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="brick-h">
+    <div class="card-title"><h2 id="brick-h">Ziegel oder Stein</h2></div>
+    <div class="opts">
+      <label class="f"><span>Stein</span><select id="brick"></select></label>
+      <label class="f"><span>Wanddicke</span><select id="wythes"><option value="1">Eine Reihe (½ Stein)</option><option value="2">Zwei Reihen (1 Stein)</option></select></label>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Steinlänge (<span data-u="small">mm</span>)</span><input type="text" id="bl" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Steinhöhe (<span data-u="small">mm</span>)</span><input type="text" id="bh" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Steinbreite (<span data-u="small">mm</span>)</span><input type="text" id="bw" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Fuge (<span data-u="small">mm</span>)</span><input type="text" id="joint" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Verlust (%)</span><input type="text" id="waste" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="mix-h">
+    <div class="card-title"><h2 id="mix-h">Mörtel und Kosten</h2></div>
+    <div class="opts">
+      <label class="f"><span>Mörtelmischung (Zement : Sand)</span><select id="ratio"></select></label>
+      <label class="f"><span>Zementsack</span><select id="bag"></select></label>
+      <label class="f"><span>Preis pro Stein (optional)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Material</h2></div>
+    <div class="stats six" aria-live="polite">
+      <div class="stat"><b id="r-bricks">–</b><span>Steine mit Verlust</span></div>
+      <div class="stat"><b id="r-per">–</b><span id="r-per-l">Steine pro m²</span></div>
+      <div class="stat"><b id="r-mortar">–</b><span>Mörtel</span></div>
+      <div class="stat"><b id="r-cem">–</b><span id="r-cem-l">Zementsäcke</span></div>
+      <div class="stat"><b id="r-sand">–</b><span>Sand</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Kosten</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Dieser Rechner braucht JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Berechnung teilen</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Bauen Sie auch Schränke, Regale oder Rahmen?</h2><p>0X Cut, eine kostenlose App für Android</p></div>
+    </div>
+    <ul><li>Zuschnittpläne für Spanplatte, MDF und Sperrholz</li><li>Stangenzuschnitt für Profile, Latten und Stahl</li><li>Sägeblattstärke, Reste und Schnitt für Schnitt</li><li>Funktioniert offline</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dbrick_de">Bei Google Play laden</a>
+    <p class="fine">Kostenlos, ohne Konto, ohne Werbung. Optional Pro: Reststücklager, Angebote mit Ihrem Logo, QR-Etiketten und Korpusmodul.</p>
+  </section>
+
+  <article>
+<h2>So funktioniert der Ziegelrechner</h2>
+    <ol>
+      <li><b>Wandmaß eingeben.</b> Länge und Höhe sowie die Fläche von Türen und Fenstern, die abgezogen wird.</li>
+      <li><b>Ziegel oder Stein wählen.</b> Oder Länge, Höhe, Breite und Fuge (meist 10 mm) eingeben. Eine oder zwei Reihen wählen.</li>
+      <li><b>Ergebnis lesen.</b> Steine mit Verlust, Stück pro m², Mörtel, Zementsäcke und Sand, mit Stückpreis auch die Kosten.</li>
+    </ol>
+    <h2>Formel und Beispiel</h2>
+    <p>Steine pro m² = 1 ÷ ((Länge + Fuge) × (Höhe + Fuge)). Ein NF-Stein 240 × 71 × 115 mit 10 mm Fuge ergibt 49,4 Stück pro m² in einer Reihe. Eine Wand von 5 m × 2,5 m hat 12,50 m²: 617 Steine, <b>649 mit 5 % Verlust</b>. Der Mörtel füllt den Rest: 0,228 m³; mit 1:4 sind das 83 kg Zement (<b>4 Säcke à 25 kg</b>) und 0,23 m³ Sand.</p>
+    <h2>Steine pro m²</h2>
+    <table>
+      <tr><th>Ziegel oder Stein</th><th>Pro m² (eine Reihe)</th><th>Mörtel pro m², Liter</th></tr>
+      <tr><td>Normalformat NF 240 × 71 × 115</td><td>49,4</td><td>18</td></tr>
+      <tr><td>Dünnformat DF 240 × 52 × 115</td><td>64,5</td><td>22</td></tr>
+      <tr><td>Kalksandstein 2DF 240 × 113 × 115</td><td>32,5</td><td>14</td></tr>
+      <tr><td>Porenbeton 625 × 250 × 240</td><td>6,1</td><td>13</td></tr>
+    </table>
+    <h2>Fragen</h2>
+    <dl>
+      <dt>Wie viel Verlust einrechnen?</dt><dd>5 % bei ganzen Steinen, bis 10 % bei vielen Zuschnitten oder Bruch.</dd>
+      <dt>Welche Mörtelmischung?</dt><dd>1:3 bis 1:4 für tragende Wände, 1:5 bis 1:6 für Trennwände. Bei Plansteinen gilt der Dünnbettmörtel des Herstellers.</dd>
+      <dt>Ist das kostenlos?</dt><dd>Ja. Ohne Anmeldung und Werbung; Ihre Maße bleiben im Browser.</dd>
+      <dt>Ich gieße auch eine Bodenplatte.</dt><dd>Nutzen Sie den <a href="/de/betonrechner/">Betonrechner</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Keine Cookies, kein Tracking. Die Berechnung läuft in Ihrem Browser; Ihre Maße werden nirgendwohin gesendet.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"m","decimalComma":true,"bricks":[{"id":"nf","name":"Normalformat NF 240 × 71 × 115","l":240,"h":71,"w":115},{"id":"df","name":"Dünnformat DF 240 × 52 × 115","l":240,"h":52,"w":115},{"id":"2df","name":"Kalksandstein 2DF 240 × 113 × 115","l":240,"h":113,"w":115},{"id":"poren","name":"Porenbeton 625 × 250 × 240","l":625,"h":250,"w":240},{"id":"custom","name":"Anderes Format (unten eingeben)","l":null,"h":null,"w":null}],"ratios":[3,4,5,6],"bags":[25,35,40,42.5,50],"example":{"len":5,"hgt":2.5,"open":0,"brick":"nf","joint":10,"rows":1,"waste":5,"ratio":4,"bag":25,"price":""},"strings":{"needWall":"Bitte Länge und Höhe der Wand eingeben.","needBrick":"Bitte das Steinformat eingeben.","openTooBig":"Türen und Fenster sind größer als die Wand.","jointWarn":"Fuge prüfen: in mm (im ft-Modus in Zoll). Üblich sind 10 mm, bei Planstein 1–3 mm.","formula":"Nettowand {area}, {rows} Reihe(n): {net} Steine plus {waste} % Verlust.","perM2":"Steine pro m²","perFt2":"Steine pro ft²","cementBags":"Zementsäcke ({size})","copied":"Link kopiert"}}</script>
+<script src="/assets/calc/brick.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tuğla Hesaplama – Duvar İçin Kaç Tuğla, Bims, Gazbeton, Harç, Çimento ve Kum | 0X Studio</title>
+<meta name="description" content="Ücretsiz tuğla hesaplama: duvar uzunluğu ve yüksekliği, kapı-pencere boşlukları, her tuğla ve blok ölçüsü, derz. Fire dahil tuğla adedi, m²&#x27;ye düşen tuğla, harç, çimento torbası, kum ve maliyet. Tarayıcıda çalışır.">
+<link rel="canonical" href="https://0xstudioapps.github.io/tr/tugla-hesaplama/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/brick-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/brick-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/ziegelrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-ladrillos/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-briques/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/brick-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-tijolos/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-kirpicha/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/tugla-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/brick-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Tuğla Hesaplama">
+<meta property="og:description" content="Ücretsiz tuğla hesaplama: duvar uzunluğu ve yüksekliği, kapı-pencere boşlukları, her tuğla ve blok ölçüsü, derz. Fire dahil tuğla adedi, m²&#x27;ye düşen tuğla, harç, çimento torbası, kum ve maliyet. Tarayıcıda çalışır.">
+<meta property="og:url" content="https://0xstudioapps.github.io/tr/tugla-hesaplama/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Tuğla Hesaplama", "url": "https://0xstudioapps.github.io/tr/tugla-hesaplama/", "description": "Ücretsiz tuğla hesaplama: duvar uzunluğu ve yüksekliği, kapı-pencere boşlukları, her tuğla ve blok ölçüsü, derz. Fire dahil tuğla adedi, m²'ye düşen tuğla, harç, çimento torbası, kum ve maliyet. Tarayıcıda çalışır.", "inLanguage": "tr", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Dil"><a href="/en/brick-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/brick-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/ziegelrechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-ladrillos/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-briques/" hreflang="fr" lang="fr">FR</a><a href="/hi/brick-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-tijolos/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-kirpicha/" hreflang="ru" lang="ru">RU</a><a href="/tr/tugla-hesaplama/" hreflang="tr" lang="tr" aria-current="page">TR</a></nav>
+  </header>
+
+  <h1>Tuğla Hesaplama</h1>
+  <p class="lead">Duvar ölçüsünü yazın, tuğlanızı ya da bloğunuzu seçin; fire dahil kaç tane gerektiğini, harcı, çimento torbasını ve kumu görün. Ücretsiz, üyelik yok, ölçüleriniz cihazınızdan çıkmaz.</p>
+
+  <section class="card" aria-labelledby="wall-h">
+    <div class="card-title">
+      <h2 id="wall-h">Duvar</h2>
+      <div class="seg" id="units" role="group" aria-label="Birim"><button type="button" data-unit="m">m · mm</button><button type="button" data-unit="ft">ft · in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Uzunluk (<span data-u="big">m</span>)</span><input type="text" id="len" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Yükseklik (<span data-u="big">m</span>)</span><input type="text" id="hgt" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Kapı ve pencereler (<span data-u="area">m²</span>)</span><input type="text" id="open" inputmode="decimal" autocomplete="off" placeholder="0"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="brick-h">
+    <div class="card-title"><h2 id="brick-h">Tuğla ya da blok</h2></div>
+    <div class="opts">
+      <label class="f"><span>Tuğla</span><select id="brick"></select></label>
+      <label class="f"><span>Duvar kalınlığı</span><select id="wythes"><option value="1">Tek sıra (yarım tuğla)</option><option value="2">Çift sıra (bir tuğla)</option></select></label>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Tuğla boyu (<span data-u="small">mm</span>)</span><input type="text" id="bl" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Tuğla yüksekliği (<span data-u="small">mm</span>)</span><input type="text" id="bh" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Tuğla eni (<span data-u="small">mm</span>)</span><input type="text" id="bw" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Derz (<span data-u="small">mm</span>)</span><input type="text" id="joint" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Fire (%)</span><input type="text" id="waste" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="mix-h">
+    <div class="card-title"><h2 id="mix-h">Harç ve maliyet</h2></div>
+    <div class="opts">
+      <label class="f"><span>Harç karışımı (çimento : kum)</span><select id="ratio"></select></label>
+      <label class="f"><span>Çimento torbası</span><select id="bag"></select></label>
+      <label class="f"><span>Tuğla birim fiyatı (isteğe bağlı)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Malzeme</h2></div>
+    <div class="stats six" aria-live="polite">
+      <div class="stat"><b id="r-bricks">–</b><span>Fire dahil tuğla</span></div>
+      <div class="stat"><b id="r-per">–</b><span id="r-per-l">m²&#x27;ye tuğla</span></div>
+      <div class="stat"><b id="r-mortar">–</b><span>Harç</span></div>
+      <div class="stat"><b id="r-cem">–</b><span id="r-cem-l">Çimento torbası</span></div>
+      <div class="stat"><b id="r-sand">–</b><span>Kum</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Maliyet</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <noscript><p class="warn">Bu hesaplayıcı JavaScript ister.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Bu hesabı paylaş</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Dolap, raf ya da kasa da mı yapıyorsunuz?</h2><p>0X Cut, Android için ücretsiz uygulama</p></div>
+    </div>
+    <ul><li>Kontrplak, MDF ve sunta için kesim planı</li><li>Çıta, profil ve demir için boydan kesim listesi</li><li>Testere payı, artık parçalar ve adım adım kesim</li><li>İnternetsiz çalışır</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dbrick_tr">Google Play&#x27;den indirin</a>
+    <p class="fine">Ücretsiz, hesap yok, reklam yok. İsteğe bağlı Pro: artık parça stoğu, logolu teklif, QR etiket ve dolap modülü.</p>
+  </section>
+
+  <article>
+<h2>Tuğla hesaplama nasıl yapılır?</h2>
+    <ol>
+      <li><b>Duvar ölçüsünü yazın.</b> Uzunluk ve yükseklik; kapı ve pencerelerin alanını da girin, düşülür.</li>
+      <li><b>Tuğlayı ya da bloğu seçin.</b> Ya da boyunu, yüksekliğini, enini ve derzi (genelde 10 mm) yazın. Tek sıra ya da çift sıra seçin.</li>
+      <li><b>Sonucu okuyun.</b> Fire dahil tuğla, m²'ye düşen adet, harç, çimento torbası ve kum; birim fiyat yazarsanız maliyet.</li>
+    </ol>
+    <h2>Formül ve örnek</h2>
+    <p>m²'ye tuğla = 1 ÷ ((boy + derz) × (yükseklik + derz)). 19 × 19 × 13,5 yatay delikli tuğla 10 mm derzle tek sırada m²'ye 25,0 adet eder. 5 m × 2,5 m duvar 12,50 m²; yani 312 tuğla, <b>%5 fireyle 329</b>. Harç duvarın geri kalanını doldurur: 0,165 m³; 1:4 karışımla 60 kg çimento (<b>50 kg'lık 2 torba</b>) ve 0,17 m³ kum.</p>
+    <h2>m²'ye tuğla</h2>
+    <table>
+      <tr><th>Tuğla ya da blok</th><th>m²'ye adet (tek sıra)</th><th>m²'ye harç, litre</th></tr>
+      <tr><td>Dolu tuğla 19 × 5 × 9</td><td>83,3</td><td>19</td></tr>
+      <tr><td>Yatay delikli tuğla 19 × 19 × 13,5</td><td>25,0</td><td>13</td></tr>
+      <tr><td>Yatay delikli tuğla 19 × 19 × 8,5</td><td>25,0</td><td>8</td></tr>
+      <tr><td>Bims blok 39 × 19 × 19</td><td>12,5</td><td>14</td></tr>
+      <tr><td>Gazbeton 60 × 25 × 20</td><td>6,3</td><td>11</td></tr>
+    </table>
+    <h2>Sorular</h2>
+    <dl>
+      <dt>Ne kadar fire eklemeliyim?</dt><dd>Tam tuğlada %5; çok kesim yapıyorsanız ya da tuğla kolay kırılıyorsa %10'a kadar.</dd>
+      <dt>Hangi harç karışımı?</dt><dd>Taşıyıcı duvarda genelde 1:4–1:5, bölme duvarda 1:6. Yerel uygulamaya ve mühendisin notlarına uyun.</dd>
+      <dt>Ücretsiz mi?</dt><dd>Evet. Üyelik yok, reklam yok; ölçüleriniz tarayıcınızda kalır.</dd>
+      <dt>Döşeme ya da temel de dökeceğim.</dt><dd><a href="/tr/beton-hesaplama/">Beton hesaplama</a> sayfasını kullanın.</dd>
+    </dl>
+  </article>
+
+  <footer>Çerez yok, takip yok. Hesap tarayıcınızda yapılır; ölçüleriniz hiçbir yere gönderilmez.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"unit":"m","decimalComma":true,"bricks":[{"id":"dolu","name":"Dolu tuğla 19 × 5 × 9","l":190,"h":50,"w":90},{"id":"yatay135","name":"Yatay delikli tuğla 19 × 19 × 13,5","l":190,"h":190,"w":135},{"id":"yatay85","name":"Yatay delikli tuğla 19 × 19 × 8,5","l":190,"h":190,"w":85},{"id":"bims","name":"Bims blok 39 × 19 × 19","l":390,"h":190,"w":190},{"id":"gaz","name":"Gazbeton 60 × 25 × 20","l":600,"h":250,"w":200},{"id":"custom","name":"Başka ölçü (aşağıya yazın)","l":null,"h":null,"w":null}],"ratios":[3,4,5,6],"bags":[25,35,40,42.5,50],"example":{"len":5,"hgt":2.5,"open":0,"brick":"yatay135","joint":10,"rows":1,"waste":5,"ratio":4,"bag":50,"price":""},"strings":{"needWall":"Duvarın uzunluğunu ve yüksekliğini girin.","needBrick":"Tuğla ölçüsünü girin.","openTooBig":"Kapı ve pencereler duvardan büyük.","jointWarn":"Derzi kontrol edin: milimetre olarak girilir (ft modunda inç). Genelde 10 mm.","formula":"Net duvar {area}, {rows} sıra: {net} tuğla, üstüne %{waste} fire.","perM2":"m²'ye tuğla","perFt2":"ft²'ye tuğla","cementBags":"Çimento torbası ({size})","copied":"Bağlantı kopyalandı"}}</script>
+<script src="/assets/calc/brick.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>
