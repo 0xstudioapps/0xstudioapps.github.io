@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حاسبة طي الصاج – بدل الثني وخصم الثني والطول المفرود | 0X Studio</title>
+<meta name="description" content="حاسبة مجانية لطي الصاج: أدخل السماكة ونصف القطر الداخلي ومعامل K والأطوال الخارجية للأضلاع. احصل على بدل الثني (BA) وخصم الثني (BD) والإزاحة الخارجية والطول المفرود للحديد والستانلس والألمنيوم. تعمل داخل متصفحك.">
+<link rel="canonical" href="https://0xstudioapps.github.io/ar/bend-allowance-calculator/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/bend-allowance-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/bend-allowance-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/biegeverkuerzung-rechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-desarrollo-de-chapa/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-developpe-tolerie/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/bend-allowance-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-desenvolvimento-de-chapa/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-razvertki-gibki/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/sac-bukum-payi-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/bend-allowance-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="حاسبة طي الصاج (الطول المفرود)">
+<meta property="og:description" content="حاسبة مجانية لطي الصاج: أدخل السماكة ونصف القطر الداخلي ومعامل K والأطوال الخارجية للأضلاع. احصل على بدل الثني (BA) وخصم الثني (BD) والإزاحة الخارجية والطول المفرود للحديد والستانلس والألمنيوم. تعمل داخل متصفحك.">
+<meta property="og:url" content="https://0xstudioapps.github.io/ar/bend-allowance-calculator/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "حاسبة طي الصاج (الطول المفرود)", "url": "https://0xstudioapps.github.io/ar/bend-allowance-calculator/", "description": "حاسبة مجانية لطي الصاج: أدخل السماكة ونصف القطر الداخلي ومعامل K والأطوال الخارجية للأضلاع. احصل على بدل الثني (BA) وخصم الثني (BD) والإزاحة الخارجية والطول المفرود للحديد والستانلس والألمنيوم. تعمل داخل متصفحك.", "inLanguage": "ar", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="اللغة"><a href="/en/bend-allowance-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/bend-allowance-calculator/" hreflang="ar" lang="ar" aria-current="page">AR</a><a href="/de/biegeverkuerzung-rechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-desarrollo-de-chapa/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-developpe-tolerie/" hreflang="fr" lang="fr">FR</a><a href="/hi/bend-allowance-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-desenvolvimento-de-chapa/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-razvertki-gibki/" hreflang="ru" lang="ru">RU</a><a href="/tr/sac-bukum-payi-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>حاسبة طي الصاج (الطول المفرود)</h1>
+  <p class="lead">أدخل سماكة الصاج ونصف القطر الداخلي للثني ومعامل K والطول الخارجي لكل ضلع. ستظهر لك قيمة بدل الثني وخصم الثني والإزاحة الخارجية والطول المفرود المطلوب قصّه، مع رسم جانبي. مجانية وبدون تسجيل، ومقاساتك لا تغادر جهازك.</p>
+
+  <section class="card" aria-labelledby="mat-h">
+    <div class="card-title">
+      <h2 id="mat-h">الخامة والثني</h2>
+      <div class="seg" id="units" role="group" aria-label="الوحدة"><button type="button" data-unit="m">mm</button><button type="button" data-unit="i">in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>الخامة</span><select id="mat"></select></label>
+      <label class="f"><span>معامل K (من 0 إلى 0.5)</span><input type="text" id="k" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>السماكة T (<span data-u>mm</span>)</span><input type="text" id="t" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>نصف القطر الداخلي R (<span data-u>mm</span>)</span><input type="text" id="r" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="rows-h">
+    <div class="card-title"><h2 id="rows-h">الأضلاع وزوايا الثني</h2></div>
+    <div class="rhead" aria-hidden="true"><span></span><span>الطول الخارجي (<span data-u>mm</span>)</span><span>زاوية الثنية التي بعده (°)</span><span></span></div>
+    <div id="rows"></div>
+    <button type="button" class="btn ghost" id="add">+ إضافة ضلع</button>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">الطول المفرود</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-flat">–</b><span>الطول المفرود</span></div>
+      <div class="stat"><b id="r-sum">–</b><span>مجموع الأطوال الخارجية</span></div>
+      <div class="stat"><b id="r-bd">–</b><span>إجمالي خصم الثني</span></div>
+      <div class="stat"><b id="r-n">–</b><span>عدد الثنيات</span></div>
+    </div>
+    <table class="rtable"><thead><tr><th>الثنية</th><th>الزاوية</th><th>BA</th><th>BD</th><th>OSSB</th></tr></thead><tbody id="res-body"></tbody></table>
+    <figure class="bend-fig" id="profile"></figure>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <p class="fine">معامل K يتغير حسب الخامة والعدة وطريقة الثني. اعتبر هذه الأرقام نقطة بداية: اثنِ قطعة تجربة وقِسها وعدّل K حتى يطابق الطول المفرود.</p>
+    <noscript><p class="warn">هذه الحاسبة تحتاج إلى JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">مشاركة هذا الحساب</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">تقطع أعواد أو مواسير أو بروفيلات؟</h2><p>0X Cut، تطبيق مجاني لأندرويد</p></div>
+    </div>
+    <ul><li>قائمة تقطيع من أعواد المخزن (6 م)</li><li>سمك المنشار، البواقي، وأقل عدد من الأعواد</li><li>تقطيع خطوة بخطوة بعلامات من طرف العود</li><li>يعمل بدون إنترنت</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dbend_allowance_ar">حمّله من Google Play</a>
+    <p class="fine">مجاني، بدون حساب وبدون إعلانات. نسخة Pro اختيارية: مخزن البواقي، عروض أسعار بشعارك، ملصقات QR ووحدة الدواليب والمطابخ.</p>
+  </section>
+
+  <article>
+<h2>طريقة استخدام حاسبة طي الصاج</h2>
+    <ol>
+      <li><b>اختر الوحدة والخامة والمقاسات.</b> مم أو بوصة، ثم حديد أو ستانلس أو ألمنيوم. كل خامة تحمّل معامل K نموذجيًا للثني في الهواء (حديد 0.44 وستانلس 0.45 وألمنيوم 0.42)، ويمكنك كتابة أي قيمة K من 0 إلى 0.5. أدخل السماكة ونصف القطر الداخلي للثني.</li>
+      <li><b>اكتب الأضلاع.</b> قِس كل ضلع من الخارج، من السطح الخارجي لثنية إلى السطح الخارجي للتي بعدها (خط القالب الخارجي كما في أغلب الرسومات). من ضلعين إلى ثمانية أضلاع، وبين كل ضلعين ثنية واحدة. لكل ثنية زاويتها، والـ 90 تعني حرف L. السماكة ونصف القطر وK واحدة لكل الثنيات.</li>
+      <li><b>اقرأ الطول المفرود.</b> هذا هو طول القطعة المسطحة التي تُقص. يعرض الجدول BA وBD والإزاحة الخارجية لكل ثنية، ويساعدك الرسم الجانبي على التأكد من الشكل.</li>
+    </ol>
+    <h2>المعادلات مع مثال</h2>
+    <p>بدل الثني BA = الزاوية (بالراديان) × (R + K × T). الإزاحة الخارجية OSSB = tan(الزاوية ÷ 2) × (R + T). خصم الثني BD = 2 × OSSB − BA. الطول المفرود = مجموع الأطوال الخارجية للأضلاع − خصم كل ثنية.</p>
+    <p>مثال: صاج حديد سماكته 2 مم، نصف القطر الداخلي 2 مم، K يساوي 0.44، ثنية واحدة 90°، وضلعان خارجيان 50 مم و30 مم. BA = 4.524 مم وOSSB = 4.000 مم وBD = 3.476 مم، فيكون الطول المفرود 80 − 3.476 = <b>76.524 مم</b>.</p>
+    <h2>أصغر نصف قطر داخلي (للاستئناس)</h2>
+    <p>نصف القطر الأصغر قد يسبب تشققًا في الجهة الخارجية من الثنية. هذه القيم نقاط بداية متحفظة للأنواع اللينة الشائعة، أما الأنواع القاسية (مثل ألمنيوم 6061-T6) والألواح السميكة فتحتاج نصف قطر أكبر بكثير. راجع دائمًا بيانات مورّد الخامة.</p>
+    <table>
+      <tr><th>السماكة</th><th>حديد طري (1 × T)</th><th>ستانلس (1.5 × T)</th><th>ألمنيوم لين (1.5 × T)</th></tr>
+      <tr><td>1 مم</td><td>1 مم</td><td>1.5 مم</td><td>1.5 مم</td></tr>
+      <tr><td>1.5 مم</td><td>1.5 مم</td><td>2.25 مم</td><td>2.25 مم</td></tr>
+      <tr><td>2 مم</td><td>2 مم</td><td>3 مم</td><td>3 مم</td></tr>
+      <tr><td>3 مم</td><td>3 مم</td><td>4.5 مم</td><td>4.5 مم</td></tr>
+      <tr><td>4 مم</td><td>4 مم</td><td>6 مم</td><td>6 مم</td></tr>
+      <tr><td>6 مم</td><td>6 مم</td><td>9 مم</td><td>9 مم</td></tr>
+    </table>
+    <h2>أسئلة</h2>
+    <dl>
+      <dt>ما هو معامل K؟</dt><dd>هو موضع المحور المحايد، الخط الذي لا يستطيل ولا يقصر، ككسر من السماكة مقاسًا من الجهة الداخلية للثنية. K = 0.5 هو منتصف الصاج. في الثني بالهواء يكون عادة أقل: من 0.33 إلى 0.50 حسب نصف القطر والخامة والعدة.</dd>
+      <dt>بدل الثني أم خصم الثني؟</dt><dd>بدل الثني هو طول المحور المحايد داخل الثنية، ويُستخدم عند جمع الطول المفرود ضلعًا ضلعًا من الجهة الداخلية. أما خصم الثني فهو ما تطرحه من مجموع الأطوال الخارجية. هذه الحاسبة تعتمد الأطوال الخارجية، لذلك يستخدم الطول المفرود خصم الثني.</dd>
+      <dt>لماذا تُقاس الأطوال من الخارج؟</dt><dd>الرسومات والمتر تعطي غالبًا المقاس الخارجي. الإزاحة الخارجية هي المسافة من نقطة التماس التي تبدأ عندها الثنية إلى الزاوية الوهمية التي تلتقي عندها الأسطح الخارجية.</dd>
+      <dt>وماذا عن الثنيات 180° والحواف المطوية؟</dt><dd>تقسم المعادلة على ظل نصف الزاوية وهو غير موجود عند 180°. تقبل هذه الصفحة زوايا أكبر من 0° وحتى 179°. للحافة المطوية المغلقة أو الطيّة المسطحة استخدم القيمة الخاصة بمكبس الثني أو بالمورّد.</dd>
+      <dt>هل النتيجة دقيقة تمامًا؟</dt><dd>لا. الارتداد المرن واتجاه ألياف المعدن وفتحة القالب ونصف القطر الفعلي (في الثني بالهواء نحو سدس فتحة القالب) كلها تغيّر النتيجة. اثنِ قطعة تجربة أولًا وعدّل K حتى تطابق الرسم.</dd>
+      <dt>هل هي مجانية؟</dt><dd>نعم. بدون تسجيل وبدون إعلانات، وأرقامك تبقى في متصفحك.</dd>
+      <dt>تحتاج وزن الصاج؟</dt><dd>استخدم <a href="/ar/metal-weight-calculator/">حاسبة وزن المعادن</a> للألواح والمواسير والبروفيلات.</dd>
+    </dl>
+  </article>
+
+  <footer>بدون كوكيز وبدون تتبع. الحساب يتم داخل متصفحك، ومقاساتك لا تُرسل إلى أي مكان.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"mode":"m","decimalComma":false,"materials":[{"id":"steel","name":"حديد طري","k":0.44},{"id":"stainless","name":"ستانلس ستيل","k":0.45},{"id":"aluminium","name":"ألمنيوم","k":0.42}],"example":{"t":2,"r":2,"k":0.44,"flanges":[50,30],"angles":[90]},"strings":{"needInput":"أدخل السماكة ونصف القطر والطول الخارجي لكل ضلع.","formula":"الطول المفرود = الأطوال الخارجية {sum} {u} − خصم الثني {bd} {u} = {flat} {u}.","kRange":"يجب أن يكون معامل K بين 0 و0.5.","angleRange":"يجب أن تكون كل زاوية أكبر من 0° وحتى 179° كحد أقصى. الطيّة بزاوية 180° (الحافة المطوية) لا تُحسب بهذه المعادلة.","flatNeg":"خصم الثني أكبر من الأطوال الخارجية. راجع أطوال الأضلاع والسماكة ونصف القطر.","copied":"تم نسخ الرابط","flange":"ضلع {n}","bendAfter":"زاوية الثنية بعد الضلع {n}","remove":"حذف الضلع","matCustom":"معامل K خاص","profileAlt":"منظر جانبي للقطعة المثنية"}}</script>
+<script src="/assets/calc/bend.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sac Büküm Payı Hesaplama – Büküm Düşümü, Açınım Boyu ve K Faktörü | 0X Studio</title>
+<meta name="description" content="Ücretsiz sac büküm payı hesaplama: kalınlık, iç büküm yarıçapı, K faktörü ve dıştan flanş boylarını girin. Çelik, paslanmaz ve alüminyum için büküm payı (BA), büküm düşümü (BD), dış geri çekilme ve açınım (düz) boyu çıkar. Tarayıcınızda çalışır.">
+<link rel="canonical" href="https://0xstudioapps.github.io/tr/sac-bukum-payi-hesaplama/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/bend-allowance-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/bend-allowance-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/biegeverkuerzung-rechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-desarrollo-de-chapa/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-developpe-tolerie/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/bend-allowance-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-desenvolvimento-de-chapa/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-razvertki-gibki/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/sac-bukum-payi-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/bend-allowance-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Sac Büküm Payı Hesaplama">
+<meta property="og:description" content="Ücretsiz sac büküm payı hesaplama: kalınlık, iç büküm yarıçapı, K faktörü ve dıştan flanş boylarını girin. Çelik, paslanmaz ve alüminyum için büküm payı (BA), büküm düşümü (BD), dış geri çekilme ve açınım (düz) boyu çıkar. Tarayıcınızda çalışır.">
+<meta property="og:url" content="https://0xstudioapps.github.io/tr/sac-bukum-payi-hesaplama/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Sac Büküm Payı Hesaplama", "url": "https://0xstudioapps.github.io/tr/sac-bukum-payi-hesaplama/", "description": "Ücretsiz sac büküm payı hesaplama: kalınlık, iç büküm yarıçapı, K faktörü ve dıştan flanş boylarını girin. Çelik, paslanmaz ve alüminyum için büküm payı (BA), büküm düşümü (BD), dış geri çekilme ve açınım (düz) boyu çıkar. Tarayıcınızda çalışır.", "inLanguage": "tr", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Dil"><a href="/en/bend-allowance-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/bend-allowance-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/biegeverkuerzung-rechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-desarrollo-de-chapa/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-developpe-tolerie/" hreflang="fr" lang="fr">FR</a><a href="/hi/bend-allowance-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-desenvolvimento-de-chapa/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-razvertki-gibki/" hreflang="ru" lang="ru">RU</a><a href="/tr/sac-bukum-payi-hesaplama/" hreflang="tr" lang="tr" aria-current="page">TR</a></nav>
+  </header>
+
+  <h1>Sac Büküm Payı Hesaplama</h1>
+  <p class="lead">Sac kalınlığını, iç büküm yarıçapını, K faktörünü ve her kenarın dış ölçüsünü girin. Büküm payı, büküm düşümü, dış geri çekilme ve kesilecek açınım boyu yan görünüşle birlikte çıkar. Ücretsiz, kayıt yok; ölçüleriniz cihazınızdan çıkmaz.</p>
+
+  <section class="card" aria-labelledby="mat-h">
+    <div class="card-title">
+      <h2 id="mat-h">Malzeme ve büküm</h2>
+      <div class="seg" id="units" role="group" aria-label="Birim"><button type="button" data-unit="m">mm</button><button type="button" data-unit="i">in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Malzeme</span><select id="mat"></select></label>
+      <label class="f"><span>K faktörü (0 ile 0,5)</span><input type="text" id="k" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Kalınlık T (<span data-u>mm</span>)</span><input type="text" id="t" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>İç yarıçap R (<span data-u>mm</span>)</span><input type="text" id="r" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="rows-h">
+    <div class="card-title"><h2 id="rows-h">Kenarlar ve büküm açıları</h2></div>
+    <div class="rhead" aria-hidden="true"><span></span><span>Dış ölçü (<span data-u>mm</span>)</span><span>Ardından gelen bükümün açısı (°)</span><span></span></div>
+    <div id="rows"></div>
+    <button type="button" class="btn ghost" id="add">+ Kenar ekle</button>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Açınım</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-flat">–</b><span>Açınım boyu</span></div>
+      <div class="stat"><b id="r-sum">–</b><span>Dış ölçülerin toplamı</span></div>
+      <div class="stat"><b id="r-bd">–</b><span>Toplam büküm düşümü</span></div>
+      <div class="stat"><b id="r-n">–</b><span>Büküm</span></div>
+    </div>
+    <table class="rtable"><thead><tr><th>Büküm</th><th>Açı</th><th>BA</th><th>BD</th><th>OSSB</th></tr></thead><tbody id="res-body"></tbody></table>
+    <figure class="bend-fig" id="profile"></figure>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <p class="fine">K; malzemeye, kalıba ve büküm yöntemine göre değişir. Bu sayılar bir başlangıçtır: önce bir deneme parçası bükün, ölçün ve açınım boyu tutana kadar K&#x27;yı ayarlayın.</p>
+    <noscript><p class="warn">Bu hesaplayıcı JavaScript gerektirir.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Bu hesabı paylaş</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Profil, boru ya da çubuk mu kesiyorsunuz?</h2><p>0X Cut, Android için ücretsiz uygulama</p></div>
+    </div>
+    <ul><li>6 m stok boylardan kesim listesi</li><li>Testere payı, artıklar ve en az boy</li><li>Boyun başından işaretli, adım adım kesim</li><li>İnternetsiz çalışır</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dbend_allowance_tr">Google Play&#x27;den indirin</a>
+    <p class="fine">Ücretsiz, hesap yok, reklam yok. İsteğe bağlı Pro; artık stoğu, logolu teklif, QR etiket ve dolap modülü ekler.</p>
+  </section>
+
+  <article>
+<h2>Sac büküm payı hesabı nasıl yapılır</h2>
+    <ol>
+      <li><b>Birimi, malzemeyi ve ölçüleri seçin.</b> Milimetre ya da inç; sonra çelik, paslanmaz veya alüminyum. Her biri havada bükmeye uygun tipik bir K faktörü yükler (çelik 0,44, paslanmaz 0,45, alüminyum 0,42); 0 ile 0,5 arasında istediğiniz K'yı yazabilirsiniz. Kalınlığı ve iç büküm yarıçapını girin.</li>
+      <li><b>Kenarları sıralayın.</b> Her kenarı dıştan ölçün: bir bükümün dış yüzeyinden sonrakinin dış yüzeyine (çoğu teknik resimdeki gibi dış kalıp çizgisi). İki ile sekiz kenar, her çift arasında bir büküm. Her bükümün kendi açısı vardır; 90, L demektir. Kalınlık, yarıçap ve K bütün bükümlerde aynıdır.</li>
+      <li><b>Açınım boyunu okuyun.</b> Kesilecek düz sac boyu budur. Tabloda her büküm için BA, BD ve dış geri çekilme görünür; yan görünüş şeklin doğru olduğunu görmenize yardım eder.</li>
+    </ol>
+    <h2>Formüller ve örnek</h2>
+    <p>Büküm payı BA = açı (radyan) × (R + K × T). Dış geri çekilme OSSB = tan(açı ÷ 2) × (R + T). Büküm düşümü BD = 2 × OSSB − BA. Açınım boyu = dış kenar boylarının toplamı − her bükümün büküm düşümü.</p>
+    <p>Örnek: 2 mm çelik sac, iç yarıçap 2 mm, K 0,44, tek 90° büküm, dıştan 50 mm ve 30 mm kenarlar. BA = 4,524 mm, OSSB = 4,000 mm ve BD = 3,476 mm; açınım boyu 80 − 3,476 = <b>76,524 mm</b>.</p>
+    <h2>En küçük iç yarıçap (kılavuz)</h2>
+    <p>Daha küçük yarıçapta bükümün dış yüzü çatlayabilir. Bu değerler yaygın yumuşak sac kaliteleri için temkinli başlangıç noktalarıdır; sert temperler (6061-T6 alüminyum gibi) ve kalın levhalar çok daha büyük yarıçap ister. Malzeme tedarikçinizin verisini mutlaka kontrol edin.</p>
+    <table>
+      <tr><th>Kalınlık</th><th>Yumuşak çelik (1 × T)</th><th>Paslanmaz (1,5 × T)</th><th>Alüminyum, yumuşak (1,5 × T)</th></tr>
+      <tr><td>1 mm</td><td>1 mm</td><td>1,5 mm</td><td>1,5 mm</td></tr>
+      <tr><td>1,5 mm</td><td>1,5 mm</td><td>2,25 mm</td><td>2,25 mm</td></tr>
+      <tr><td>2 mm</td><td>2 mm</td><td>3 mm</td><td>3 mm</td></tr>
+      <tr><td>3 mm</td><td>3 mm</td><td>4,5 mm</td><td>4,5 mm</td></tr>
+      <tr><td>4 mm</td><td>4 mm</td><td>6 mm</td><td>6 mm</td></tr>
+      <tr><td>6 mm</td><td>6 mm</td><td>9 mm</td><td>9 mm</td></tr>
+    </table>
+    <h2>Sorular</h2>
+    <dl>
+      <dt>K faktörü nedir?</dt><dd>Ne uzayan ne kısalan tarafsız eksenin yerini, bükümün iç yüzünden başlayarak kalınlığın bir kesri olarak verir. K = 0,5 sacın tam ortasıdır. Havada bükmede genellikle daha düşüktür: yarıçapa, malzemeye ve kalıba göre yaklaşık 0,33 ile 0,50.</dd>
+      <dt>Büküm payı mı, büküm düşümü mü?</dt><dd>Büküm payı, tarafsız eksenin büküm boyunca uzunluğudur; açınımı kenar kenar, bükümün iç tarafından ölçerek toplarken kullanılır. Büküm düşümü ise dış ölçülerin toplamından çıkardığınız değerdir. Bu hesaplayıcı dış ölçü kullandığı için açınımda büküm düşümünü kullanır.</dd>
+      <dt>Ölçüler neden dıştan?</dt><dd>Teknik resimler ve şerit metre çoğunlukla dış ölçüyü verir. Dış geri çekilme, bükümün başladığı teğet noktasından dış yüzeylerin kesiştiği sanal köşeye olan uzaklıktır.</dd>
+      <dt>180° büküm ve kıvırma (hem)?</dt><dd>Formül açının yarısının tanjantına bölünür; bu 180°'de yoktur. Bu sayfa 0° üstü ile 179° arasını kabul eder. Kapalı kıvırma ya da yassılanmış katlama için abkant veya malzeme tedarikçinizin kıvırma payı değerini kullanın.</dd>
+      <dt>Sonuç kesin mi?</dt><dd>Hayır. Geri yaylanma, elyaf yönü, kalıp açıklığı ve gerçek yarıçap (havada bükmede kalıp açıklığının yaklaşık altıda biri) sonucu değiştirir. Önce bir deneme parçası bükün ve parça resme uyana kadar K'yı ayarlayın.</dd>
+      <dt>Ücretsiz mi?</dt><dd>Evet. Kayıt yok, reklam yok; ölçüleriniz tarayıcınızda kalır.</dd>
+      <dt>Sacın ağırlığı lazım mı?</dt><dd>Levha, boru ve profil ağırlıkları için <a href="/tr/metal-agirlik-hesaplama/">metal ağırlık hesaplama</a> sayfasını kullanın.</dd>
+    </dl>
+  </article>
+
+  <footer>Çerez yok, takip yok. Hesap tarayıcınızda yapılır; ölçüleriniz hiçbir yere gönderilmez.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"mode":"m","decimalComma":true,"materials":[{"id":"steel","name":"Yumuşak çelik","k":0.44},{"id":"stainless","name":"Paslanmaz çelik","k":0.45},{"id":"aluminium","name":"Alüminyum","k":0.42}],"example":{"t":2,"r":2,"k":0.44,"flanges":[50,30],"angles":[90]},"strings":{"needInput":"Kalınlığı, yarıçapı ve her kenar için dış ölçüyü girin.","formula":"Açınım boyu = dış ölçüler {sum} {u} − büküm düşümleri {bd} {u} = {flat} {u}.","kRange":"K faktörü 0 ile 0,5 arasında olmalı.","angleRange":"Her büküm açısı 0° üstünde ve en fazla 179° olmalı. 180° katlama (kenar kıvırma) bu formülle hesaplanamaz.","flatNeg":"Büküm düşümleri dış ölçülerden büyük çıktı. Kenar boylarını, kalınlığı ve yarıçapı kontrol edin.","copied":"Bağlantı kopyalandı","flange":"Kenar {n}","bendAfter":"{n}. kenardan sonraki bükümün açısı","remove":"Kenarı sil","matCustom":"Kendi K faktörüm","profileAlt":"Bükülmüş parçanın yan görünüşü"}}</script>
+<script src="/assets/calc/bend.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Калькулятор развертки гибки листового металла – припуск на изгиб, вычет и длина заготовки | 0X Studio</title>
+<meta name="description" content="Бесплатный калькулятор развертки листового металла: введите толщину, внутренний радиус, коэффициент K и наружные длины полок. Получите припуск на изгиб (BA), вычет на изгиб (BD), наружное смещение и длину развертки для стали, нержавейки и алюминия. Работает в браузере.">
+<link rel="canonical" href="https://0xstudioapps.github.io/ru/kalkulyator-razvertki-gibki/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/bend-allowance-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/bend-allowance-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/biegeverkuerzung-rechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-desarrollo-de-chapa/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-developpe-tolerie/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/bend-allowance-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-desenvolvimento-de-chapa/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-razvertki-gibki/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/sac-bukum-payi-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/bend-allowance-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Калькулятор развертки гибки листового металла">
+<meta property="og:description" content="Бесплатный калькулятор развертки листового металла: введите толщину, внутренний радиус, коэффициент K и наружные длины полок. Получите припуск на изгиб (BA), вычет на изгиб (BD), наружное смещение и длину развертки для стали, нержавейки и алюминия. Работает в браузере.">
+<meta property="og:url" content="https://0xstudioapps.github.io/ru/kalkulyator-razvertki-gibki/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Калькулятор развертки гибки листового металла", "url": "https://0xstudioapps.github.io/ru/kalkulyator-razvertki-gibki/", "description": "Бесплатный калькулятор развертки листового металла: введите толщину, внутренний радиус, коэффициент K и наружные длины полок. Получите припуск на изгиб (BA), вычет на изгиб (BD), наружное смещение и длину развертки для стали, нержавейки и алюминия. Работает в браузере.", "inLanguage": "ru", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Язык"><a href="/en/bend-allowance-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/bend-allowance-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/biegeverkuerzung-rechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-desarrollo-de-chapa/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-developpe-tolerie/" hreflang="fr" lang="fr">FR</a><a href="/hi/bend-allowance-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-desenvolvimento-de-chapa/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-razvertki-gibki/" hreflang="ru" lang="ru" aria-current="page">RU</a><a href="/tr/sac-bukum-payi-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Калькулятор развертки гибки листового металла</h1>
+  <p class="lead">Введите толщину листа, внутренний радиус гиба, коэффициент K и наружную длину каждой полки. Вы увидите припуск на изгиб, вычет на изгиб, наружное смещение и длину развертки для резки, с видом сбоку. Бесплатно, без регистрации; ваши размеры не покидают устройство.</p>
+
+  <section class="card" aria-labelledby="mat-h">
+    <div class="card-title">
+      <h2 id="mat-h">Материал и гиб</h2>
+      <div class="seg" id="units" role="group" aria-label="Единицы"><button type="button" data-unit="m">mm</button><button type="button" data-unit="i">in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Материал</span><select id="mat"></select></label>
+      <label class="f"><span>Коэффициент K (от 0 до 0,5)</span><input type="text" id="k" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Толщина T (<span data-u>mm</span>)</span><input type="text" id="t" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Внутренний радиус R (<span data-u>mm</span>)</span><input type="text" id="r" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="rows-h">
+    <div class="card-title"><h2 id="rows-h">Полки и углы гибов</h2></div>
+    <div class="rhead" aria-hidden="true"><span></span><span>Наружная длина (<span data-u>mm</span>)</span><span>Угол следующего гиба (°)</span><span></span></div>
+    <div id="rows"></div>
+    <button type="button" class="btn ghost" id="add">+ Добавить полку</button>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Развертка</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-flat">–</b><span>Длина развертки</span></div>
+      <div class="stat"><b id="r-sum">–</b><span>Сумма наружных длин</span></div>
+      <div class="stat"><b id="r-bd">–</b><span>Общий вычет на изгиб</span></div>
+      <div class="stat"><b id="r-n">–</b><span>Гибов</span></div>
+    </div>
+    <table class="rtable"><thead><tr><th>Гиб</th><th>Угол</th><th>BA</th><th>BD</th><th>OSSB</th></tr></thead><tbody id="res-body"></tbody></table>
+    <figure class="bend-fig" id="profile"></figure>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <p class="fine">Коэффициент K зависит от материала, оснастки и способа гибки. Считайте эти цифры отправной точкой: согните пробную деталь, измерьте её и подберите K, пока длина развертки не совпадёт.</p>
+    <noscript><p class="warn">Для этого калькулятора нужен JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Поделиться расчётом</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Режете хлысты, трубы или профиль?</h2><p>0X Cut, бесплатное приложение для Android</p></div>
+    </div>
+    <ul><li>Раскрой из хлыстов со склада (6 м)</li><li>Пропил, остатки и наименьшее число хлыстов</li><li>Пошаговые резы с отметками от конца хлыста</li><li>Работает без интернета</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dbend_allowance_ru">Скачать в Google Play</a>
+    <p class="fine">Бесплатно, без аккаунта и без рекламы. Pro по желанию: склад обрезков, сметы с вашим логотипом, QR-этикетки и модуль корпусной мебели.</p>
+  </section>
+
+  <article>
+<h2>Как пользоваться калькулятором развертки</h2>
+    <ol>
+      <li><b>Выберите единицы, материал и размеры.</b> Миллиметры или дюймы, затем сталь, нержавейка или алюминий. Для каждого подставляется типичный коэффициент K для гибки в «воздух» (сталь 0,44, нержавейка 0,45, алюминий 0,42); можно ввести любой K от 0 до 0,5. Введите толщину и внутренний радиус гиба.</li>
+      <li><b>Перечислите полки.</b> Каждую меряйте по наружной стороне: от наружной поверхности одного гиба до наружной поверхности следующего (так проставлены размеры на большинстве чертежей). От двух до восьми полок, между каждой парой один гиб. У каждого гиба свой угол; 90 — это буква Г. Толщина, радиус и K одинаковы для всех гибов.</li>
+      <li><b>Прочитайте длину развертки.</b> Это размер заготовки для резки. В таблице для каждого гиба видны BA, BD и наружное смещение, а вид сбоку помогает проверить форму.</li>
+    </ol>
+    <h2>Формулы и пример</h2>
+    <p>Припуск на изгиб BA = угол (в радианах) × (R + K × T). Наружное смещение OSSB = tan(угол ÷ 2) × (R + T). Вычет на изгиб BD = 2 × OSSB − BA. Длина развертки = сумма наружных длин полок − вычет каждого гиба.</p>
+    <p>Пример: стальной лист 2 мм, внутренний радиус 2 мм, K 0,44, один гиб на 90°, наружные полки 50 мм и 30 мм. BA = 4,524 мм, OSSB = 4,000 мм, BD = 3,476 мм, значит длина развертки 80 − 3,476 = <b>76,524 мм</b>.</p>
+    <h2>Наименьший внутренний радиус (ориентир)</h2>
+    <p>При меньшем радиусе снаружи гиба возможны трещины. Эти значения — осторожные отправные точки для распространённых мягких марок; твёрдые состояния (например, алюминий 6061-T6) и толстые листы требуют заметно большего радиуса. Всегда сверяйтесь с данными поставщика металла.</p>
+    <table>
+      <tr><th>Толщина</th><th>Сталь (1 × T)</th><th>Нержавейка (1,5 × T)</th><th>Алюминий мягкий (1,5 × T)</th></tr>
+      <tr><td>1 мм</td><td>1 мм</td><td>1,5 мм</td><td>1,5 мм</td></tr>
+      <tr><td>1,5 мм</td><td>1,5 мм</td><td>2,25 мм</td><td>2,25 мм</td></tr>
+      <tr><td>2 мм</td><td>2 мм</td><td>3 мм</td><td>3 мм</td></tr>
+      <tr><td>3 мм</td><td>3 мм</td><td>4,5 мм</td><td>4,5 мм</td></tr>
+      <tr><td>4 мм</td><td>4 мм</td><td>6 мм</td><td>6 мм</td></tr>
+      <tr><td>6 мм</td><td>6 мм</td><td>9 мм</td><td>9 мм</td></tr>
+    </table>
+    <h2>Вопросы</h2>
+    <dl>
+      <dt>Что такое коэффициент K?</dt><dd>Он задаёт положение нейтрального слоя, который не растягивается и не сжимается, как долю толщины от внутренней стороны гиба. K = 0,5 — середина листа. При гибке в «воздух» он обычно меньше: примерно от 0,33 до 0,50 в зависимости от радиуса, материала и оснастки.</dd>
+      <dt>Припуск или вычет на изгиб?</dt><dd>Припуск на изгиб — длина нейтрального слоя в гибе; им пользуются, складывая развертку полка за полкой по внутренней стороне. Вычет на изгиб вычитают из суммы наружных длин. Калькулятор работает с наружными размерами, поэтому в развертке используется вычет.</dd>
+      <dt>Почему размеры наружные?</dt><dd>На чертежах и по рулетке обычно получают наружный размер. Наружное смещение — расстояние от точки касания, где начинается гиб, до воображаемого острого угла пересечения наружных поверхностей.</dd>
+      <dt>А гибы на 180° и отбортовки?</dt><dd>Формула делит на тангенс половины угла, которого при 180° не существует. Страница принимает углы больше 0° и до 179°. Для закрытой отбортовки или сплющенной складки возьмите значение у производителя листогиба или поставщика материала.</dd>
+      <dt>Это точный результат?</dt><dd>Нет. Пружинение, направление волокон, ширина ручья матрицы и реальный радиус (при гибке в «воздух» около одной шестой ширины ручья) меняют итог. Сначала согните пробную деталь и подберите K, пока размер не совпадёт с чертежом.</dd>
+      <dt>Это бесплатно?</dt><dd>Да. Без регистрации и рекламы, ваши числа остаются в браузере.</dd>
+      <dt>Нужен вес листа?</dt><dd>Для листа, трубы и профиля есть <a href="/ru/kalkulyator-metalla/">калькулятор веса металла</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Без cookies и слежки. Расчёт идёт в вашем браузере; ваши размеры никуда не отправляются.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"mode":"m","decimalComma":true,"materials":[{"id":"steel","name":"Низкоуглеродистая сталь","k":0.44},{"id":"stainless","name":"Нержавеющая сталь","k":0.45},{"id":"aluminium","name":"Алюминий","k":0.42}],"example":{"t":2,"r":2,"k":0.44,"flanges":[50,30],"angles":[90]},"strings":{"needInput":"Введите толщину, радиус и наружную длину каждой полки.","formula":"Длина развертки = наружные длины {sum} {u} − вычеты на изгиб {bd} {u} = {flat} {u}.","kRange":"Коэффициент K должен быть от 0 до 0,5.","angleRange":"Каждый угол должен быть больше 0° и не больше 179°. Складку на 180° (отбортовку) по этой формуле не посчитать.","flatNeg":"Вычеты на изгиб больше наружных длин. Проверьте длины полок, толщину и радиус.","copied":"Ссылка скопирована","flange":"Полка {n}","bendAfter":"Угол гиба после полки {n}","remove":"Убрать полку","matCustom":"Свой коэффициент K","profileAlt":"Вид сбоку на согнутую деталь"}}</script>
+<script src="/assets/calc/bend.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

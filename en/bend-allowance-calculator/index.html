@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bend Allowance Calculator – Bend Deduction, Setback and Flat Length of Sheet Metal | 0X Studio</title>
+<meta name="description" content="Free sheet metal bend allowance calculator: enter thickness, inside radius, K-factor and the outside flange lengths. Get bend allowance (BA), bend deduction (BD), outside setback and the flat pattern length for steel, stainless and aluminium. Runs in your browser.">
+<link rel="canonical" href="https://0xstudioapps.github.io/en/bend-allowance-calculator/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/bend-allowance-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/bend-allowance-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/biegeverkuerzung-rechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-desarrollo-de-chapa/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-developpe-tolerie/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/bend-allowance-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-desenvolvimento-de-chapa/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-razvertki-gibki/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/sac-bukum-payi-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/bend-allowance-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Bend Allowance Calculator">
+<meta property="og:description" content="Free sheet metal bend allowance calculator: enter thickness, inside radius, K-factor and the outside flange lengths. Get bend allowance (BA), bend deduction (BD), outside setback and the flat pattern length for steel, stainless and aluminium. Runs in your browser.">
+<meta property="og:url" content="https://0xstudioapps.github.io/en/bend-allowance-calculator/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Bend Allowance Calculator", "url": "https://0xstudioapps.github.io/en/bend-allowance-calculator/", "description": "Free sheet metal bend allowance calculator: enter thickness, inside radius, K-factor and the outside flange lengths. Get bend allowance (BA), bend deduction (BD), outside setback and the flat pattern length for steel, stainless and aluminium. Runs in your browser.", "inLanguage": "en", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Language"><a href="/en/bend-allowance-calculator/" hreflang="en" lang="en" aria-current="page">EN</a><a href="/ar/bend-allowance-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/biegeverkuerzung-rechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-desarrollo-de-chapa/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-developpe-tolerie/" hreflang="fr" lang="fr">FR</a><a href="/hi/bend-allowance-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-desenvolvimento-de-chapa/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-razvertki-gibki/" hreflang="ru" lang="ru">RU</a><a href="/tr/sac-bukum-payi-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Bend Allowance Calculator</h1>
+  <p class="lead">Enter the sheet thickness, inside bend radius, K-factor and the outside length of each flange. See the bend allowance, bend deduction, outside setback and the flat (blank) length to cut, with a side view. Free, no sign-up, and your numbers never leave your device.</p>
+
+  <section class="card" aria-labelledby="mat-h">
+    <div class="card-title">
+      <h2 id="mat-h">Material and bend</h2>
+      <div class="seg" id="units" role="group" aria-label="Unit"><button type="button" data-unit="m">mm</button><button type="button" data-unit="i">in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Material</span><select id="mat"></select></label>
+      <label class="f"><span>K-factor (0 to 0.5)</span><input type="text" id="k" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Thickness T (<span data-u>mm</span>)</span><input type="text" id="t" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Inside radius R (<span data-u>mm</span>)</span><input type="text" id="r" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="rows-h">
+    <div class="card-title"><h2 id="rows-h">Flanges and bend angles</h2></div>
+    <div class="rhead" aria-hidden="true"><span></span><span>Outside length (<span data-u>mm</span>)</span><span>Angle of the bend after it (°)</span><span></span></div>
+    <div id="rows"></div>
+    <button type="button" class="btn ghost" id="add">+ Add a flange</button>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Flat pattern</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-flat">–</b><span>Flat length</span></div>
+      <div class="stat"><b id="r-sum">–</b><span>Sum of outside lengths</span></div>
+      <div class="stat"><b id="r-bd">–</b><span>Total bend deduction</span></div>
+      <div class="stat"><b id="r-n">–</b><span>Bends</span></div>
+    </div>
+    <table class="rtable"><thead><tr><th>Bend</th><th>Angle</th><th>BA</th><th>BD</th><th>OSSB</th></tr></thead><tbody id="res-body"></tbody></table>
+    <figure class="bend-fig" id="profile"></figure>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <p class="fine">K depends on the material, the tooling and the bending method. Treat these numbers as a start: bend a test part, measure it and adjust K until the flat length matches.</p>
+    <noscript><p class="warn">This calculator needs JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Share this calculation</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Cutting bars, tubes or profiles?</h2><p>0X Cut, a free app for Android</p></div>
+    </div>
+    <ul><li>Cut list from stock lengths (6 m, 20 ft)</li><li>Saw kerf, offcuts and the fewest bars to buy</li><li>Step-by-step cutting with marks from the bar start</li><li>Works offline</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dbend_allowance_en">Get it on Google Play</a>
+    <p class="fine">Free, no account, no ads. Optional Pro adds offcut inventory, quotes with your logo, QR labels and the cabinet module.</p>
+  </section>
+
+  <article>
+<h2>How to use the bend allowance calculator</h2>
+    <ol>
+      <li><b>Pick the units, the material and the sizes.</b> Inches or millimeters, then steel, stainless or aluminium. Each one loads a typical air-bending K-factor (steel 0.44, stainless 0.45, aluminium 0.42); you can type any K from 0 to 0.5. Enter the thickness and the inside bend radius.</li>
+      <li><b>List the flanges.</b> Measure each one to the outside, from the outer surface of one bend to the outer surface of the next (the outside mold line, as on most drawings). Two to eight flanges, with one bend between each pair. Every bend has its own angle, where 90 is an L. The thickness, radius and K are the same for all bends.</li>
+      <li><b>Read the flat length.</b> That is the blank to cut. The table shows BA, BD and the outside setback for each bend, and the side view helps you check the shape.</li>
+    </ol>
+    <h2>The formulas, with an example</h2>
+    <p>Bend allowance BA = angle (in radians) × (R + K × T). Outside setback OSSB = tan(angle ÷ 2) × (R + T). Bend deduction BD = 2 × OSSB − BA. Flat length = sum of the outside flange lengths − the bend deduction of every bend.</p>
+    <p>Example: 16 gauge steel (0.0598 in thick), inside radius 0.0625 in, K 0.44, one 90° bend, flanges of 2 in and 1.5 in on the outside. BA = 0.1395 in, OSSB = 0.1223 in and BD = 0.1051 in, so the flat length is 3.5 − 0.1051 = <b>3.3949 in</b>.</p>
+    <h2>Smallest inside radius, as a guide</h2>
+    <p>Smaller radii risk cracking on the outside of the bend. These values are conservative starting points for common soft grades; hard tempers (such as 6061-T6 aluminium) and heavy plate need a much larger radius. Always check the material supplier's data.</p>
+    <table>
+      <tr><th>Thickness</th><th>Mild steel (1 × T)</th><th>Stainless (1.5 × T)</th><th>Aluminium, soft (1.5 × T)</th></tr>
+      <tr><td>20 ga (0.0359 in)</td><td>0.0359 in</td><td>0.0539 in</td><td>0.0539 in</td></tr>
+      <tr><td>16 ga (0.0598 in)</td><td>0.0598 in</td><td>0.0897 in</td><td>0.0897 in</td></tr>
+      <tr><td>14 ga (0.0747 in)</td><td>0.0747 in</td><td>0.1121 in</td><td>0.1121 in</td></tr>
+      <tr><td>11 ga (0.1196 in)</td><td>0.1196 in</td><td>0.1794 in</td><td>0.1794 in</td></tr>
+      <tr><td>3/16 in (0.1875 in)</td><td>0.1875 in</td><td>0.2812 in</td><td>0.2812 in</td></tr>
+    </table>
+    <h2>Questions</h2>
+    <dl>
+      <dt>What is the K-factor?</dt><dd>It places the neutral axis, the line that neither stretches nor shrinks, as a fraction of the thickness measured from the inside of the bend. K = 0.5 is the middle of the sheet. In air bending it is usually lower: about 0.33 to 0.50 depending on radius, material and tooling.</dd>
+      <dt>Bend allowance or bend deduction?</dt><dd>The bend allowance is the length of the neutral axis through the bend. Use it when you measure the flat pattern flange by flange, inside the bend. The bend deduction is what you subtract from the sum of the outside lengths. This calculator uses outside lengths, so the flat length uses the bend deduction.</dd>
+      <dt>Why are the lengths measured to the outside?</dt><dd>Drawings and tape measures usually give the outside size. The outside setback is the distance from the tangent point where the bend starts to the virtual sharp corner of the outside surfaces.</dd>
+      <dt>What about 180° bends and hems?</dt><dd>The formula divides by the tangent of half the angle, which does not exist at 180°. This page accepts angles above 0° and up to 179°. For a closed hem or a flattened fold, use the hem allowance from your press brake or material supplier.</dd>
+      <dt>Is it exact?</dt><dd>No. Springback, grain direction, die width and the real radius (in air bending about one sixth of the die opening) change the result. Bend a test piece first and adjust K until the part matches the drawing.</dd>
+      <dt>Is it free?</dt><dd>Yes. No sign-up, no ads, and your numbers stay in your browser.</dd>
+      <dt>Need the weight of the sheet?</dt><dd>Use the <a href="/en/metal-weight-calculator/">metal weight calculator</a> for plate, tube and profile weights.</dd>
+    </dl>
+  </article>
+
+  <footer>No cookies, no tracking. The calculation runs in your browser; your sizes are not sent anywhere.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"mode":"i","decimalComma":false,"materials":[{"id":"steel","name":"Mild steel","k":0.44},{"id":"stainless","name":"Stainless steel","k":0.45},{"id":"aluminium","name":"Aluminium","k":0.42}],"example":{"t":0.0598,"r":0.0625,"k":0.44,"flanges":[2,1.5],"angles":[90]},"strings":{"needInput":"Enter the thickness, the radius and an outside length for every flange.","formula":"Flat length = outside lengths {sum} {u} − bend deductions {bd} {u} = {flat} {u}.","kRange":"The K-factor must be between 0 and 0.5.","angleRange":"Each bend angle must be above 0° and at most 179°. A 180° fold (a hem) cannot be calculated with this formula.","flatNeg":"The bend deductions are larger than the outside lengths. Check the flange lengths, the thickness and the radius.","copied":"Link copied","flange":"Flange {n}","bendAfter":"Angle of the bend after flange {n}","remove":"Remove flange","matCustom":"Own K-factor","profileAlt":"Side view of the bent part"}}</script>
+<script src="/assets/calc/bend.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

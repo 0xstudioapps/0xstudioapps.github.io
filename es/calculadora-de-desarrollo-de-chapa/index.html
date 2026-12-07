@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de Desarrollo de Chapa – Tolerancia de Plegado, Descuento y Longitud Plana | 0X Studio</title>
+<meta name="description" content="Calculadora gratis de desarrollo de chapa: introduce espesor, radio interior, factor K y las longitudes exteriores de las alas. Obtén tolerancia de plegado (BA), descuento de plegado (BD), retroceso exterior y la longitud plana para acero, inox y aluminio. Funciona en tu navegador.">
+<link rel="canonical" href="https://0xstudioapps.github.io/es/calculadora-de-desarrollo-de-chapa/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/bend-allowance-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/bend-allowance-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/biegeverkuerzung-rechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-desarrollo-de-chapa/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-developpe-tolerie/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/bend-allowance-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-desenvolvimento-de-chapa/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-razvertki-gibki/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/sac-bukum-payi-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/bend-allowance-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Calculadora de Desarrollo de Chapa">
+<meta property="og:description" content="Calculadora gratis de desarrollo de chapa: introduce espesor, radio interior, factor K y las longitudes exteriores de las alas. Obtén tolerancia de plegado (BA), descuento de plegado (BD), retroceso exterior y la longitud plana para acero, inox y aluminio. Funciona en tu navegador.">
+<meta property="og:url" content="https://0xstudioapps.github.io/es/calculadora-de-desarrollo-de-chapa/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de Desarrollo de Chapa", "url": "https://0xstudioapps.github.io/es/calculadora-de-desarrollo-de-chapa/", "description": "Calculadora gratis de desarrollo de chapa: introduce espesor, radio interior, factor K y las longitudes exteriores de las alas. Obtén tolerancia de plegado (BA), descuento de plegado (BD), retroceso exterior y la longitud plana para acero, inox y aluminio. Funciona en tu navegador.", "inLanguage": "es", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Idioma"><a href="/en/bend-allowance-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/bend-allowance-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/biegeverkuerzung-rechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-desarrollo-de-chapa/" hreflang="es" lang="es" aria-current="page">ES</a><a href="/fr/calcul-developpe-tolerie/" hreflang="fr" lang="fr">FR</a><a href="/hi/bend-allowance-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-desenvolvimento-de-chapa/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-razvertki-gibki/" hreflang="ru" lang="ru">RU</a><a href="/tr/sac-bukum-payi-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Calculadora de Desarrollo de Chapa</h1>
+  <p class="lead">Introduce el espesor, el radio interior de plegado, el factor K y la longitud exterior de cada ala. Verás la tolerancia de plegado, el descuento de plegado, el retroceso exterior y la longitud plana a cortar, con una vista lateral. Gratis, sin registro, y tus medidas no salen de tu dispositivo.</p>
+
+  <section class="card" aria-labelledby="mat-h">
+    <div class="card-title">
+      <h2 id="mat-h">Material y plegado</h2>
+      <div class="seg" id="units" role="group" aria-label="Unidad"><button type="button" data-unit="m">mm</button><button type="button" data-unit="i">in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Material</span><select id="mat"></select></label>
+      <label class="f"><span>Factor K (0 a 0,5)</span><input type="text" id="k" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Espesor T (<span data-u>mm</span>)</span><input type="text" id="t" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Radio interior R (<span data-u>mm</span>)</span><input type="text" id="r" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="rows-h">
+    <div class="card-title"><h2 id="rows-h">Alas y ángulos de plegado</h2></div>
+    <div class="rhead" aria-hidden="true"><span></span><span>Longitud exterior (<span data-u>mm</span>)</span><span>Ángulo del pliegue siguiente (°)</span><span></span></div>
+    <div id="rows"></div>
+    <button type="button" class="btn ghost" id="add">+ Añadir un ala</button>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Desarrollo</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-flat">–</b><span>Longitud plana</span></div>
+      <div class="stat"><b id="r-sum">–</b><span>Suma de longitudes exteriores</span></div>
+      <div class="stat"><b id="r-bd">–</b><span>Descuento total de plegado</span></div>
+      <div class="stat"><b id="r-n">–</b><span>Pliegues</span></div>
+    </div>
+    <table class="rtable"><thead><tr><th>Pliegue</th><th>Ángulo</th><th>BA</th><th>BD</th><th>OSSB</th></tr></thead><tbody id="res-body"></tbody></table>
+    <figure class="bend-fig" id="profile"></figure>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <p class="fine">El factor K depende del material, de las herramientas y del método de plegado. Toma estos números como punto de partida: pliega una pieza de prueba, mídela y ajusta K hasta que la longitud plana coincida.</p>
+    <noscript><p class="warn">Esta calculadora necesita JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Compartir este cálculo</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">¿Cortas barras, tubos o perfiles?</h2><p>0X Cut, app gratis para Android</p></div>
+    </div>
+    <ul><li>Lista de corte desde barras de stock (6 m)</li><li>Disco, sobrantes y la menor cantidad de barras</li><li>Corte paso a paso con marcas desde la punta de la barra</li><li>Funciona sin internet</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dbend_allowance_es">Descárgala en Google Play</a>
+    <p class="fine">Gratis, sin cuenta y sin anuncios. Pro opcional: inventario de sobrantes, presupuestos con tu logo, etiquetas QR y el módulo de muebles.</p>
+  </section>
+
+  <article>
+<h2>Cómo usar la calculadora de desarrollo de chapa</h2>
+    <ol>
+      <li><b>Elige unidades, material y medidas.</b> Milímetros o pulgadas, y luego acero, inox o aluminio. Cada uno carga un factor K típico de plegado al aire (acero 0,44, inox 0,45, aluminio 0,42); puedes escribir cualquier K entre 0 y 0,5. Introduce el espesor y el radio interior.</li>
+      <li><b>Lista las alas.</b> Mide cada una por el exterior, desde la superficie exterior de un pliegue hasta la del siguiente (la línea de molde exterior, como en la mayoría de planos). De dos a ocho alas, con un pliegue entre cada par. Cada pliegue tiene su ángulo; 90 es una L. El espesor, el radio y K son los mismos en todos los pliegues.</li>
+      <li><b>Lee la longitud plana.</b> Es la pieza en bruto que debes cortar. La tabla muestra BA, BD y el retroceso exterior de cada pliegue, y la vista lateral te ayuda a comprobar la forma.</li>
+    </ol>
+    <h2>Las fórmulas, con un ejemplo</h2>
+    <p>Tolerancia de plegado BA = ángulo (en radianes) × (R + K × T). Retroceso exterior OSSB = tan(ángulo ÷ 2) × (R + T). Descuento de plegado BD = 2 × OSSB − BA. Longitud plana = suma de las longitudes exteriores de las alas − el descuento de cada pliegue.</p>
+    <p>Ejemplo: chapa de acero de 2 mm, radio interior 2 mm, K 0,44, un pliegue de 90°, alas exteriores de 50 mm y 30 mm. BA = 4,524 mm, OSSB = 4,000 mm y BD = 3,476 mm, así que la longitud plana es 80 − 3,476 = <b>76,524 mm</b>.</p>
+    <h2>Radio interior mínimo, como guía</h2>
+    <p>Un radio menor arriesga grietas en el exterior del pliegue. Estos valores son puntos de partida conservadores para calidades blandas habituales; los temples duros (como el aluminio 6061-T6) y las chapas gruesas necesitan un radio mucho mayor. Consulta siempre los datos de tu proveedor.</p>
+    <table>
+      <tr><th>Espesor</th><th>Acero dulce (1 × T)</th><th>Inox (1,5 × T)</th><th>Aluminio blando (1,5 × T)</th></tr>
+      <tr><td>1 mm</td><td>1 mm</td><td>1,5 mm</td><td>1,5 mm</td></tr>
+      <tr><td>1,5 mm</td><td>1,5 mm</td><td>2,25 mm</td><td>2,25 mm</td></tr>
+      <tr><td>2 mm</td><td>2 mm</td><td>3 mm</td><td>3 mm</td></tr>
+      <tr><td>3 mm</td><td>3 mm</td><td>4,5 mm</td><td>4,5 mm</td></tr>
+      <tr><td>4 mm</td><td>4 mm</td><td>6 mm</td><td>6 mm</td></tr>
+      <tr><td>6 mm</td><td>6 mm</td><td>9 mm</td><td>9 mm</td></tr>
+    </table>
+    <h2>Preguntas</h2>
+    <dl>
+      <dt>¿Qué es el factor K?</dt><dd>Ubica el eje neutro, la línea que ni se estira ni se acorta, como una fracción del espesor medida desde el interior del pliegue. K = 0,5 es el centro de la chapa. En plegado al aire suele ser menor: de 0,33 a 0,50 según radio, material y herramienta.</dd>
+      <dt>¿Tolerancia o descuento de plegado?</dt><dd>La tolerancia de plegado es la longitud del eje neutro en el pliegue; se usa al sumar el desarrollo ala por ala, medido por el interior. El descuento de plegado es lo que restas a la suma de las longitudes exteriores. Esta calculadora usa longitudes exteriores, así que el desarrollo usa el descuento.</dd>
+      <dt>¿Por qué se mide por el exterior?</dt><dd>Los planos y la cinta métrica suelen dar la medida exterior. El retroceso exterior es la distancia desde el punto tangente donde empieza el pliegue hasta la esquina virtual donde se cruzan las superficies exteriores.</dd>
+      <dt>¿Y los pliegues de 180° y los rebordes?</dt><dd>La fórmula divide por la tangente de la mitad del ángulo, que no existe a 180°. Esta página acepta ángulos mayores de 0° y hasta 179°. Para un reborde cerrado o un doblez aplastado, usa el valor de tu plegadora o de tu proveedor.</dd>
+      <dt>¿Es exacto?</dt><dd>No. El retorno elástico, la dirección de la fibra, la abertura de la matriz y el radio real (en plegado al aire, cerca de un sexto de la abertura) cambian el resultado. Pliega primero una pieza de prueba y ajusta K hasta que coincida con el plano.</dd>
+      <dt>¿Es gratis?</dt><dd>Sí. Sin registro, sin anuncios, y tus números se quedan en tu navegador.</dd>
+      <dt>¿Necesitas el peso de la chapa?</dt><dd>Usa la <a href="/es/calculadora-peso-metal/">calculadora de peso de metales</a> para placas, tubos y perfiles.</dd>
+    </dl>
+  </article>
+
+  <footer>Sin cookies ni seguimiento. El cálculo se hace en tu navegador; tus medidas no se envían a ningún lado.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"mode":"m","decimalComma":true,"materials":[{"id":"steel","name":"Acero dulce","k":0.44},{"id":"stainless","name":"Acero inoxidable","k":0.45},{"id":"aluminium","name":"Aluminio","k":0.42}],"example":{"t":2,"r":2,"k":0.44,"flanges":[50,30],"angles":[90]},"strings":{"needInput":"Introduce el espesor, el radio y la longitud exterior de cada ala.","formula":"Longitud plana = longitudes exteriores {sum} {u} − descuentos de plegado {bd} {u} = {flat} {u}.","kRange":"El factor K debe estar entre 0 y 0,5.","angleRange":"Cada ángulo debe ser mayor que 0° y como máximo 179°. Un doblez de 180° (un rebordeado) no se puede calcular con esta fórmula.","flatNeg":"Los descuentos de plegado superan las longitudes exteriores. Revisa las alas, el espesor y el radio.","copied":"Enlace copiado","flange":"Ala {n}","bendAfter":"Ángulo del pliegue después del ala {n}","remove":"Quitar ala","matCustom":"Factor K propio","profileAlt":"Vista lateral de la pieza plegada"}}</script>
+<script src="/assets/calc/bend.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

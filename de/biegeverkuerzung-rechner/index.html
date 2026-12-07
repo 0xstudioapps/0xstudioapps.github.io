@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biegeverkürzung Rechner – Gestreckte Länge, Biegezugabe und Außenabstand für Blech | 0X Studio</title>
+<meta name="description" content="Kostenloser Rechner für die gestreckte Länge von Biegeteilen: Blechdicke, Innenradius, K-Faktor und Außenlängen der Schenkel eingeben. Sie erhalten Biegezugabe (BA), Biegeverkürzung (BD), Außenabstand und die gestreckte Länge für Stahl, Edelstahl und Aluminium. Läuft im Browser.">
+<link rel="canonical" href="https://0xstudioapps.github.io/de/biegeverkuerzung-rechner/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/bend-allowance-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/bend-allowance-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/biegeverkuerzung-rechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-desarrollo-de-chapa/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-developpe-tolerie/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/bend-allowance-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-desenvolvimento-de-chapa/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-razvertki-gibki/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/sac-bukum-payi-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/bend-allowance-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Biegeverkürzung Rechner">
+<meta property="og:description" content="Kostenloser Rechner für die gestreckte Länge von Biegeteilen: Blechdicke, Innenradius, K-Faktor und Außenlängen der Schenkel eingeben. Sie erhalten Biegezugabe (BA), Biegeverkürzung (BD), Außenabstand und die gestreckte Länge für Stahl, Edelstahl und Aluminium. Läuft im Browser.">
+<meta property="og:url" content="https://0xstudioapps.github.io/de/biegeverkuerzung-rechner/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Biegeverkürzung Rechner", "url": "https://0xstudioapps.github.io/de/biegeverkuerzung-rechner/", "description": "Kostenloser Rechner für die gestreckte Länge von Biegeteilen: Blechdicke, Innenradius, K-Faktor und Außenlängen der Schenkel eingeben. Sie erhalten Biegezugabe (BA), Biegeverkürzung (BD), Außenabstand und die gestreckte Länge für Stahl, Edelstahl und Aluminium. Läuft im Browser.", "inLanguage": "de", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Sprache"><a href="/en/bend-allowance-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/bend-allowance-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/biegeverkuerzung-rechner/" hreflang="de" lang="de" aria-current="page">DE</a><a href="/es/calculadora-de-desarrollo-de-chapa/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-developpe-tolerie/" hreflang="fr" lang="fr">FR</a><a href="/hi/bend-allowance-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-desenvolvimento-de-chapa/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-razvertki-gibki/" hreflang="ru" lang="ru">RU</a><a href="/tr/sac-bukum-payi-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Biegeverkürzung Rechner</h1>
+  <p class="lead">Geben Sie Blechdicke, Innenradius, K-Faktor und die Außenlänge jedes Schenkels ein. Sie sehen Biegezugabe, Biegeverkürzung, Außenabstand und die gestreckte Länge zum Zuschneiden, dazu eine Seitenansicht. Kostenlos, ohne Anmeldung; Ihre Maße verlassen Ihr Gerät nicht.</p>
+
+  <section class="card" aria-labelledby="mat-h">
+    <div class="card-title">
+      <h2 id="mat-h">Werkstoff und Biegung</h2>
+      <div class="seg" id="units" role="group" aria-label="Einheit"><button type="button" data-unit="m">mm</button><button type="button" data-unit="i">in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Werkstoff</span><select id="mat"></select></label>
+      <label class="f"><span>K-Faktor (0 bis 0,5)</span><input type="text" id="k" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Blechdicke T (<span data-u>mm</span>)</span><input type="text" id="t" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Innenradius R (<span data-u>mm</span>)</span><input type="text" id="r" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="rows-h">
+    <div class="card-title"><h2 id="rows-h">Schenkel und Biegewinkel</h2></div>
+    <div class="rhead" aria-hidden="true"><span></span><span>Außenlänge (<span data-u>mm</span>)</span><span>Winkel der folgenden Biegung (°)</span><span></span></div>
+    <div id="rows"></div>
+    <button type="button" class="btn ghost" id="add">+ Schenkel hinzufügen</button>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Gestreckte Länge</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-flat">–</b><span>Gestreckte Länge</span></div>
+      <div class="stat"><b id="r-sum">–</b><span>Summe der Außenlängen</span></div>
+      <div class="stat"><b id="r-bd">–</b><span>Biegeverkürzung gesamt</span></div>
+      <div class="stat"><b id="r-n">–</b><span>Biegungen</span></div>
+    </div>
+    <table class="rtable"><thead><tr><th>Biegung</th><th>Winkel</th><th>BA</th><th>BD</th><th>OSSB</th></tr></thead><tbody id="res-body"></tbody></table>
+    <figure class="bend-fig" id="profile"></figure>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <p class="fine">Der K-Faktor hängt von Werkstoff, Werkzeug und Biegeverfahren ab. Nehmen Sie diese Zahlen als Startwert: Ein Probeteil biegen, nachmessen und K anpassen, bis die gestreckte Länge stimmt.</p>
+    <noscript><p class="warn">Dieser Rechner braucht JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Diese Berechnung teilen</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Sie längen Stangen, Rohre oder Profile ab?</h2><p>0X Cut, kostenlose App für Android</p></div>
+    </div>
+    <ul><li>Schnittliste aus Lagerstangen (6 m)</li><li>Schnittbreite, Reststücke und möglichst wenige Stangen</li><li>Schritt-für-Schritt-Schnitte mit Markierungen vom Stangenende</li><li>Funktioniert offline</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dbend_allowance_de">Bei Google Play laden</a>
+    <p class="fine">Kostenlos, ohne Konto und ohne Werbung. Pro optional: Reststück-Lager, Angebote mit Ihrem Logo, QR-Etiketten und Korpusmodul.</p>
+  </section>
+
+  <article>
+<h2>So nutzen Sie den Biegeverkürzung-Rechner</h2>
+    <ol>
+      <li><b>Einheit, Werkstoff und Maße wählen.</b> Millimeter oder Zoll, dann Stahl, Edelstahl oder Aluminium. Jeder lädt einen typischen K-Faktor für das Freibiegen (Stahl 0,44, Edelstahl 0,45, Aluminium 0,42); Sie können jeden K-Wert von 0 bis 0,5 eintippen. Geben Sie Blechdicke und Innenradius ein.</li>
+      <li><b>Schenkel auflisten.</b> Jeden Schenkel außen messen, von der Außenfläche einer Biegung bis zur Außenfläche der nächsten (das Außenmaß, wie in den meisten Zeichnungen). Zwei bis acht Schenkel, zwischen je zwei eine Biegung. Jede Biegung hat ihren eigenen Winkel; 90 ergibt ein L. Blechdicke, Radius und K gelten für alle Biegungen gleich.</li>
+      <li><b>Gestreckte Länge ablesen.</b> Das ist der Zuschnitt. Die Tabelle zeigt BA, BD und den Außenabstand je Biegung, die Seitenansicht hilft beim Prüfen der Form.</li>
+    </ol>
+    <h2>Die Formeln, mit Beispiel</h2>
+    <p>Biegezugabe BA (Länge der neutralen Faser) = Winkel (im Bogenmaß) × (R + K × T). Außenabstand OSSB = tan(Winkel ÷ 2) × (R + T). Biegeverkürzung BD = 2 × OSSB − BA. Gestreckte Länge = Summe der Außenlängen der Schenkel − Biegeverkürzung jeder Biegung.</p>
+    <p>Beispiel: Stahlblech 2 mm dick, Innenradius 2 mm, K 0,44, eine 90°-Biegung, Außenlängen 50 mm und 30 mm. BA = 4,524 mm, OSSB = 4,000 mm und BD = 3,476 mm, die gestreckte Länge ist also 80 − 3,476 = <b>76,524 mm</b>.</p>
+    <h2>Kleinster Innenradius als Richtwert</h2>
+    <p>Kleinere Radien riskieren Risse an der Außenseite der Biegung. Diese Werte sind vorsichtige Startpunkte für gängige weiche Sorten; harte Zustände (etwa Aluminium 6061-T6) und dicke Platten brauchen deutlich größere Radien. Prüfen Sie immer die Angaben Ihres Lieferanten.</p>
+    <table>
+      <tr><th>Blechdicke</th><th>Baustahl (1 × T)</th><th>Edelstahl (1,5 × T)</th><th>Aluminium weich (1,5 × T)</th></tr>
+      <tr><td>1 mm</td><td>1 mm</td><td>1,5 mm</td><td>1,5 mm</td></tr>
+      <tr><td>1,5 mm</td><td>1,5 mm</td><td>2,25 mm</td><td>2,25 mm</td></tr>
+      <tr><td>2 mm</td><td>2 mm</td><td>3 mm</td><td>3 mm</td></tr>
+      <tr><td>3 mm</td><td>3 mm</td><td>4,5 mm</td><td>4,5 mm</td></tr>
+      <tr><td>4 mm</td><td>4 mm</td><td>6 mm</td><td>6 mm</td></tr>
+      <tr><td>6 mm</td><td>6 mm</td><td>9 mm</td><td>9 mm</td></tr>
+    </table>
+    <h2>Fragen</h2>
+    <dl>
+      <dt>Was ist der K-Faktor?</dt><dd>Er legt die neutrale Faser, die sich weder dehnt noch staucht, als Bruchteil der Blechdicke fest, von der Innenseite der Biegung aus gemessen. K = 0,5 ist die Blechmitte. Beim Freibiegen liegt er meist darunter: etwa 0,33 bis 0,50 je nach Radius, Werkstoff und Werkzeug.</dd>
+      <dt>Biegezugabe oder Biegeverkürzung?</dt><dd>Die Biegezugabe ist die Länge der neutralen Faser in der Biegung; man nutzt sie, wenn man die Abwicklung Schenkel für Schenkel an der Innenseite zusammensetzt. Die Biegeverkürzung ziehen Sie von der Summe der Außenlängen ab. Dieser Rechner arbeitet mit Außenmaßen, daher nutzt die gestreckte Länge die Biegeverkürzung.</dd>
+      <dt>Warum außen gemessen?</dt><dd>Zeichnungen und Maßband liefern meist das Außenmaß. Der Außenabstand ist die Strecke vom Tangentenpunkt, an dem die Biegung beginnt, bis zur gedachten Ecke, in der sich die Außenflächen schneiden.</dd>
+      <dt>Und 180°-Biegungen und Umschläge?</dt><dd>Die Formel teilt durch den Tangens des halben Winkels, den es bei 180° nicht gibt. Diese Seite akzeptiert Winkel über 0° bis 179°. Für einen geschlossenen Umschlag oder eine flachgedrückte Falz nutzen Sie den Wert Ihrer Abkantpresse oder Ihres Lieferanten.</dd>
+      <dt>Ist das Ergebnis exakt?</dt><dd>Nein. Rückfederung, Walzrichtung, Gesenkweite und der tatsächliche Radius (beim Freibiegen etwa ein Sechstel der Gesenkweite) verändern das Ergebnis. Biegen Sie zuerst ein Probeteil und passen Sie K an, bis es zur Zeichnung passt.</dd>
+      <dt>Ist es kostenlos?</dt><dd>Ja. Ohne Anmeldung, ohne Werbung, und Ihre Zahlen bleiben im Browser.</dd>
+      <dt>Gewicht des Blechs gesucht?</dt><dd>Für Platten, Rohre und Profile gibt es den <a href="/de/gewichtsrechner-metall/">Gewichtsrechner Metall</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Keine Cookies, kein Tracking. Die Berechnung läuft in Ihrem Browser; Ihre Maße werden nirgendwohin gesendet.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"mode":"m","decimalComma":true,"materials":[{"id":"steel","name":"Baustahl","k":0.44},{"id":"stainless","name":"Edelstahl","k":0.45},{"id":"aluminium","name":"Aluminium","k":0.42}],"example":{"t":2,"r":2,"k":0.44,"flanges":[50,30],"angles":[90]},"strings":{"needInput":"Geben Sie Blechdicke, Radius und für jeden Schenkel die Außenlänge ein.","formula":"Gestreckte Länge = Außenlängen {sum} {u} − Biegeverkürzungen {bd} {u} = {flat} {u}.","kRange":"Der K-Faktor muss zwischen 0 und 0,5 liegen.","angleRange":"Jeder Biegewinkel muss größer als 0° und höchstens 179° sein. Eine 180°-Falzung (Umschlag) lässt sich mit dieser Formel nicht berechnen.","flatNeg":"Die Biegeverkürzungen sind größer als die Außenlängen. Prüfen Sie Schenkellängen, Blechdicke und Radius.","copied":"Link kopiert","flange":"Schenkel {n}","bendAfter":"Winkel der Biegung nach Schenkel {n}","remove":"Schenkel entfernen","matCustom":"Eigener K-Faktor","profileAlt":"Seitenansicht des gebogenen Teils"}}</script>
+<script src="/assets/calc/bend.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

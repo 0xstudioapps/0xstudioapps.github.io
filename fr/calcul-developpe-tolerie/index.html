@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calcul de Développé de Tôlerie – Longueur de Pli, Déduction de Pliage et Longueur à Plat | 0X Studio</title>
+<meta name="description" content="Calcul gratuit du développé de tôlerie : saisissez l’épaisseur, le rayon intérieur, le facteur K et les longueurs extérieures des ailes. Obtenez la longueur de pli (BA), la déduction de pliage (BD), le retrait extérieur et la longueur à plat pour acier, inox et aluminium. Fonctionne dans votre navigateur.">
+<link rel="canonical" href="https://0xstudioapps.github.io/fr/calcul-developpe-tolerie/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/bend-allowance-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/bend-allowance-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/biegeverkuerzung-rechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-desarrollo-de-chapa/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-developpe-tolerie/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/bend-allowance-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-desenvolvimento-de-chapa/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-razvertki-gibki/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/sac-bukum-payi-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/bend-allowance-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Calcul de développé de tôlerie">
+<meta property="og:description" content="Calcul gratuit du développé de tôlerie : saisissez l’épaisseur, le rayon intérieur, le facteur K et les longueurs extérieures des ailes. Obtenez la longueur de pli (BA), la déduction de pliage (BD), le retrait extérieur et la longueur à plat pour acier, inox et aluminium. Fonctionne dans votre navigateur.">
+<meta property="og:url" content="https://0xstudioapps.github.io/fr/calcul-developpe-tolerie/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calcul de développé de tôlerie", "url": "https://0xstudioapps.github.io/fr/calcul-developpe-tolerie/", "description": "Calcul gratuit du développé de tôlerie : saisissez l’épaisseur, le rayon intérieur, le facteur K et les longueurs extérieures des ailes. Obtenez la longueur de pli (BA), la déduction de pliage (BD), le retrait extérieur et la longueur à plat pour acier, inox et aluminium. Fonctionne dans votre navigateur.", "inLanguage": "fr", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Langue"><a href="/en/bend-allowance-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/bend-allowance-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/biegeverkuerzung-rechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-desarrollo-de-chapa/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-developpe-tolerie/" hreflang="fr" lang="fr" aria-current="page">FR</a><a href="/hi/bend-allowance-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-desenvolvimento-de-chapa/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-razvertki-gibki/" hreflang="ru" lang="ru">RU</a><a href="/tr/sac-bukum-payi-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Calcul de développé de tôlerie</h1>
+  <p class="lead">Saisissez l’épaisseur de la tôle, le rayon intérieur de pliage, le facteur K et la longueur extérieure de chaque aile. Vous voyez la longueur de pli, la déduction de pliage, le retrait extérieur et la longueur à plat à découper, avec une vue de côté. Gratuit, sans inscription, et vos mesures ne quittent pas votre appareil.</p>
+
+  <section class="card" aria-labelledby="mat-h">
+    <div class="card-title">
+      <h2 id="mat-h">Matériau et pliage</h2>
+      <div class="seg" id="units" role="group" aria-label="Unité"><button type="button" data-unit="m">mm</button><button type="button" data-unit="i">in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Matériau</span><select id="mat"></select></label>
+      <label class="f"><span>Facteur K (0 à 0,5)</span><input type="text" id="k" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Épaisseur T (<span data-u>mm</span>)</span><input type="text" id="t" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Rayon intérieur R (<span data-u>mm</span>)</span><input type="text" id="r" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="rows-h">
+    <div class="card-title"><h2 id="rows-h">Ailes et angles de pliage</h2></div>
+    <div class="rhead" aria-hidden="true"><span></span><span>Longueur extérieure (<span data-u>mm</span>)</span><span>Angle du pli suivant (°)</span><span></span></div>
+    <div id="rows"></div>
+    <button type="button" class="btn ghost" id="add">+ Ajouter une aile</button>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Développé</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-flat">–</b><span>Longueur à plat</span></div>
+      <div class="stat"><b id="r-sum">–</b><span>Somme des longueurs extérieures</span></div>
+      <div class="stat"><b id="r-bd">–</b><span>Déduction totale de pliage</span></div>
+      <div class="stat"><b id="r-n">–</b><span>Plis</span></div>
+    </div>
+    <table class="rtable"><thead><tr><th>Pli</th><th>Angle</th><th>BA</th><th>BD</th><th>OSSB</th></tr></thead><tbody id="res-body"></tbody></table>
+    <figure class="bend-fig" id="profile"></figure>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <p class="fine">Le facteur K dépend du matériau, de l’outillage et de la méthode de pliage. Prenez ces chiffres comme point de départ : pliez une pièce d’essai, mesurez-la et ajustez K jusqu’à ce que la longueur à plat corresponde.</p>
+    <noscript><p class="warn">Ce calculateur a besoin de JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Partager ce calcul</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Vous coupez des barres, tubes ou profilés ?</h2><p>0X Cut, appli gratuite pour Android</p></div>
+    </div>
+    <ul><li>Liste de coupe depuis des barres de stock (6 m)</li><li>Trait de scie, chutes et le moins de barres possible</li><li>Coupe pas à pas avec repères depuis le bout de la barre</li><li>Fonctionne hors ligne</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dbend_allowance_fr">Télécharger sur Google Play</a>
+    <p class="fine">Gratuit, sans compte et sans publicité. Pro en option : stock de chutes, devis avec votre logo, étiquettes QR et module meubles.</p>
+  </section>
+
+  <article>
+<h2>Comment utiliser le calcul de développé</h2>
+    <ol>
+      <li><b>Choisissez les unités, le matériau et les cotes.</b> Millimètres ou pouces, puis acier, inox ou aluminium. Chacun charge un facteur K typique de pliage en l’air (acier 0,44, inox 0,45, aluminium 0,42) ; vous pouvez saisir n’importe quel K de 0 à 0,5. Saisissez l’épaisseur et le rayon intérieur.</li>
+      <li><b>Listez les ailes.</b> Mesurez chacune à l’extérieur, de la surface extérieure d’un pli à celle du suivant (la ligne extérieure, comme sur la plupart des plans). De deux à huit ailes, avec un pli entre chaque paire. Chaque pli a son angle ; 90 donne un L. L’épaisseur, le rayon et K sont les mêmes pour tous les plis.</li>
+      <li><b>Lisez la longueur à plat.</b> C’est le flan à découper. Le tableau donne BA, BD et le retrait extérieur de chaque pli, et la vue de côté aide à vérifier la forme.</li>
+    </ol>
+    <h2>Les formules, avec un exemple</h2>
+    <p>Longueur de pli BA = angle (en radians) × (R + K × T). Retrait extérieur OSSB = tan(angle ÷ 2) × (R + T). Déduction de pliage BD = 2 × OSSB − BA. Longueur à plat = somme des longueurs extérieures des ailes − la déduction de chaque pli.</p>
+    <p>Exemple : tôle d’acier de 2 mm, rayon intérieur 2 mm, K 0,44, un pli à 90°, ailes extérieures de 50 mm et 30 mm. BA = 4,524 mm, OSSB = 4,000 mm et BD = 3,476 mm, donc la longueur à plat est 80 − 3,476 = <b>76,524 mm</b>.</p>
+    <h2>Rayon intérieur minimal, à titre indicatif</h2>
+    <p>Un rayon plus petit risque de fissurer l’extérieur du pli. Ces valeurs sont des points de départ prudents pour les nuances tendres courantes ; les états durs (comme l’aluminium 6061-T6) et les tôles épaisses demandent un rayon bien plus grand. Vérifiez toujours les données de votre fournisseur.</p>
+    <table>
+      <tr><th>Épaisseur</th><th>Acier doux (1 × T)</th><th>Inox (1,5 × T)</th><th>Aluminium tendre (1,5 × T)</th></tr>
+      <tr><td>1 mm</td><td>1 mm</td><td>1,5 mm</td><td>1,5 mm</td></tr>
+      <tr><td>1,5 mm</td><td>1,5 mm</td><td>2,25 mm</td><td>2,25 mm</td></tr>
+      <tr><td>2 mm</td><td>2 mm</td><td>3 mm</td><td>3 mm</td></tr>
+      <tr><td>3 mm</td><td>3 mm</td><td>4,5 mm</td><td>4,5 mm</td></tr>
+      <tr><td>4 mm</td><td>4 mm</td><td>6 mm</td><td>6 mm</td></tr>
+      <tr><td>6 mm</td><td>6 mm</td><td>9 mm</td><td>9 mm</td></tr>
+    </table>
+    <h2>Questions</h2>
+    <dl>
+      <dt>Qu’est-ce que le facteur K ?</dt><dd>Il situe la fibre neutre, celle qui ne s’allonge ni ne se raccourcit, comme une fraction de l’épaisseur mesurée depuis l’intérieur du pli. K = 0,5 est le milieu de la tôle. En pliage en l’air il est en général plus bas : de 0,33 à 0,50 selon le rayon, le matériau et l’outillage.</dd>
+      <dt>Longueur de pli ou déduction de pliage ?</dt><dd>La longueur de pli est la longueur de la fibre neutre dans le pli ; elle sert quand on additionne le développé aile par aile, mesuré à l’intérieur. La déduction de pliage est ce que l’on retranche de la somme des longueurs extérieures. Ce calculateur utilise des cotes extérieures, le développé emploie donc la déduction.</dd>
+      <dt>Pourquoi mesurer à l’extérieur ?</dt><dd>Les plans et le mètre ruban donnent le plus souvent la cote extérieure. Le retrait extérieur est la distance entre le point tangent où le pli commence et le sommet virtuel où se croisent les surfaces extérieures.</dd>
+      <dt>Et les plis à 180° et les rabats ?</dt><dd>La formule divise par la tangente de la moitié de l’angle, qui n’existe pas à 180°. Cette page accepte les angles supérieurs à 0° jusqu’à 179°. Pour un rabat fermé ou un pli écrasé, utilisez la valeur de votre presse plieuse ou de votre fournisseur.</dd>
+      <dt>Est-ce exact ?</dt><dd>Non. Le retour élastique, le sens du laminage, l’ouverture de la matrice et le rayon réel (en pliage en l’air, environ un sixième de l’ouverture) changent le résultat. Pliez d’abord une pièce d’essai et ajustez K jusqu’à ce qu’elle corresponde au plan.</dd>
+      <dt>Est-ce gratuit ?</dt><dd>Oui. Sans inscription, sans publicité, et vos chiffres restent dans votre navigateur.</dd>
+      <dt>Besoin du poids de la tôle ?</dt><dd>Utilisez le <a href="/fr/calcul-poids-metal/">calcul du poids des métaux</a> pour plaques, tubes et profilés.</dd>
+    </dl>
+  </article>
+
+  <footer>Sans cookies ni pistage. Le calcul se fait dans votre navigateur ; vos mesures ne sont envoyées nulle part.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"mode":"m","decimalComma":true,"materials":[{"id":"steel","name":"Acier doux","k":0.44},{"id":"stainless","name":"Acier inoxydable","k":0.45},{"id":"aluminium","name":"Aluminium","k":0.42}],"example":{"t":2,"r":2,"k":0.44,"flanges":[50,30],"angles":[90]},"strings":{"needInput":"Saisissez l’épaisseur, le rayon et la longueur extérieure de chaque aile.","formula":"Longueur à plat = longueurs extérieures {sum} {u} − déductions de pliage {bd} {u} = {flat} {u}.","kRange":"Le facteur K doit être compris entre 0 et 0,5.","angleRange":"Chaque angle doit être supérieur à 0° et au plus 179°. Un pli à 180° (un rabat) ne se calcule pas avec cette formule.","flatNeg":"Les déductions de pliage dépassent les longueurs extérieures. Vérifiez les ailes, l’épaisseur et le rayon.","copied":"Lien copié","flange":"Aile {n}","bendAfter":"Angle du pli après l’aile {n}","remove":"Supprimer l’aile","matCustom":"Facteur K personnel","profileAlt":"Vue de côté de la pièce pliée"}}</script>
+<script src="/assets/calc/bend.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

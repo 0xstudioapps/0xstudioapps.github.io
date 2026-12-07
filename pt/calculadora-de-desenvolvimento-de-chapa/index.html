@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="pt" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de Desenvolvimento de Chapa – Acréscimo de Dobra, Dedução e Comprimento Planificado | 0X Studio</title>
+<meta name="description" content="Calculadora grátis de desenvolvimento de chapa: informe espessura, raio interno, fator K e os comprimentos externos das abas. Veja o acréscimo de dobra (BA), a dedução de dobra (BD), o recuo externo e o comprimento planificado para aço, inox e alumínio. Roda no seu navegador.">
+<link rel="canonical" href="https://0xstudioapps.github.io/pt/calculadora-de-desenvolvimento-de-chapa/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/bend-allowance-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/bend-allowance-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/biegeverkuerzung-rechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-desarrollo-de-chapa/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-developpe-tolerie/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/bend-allowance-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-desenvolvimento-de-chapa/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-razvertki-gibki/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/sac-bukum-payi-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/bend-allowance-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Calculadora de Desenvolvimento de Chapa">
+<meta property="og:description" content="Calculadora grátis de desenvolvimento de chapa: informe espessura, raio interno, fator K e os comprimentos externos das abas. Veja o acréscimo de dobra (BA), a dedução de dobra (BD), o recuo externo e o comprimento planificado para aço, inox e alumínio. Roda no seu navegador.">
+<meta property="og:url" content="https://0xstudioapps.github.io/pt/calculadora-de-desenvolvimento-de-chapa/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de Desenvolvimento de Chapa", "url": "https://0xstudioapps.github.io/pt/calculadora-de-desenvolvimento-de-chapa/", "description": "Calculadora grátis de desenvolvimento de chapa: informe espessura, raio interno, fator K e os comprimentos externos das abas. Veja o acréscimo de dobra (BA), a dedução de dobra (BD), o recuo externo e o comprimento planificado para aço, inox e alumínio. Roda no seu navegador.", "inLanguage": "pt", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Idioma"><a href="/en/bend-allowance-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/bend-allowance-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/biegeverkuerzung-rechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-desarrollo-de-chapa/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-developpe-tolerie/" hreflang="fr" lang="fr">FR</a><a href="/hi/bend-allowance-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-desenvolvimento-de-chapa/" hreflang="pt" lang="pt" aria-current="page">PT</a><a href="/ru/kalkulyator-razvertki-gibki/" hreflang="ru" lang="ru">RU</a><a href="/tr/sac-bukum-payi-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Calculadora de Desenvolvimento de Chapa</h1>
+  <p class="lead">Informe a espessura, o raio interno de dobra, o fator K e o comprimento externo de cada aba. Veja o acréscimo de dobra, a dedução de dobra, o recuo externo e o comprimento planificado para cortar, com uma vista lateral. Grátis, sem cadastro, e suas medidas não saem do seu aparelho.</p>
+
+  <section class="card" aria-labelledby="mat-h">
+    <div class="card-title">
+      <h2 id="mat-h">Material e dobra</h2>
+      <div class="seg" id="units" role="group" aria-label="Unidade"><button type="button" data-unit="m">mm</button><button type="button" data-unit="i">in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Material</span><select id="mat"></select></label>
+      <label class="f"><span>Fator K (0 a 0,5)</span><input type="text" id="k" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Espessura T (<span data-u>mm</span>)</span><input type="text" id="t" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Raio interno R (<span data-u>mm</span>)</span><input type="text" id="r" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="rows-h">
+    <div class="card-title"><h2 id="rows-h">Abas e ângulos de dobra</h2></div>
+    <div class="rhead" aria-hidden="true"><span></span><span>Comprimento externo (<span data-u>mm</span>)</span><span>Ângulo da dobra seguinte (°)</span><span></span></div>
+    <div id="rows"></div>
+    <button type="button" class="btn ghost" id="add">+ Adicionar aba</button>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Planificação</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-flat">–</b><span>Comprimento planificado</span></div>
+      <div class="stat"><b id="r-sum">–</b><span>Soma dos comprimentos externos</span></div>
+      <div class="stat"><b id="r-bd">–</b><span>Dedução total de dobra</span></div>
+      <div class="stat"><b id="r-n">–</b><span>Dobras</span></div>
+    </div>
+    <table class="rtable"><thead><tr><th>Dobra</th><th>Ângulo</th><th>BA</th><th>BD</th><th>OSSB</th></tr></thead><tbody id="res-body"></tbody></table>
+    <figure class="bend-fig" id="profile"></figure>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <p class="fine">O fator K depende do material, da ferramenta e do método de dobra. Use estes números como ponto de partida: dobre uma peça de teste, meça e ajuste o K até o comprimento planificado bater.</p>
+    <noscript><p class="warn">Esta calculadora precisa de JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Compartilhar este cálculo</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Corta barras, tubos ou perfis?</h2><p>0X Cut, app grátis para Android</p></div>
+    </div>
+    <ul><li>Lista de corte a partir de barras de 6 m</li><li>Serra, sobras e o menor número de barras</li><li>Corte passo a passo com marcas desde a ponta da barra</li><li>Funciona sem internet</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dbend_allowance_pt">Baixe no Google Play</a>
+    <p class="fine">Grátis, sem conta e sem anúncios. Pro opcional: estoque de sobras, orçamentos com sua logo, etiquetas QR e o módulo de armários.</p>
+  </section>
+
+  <article>
+<h2>Como usar a calculadora de desenvolvimento de chapa</h2>
+    <ol>
+      <li><b>Escolha as unidades, o material e as medidas.</b> Milímetros ou polegadas, depois aço, inox ou alumínio. Cada um carrega um fator K típico de dobra ao ar (aço 0,44, inox 0,45, alumínio 0,42); você pode digitar qualquer K de 0 a 0,5. Informe a espessura e o raio interno.</li>
+      <li><b>Liste as abas.</b> Meça cada uma pelo lado externo, da superfície externa de uma dobra até a da próxima (a linha externa, como na maioria dos desenhos). De duas a oito abas, com uma dobra entre cada par. Cada dobra tem seu ângulo; 90 é um L. Espessura, raio e K são iguais em todas as dobras.</li>
+      <li><b>Leia o comprimento planificado.</b> É o blank a cortar. A tabela mostra BA, BD e o recuo externo de cada dobra, e a vista lateral ajuda a conferir a forma.</li>
+    </ol>
+    <h2>As fórmulas, com um exemplo</h2>
+    <p>Acréscimo de dobra BA = ângulo (em radianos) × (R + K × T). Recuo externo OSSB = tan(ângulo ÷ 2) × (R + T). Dedução de dobra BD = 2 × OSSB − BA. Comprimento planificado = soma dos comprimentos externos das abas − a dedução de cada dobra.</p>
+    <p>Exemplo: chapa de aço de 2 mm, raio interno 2 mm, K 0,44, uma dobra de 90°, abas externas de 50 mm e 30 mm. BA = 4,524 mm, OSSB = 4,000 mm e BD = 3,476 mm, então o comprimento planificado é 80 − 3,476 = <b>76,524 mm</b>.</p>
+    <h2>Menor raio interno, como guia</h2>
+    <p>Raios menores arriscam trincas no lado externo da dobra. Estes valores são pontos de partida conservadores para ligas macias comuns; têmperas duras (como o alumínio 6061-T6) e chapas grossas pedem raio bem maior. Confira sempre os dados do seu fornecedor.</p>
+    <table>
+      <tr><th>Espessura</th><th>Aço carbono (1 × T)</th><th>Inox (1,5 × T)</th><th>Alumínio macio (1,5 × T)</th></tr>
+      <tr><td>1 mm</td><td>1 mm</td><td>1,5 mm</td><td>1,5 mm</td></tr>
+      <tr><td>1,5 mm</td><td>1,5 mm</td><td>2,25 mm</td><td>2,25 mm</td></tr>
+      <tr><td>2 mm</td><td>2 mm</td><td>3 mm</td><td>3 mm</td></tr>
+      <tr><td>3 mm</td><td>3 mm</td><td>4,5 mm</td><td>4,5 mm</td></tr>
+      <tr><td>4 mm</td><td>4 mm</td><td>6 mm</td><td>6 mm</td></tr>
+      <tr><td>6 mm</td><td>6 mm</td><td>9 mm</td><td>9 mm</td></tr>
+    </table>
+    <h2>Perguntas</h2>
+    <dl>
+      <dt>O que é o fator K?</dt><dd>Ele posiciona a linha neutra, a que não estica nem encurta, como fração da espessura medida a partir do lado interno da dobra. K = 0,5 é o meio da chapa. Na dobra ao ar costuma ser menor: de 0,33 a 0,50 conforme raio, material e ferramenta.</dd>
+      <dt>Acréscimo ou dedução de dobra?</dt><dd>O acréscimo de dobra é o comprimento da linha neutra na dobra; serve para somar o desenvolvimento aba por aba, medido pelo lado interno. A dedução de dobra é o que você subtrai da soma dos comprimentos externos. Esta calculadora usa medidas externas, então o comprimento planificado usa a dedução.</dd>
+      <dt>Por que medir pelo lado externo?</dt><dd>Desenhos e trenas normalmente dão a medida externa. O recuo externo é a distância do ponto tangente onde a dobra começa até o canto virtual onde as superfícies externas se encontram.</dd>
+      <dt>E dobras de 180° e bainhas?</dt><dd>A fórmula divide pela tangente da metade do ângulo, que não existe em 180°. Esta página aceita ângulos acima de 0° e até 179°. Para bainha fechada ou dobra achatada, use o valor da sua dobradeira ou do fornecedor.</dd>
+      <dt>É exato?</dt><dd>Não. Retorno elástico, direção do grão, abertura da matriz e o raio real (na dobra ao ar, cerca de um sexto da abertura) mudam o resultado. Dobre primeiro uma peça de teste e ajuste o K até bater com o desenho.</dd>
+      <dt>É grátis?</dt><dd>Sim. Sem cadastro, sem anúncios, e seus números ficam no navegador.</dd>
+      <dt>Precisa do peso da chapa?</dt><dd>Use a <a href="/pt/peso-de-metais/">calculadora de peso de metais</a> para chapas, tubos e perfis.</dd>
+    </dl>
+  </article>
+
+  <footer>Sem cookies e sem rastreamento. O cálculo roda no seu navegador; suas medidas não são enviadas para lugar nenhum.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"mode":"m","decimalComma":true,"materials":[{"id":"steel","name":"Aço carbono","k":0.44},{"id":"stainless","name":"Aço inoxidável","k":0.45},{"id":"aluminium","name":"Alumínio","k":0.42}],"example":{"t":2,"r":2,"k":0.44,"flanges":[50,30],"angles":[90]},"strings":{"needInput":"Informe a espessura, o raio e o comprimento externo de cada aba.","formula":"Comprimento planificado = comprimentos externos {sum} {u} − deduções de dobra {bd} {u} = {flat} {u}.","kRange":"O fator K deve estar entre 0 e 0,5.","angleRange":"Cada ângulo deve ser maior que 0° e no máximo 179°. Uma dobra de 180° (bainha) não pode ser calculada com esta fórmula.","flatNeg":"As deduções de dobra são maiores que os comprimentos externos. Confira as abas, a espessura e o raio.","copied":"Link copiado","flange":"Aba {n}","bendAfter":"Ângulo da dobra depois da aba {n}","remove":"Remover aba","matCustom":"Fator K próprio","profileAlt":"Vista lateral da peça dobrada"}}</script>
+<script src="/assets/calc/bend.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

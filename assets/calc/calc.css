@@ -194,3 +194,10 @@ svg { direction: ltr; }
 .qp[hidden] { display: none; }
 .wrow .del { padding: 6px 0; min-width: 0; }
 p.fine { font-size: 13px; color: var(--muted); margin: 8px 0 0; }
+
+/* Sac büküm hesaplayıcısı: yan görünüş çizimi ve flanş satırı etiketi. */
+.bend-fig { margin: 12px 0 0; color: var(--ink); }
+.bend-fig svg { display: block; width: 100%; max-width: 420px; height: auto; margin: 0 auto; }
+.rrow .lbl { font-size: 13px; color: var(--muted); }
+.rrow input[hidden] { visibility: hidden; display: block; }
+.btn:disabled { opacity: .45; cursor: default; }
