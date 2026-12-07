@@ -183,3 +183,14 @@ svg { direction: ltr; }
 .rtable { width: 100%; border-collapse: collapse; margin-top: 10px; font-size: 14px; font-variant-numeric: tabular-nums; }
 .rtable th, .rtable td { text-align: start; padding: 4px 6px; border-bottom: 1px solid var(--faint); }
 .rtable th { color: var(--muted); font-weight: 600; font-size: 13px; }
+
+/* Kereste hacmi: satır satır kalınlık, en, boy, adet. */
+.whead, .wrow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)) 4.2rem 2.6rem; gap: 8px; align-items: start; }
+.whead { font-size: 13px; color: var(--muted); margin-bottom: 4px; }
+.wrow { margin-bottom: 8px; }
+.wrow input[type="text"] { width: 100%; box-sizing: border-box; }
+.tcell { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.qp { width: 100%; box-sizing: border-box; padding: 5px 4px; border-radius: 8px; border: 1px solid var(--faint); background: transparent; color: var(--muted); font: inherit; font-size: 12px; }
+.qp[hidden] { display: none; }
+.wrow .del { padding: 6px 0; min-width: 0; }
+p.fine { font-size: 13px; color: var(--muted); margin: 8px 0 0; }

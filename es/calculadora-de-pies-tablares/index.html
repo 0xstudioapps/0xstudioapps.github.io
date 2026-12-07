@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de Pies Tablares – Volumen de Madera en m³, pies cúbicos y pies tablares | 0X Studio</title>
+<meta name="description" content="Calculadora gratis de pies tablares: ingresa grosor, ancho, largo y cantidad de piezas en milímetros y metros o en pulgadas y pies. Volumen de la madera en pies tablares, pies cúbicos (CFT) y metros cúbicos (m³), por fila y total, con desperdicio y costo. Funciona en tu navegador.">
+<link rel="canonical" href="https://0xstudioapps.github.io/es/calculadora-de-pies-tablares/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/board-foot-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/board-foot-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/holzvolumen-rechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-pies-tablares/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-volume-bois/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/board-foot-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-volume-de-madeira/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-kubatury-pilomaterialov/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/kereste-hacmi-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/board-foot-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Calculadora de Pies Tablares y Metros Cúbicos de Madera">
+<meta property="og:description" content="Calculadora gratis de pies tablares: ingresa grosor, ancho, largo y cantidad de piezas en milímetros y metros o en pulgadas y pies. Volumen de la madera en pies tablares, pies cúbicos (CFT) y metros cúbicos (m³), por fila y total, con desperdicio y costo. Funciona en tu navegador.">
+<meta property="og:url" content="https://0xstudioapps.github.io/es/calculadora-de-pies-tablares/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de Pies Tablares y Metros Cúbicos de Madera", "url": "https://0xstudioapps.github.io/es/calculadora-de-pies-tablares/", "description": "Calculadora gratis de pies tablares: ingresa grosor, ancho, largo y cantidad de piezas en milímetros y metros o en pulgadas y pies. Volumen de la madera en pies tablares, pies cúbicos (CFT) y metros cúbicos (m³), por fila y total, con desperdicio y costo. Funciona en tu navegador.", "inLanguage": "es", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Idioma"><a href="/en/board-foot-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/board-foot-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/holzvolumen-rechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-pies-tablares/" hreflang="es" lang="es" aria-current="page">ES</a><a href="/fr/calcul-volume-bois/" hreflang="fr" lang="fr">FR</a><a href="/hi/board-foot-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-volume-de-madeira/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-kubatury-pilomaterialov/" hreflang="ru" lang="ru">RU</a><a href="/tr/kereste-hacmi-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Calculadora de Pies Tablares y Metros Cúbicos de Madera</h1>
+  <p class="lead">Anota tus tablas y tablones por grosor, ancho, largo y cantidad. Ve el volumen de madera en pies tablares, pies cúbicos y metros cúbicos, con desperdicio y el costo total. Gratis, sin registro, y tus medidas no salen de tu dispositivo.</p>
+
+  <section class="card" aria-labelledby="rows-h">
+    <div class="card-title">
+      <h2 id="rows-h">Piezas de madera</h2>
+      <div class="seg" id="units" role="group" aria-label="Unidad"><button type="button" data-unit="m">mm · m</button><button type="button" data-unit="i">in · ft</button></div>
+    </div>
+    <div class="whead" aria-hidden="true"><span>Grosor (<span data-u="t">mm</span>)</span><span>Ancho (<span data-u="t">mm</span>)</span><span>Largo (<span data-u="l">m</span>)</span><span>Piezas</span><span></span></div>
+    <div id="rows"></div>
+    <button type="button" class="btn ghost" id="add">+ Agregar fila</button>
+  </section>
+
+  <section class="card" aria-labelledby="opt-h">
+    <div class="card-title"><h2 id="opt-h">Desperdicio y precio</h2></div>
+    <div class="opts">
+      <label class="f"><span>Desperdicio (%)</span><input type="text" id="waste" inputmode="decimal" autocomplete="off" placeholder="0"></label>
+      <label class="f"><span>Precio (opcional)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Precio por</span><select id="price-unit"><option value="m3">metro cúbico (m³)</option><option value="cft">pie cúbico (CFT)</option><option value="bf">pie tablar (BF)</option></select></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Volumen de madera</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-m3">–</b><span>Metros cúbicos</span></div>
+      <div class="stat"><b id="r-cft">–</b><span>Pies cúbicos</span></div>
+      <div class="stat"><b id="r-bf">–</b><span>Pies tablares</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Costo total</span></div>
+    </div>
+    <table class="rtable"><thead><tr><th>Medida</th><th>Piezas</th><th>m³</th><th>CFT</th><th>BF</th></tr></thead><tbody id="res-body"></tbody></table>
+    <p class="status" id="status"></p>
+    <p class="fine">Los pies tablares se cuentan con el grosor nominal: una tabla de 1 pulgada cuenta como 1 pulgada aunque esté cepillada y sea más delgada. Pregunta cómo mide tu proveedor.</p>
+    <noscript><p class="warn">Esta calculadora necesita JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Compartir este cálculo</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">¿También vas a cortar estas piezas?</h2><p>0X Cut, una app gratis para Android</p></div>
+    </div>
+    <ul><li>Listas de corte de tablas, listones y perfiles desde largos comerciales</li><li>Planes de corte para triplay, MDF y tableros</li><li>Grosor de sierra, retazos y corte paso a paso</li><li>Funciona sin internet</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dwood_es">Descárgala en Google Play</a>
+    <p class="fine">Gratis, sin cuenta, sin anuncios. Listas de corte desde largos comerciales y planes de corte de triplay, con el grosor de sierra, paso a paso.</p>
+  </section>
+
+  <article>
+<h2>Cómo usar la calculadora de pies tablares</h2>
+    <ol>
+      <li><b>Elige las unidades.</b> Milímetros y metros (grosor y ancho en mm, largo en m) o pulgadas y pies. Para las medidas en cuartos de EE. UU. hay una selección rápida: 4/4 = 1 pulg, 5/4 = 1,25 pulg, 6/4 = 1,5 pulg, 8/4 = 2 pulg, 12/4 = 3 pulg, 16/4 = 4 pulg.</li>
+      <li><b>Anota las piezas.</b> Una fila por medida: grosor, ancho, largo y cantidad.</li>
+      <li><b>Agrega desperdicio y precio si quieres.</b> El desperdicio suma un porcentaje a todos los totales. El precio puede ser por pie tablar, por pie cúbico o por metro cúbico, y se calcula el costo total.</li>
+    </ol>
+    <h2>Las fórmulas, con un ejemplo</h2>
+    <p>m³ = grosor (mm) ÷ 1000 × ancho (mm) ÷ 1000 × largo (m) × piezas. Pies cúbicos (CFT) = m³ × 35,3147. Pies tablares = pies cúbicos × 12.</p>
+    <p>Ejemplo: 20 piezas de 50 × 100 mm × 3 m y 30 tablas de 25 × 200 mm × 2,5 m suman <b>0,675 m³</b>, es decir 23,84 CFT o 286,05 pies tablares.</p>
+    <h2>Medidas comunes</h2>
+    <table>
+      <tr><th>Medida (nominal)</th><th>m³ por pieza</th><th>CFT por pieza</th><th>BF por pieza</th></tr>
+      <tr><td>25 × 100 mm × 2,5 m</td><td>0,0063</td><td>0,221</td><td>2,65</td></tr>
+      <tr><td>25 × 200 mm × 2,5 m</td><td>0,0125</td><td>0,441</td><td>5,30</td></tr>
+      <tr><td>50 × 50 mm × 3 m</td><td>0,0075</td><td>0,265</td><td>3,18</td></tr>
+      <tr><td>50 × 100 mm × 3 m</td><td>0,0150</td><td>0,530</td><td>6,36</td></tr>
+      <tr><td>50 × 150 mm × 3 m</td><td>0,0225</td><td>0,795</td><td>9,53</td></tr>
+      <tr><td>50 × 200 mm × 3 m</td><td>0,0300</td><td>1,059</td><td>12,71</td></tr>
+      <tr><td>100 × 100 mm × 3 m</td><td>0,0300</td><td>1,059</td><td>12,71</td></tr>
+    </table>
+    <h2>Preguntas</h2>
+    <dl>
+      <dt>¿Qué es un pie tablar?</dt><dd>El volumen de una pieza de madera de 1 pulgada de grosor, 12 pulgadas de ancho y 1 pie de largo (144 pulgadas cúbicas). Un metro cúbico son unos 423,8 pies tablares, y un pie tablar son unos 0,00236 m³.</dd>
+      <dt>¿Medida nominal o real?</dt><dd>Los pies tablares se cuentan normalmente con el grosor y el ancho nominales (en bruto), como se vende la madera. Una pieza cepillada mide algo menos; escribe la medida que factura tu proveedor. Si quieres el volumen real de madera, escribe la medida real.</dd>
+      <dt>¿Qué es CFT?</dt><dd>Pies cúbicos (cubic feet), una unidad habitual en la venta de madera en India y en muchas ventas de madera aserrada. 1 CFT = 12 pies tablares = 0,0283 m³.</dd>
+      <dt>¿Es gratis?</dt><dd>Sí. Sin registro, sin anuncios, y tus medidas se quedan en tu navegador.</dd>
+      <dt>¿Necesitas cortar la madera?</dt><dd>Usa el <a href="/es/optimizador-de-corte-lineal/">optimizador de corte lineal</a> para tablas desde largos comerciales o el <a href="/es/optimizador-de-cortes/">optimizador de cortes</a> para tableros.</dd>
+    </dl>
+  </article>
+
+  <footer>Sin cookies, sin rastreo. El cálculo se hace en tu navegador; tus medidas no se envían a ningún lugar.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"mode":"m","decimalComma":true,"quarters":[1,1.25,1.5,2,3,4],"example":{"rows":[{"t":50,"w":100,"l":3,"n":20},{"t":25,"w":200,"l":2.5,"n":30}],"waste":0,"price":"","priceUnit":"m3"},"strings":{"needRows":"Agrega al menos una pieza: grosor, ancho, largo y cantidad.","formula":"Volumen neto: {m3} m³ = {cft} CFT = {bf} BF.","formulaWaste":"Volumen neto: {m3} m³ = {cft} CFT = {bf} BF. Los totales de arriba incluyen {waste}% de desperdicio.","copied":"Enlace copiado","thickness":"Grosor","width":"Ancho","length":"Largo","qty":"Piezas","remove":"Eliminar fila","quick":"Medida en cuartos"}}</script>
+<script src="/assets/calc/wood.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

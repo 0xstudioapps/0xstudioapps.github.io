@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Board Foot Calculator – Lumber Volume in Board Feet, CFT and Cubic Meters | 0X Studio</title>
+<meta name="description" content="Free board foot calculator: enter thickness, width, length and number of boards in inches and feet or mm and meters. Get board feet, cubic feet (CFT) and cubic meters (m³) for lumber, per row and in total, with waste and cost. Runs in your browser.">
+<link rel="canonical" href="https://0xstudioapps.github.io/en/board-foot-calculator/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/board-foot-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/board-foot-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/holzvolumen-rechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-pies-tablares/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-volume-bois/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/board-foot-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-volume-de-madeira/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-kubatury-pilomaterialov/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/kereste-hacmi-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/board-foot-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Board Foot Calculator">
+<meta property="og:description" content="Free board foot calculator: enter thickness, width, length and number of boards in inches and feet or mm and meters. Get board feet, cubic feet (CFT) and cubic meters (m³) for lumber, per row and in total, with waste and cost. Runs in your browser.">
+<meta property="og:url" content="https://0xstudioapps.github.io/en/board-foot-calculator/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Board Foot Calculator", "url": "https://0xstudioapps.github.io/en/board-foot-calculator/", "description": "Free board foot calculator: enter thickness, width, length and number of boards in inches and feet or mm and meters. Get board feet, cubic feet (CFT) and cubic meters (m³) for lumber, per row and in total, with waste and cost. Runs in your browser.", "inLanguage": "en", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Language"><a href="/en/board-foot-calculator/" hreflang="en" lang="en" aria-current="page">EN</a><a href="/ar/board-foot-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/holzvolumen-rechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-pies-tablares/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-volume-bois/" hreflang="fr" lang="fr">FR</a><a href="/hi/board-foot-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-volume-de-madeira/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-kubatury-pilomaterialov/" hreflang="ru" lang="ru">RU</a><a href="/tr/kereste-hacmi-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Board Foot Calculator</h1>
+  <p class="lead">List your boards by thickness, width, length and count. See the lumber volume in board feet, cubic feet (CFT) and cubic meters, with waste and the total cost. Free, no sign-up, and your sizes never leave your device.</p>
+
+  <section class="card" aria-labelledby="rows-h">
+    <div class="card-title">
+      <h2 id="rows-h">Boards</h2>
+      <div class="seg" id="units" role="group" aria-label="Unit"><button type="button" data-unit="m">mm · m</button><button type="button" data-unit="i">in · ft</button></div>
+    </div>
+    <div class="whead" aria-hidden="true"><span>Thickness (<span data-u="t">mm</span>)</span><span>Width (<span data-u="t">mm</span>)</span><span>Length (<span data-u="l">m</span>)</span><span>Pieces</span><span></span></div>
+    <div id="rows"></div>
+    <button type="button" class="btn ghost" id="add">+ Add a row</button>
+  </section>
+
+  <section class="card" aria-labelledby="opt-h">
+    <div class="card-title"><h2 id="opt-h">Waste and price</h2></div>
+    <div class="opts">
+      <label class="f"><span>Waste (%)</span><input type="text" id="waste" inputmode="decimal" autocomplete="off" placeholder="0"></label>
+      <label class="f"><span>Price (optional)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Price per</span><select id="price-unit"><option value="m3">cubic meter (m³)</option><option value="cft">cubic foot (CFT)</option><option value="bf">board foot (BF)</option></select></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Lumber volume</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-m3">–</b><span>Cubic meters</span></div>
+      <div class="stat"><b id="r-cft">–</b><span>Cubic feet</span></div>
+      <div class="stat"><b id="r-bf">–</b><span>Board feet</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Total cost</span></div>
+    </div>
+    <table class="rtable"><thead><tr><th>Size</th><th>Pieces</th><th>m³</th><th>CFT</th><th>BF</th></tr></thead><tbody id="res-body"></tbody></table>
+    <p class="status" id="status"></p>
+    <p class="fine">Board feet use the nominal thickness: a rough 1 in board counts as 1 in, even if it is planed thinner. Check what your seller measures.</p>
+    <noscript><p class="warn">This calculator needs JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Share this calculation</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Cutting these boards into parts too?</h2><p>0X Cut, a free app for Android</p></div>
+    </div>
+    <ul><li>Cut lists for boards, studs and profiles from stock lengths</li><li>Cut plans for plywood, MDF and board sheets</li><li>Saw kerf, offcuts and step-by-step cutting</li><li>Works offline</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dwood_en">Get it on Google Play</a>
+    <p class="fine">Free, no account, no ads. Cut lists from stock lengths and plywood cut plans, with saw kerf, step by step.</p>
+  </section>
+
+  <article>
+<h2>How to use the board foot calculator</h2>
+    <ol>
+      <li><b>Pick the units.</b> Inches and feet (thickness and width in inches, length in feet) or millimeters and meters. For US quarter sizes, use the quick pick: 4/4 = 1 in, 5/4 = 1.25 in, 6/4 = 1.5 in, 8/4 = 2 in, 12/4 = 3 in, 16/4 = 4 in.</li>
+      <li><b>List the boards.</b> One row per size: thickness, width, length and number of pieces.</li>
+      <li><b>Add waste and price if you want.</b> Waste adds a percentage to every total. The price can be per board foot, per cubic foot or per cubic meter, and the total cost follows.</li>
+    </ol>
+    <h2>The formulas, with an example</h2>
+    <p>Board feet = thickness (in) × width (in) × length (ft) ÷ 12 × pieces. Cubic feet = board feet ÷ 12. Cubic meters = cubic feet ÷ 35.3147. In metric: m³ = thickness (mm) ÷ 1000 × width (mm) ÷ 1000 × length (m) × pieces.</p>
+    <p>Example: 10 pieces of 8/4 × 6 in × 8 ft (2 × 6 in) and 6 pieces of 1 × 8 in × 10 ft come to <b>120.00 board feet</b>, which is 10.00 CFT or 0.283 m³.</p>
+    <h2>Common sizes</h2>
+    <table>
+      <tr><th>Size (nominal)</th><th>m³ each</th><th>CFT each</th><th>BF each</th></tr>
+      <tr><td>1 × 6 in × 8 ft</td><td>0.0094</td><td>0.333</td><td>4.00</td></tr>
+      <tr><td>1 × 12 in × 8 ft</td><td>0.0189</td><td>0.667</td><td>8.00</td></tr>
+      <tr><td>2 × 4 in × 8 ft</td><td>0.0126</td><td>0.444</td><td>5.33</td></tr>
+      <tr><td>2 × 6 in × 8 ft</td><td>0.0189</td><td>0.667</td><td>8.00</td></tr>
+      <tr><td>2 × 8 in × 8 ft</td><td>0.0252</td><td>0.889</td><td>10.67</td></tr>
+      <tr><td>2 × 10 in × 8 ft</td><td>0.0315</td><td>1.111</td><td>13.33</td></tr>
+      <tr><td>4 × 4 in × 8 ft</td><td>0.0252</td><td>0.889</td><td>10.67</td></tr>
+    </table>
+    <h2>Questions</h2>
+    <dl>
+      <dt>What is a board foot?</dt><dd>A piece of lumber 1 in thick, 12 in wide and 1 ft long, or 144 cubic inches. One cubic meter is about 423.8 board feet, and one board foot is about 0.00236 m³.</dd>
+      <dt>Nominal or actual size?</dt><dd>Board feet are normally counted on the nominal (rough) thickness and width, as the lumber is sold. A surfaced 2 × 4 really measures about 1.5 × 3.5 in, so use the sizes your seller bills. Enter the real size if you want the real wood volume.</dd>
+      <dt>What is CFT?</dt><dd>Cubic feet, the usual unit for timber in India and for many log and sawn timber sales. 1 CFT = 12 board feet = 0.0283 m³.</dd>
+      <dt>Is it free?</dt><dd>Yes. No sign-up, no ads, and your sizes stay in your browser.</dd>
+      <dt>Need to cut the boards or sheets?</dt><dd>Use the <a href="/en/linear-cut-optimizer/">linear cut optimizer</a> for boards from stock lengths, or the <a href="/en/cut-list-optimizer/">cut list optimizer</a> for plywood and MDF sheets.</dd>
+    </dl>
+  </article>
+
+  <footer>No cookies, no tracking. The calculation runs in your browser; your sizes are not sent anywhere.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"mode":"i","decimalComma":false,"quarters":[1,1.25,1.5,2,3,4],"example":{"rows":[{"t":2,"w":6,"l":8,"n":10},{"t":1,"w":8,"l":10,"n":6}],"waste":0,"price":"","priceUnit":"bf"},"strings":{"needRows":"Add at least one board: thickness, width, length and pieces.","formula":"Net volume: {m3} m³ = {cft} CFT = {bf} BF.","formulaWaste":"Net volume: {m3} m³ = {cft} CFT = {bf} BF. The totals above add {waste}% waste.","copied":"Link copied","thickness":"Thickness","width":"Width","length":"Length","qty":"Pieces","remove":"Remove row","quick":"Quarter size"}}</script>
+<script src="/assets/calc/wood.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

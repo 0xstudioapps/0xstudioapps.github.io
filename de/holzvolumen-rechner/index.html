@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Holzvolumen-Rechner – Kubikmeter (m³), Board Feet und Kubikfuß (CFT) | 0X Studio</title>
+<meta name="description" content="Kostenloser Holzvolumen-Rechner: Dicke, Breite, Länge und Stückzahl in Millimetern und Metern oder in Zoll und Fuß eingeben. Volumen von Schnittholz in Kubikmetern (m³), Kubikfuß (CFT) und Board Feet, je Zeile und gesamt, mit Verschnitt und Kosten. Läuft im Browser.">
+<link rel="canonical" href="https://0xstudioapps.github.io/de/holzvolumen-rechner/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/board-foot-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/board-foot-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/holzvolumen-rechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-pies-tablares/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-volume-bois/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/board-foot-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-volume-de-madeira/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-kubatury-pilomaterialov/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/kereste-hacmi-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/board-foot-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Holzvolumen-Rechner (m³, Board Feet, CFT)">
+<meta property="og:description" content="Kostenloser Holzvolumen-Rechner: Dicke, Breite, Länge und Stückzahl in Millimetern und Metern oder in Zoll und Fuß eingeben. Volumen von Schnittholz in Kubikmetern (m³), Kubikfuß (CFT) und Board Feet, je Zeile und gesamt, mit Verschnitt und Kosten. Läuft im Browser.">
+<meta property="og:url" content="https://0xstudioapps.github.io/de/holzvolumen-rechner/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Holzvolumen-Rechner (m³, Board Feet, CFT)", "url": "https://0xstudioapps.github.io/de/holzvolumen-rechner/", "description": "Kostenloser Holzvolumen-Rechner: Dicke, Breite, Länge und Stückzahl in Millimetern und Metern oder in Zoll und Fuß eingeben. Volumen von Schnittholz in Kubikmetern (m³), Kubikfuß (CFT) und Board Feet, je Zeile und gesamt, mit Verschnitt und Kosten. Läuft im Browser.", "inLanguage": "de", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Sprache"><a href="/en/board-foot-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/board-foot-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/holzvolumen-rechner/" hreflang="de" lang="de" aria-current="page">DE</a><a href="/es/calculadora-de-pies-tablares/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-volume-bois/" hreflang="fr" lang="fr">FR</a><a href="/hi/board-foot-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-volume-de-madeira/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-kubatury-pilomaterialov/" hreflang="ru" lang="ru">RU</a><a href="/tr/kereste-hacmi-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Holzvolumen-Rechner (m³, Board Feet, CFT)</h1>
+  <p class="lead">Tragen Sie Bretter, Bohlen und Kanthölzer mit Dicke, Breite, Länge und Stückzahl ein. Sie sehen das Holzvolumen in Kubikmetern, Kubikfuß und Board Feet, mit Verschnitt und Gesamtkosten. Kostenlos, ohne Anmeldung, Ihre Maße verlassen Ihr Gerät nicht.</p>
+
+  <section class="card" aria-labelledby="rows-h">
+    <div class="card-title">
+      <h2 id="rows-h">Hölzer</h2>
+      <div class="seg" id="units" role="group" aria-label="Einheit"><button type="button" data-unit="m">mm · m</button><button type="button" data-unit="i">in · ft</button></div>
+    </div>
+    <div class="whead" aria-hidden="true"><span>Dicke (<span data-u="t">mm</span>)</span><span>Breite (<span data-u="t">mm</span>)</span><span>Länge (<span data-u="l">m</span>)</span><span>Stück</span><span></span></div>
+    <div id="rows"></div>
+    <button type="button" class="btn ghost" id="add">+ Zeile hinzufügen</button>
+  </section>
+
+  <section class="card" aria-labelledby="opt-h">
+    <div class="card-title"><h2 id="opt-h">Verschnitt und Preis</h2></div>
+    <div class="opts">
+      <label class="f"><span>Verschnitt (%)</span><input type="text" id="waste" inputmode="decimal" autocomplete="off" placeholder="0"></label>
+      <label class="f"><span>Preis (optional)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Preis je</span><select id="price-unit"><option value="m3">Kubikmeter (m³)</option><option value="cft">Kubikfuß (CFT)</option><option value="bf">Board Foot (BF)</option></select></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Holzvolumen</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-m3">–</b><span>Kubikmeter</span></div>
+      <div class="stat"><b id="r-cft">–</b><span>Kubikfuß</span></div>
+      <div class="stat"><b id="r-bf">–</b><span>Board Feet</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Gesamtkosten</span></div>
+    </div>
+    <table class="rtable"><thead><tr><th>Maß</th><th>Stück</th><th>m³</th><th>CFT</th><th>BF</th></tr></thead><tbody id="res-body"></tbody></table>
+    <p class="status" id="status"></p>
+    <p class="fine">Board Feet werden mit der Nenndicke gerechnet: Ein 1-Zoll-Brett zählt als 1 Zoll, auch wenn es gehobelt dünner ist. Fragen Sie, wie Ihr Händler misst.</p>
+    <noscript><p class="warn">Dieser Rechner braucht JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Berechnung teilen</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Sollen die Hölzer auch zugeschnitten werden?</h2><p>0X Cut, eine kostenlose App für Android</p></div>
+    </div>
+    <ul><li>Schnittlisten für Bretter, Latten und Profile aus Handelslängen</li><li>Zuschnittpläne für Sperrholz, MDF und Plattenware</li><li>Schnittbreite, Reste und Zuschnitt Schritt für Schritt</li><li>Funktioniert offline</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dwood_de">Bei Google Play laden</a>
+    <p class="fine">Kostenlos, ohne Konto, ohne Werbung. Schnittlisten aus Handelslängen und Zuschnittpläne für Platten, mit Sägeblattbreite, Schritt für Schritt.</p>
+  </section>
+
+  <article>
+<h2>So nutzen Sie den Holzvolumen-Rechner</h2>
+    <ol>
+      <li><b>Einheit wählen.</b> Millimeter und Meter (Dicke und Breite in mm, Länge in m) oder Zoll und Fuß. Für US-Viertelmaße gibt es eine Schnellauswahl: 4/4 = 1 Zoll, 5/4 = 1,25 Zoll, 6/4 = 1,5 Zoll, 8/4 = 2 Zoll, 12/4 = 3 Zoll, 16/4 = 4 Zoll.</li>
+      <li><b>Hölzer eintragen.</b> Eine Zeile pro Maß: Dicke, Breite, Länge und Stückzahl.</li>
+      <li><b>Verschnitt und Preis nach Wunsch.</b> Der Verschnitt schlägt einen Prozentsatz auf alle Summen auf. Der Preis kann je m³, je Kubikfuß oder je Board Foot angegeben werden; die Gesamtkosten werden berechnet.</li>
+    </ol>
+    <h2>Die Formeln, mit Beispiel</h2>
+    <p>m³ = Dicke (mm) ÷ 1000 × Breite (mm) ÷ 1000 × Länge (m) × Stück. Kubikfuß (CFT) = m³ × 35,3147. Board Feet = Kubikfuß × 12.</p>
+    <p>Beispiel: 20 Kanthölzer 60 × 120 mm × 4 m und 60 Dachlatten 30 × 50 mm × 4 m ergeben <b>0,936 m³</b>, also 33,05 CFT oder 396,65 Board Feet.</p>
+    <h2>Gängige Maße</h2>
+    <table>
+      <tr><th>Maß (nominal)</th><th>m³ je Stück</th><th>CFT je Stück</th><th>BF je Stück</th></tr>
+      <tr><td>24 × 48 mm × 4 m</td><td>0,0046</td><td>0,163</td><td>1,95</td></tr>
+      <tr><td>30 × 50 mm × 4 m</td><td>0,0060</td><td>0,212</td><td>2,54</td></tr>
+      <tr><td>40 × 60 mm × 4 m</td><td>0,0096</td><td>0,339</td><td>4,07</td></tr>
+      <tr><td>60 × 120 mm × 4 m</td><td>0,0288</td><td>1,017</td><td>12,20</td></tr>
+      <tr><td>60 × 140 mm × 4 m</td><td>0,0336</td><td>1,187</td><td>14,24</td></tr>
+      <tr><td>80 × 160 mm × 4 m</td><td>0,0512</td><td>1,808</td><td>21,70</td></tr>
+      <tr><td>100 × 100 mm × 4 m</td><td>0,0400</td><td>1,413</td><td>16,95</td></tr>
+    </table>
+    <h2>Fragen</h2>
+    <dl>
+      <dt>Was ist ein Board Foot?</dt><dd>Das Volumen eines Holzstücks von 1 Zoll Dicke, 12 Zoll Breite und 1 Fuß Länge (144 Kubikzoll). Ein Kubikmeter sind etwa 423,8 Board Feet, ein Board Foot etwa 0,00236 m³.</dd>
+      <dt>Nennmaß oder Istmaß?</dt><dd>Board Feet werden üblicherweise mit Nenndicke und Nennbreite (roh) gerechnet, so wie das Holz verkauft wird. Gehobeltes Holz ist etwas kleiner; geben Sie das Maß ein, das Ihr Händler berechnet. Für das tatsächliche Holzvolumen geben Sie das Istmaß ein.</dd>
+      <dt>Was ist CFT?</dt><dd>Kubikfuß (cubic feet), eine übliche Einheit im Holzhandel in Indien und bei vielen Schnittholzverkäufen. 1 CFT = 12 Board Feet = 0,0283 m³.</dd>
+      <dt>Ist das kostenlos?</dt><dd>Ja. Ohne Anmeldung, ohne Werbung, und Ihre Maße bleiben im Browser.</dd>
+      <dt>Zuschnitt nötig?</dt><dd>Für Hölzer aus Handelslängen: <a href="/de/stangen-zuschnitt/">Stangen-Zuschnitt</a>; für Platten: <a href="/de/zuschnittoptimierung/">Zuschnittoptimierung</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Keine Cookies, kein Tracking. Die Berechnung läuft in Ihrem Browser; Ihre Maße werden nirgendwohin gesendet.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"mode":"m","decimalComma":true,"quarters":[1,1.25,1.5,2,3,4],"example":{"rows":[{"t":60,"w":120,"l":4,"n":20},{"t":30,"w":50,"l":4,"n":60}],"waste":0,"price":"","priceUnit":"m3"},"strings":{"needRows":"Fügen Sie mindestens ein Holz hinzu: Dicke, Breite, Länge und Stückzahl.","formula":"Nettovolumen: {m3} m³ = {cft} CFT = {bf} BF.","formulaWaste":"Nettovolumen: {m3} m³ = {cft} CFT = {bf} BF. In den Summen oben sind {waste} % Verschnitt enthalten.","copied":"Link kopiert","thickness":"Dicke","width":"Breite","length":"Länge","qty":"Stück","remove":"Zeile entfernen","quick":"Viertelzoll-Maß"}}</script>
+<script src="/assets/calc/wood.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

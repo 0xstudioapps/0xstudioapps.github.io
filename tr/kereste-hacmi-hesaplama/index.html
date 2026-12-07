@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kereste Hacmi Hesaplama – Metreküp (m³), CFT ve Board Feet | 0X Studio</title>
+<meta name="description" content="Ücretsiz kereste hacmi hesaplama: kalınlık, en, boy ve adet girin (mm ve m ya da inç ve fit). Kerestenin metreküpünü (m³), CFT (feet küp) ve board feet değerini satır satır ve toplam olarak, fire ve fiyatla görün. Tarayıcıda çalışır.">
+<link rel="canonical" href="https://0xstudioapps.github.io/tr/kereste-hacmi-hesaplama/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/board-foot-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/board-foot-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/holzvolumen-rechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-pies-tablares/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-volume-bois/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/board-foot-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-volume-de-madeira/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-kubatury-pilomaterialov/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/kereste-hacmi-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/board-foot-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Kereste Hacmi Hesaplama (Metreküp, CFT, Board Feet)">
+<meta property="og:description" content="Ücretsiz kereste hacmi hesaplama: kalınlık, en, boy ve adet girin (mm ve m ya da inç ve fit). Kerestenin metreküpünü (m³), CFT (feet küp) ve board feet değerini satır satır ve toplam olarak, fire ve fiyatla görün. Tarayıcıda çalışır.">
+<meta property="og:url" content="https://0xstudioapps.github.io/tr/kereste-hacmi-hesaplama/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Kereste Hacmi Hesaplama (Metreküp, CFT, Board Feet)", "url": "https://0xstudioapps.github.io/tr/kereste-hacmi-hesaplama/", "description": "Ücretsiz kereste hacmi hesaplama: kalınlık, en, boy ve adet girin (mm ve m ya da inç ve fit). Kerestenin metreküpünü (m³), CFT (feet küp) ve board feet değerini satır satır ve toplam olarak, fire ve fiyatla görün. Tarayıcıda çalışır.", "inLanguage": "tr", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Dil"><a href="/en/board-foot-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/board-foot-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/holzvolumen-rechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-pies-tablares/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-volume-bois/" hreflang="fr" lang="fr">FR</a><a href="/hi/board-foot-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-volume-de-madeira/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-kubatury-pilomaterialov/" hreflang="ru" lang="ru">RU</a><a href="/tr/kereste-hacmi-hesaplama/" hreflang="tr" lang="tr" aria-current="page">TR</a></nav>
+  </header>
+
+  <h1>Kereste Hacmi Hesaplama (Metreküp, CFT, Board Feet)</h1>
+  <p class="lead">Kerestelerinizi kalınlık, en, boy ve adetle yazın. Toplam hacmi metreküp, CFT ve board feet olarak, fire payı ve toplam fiyatla görün. Ücretsiz, üyelik yok, ölçüleriniz cihazınızdan çıkmaz.</p>
+
+  <section class="card" aria-labelledby="rows-h">
+    <div class="card-title">
+      <h2 id="rows-h">Kerestelar</h2>
+      <div class="seg" id="units" role="group" aria-label="Birim"><button type="button" data-unit="m">mm · m</button><button type="button" data-unit="i">in · ft</button></div>
+    </div>
+    <div class="whead" aria-hidden="true"><span>Kalınlık (<span data-u="t">mm</span>)</span><span>En (<span data-u="t">mm</span>)</span><span>Boy (<span data-u="l">m</span>)</span><span>Adet</span><span></span></div>
+    <div id="rows"></div>
+    <button type="button" class="btn ghost" id="add">+ Satır ekle</button>
+  </section>
+
+  <section class="card" aria-labelledby="opt-h">
+    <div class="card-title"><h2 id="opt-h">Fire ve fiyat</h2></div>
+    <div class="opts">
+      <label class="f"><span>Fire (%)</span><input type="text" id="waste" inputmode="decimal" autocomplete="off" placeholder="0"></label>
+      <label class="f"><span>Fiyat (isteğe bağlı)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Fiyat birimi</span><select id="price-unit"><option value="m3">metreküp (m³) başına</option><option value="cft">feet küp (CFT) başına</option><option value="bf">board feet (BF) başına</option></select></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Kereste hacmi</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-m3">–</b><span>Metreküp</span></div>
+      <div class="stat"><b id="r-cft">–</b><span>Feet küp</span></div>
+      <div class="stat"><b id="r-bf">–</b><span>Board feet</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Toplam tutar</span></div>
+    </div>
+    <table class="rtable"><thead><tr><th>Ölçü</th><th>Adet</th><th>m³</th><th>CFT</th><th>BF</th></tr></thead><tbody id="res-body"></tbody></table>
+    <p class="status" id="status"></p>
+    <p class="fine">Board feet nominal (kaba) kalınlıkla sayılır: rendelenmiş olsa da 1 inç tahta 1 inç sayılır. Satıcınızın hangi ölçüyle hesapladığını sorun.</p>
+    <noscript><p class="warn">Bu hesaplayıcı JavaScript ister.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Bu hesabı paylaş</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Bu kerestelerin kesimini de mi planlayacaksınız?</h2><p>0X Cut, Android için ücretsiz uygulama</p></div>
+    </div>
+    <ul><li>Kereste ve profil için boydan kesim listesi</li><li>Sunta, MDF ve kontrplak için kesim planı</li><li>Testere payı, artıklar ve adım adım kesim</li><li>İnternetsiz çalışır</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dwood_tr">Google Play&#x27;den indir</a>
+    <p class="fine">Ücretsiz, hesap yok, reklam yok. Boydan kesim listesi ve sunta/MDF/kontrplak kesim planı, testere payıyla, adım adım.</p>
+  </section>
+
+  <article>
+<h2>Kereste hacmi nasıl hesaplanır?</h2>
+    <ol>
+      <li><b>Birimi seçin.</b> Milimetre ve metre (kalınlık ve en mm, boy m) ya da inç ve fit. ABD çeyrek ölçüleri için hızlı seçim var: 4/4 = 1 inç, 5/4 = 1,25 inç, 6/4 = 1,5 inç, 8/4 = 2 inç, 12/4 = 3 inç, 16/4 = 4 inç.</li>
+      <li><b>Kerestelerinizi yazın.</b> Her ölçü için bir satır: kalınlık, en, boy ve adet.</li>
+      <li><b>İsterseniz fire ve fiyat ekleyin.</b> Fire, tüm toplamlara yüzde olarak eklenir. Fiyatı m³, CFT ya da board feet başına girebilirsiniz; toplam tutar hesaplanır.</li>
+    </ol>
+    <h2>Formül ve örnek</h2>
+    <p>m³ = kalınlık (mm) ÷ 1000 × en (mm) ÷ 1000 × boy (m) × adet. Feet küp (CFT) = m³ × 35,3147. Board feet = CFT × 12.</p>
+    <p>Örnek: 5 × 10 cm (50 × 100 mm) kereste, 4 m boyunda, 20 adet ve 25 × 150 mm, 3 m boyunda 40 adet çıta toplam <b>0,850 m³</b> eder; bu 30,02 CFT ya da 360,21 board feet demektir.</p>
+    <h2>Yaygın ölçüler</h2>
+    <table>
+      <tr><th>Ölçü</th><th>Adet başı m³</th><th>Adet başı CFT</th><th>Adet başı BF</th></tr>
+      <tr><td>25 × 100 mm × 3 m</td><td>0,0075</td><td>0,265</td><td>3,18</td></tr>
+      <tr><td>25 × 150 mm × 3 m</td><td>0,0112</td><td>0,397</td><td>4,77</td></tr>
+      <tr><td>50 × 50 mm × 3 m</td><td>0,0075</td><td>0,265</td><td>3,18</td></tr>
+      <tr><td>50 × 100 mm × 4 m</td><td>0,0200</td><td>0,706</td><td>8,48</td></tr>
+      <tr><td>50 × 150 mm × 4 m</td><td>0,0300</td><td>1,059</td><td>12,71</td></tr>
+      <tr><td>50 × 200 mm × 4 m</td><td>0,0400</td><td>1,413</td><td>16,95</td></tr>
+      <tr><td>100 × 100 mm × 4 m</td><td>0,0400</td><td>1,413</td><td>16,95</td></tr>
+    </table>
+    <h2>Sorular</h2>
+    <dl>
+      <dt>Board feet nedir?</dt><dd>1 inç kalınlık, 12 inç en ve 1 fit boydaki tahta parçasının hacmi (144 inç küp). 1 m³ yaklaşık 423,8 board feet eder; 1 board feet yaklaşık 0,00236 m³.</dd>
+      <dt>Nominal mi gerçek ölçü mü?</dt><dd>Board feet, kereste satıldığı gibi nominal (kaba) kalınlık ve enle sayılır. Rendelenmiş bir kereste biraz daha incedir; satıcınızın faturaladığı ölçüyü yazın. Gerçek odun hacmini istiyorsanız gerçek ölçüyü girin.</dd>
+      <dt>CFT nedir?</dt><dd>Feet küp (cubic feet); özellikle Hindistan'da ve ithal kereste satışında kullanılan hacim birimi. 1 CFT = 12 board feet = 0,0283 m³.</dd>
+      <dt>Ücretsiz mi?</dt><dd>Evet. Üyelik ve reklam yok; ölçüleriniz tarayıcıda kalır.</dd>
+      <dt>Kesim de lazım mı?</dt><dd>Boydan kesim için <a href="/tr/profil-kesim-hesaplama/">profil kesim hesaplama</a>, sunta ve MDF levhalar için <a href="/tr/sunta-mdf-kesim-plani/">sunta MDF kesim planı</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Çerez yok, takip yok. Hesap tarayıcınızda yapılır; ölçüleriniz hiçbir yere gönderilmez.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"mode":"m","decimalComma":true,"quarters":[1,1.25,1.5,2,3,4],"example":{"rows":[{"t":50,"w":100,"l":4,"n":20},{"t":25,"w":150,"l":3,"n":40}],"waste":0,"price":"","priceUnit":"m3"},"strings":{"needRows":"En az bir kereste ekleyin: kalınlık, en, boy ve adet.","formula":"Net hacim: {m3} m³ = {cft} CFT = {bf} BF.","formulaWaste":"Net hacim: {m3} m³ = {cft} CFT = {bf} BF. Yukarıdaki toplamlara %{waste} fire eklendi.","copied":"Bağlantı kopyalandı","thickness":"Kalınlık","width":"En","length":"Boy","qty":"Adet","remove":"Satırı sil","quick":"Çeyrek ölçü"}}</script>
+<script src="/assets/calc/wood.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

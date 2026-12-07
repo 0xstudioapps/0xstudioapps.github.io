@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Калькулятор кубатуры пиломатериалов – м³ доски и бруса, CFT и board feet | 0X Studio</title>
+<meta name="description" content="Бесплатный калькулятор кубатуры пиломатериалов: введите толщину, ширину, длину и количество досок или брусьев в мм и метрах либо в дюймах и футах. Объём в кубометрах (м³), кубических футах (CFT) и board feet по строкам и всего, с запасом и стоимостью. Работает в браузере.">
+<link rel="canonical" href="https://0xstudioapps.github.io/ru/kalkulyator-kubatury-pilomaterialov/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/board-foot-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/board-foot-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/holzvolumen-rechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-pies-tablares/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-volume-bois/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/board-foot-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-volume-de-madeira/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-kubatury-pilomaterialov/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/kereste-hacmi-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/board-foot-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Калькулятор кубатуры пиломатериалов (м³, CFT, board feet)">
+<meta property="og:description" content="Бесплатный калькулятор кубатуры пиломатериалов: введите толщину, ширину, длину и количество досок или брусьев в мм и метрах либо в дюймах и футах. Объём в кубометрах (м³), кубических футах (CFT) и board feet по строкам и всего, с запасом и стоимостью. Работает в браузере.">
+<meta property="og:url" content="https://0xstudioapps.github.io/ru/kalkulyator-kubatury-pilomaterialov/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Калькулятор кубатуры пиломатериалов (м³, CFT, board feet)", "url": "https://0xstudioapps.github.io/ru/kalkulyator-kubatury-pilomaterialov/", "description": "Бесплатный калькулятор кубатуры пиломатериалов: введите толщину, ширину, длину и количество досок или брусьев в мм и метрах либо в дюймах и футах. Объём в кубометрах (м³), кубических футах (CFT) и board feet по строкам и всего, с запасом и стоимостью. Работает в браузере.", "inLanguage": "ru", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Язык"><a href="/en/board-foot-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/board-foot-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/holzvolumen-rechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-pies-tablares/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-volume-bois/" hreflang="fr" lang="fr">FR</a><a href="/hi/board-foot-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-volume-de-madeira/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-kubatury-pilomaterialov/" hreflang="ru" lang="ru" aria-current="page">RU</a><a href="/tr/kereste-hacmi-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Калькулятор кубатуры пиломатериалов (м³, CFT, board feet)</h1>
+  <p class="lead">Запишите доски и брус: толщина, ширина, длина и количество. Получите объём в кубометрах, кубических футах и board feet, с запасом на отходы и общей стоимостью. Бесплатно, без регистрации, размеры не покидают ваше устройство.</p>
+
+  <section class="card" aria-labelledby="rows-h">
+    <div class="card-title">
+      <h2 id="rows-h">Доски и брус</h2>
+      <div class="seg" id="units" role="group" aria-label="Единицы"><button type="button" data-unit="m">mm · m</button><button type="button" data-unit="i">in · ft</button></div>
+    </div>
+    <div class="whead" aria-hidden="true"><span>Толщина (<span data-u="t">mm</span>)</span><span>Ширина (<span data-u="t">mm</span>)</span><span>Длина (<span data-u="l">m</span>)</span><span>Штук</span><span></span></div>
+    <div id="rows"></div>
+    <button type="button" class="btn ghost" id="add">+ Добавить строку</button>
+  </section>
+
+  <section class="card" aria-labelledby="opt-h">
+    <div class="card-title"><h2 id="opt-h">Запас и цена</h2></div>
+    <div class="opts">
+      <label class="f"><span>Запас на отходы (%)</span><input type="text" id="waste" inputmode="decimal" autocomplete="off" placeholder="0"></label>
+      <label class="f"><span>Цена (необязательно)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Цена за</span><select id="price-unit"><option value="m3">кубометр (м³)</option><option value="cft">кубический фут (CFT)</option><option value="bf">board foot (BF)</option></select></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Объём пиломатериалов</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-m3">–</b><span>Кубометры</span></div>
+      <div class="stat"><b id="r-cft">–</b><span>Кубические футы</span></div>
+      <div class="stat"><b id="r-bf">–</b><span>Board feet</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Общая стоимость</span></div>
+    </div>
+    <table class="rtable"><thead><tr><th>Размер</th><th>Штук</th><th>m³</th><th>CFT</th><th>BF</th></tr></thead><tbody id="res-body"></tbody></table>
+    <p class="status" id="status"></p>
+    <p class="fine">Board feet считаются по номинальной толщине: доска 1 дюйм считается как 1 дюйм, даже если она острогана и стала тоньше. Уточните, как мерит ваш продавец.</p>
+    <noscript><p class="warn">Для этого калькулятора нужен JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Поделиться расчётом</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Нужно ещё и раскроить эти заготовки?</h2><p>0X Cut, бесплатное приложение для Android</p></div>
+    </div>
+    <ul><li>Раскрой досок, реек и профилей по стандартным длинам</li><li>Раскрой листов фанеры, ЛДСП и МДФ</li><li>Ширина пропила, остатки и пошаговый раскрой</li><li>Работает без интернета</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dwood_ru">Скачать в Google Play</a>
+    <p class="fine">Бесплатно, без аккаунта и рекламы. Раскрой по стандартным длинам и раскрой листов ЛДСП и фанеры с учётом пропила, шаг за шагом.</p>
+  </section>
+
+  <article>
+<h2>Как пользоваться калькулятором кубатуры</h2>
+    <ol>
+      <li><b>Выберите единицы.</b> Миллиметры и метры (толщина и ширина в мм, длина в м) или дюймы и футы. Для американских размеров в четвертях есть быстрый выбор: 4/4 = 1 дюйм, 5/4 = 1,25 дюйма, 6/4 = 1,5 дюйма, 8/4 = 2 дюйма, 12/4 = 3 дюйма, 16/4 = 4 дюйма.</li>
+      <li><b>Запишите позиции.</b> Одна строка на размер: толщина, ширина, длина и количество штук.</li>
+      <li><b>При желании добавьте запас и цену.</b> Запас прибавляет процент ко всем итогам. Цену можно указать за м³, за кубический фут или за board foot, и будет посчитана общая стоимость.</li>
+    </ol>
+    <h2>Формулы и пример</h2>
+    <p>м³ = толщина (мм) ÷ 1000 × ширина (мм) ÷ 1000 × длина (м) × штук. Кубические футы (CFT) = м³ × 35,3147. Board feet = CFT × 12.</p>
+    <p>Пример: 20 досок 50 × 150 мм длиной 6 м и 40 реек 25 × 100 мм длиной 3 м дают <b>1,200 м³</b>, то есть 42,38 CFT или 508,53 board feet.</p>
+    <h2>Частые размеры</h2>
+    <table>
+      <tr><th>Размер (номинальный)</th><th>м³ на штуку</th><th>CFT на штуку</th><th>BF на штуку</th></tr>
+      <tr><td>25 × 100 mm × 3 m</td><td>0,0075</td><td>0,265</td><td>3,18</td></tr>
+      <tr><td>25 × 150 mm × 6 m</td><td>0,0225</td><td>0,795</td><td>9,53</td></tr>
+      <tr><td>50 × 50 mm × 3 m</td><td>0,0075</td><td>0,265</td><td>3,18</td></tr>
+      <tr><td>50 × 100 mm × 6 m</td><td>0,0300</td><td>1,059</td><td>12,71</td></tr>
+      <tr><td>50 × 150 mm × 6 m</td><td>0,0450</td><td>1,589</td><td>19,07</td></tr>
+      <tr><td>50 × 200 mm × 6 m</td><td>0,0600</td><td>2,119</td><td>25,43</td></tr>
+      <tr><td>100 × 100 mm × 6 m</td><td>0,0600</td><td>2,119</td><td>25,43</td></tr>
+    </table>
+    <h2>Вопросы</h2>
+    <dl>
+      <dt>Что такое board foot?</dt><dd>Объём куска древесины толщиной 1 дюйм, шириной 12 дюймов и длиной 1 фут (144 кубических дюйма). В кубометре около 423,8 board feet, а один board foot равен примерно 0,00236 м³.</dd>
+      <dt>Номинальный или фактический размер?</dt><dd>Board feet обычно считают по номинальной (черновой) толщине и ширине, как продаётся пиломатериал. Строганая доска немного меньше; вводите размер, по которому выставляет счёт продавец. Для реального объёма древесины введите фактический размер.</dd>
+      <dt>Что такое CFT?</dt><dd>Кубические футы (cubic feet): привычная единица в торговле древесиной в Индии и во многих продажах пиломатериалов. 1 CFT = 12 board feet = 0,0283 м³.</dd>
+      <dt>Это бесплатно?</dt><dd>Да. Без регистрации и рекламы, размеры остаются в браузере.</dd>
+      <dt>Нужен раскрой?</dt><dd>Для досок из стандартных длин: <a href="/ru/lineyny-raskroy/">линейный раскрой</a>; для листов ЛДСП, МДФ и фанеры: <a href="/ru/raskroy-ldsp/">раскрой ЛДСП</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Без cookie и слежки. Расчёт идёт в вашем браузере; размеры никуда не отправляются.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"mode":"m","decimalComma":true,"quarters":[1,1.25,1.5,2,3,4],"example":{"rows":[{"t":50,"w":150,"l":6,"n":20},{"t":25,"w":100,"l":3,"n":40}],"waste":0,"price":"","priceUnit":"m3"},"strings":{"needRows":"Добавьте хотя бы одну позицию: толщина, ширина, длина и количество.","formula":"Чистый объём: {m3} м³ = {cft} CFT = {bf} BF.","formulaWaste":"Чистый объём: {m3} м³ = {cft} CFT = {bf} BF. В итогах выше добавлено {waste}% запаса.","copied":"Ссылка скопирована","thickness":"Толщина","width":"Ширина","length":"Длина","qty":"Штук","remove":"Удалить строку","quick":"Размер в четвертях"}}</script>
+<script src="/assets/calc/wood.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

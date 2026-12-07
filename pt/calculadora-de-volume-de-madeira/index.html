@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="pt" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de Volume de Madeira – m³, Pés Cúbicos (CFT) e Board Feet | 0X Studio</title>
+<meta name="description" content="Calculadora grátis de volume de madeira: informe espessura, largura, comprimento e quantidade em milímetros e metros ou em polegadas e pés. Volume em metros cúbicos (m³), pés cúbicos (CFT) e board feet, por linha e no total, com perda e custo. Funciona no navegador.">
+<link rel="canonical" href="https://0xstudioapps.github.io/pt/calculadora-de-volume-de-madeira/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/board-foot-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/board-foot-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/holzvolumen-rechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-pies-tablares/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-volume-bois/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/board-foot-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-volume-de-madeira/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-kubatury-pilomaterialov/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/kereste-hacmi-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/board-foot-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Calculadora de Volume de Madeira (m³, CFT, Board Feet)">
+<meta property="og:description" content="Calculadora grátis de volume de madeira: informe espessura, largura, comprimento e quantidade em milímetros e metros ou em polegadas e pés. Volume em metros cúbicos (m³), pés cúbicos (CFT) e board feet, por linha e no total, com perda e custo. Funciona no navegador.">
+<meta property="og:url" content="https://0xstudioapps.github.io/pt/calculadora-de-volume-de-madeira/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de Volume de Madeira (m³, CFT, Board Feet)", "url": "https://0xstudioapps.github.io/pt/calculadora-de-volume-de-madeira/", "description": "Calculadora grátis de volume de madeira: informe espessura, largura, comprimento e quantidade em milímetros e metros ou em polegadas e pés. Volume em metros cúbicos (m³), pés cúbicos (CFT) e board feet, por linha e no total, com perda e custo. Funciona no navegador.", "inLanguage": "pt", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Idioma"><a href="/en/board-foot-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/board-foot-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/holzvolumen-rechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-pies-tablares/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-volume-bois/" hreflang="fr" lang="fr">FR</a><a href="/hi/board-foot-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-volume-de-madeira/" hreflang="pt" lang="pt" aria-current="page">PT</a><a href="/ru/kalkulyator-kubatury-pilomaterialov/" hreflang="ru" lang="ru">RU</a><a href="/tr/kereste-hacmi-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Calculadora de Volume de Madeira (m³, CFT, Board Feet)</h1>
+  <p class="lead">Liste suas peças de madeira por espessura, largura, comprimento e quantidade. Veja o volume em metros cúbicos, pés cúbicos e board feet, com a perda e o custo total. Grátis, sem cadastro, e suas medidas não saem do seu aparelho.</p>
+
+  <section class="card" aria-labelledby="rows-h">
+    <div class="card-title">
+      <h2 id="rows-h">Peças de madeira</h2>
+      <div class="seg" id="units" role="group" aria-label="Unidade"><button type="button" data-unit="m">mm · m</button><button type="button" data-unit="i">in · ft</button></div>
+    </div>
+    <div class="whead" aria-hidden="true"><span>Espessura (<span data-u="t">mm</span>)</span><span>Largura (<span data-u="t">mm</span>)</span><span>Comprimento (<span data-u="l">m</span>)</span><span>Peças</span><span></span></div>
+    <div id="rows"></div>
+    <button type="button" class="btn ghost" id="add">+ Adicionar linha</button>
+  </section>
+
+  <section class="card" aria-labelledby="opt-h">
+    <div class="card-title"><h2 id="opt-h">Perda e preço</h2></div>
+    <div class="opts">
+      <label class="f"><span>Perda (%)</span><input type="text" id="waste" inputmode="decimal" autocomplete="off" placeholder="0"></label>
+      <label class="f"><span>Preço (opcional)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Preço por</span><select id="price-unit"><option value="m3">metro cúbico (m³)</option><option value="cft">pé cúbico (CFT)</option><option value="bf">board foot (BF)</option></select></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Volume de madeira</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-m3">–</b><span>Metros cúbicos</span></div>
+      <div class="stat"><b id="r-cft">–</b><span>Pés cúbicos</span></div>
+      <div class="stat"><b id="r-bf">–</b><span>Board feet</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Custo total</span></div>
+    </div>
+    <table class="rtable"><thead><tr><th>Medida</th><th>Peças</th><th>m³</th><th>CFT</th><th>BF</th></tr></thead><tbody id="res-body"></tbody></table>
+    <p class="status" id="status"></p>
+    <p class="fine">Board feet usam a espessura nominal: uma tábua de 1 polegada conta como 1 polegada, mesmo aplainada e mais fina. Confira como seu fornecedor mede.</p>
+    <noscript><p class="warn">Esta calculadora precisa de JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Compartilhar este cálculo</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Vai cortar essas peças também?</h2><p>0X Cut, um app grátis para Android</p></div>
+    </div>
+    <ul><li>Listas de corte de tábuas, caibros e perfis a partir de comprimentos de estoque</li><li>Planos de corte para compensado, MDF e chapas</li><li>Espessura da serra, sobras e corte passo a passo</li><li>Funciona sem internet</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dwood_pt">Baixar no Google Play</a>
+    <p class="fine">Grátis, sem conta, sem anúncios. Listas de corte a partir de comprimentos de estoque e planos de corte de compensado, com espessura da serra, passo a passo.</p>
+  </section>
+
+  <article>
+<h2>Como usar a calculadora de volume de madeira</h2>
+    <ol>
+      <li><b>Escolha as unidades.</b> Milímetros e metros (espessura e largura em mm, comprimento em m) ou polegadas e pés. Para as medidas em quartos dos EUA há uma seleção rápida: 4/4 = 1 pol, 5/4 = 1,25 pol, 6/4 = 1,5 pol, 8/4 = 2 pol, 12/4 = 3 pol, 16/4 = 4 pol.</li>
+      <li><b>Liste as peças.</b> Uma linha por medida: espessura, largura, comprimento e quantidade.</li>
+      <li><b>Se quiser, some perda e preço.</b> A perda acrescenta uma porcentagem a todos os totais. O preço pode ser por m³, por pé cúbico ou por board foot, e o custo total é calculado.</li>
+    </ol>
+    <h2>As fórmulas, com um exemplo</h2>
+    <p>m³ = espessura (mm) ÷ 1000 × largura (mm) ÷ 1000 × comprimento (m) × peças. Pés cúbicos (CFT) = m³ × 35,3147. Board feet = pés cúbicos × 12.</p>
+    <p>Exemplo: 20 peças de 50 × 100 mm × 3 m e 12 tábuas de 25 × 300 mm × 3 m somam <b>0,570 m³</b>, ou seja, 20,13 CFT ou 241,55 board feet.</p>
+    <h2>Medidas comuns</h2>
+    <table>
+      <tr><th>Medida (nominal)</th><th>m³ por peça</th><th>CFT por peça</th><th>BF por peça</th></tr>
+      <tr><td>25 × 100 mm × 3 m</td><td>0,0075</td><td>0,265</td><td>3,18</td></tr>
+      <tr><td>25 × 300 mm × 3 m</td><td>0,0225</td><td>0,795</td><td>9,53</td></tr>
+      <tr><td>50 × 50 mm × 3 m</td><td>0,0075</td><td>0,265</td><td>3,18</td></tr>
+      <tr><td>50 × 100 mm × 3 m</td><td>0,0150</td><td>0,530</td><td>6,36</td></tr>
+      <tr><td>50 × 150 mm × 3 m</td><td>0,0225</td><td>0,795</td><td>9,53</td></tr>
+      <tr><td>60 × 120 mm × 3 m</td><td>0,0216</td><td>0,763</td><td>9,15</td></tr>
+      <tr><td>100 × 100 mm × 3 m</td><td>0,0300</td><td>1,059</td><td>12,71</td></tr>
+    </table>
+    <h2>Perguntas</h2>
+    <dl>
+      <dt>O que é um board foot?</dt><dd>O volume de uma peça de madeira com 1 polegada de espessura, 12 polegadas de largura e 1 pé de comprimento (144 polegadas cúbicas). Um metro cúbico tem cerca de 423,8 board feet, e um board foot são cerca de 0,00236 m³.</dd>
+      <dt>Medida nominal ou real?</dt><dd>Board feet normalmente usam a espessura e a largura nominais (bruta), como a madeira é vendida. Uma peça aplainada mede um pouco menos; use a medida que seu fornecedor fatura. Para o volume real de madeira, digite a medida real.</dd>
+      <dt>O que é CFT?</dt><dd>Pés cúbicos (cubic feet), unidade comum na venda de madeira na Índia e em muitas vendas de madeira serrada. 1 CFT = 12 board feet = 0,0283 m³.</dd>
+      <dt>É grátis?</dt><dd>Sim. Sem cadastro, sem anúncios, e suas medidas ficam no navegador.</dd>
+      <dt>Precisa cortar a madeira?</dt><dd>Use o <a href="/pt/corte-linear/">corte linear</a> para tábuas a partir de comprimentos de estoque ou o <a href="/pt/plano-de-corte/">plano de corte</a> para chapas.</dd>
+    </dl>
+  </article>
+
+  <footer>Sem cookies, sem rastreamento. O cálculo roda no seu navegador; suas medidas não são enviadas a lugar nenhum.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"mode":"m","decimalComma":true,"quarters":[1,1.25,1.5,2,3,4],"example":{"rows":[{"t":50,"w":100,"l":3,"n":20},{"t":25,"w":300,"l":3,"n":12}],"waste":0,"price":"","priceUnit":"m3"},"strings":{"needRows":"Adicione pelo menos uma peça: espessura, largura, comprimento e quantidade.","formula":"Volume líquido: {m3} m³ = {cft} CFT = {bf} BF.","formulaWaste":"Volume líquido: {m3} m³ = {cft} CFT = {bf} BF. Os totais acima incluem {waste}% de perda.","copied":"Link copiado","thickness":"Espessura","width":"Largura","length":"Comprimento","qty":"Peças","remove":"Remover linha","quick":"Medida em quartos"}}</script>
+<script src="/assets/calc/wood.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

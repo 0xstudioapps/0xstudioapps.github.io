@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calcul du Volume de Bois – m³, Pieds Cubes (CFT) et Pieds-planche (Board Feet) | 0X Studio</title>
+<meta name="description" content="Calcul gratuit du volume de bois : saisissez épaisseur, largeur, longueur et nombre de pièces en millimètres et mètres ou en pouces et pieds. Volume en mètres cubes (m³), pieds cubes (CFT) et pieds-planche (board feet), par ligne et au total, avec chutes et coût. Fonctionne dans votre navigateur.">
+<link rel="canonical" href="https://0xstudioapps.github.io/fr/calcul-volume-bois/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/board-foot-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/board-foot-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/holzvolumen-rechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-pies-tablares/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-volume-bois/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/board-foot-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-volume-de-madeira/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-kubatury-pilomaterialov/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/kereste-hacmi-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/board-foot-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Calcul du Volume de Bois (m³, CFT, Board Feet)">
+<meta property="og:description" content="Calcul gratuit du volume de bois : saisissez épaisseur, largeur, longueur et nombre de pièces en millimètres et mètres ou en pouces et pieds. Volume en mètres cubes (m³), pieds cubes (CFT) et pieds-planche (board feet), par ligne et au total, avec chutes et coût. Fonctionne dans votre navigateur.">
+<meta property="og:url" content="https://0xstudioapps.github.io/fr/calcul-volume-bois/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calcul du Volume de Bois (m³, CFT, Board Feet)", "url": "https://0xstudioapps.github.io/fr/calcul-volume-bois/", "description": "Calcul gratuit du volume de bois : saisissez épaisseur, largeur, longueur et nombre de pièces en millimètres et mètres ou en pouces et pieds. Volume en mètres cubes (m³), pieds cubes (CFT) et pieds-planche (board feet), par ligne et au total, avec chutes et coût. Fonctionne dans votre navigateur.", "inLanguage": "fr", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Langue"><a href="/en/board-foot-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/board-foot-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/holzvolumen-rechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-pies-tablares/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-volume-bois/" hreflang="fr" lang="fr" aria-current="page">FR</a><a href="/hi/board-foot-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-volume-de-madeira/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-kubatury-pilomaterialov/" hreflang="ru" lang="ru">RU</a><a href="/tr/kereste-hacmi-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Calcul du Volume de Bois (m³, CFT, Board Feet)</h1>
+  <p class="lead">Listez vos planches et chevrons par épaisseur, largeur, longueur et nombre. Obtenez le volume en mètres cubes, pieds cubes et pieds-planche, avec les chutes et le coût total. Gratuit, sans inscription, et vos mesures ne quittent pas votre appareil.</p>
+
+  <section class="card" aria-labelledby="rows-h">
+    <div class="card-title">
+      <h2 id="rows-h">Pièces de bois</h2>
+      <div class="seg" id="units" role="group" aria-label="Unité"><button type="button" data-unit="m">mm · m</button><button type="button" data-unit="i">in · ft</button></div>
+    </div>
+    <div class="whead" aria-hidden="true"><span>Épaisseur (<span data-u="t">mm</span>)</span><span>Largeur (<span data-u="t">mm</span>)</span><span>Longueur (<span data-u="l">m</span>)</span><span>Pièces</span><span></span></div>
+    <div id="rows"></div>
+    <button type="button" class="btn ghost" id="add">+ Ajouter une ligne</button>
+  </section>
+
+  <section class="card" aria-labelledby="opt-h">
+    <div class="card-title"><h2 id="opt-h">Chutes et prix</h2></div>
+    <div class="opts">
+      <label class="f"><span>Chutes (%)</span><input type="text" id="waste" inputmode="decimal" autocomplete="off" placeholder="0"></label>
+      <label class="f"><span>Prix (facultatif)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Prix par</span><select id="price-unit"><option value="m3">mètre cube (m³)</option><option value="cft">pied cube (CFT)</option><option value="bf">pied-planche (BF)</option></select></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Volume de bois</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-m3">–</b><span>Mètres cubes</span></div>
+      <div class="stat"><b id="r-cft">–</b><span>Pieds cubes</span></div>
+      <div class="stat"><b id="r-bf">–</b><span>Pieds-planche</span></div>
+      <div class="stat"><b id="r-cost">–</b><span>Coût total</span></div>
+    </div>
+    <table class="rtable"><thead><tr><th>Dimension</th><th>Pièces</th><th>m³</th><th>CFT</th><th>BF</th></tr></thead><tbody id="res-body"></tbody></table>
+    <p class="status" id="status"></p>
+    <p class="fine">Les pieds-planche se comptent sur l’épaisseur nominale : une planche de 1 pouce compte pour 1 pouce, même rabotée et plus mince. Vérifiez comment mesure votre fournisseur.</p>
+    <noscript><p class="warn">Ce calculateur a besoin de JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Partager ce calcul</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Vous devez aussi découper ces pièces ?</h2><p>0X Cut, une appli gratuite pour Android</p></div>
+    </div>
+    <ul><li>Listes de coupe pour planches, chevrons et profilés à partir de longueurs du commerce</li><li>Plans de découpe pour contreplaqué, MDF et panneaux</li><li>Trait de scie, chutes et coupe pas à pas</li><li>Fonctionne hors ligne</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dwood_fr">Télécharger sur Google Play</a>
+    <p class="fine">Gratuit, sans compte, sans publicité. Listes de coupe à partir de longueurs du commerce et plans de découpe de panneaux, avec trait de scie, pas à pas.</p>
+  </section>
+
+  <article>
+<h2>Comment utiliser le calcul du volume de bois</h2>
+    <ol>
+      <li><b>Choisissez les unités.</b> Millimètres et mètres (épaisseur et largeur en mm, longueur en m) ou pouces et pieds. Pour les tailles américaines en quarts, une sélection rapide : 4/4 = 1 po, 5/4 = 1,25 po, 6/4 = 1,5 po, 8/4 = 2 po, 12/4 = 3 po, 16/4 = 4 po.</li>
+      <li><b>Listez les pièces.</b> Une ligne par dimension : épaisseur, largeur, longueur et nombre de pièces.</li>
+      <li><b>Ajoutez chutes et prix si vous voulez.</b> Les chutes ajoutent un pourcentage à tous les totaux. Le prix peut être au m³, au pied cube ou au pied-planche, et le coût total suit.</li>
+    </ol>
+    <h2>Les formules, avec un exemple</h2>
+    <p>m³ = épaisseur (mm) ÷ 1000 × largeur (mm) ÷ 1000 × longueur (m) × pièces. Pieds cubes (CFT) = m³ × 35,3147. Pieds-planche = pieds cubes × 12.</p>
+    <p>Exemple : 20 chevrons de 63 × 75 mm × 3 m et 30 planches de 22 × 150 mm × 4 m font <b>0,679 m³</b>, soit 24,00 CFT ou 287,96 pieds-planche.</p>
+    <h2>Dimensions courantes</h2>
+    <table>
+      <tr><th>Dimension (nominale)</th><th>m³ pièce</th><th>CFT pièce</th><th>BF pièce</th></tr>
+      <tr><td>22 × 100 mm × 4 m</td><td>0,0088</td><td>0,311</td><td>3,73</td></tr>
+      <tr><td>22 × 150 mm × 4 m</td><td>0,0132</td><td>0,466</td><td>5,59</td></tr>
+      <tr><td>38 × 63 mm × 3 m</td><td>0,0072</td><td>0,254</td><td>3,04</td></tr>
+      <tr><td>63 × 75 mm × 3 m</td><td>0,0142</td><td>0,501</td><td>6,01</td></tr>
+      <tr><td>75 × 100 mm × 3 m</td><td>0,0225</td><td>0,795</td><td>9,53</td></tr>
+      <tr><td>75 × 200 mm × 4 m</td><td>0,0600</td><td>2,119</td><td>25,43</td></tr>
+      <tr><td>100 × 100 mm × 4 m</td><td>0,0400</td><td>1,413</td><td>16,95</td></tr>
+    </table>
+    <h2>Questions</h2>
+    <dl>
+      <dt>Qu’est-ce qu’un pied-planche ?</dt><dd>Le volume d’une pièce de bois de 1 pouce d’épaisseur, 12 pouces de large et 1 pied de long (144 pouces cubes). Un mètre cube fait environ 423,8 pieds-planche, et un pied-planche environ 0,00236 m³.</dd>
+      <dt>Dimension nominale ou réelle ?</dt><dd>Les pieds-planche se comptent normalement sur l’épaisseur et la largeur nominales (brutes), comme le bois est vendu. Une pièce rabotée mesure un peu moins ; saisissez la dimension que facture votre fournisseur. Pour le volume réel de bois, saisissez la dimension réelle.</dd>
+      <dt>Que veut dire CFT ?</dt><dd>Pieds cubes (cubic feet), unité courante dans le commerce du bois en Inde et dans de nombreuses ventes de bois scié. 1 CFT = 12 pieds-planche = 0,0283 m³.</dd>
+      <dt>C’est gratuit ?</dt><dd>Oui. Sans inscription, sans publicité, et vos mesures restent dans votre navigateur.</dd>
+      <dt>Besoin de découper ?</dt><dd>Pour des planches à partir de longueurs du commerce : <a href="/fr/optimisation-coupe-barres/">optimisation de coupe de barres</a> ; pour des panneaux : <a href="/fr/optimisation-decoupe-panneaux/">optimisation de découpe de panneaux</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Pas de cookies, pas de suivi. Le calcul se fait dans votre navigateur ; vos mesures ne sont envoyées nulle part.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"mode":"m","decimalComma":true,"quarters":[1,1.25,1.5,2,3,4],"example":{"rows":[{"t":63,"w":75,"l":3,"n":20},{"t":22,"w":150,"l":4,"n":30}],"waste":0,"price":"","priceUnit":"m3"},"strings":{"needRows":"Ajoutez au moins une pièce : épaisseur, largeur, longueur et nombre.","formula":"Volume net : {m3} m³ = {cft} CFT = {bf} BF.","formulaWaste":"Volume net : {m3} m³ = {cft} CFT = {bf} BF. Les totaux ci-dessus incluent {waste} % de chutes.","copied":"Lien copié","thickness":"Épaisseur","width":"Largeur","length":"Longueur","qty":"Pièces","remove":"Supprimer la ligne","quick":"Taille en quarts"}}</script>
+<script src="/assets/calc/wood.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>
