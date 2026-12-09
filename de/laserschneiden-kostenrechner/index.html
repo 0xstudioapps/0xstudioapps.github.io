@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laserschneiden Kostenrechner – Schnittlänge, Zeit und Preis pro Teil aus DXF | 0X Studio</title>
+<meta name="description" content="Kostenloser Laserschneid-Preisrechner: DXF hochladen oder Schnellform wählen, Metall und Dicke angeben und Schnittlänge, Einstiche, Maschinenzeit, Gewicht, Materialkosten und Preis pro Teil erhalten. Läuft im Browser; Ihre Datei wird nicht hochgeladen.">
+<link rel="canonical" href="https://0xstudioapps.github.io/de/laserschneiden-kostenrechner/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/laser-cutting-cost-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/laser-cutting-cost-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/laserschneiden-kostenrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-costo-de-corte-laser/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-cout-decoupe-laser/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/laser-cutting-cost-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-custo-de-corte-a-laser/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-stoimosti-lazernoy-rezki/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/lazer-kesim-maliyet-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/laser-cutting-cost-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Laserschneiden Kostenrechner">
+<meta property="og:description" content="Kostenloser Laserschneid-Preisrechner: DXF hochladen oder Schnellform wählen, Metall und Dicke angeben und Schnittlänge, Einstiche, Maschinenzeit, Gewicht, Materialkosten und Preis pro Teil erhalten. Läuft im Browser; Ihre Datei wird nicht hochgeladen.">
+<meta property="og:url" content="https://0xstudioapps.github.io/de/laserschneiden-kostenrechner/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Laserschneiden Kostenrechner", "url": "https://0xstudioapps.github.io/de/laserschneiden-kostenrechner/", "description": "Kostenloser Laserschneid-Preisrechner: DXF hochladen oder Schnellform wählen, Metall und Dicke angeben und Schnittlänge, Einstiche, Maschinenzeit, Gewicht, Materialkosten und Preis pro Teil erhalten. Läuft im Browser; Ihre Datei wird nicht hochgeladen.", "inLanguage": "de", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Sprache"><a href="/en/laser-cutting-cost-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/laser-cutting-cost-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/laserschneiden-kostenrechner/" hreflang="de" lang="de" aria-current="page">DE</a><a href="/es/calculadora-de-costo-de-corte-laser/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-cout-decoupe-laser/" hreflang="fr" lang="fr">FR</a><a href="/hi/laser-cutting-cost-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-custo-de-corte-a-laser/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-stoimosti-lazernoy-rezki/" hreflang="ru" lang="ru">RU</a><a href="/tr/lazer-kesim-maliyet-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Laserschneiden Kostenrechner</h1>
+  <p class="lead">Laden Sie eine DXF-Zeichnung oder wählen Sie eine Schnellform; geben Sie Metall, Dicke, Schnittgeschwindigkeit und Ihren Maschinensatz an. Sie erhalten Schnittlänge, Einstiche, Maschinenzeit, Gewicht sowie die Kosten für den Auftrag und für jedes Teil. Kostenlos, ohne Anmeldung, und die Datei verlässt Ihr Gerät nicht.</p>
+
+  <section class="card" aria-labelledby="part-h">
+    <div class="card-title">
+      <h2 id="part-h">Das Teil</h2>
+      <div class="seg" id="src" role="group" aria-label="Das Teil"><button type="button" data-src="shape">Schnellform</button><button type="button" data-src="dxf">DXF</button></div>
+    </div>
+    <div id="panel-shape">
+      <label class="f"><span>Form</span><select id="shape"><option value="plate">Platte (Eckenradius, 4 Eckbohrungen)</option><option value="disc">Scheibe oder Ring</option><option value="flange">Flansch (Lochkreis)</option></select></label>
+      <div class="opts" data-shape="plate">
+        <label class="f"><span>Breite (mm)</span><input type="text" id="pw" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Höhe (mm)</span><input type="text" id="ph" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Eckenradius (mm)</span><input type="text" id="pr" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Eckbohrung Ø (0 = keine) (mm)</span><input type="text" id="phd" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Bohrungsmitte vom Rand (mm)</span><input type="text" id="pin" inputmode="decimal" autocomplete="off"></label>
+      </div>
+      <div class="opts" data-shape="disc" hidden>
+        <label class="f"><span>Außen-Ø (mm)</span><input type="text" id="do" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Innen-Ø (0 = volle Scheibe) (mm)</span><input type="text" id="di" inputmode="decimal" autocomplete="off"></label>
+      </div>
+      <div class="opts" data-shape="flange" hidden>
+        <label class="f"><span>Außen-Ø (mm)</span><input type="text" id="fo" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Innen-Ø (0 = volle Scheibe) (mm)</span><input type="text" id="fi" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Lochkreis-Ø (mm)</span><input type="text" id="fb" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Anzahl Bohrungen</span><input type="text" id="fn" inputmode="numeric" autocomplete="off"></label>
+        <label class="f"><span>Bohrungs-Ø (mm)</span><input type="text" id="fh" inputmode="decimal" autocomplete="off"></label>
+      </div>
+    </div>
+    <div id="panel-dxf" hidden>
+      <label class="f"><span>DXF-Datei</span><input type="file" id="file" accept=".dxf,.DXF"></label>
+      <p class="fine"><b id="fname"></b></p>
+      <p class="fine">Die Zeichnung wird in Ihrem Browser gelesen, mit demselben DXF-Leser wie in der App 0X Cut. Es wird nichts an einen Server hochgeladen.</p>
+      <div id="layers" hidden></div>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="mat-h">
+    <div class="card-title"><h2 id="mat-h">Werkstoff und Dicke</h2></div>
+    <div class="opts">
+      <label class="f"><span>Werkstoff</span><select id="mat"></select></label>
+      <label class="f"><span>Dicke (mm)</span><input type="text" id="thk" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="mach-h">
+    <div class="card-title"><h2 id="mach-h">Schnittgeschwindigkeit und Einstechen</h2></div>
+    <p class="fine">Das sind Beispielwerte, keine Angaben zu Ihrer Maschine: Die Geschwindigkeit hängt von Laserleistung, Gas, Metall und Dicke ab. Tragen Sie Ihre eigenen ein.</p>
+    <div class="opts">
+      <label class="f"><span>Schnittgeschwindigkeit (mm/min)</span><input type="text" id="speed" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Einstechzeit pro Loch (s)</span><input type="text" id="pierce" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="price-h">
+    <div class="card-title"><h2 id="price-h">Preise und Menge</h2></div>
+    <div class="opts">
+      <label class="f"><span>Maschinensatz pro Stunde</span><input type="text" id="rate" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Materialpreis pro kg</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Mindestauftragswert</span><input type="text" id="minc" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Menge (Kopien dieser Zeichnung)</span><input type="text" id="qty" inputmode="numeric" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Ergebnis</h2></div>
+    <figure class="bend-fig laser-fig" id="preview"></figure>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-len">–</b><span>Schnittlänge</span></div>
+      <div class="stat"><b id="r-pierce">–</b><span>Einstiche</span></div>
+      <div class="stat"><b id="r-parts">–</b><span>Teile in der Zeichnung</span></div>
+      <div class="stat"><b id="r-size">–</b><span>Größe</span></div>
+      <div class="stat"><b id="r-area">–</b><span>Nettofläche</span></div>
+      <div class="stat"><b id="r-time">–</b><span>Maschinenzeit</span></div>
+      <div class="stat"><b id="r-weight">–</b><span>Teilegewicht (netto)</span></div>
+      <div class="stat"><b id="r-cut">–</b><span>Schneidkosten</span></div>
+      <div class="stat"><b id="r-mat">–</b><span>Materialkosten (Außenrechteck)</span></div>
+      <div class="stat"><b id="r-total">–</b><span>Gesamt</span></div>
+      <div class="stat"><b id="r-each">–</b><span>Pro Teil</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <p class="fine">Das ist eine Schätzung für das Angebot, kein Maschinenprogramm: Die reale Zeit hängt auch von Beschleunigung in Ecken, Anschnitten, Erwärmung bei dicken Blechen und der Verschachtelung ab. Beträge sind in der Währung, in der Sie die Preise eingegeben haben.</p>
+    <noscript><p class="warn">Dieser Rechner braucht JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Diese Berechnung teilen</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Das geht auch am Handy mit 0X Cut</h2><p>0X Cut, eine kostenlose App für Android</p></div>
+    </div>
+    <ul><li>Angebote für jeden Kunden speichern</li><li>Einseitiges PDF-Angebot mit Ihrem Logo</li><li>Maschinenprofile: Geschwindigkeit, Einstechzeit und Satz</li><li>Funktioniert offline in der Werkstatt</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dlaser_cost_de">Bei Google Play laden</a>
+    <p class="fine">Kostenlos, ohne Konto und ohne Werbung. Pro optional: Reststück-Lager, Angebote mit Ihrem Logo, QR-Etiketten und Korpusmodul.</p>
+  </section>
+
+  <article>
+<h2>So nutzen Sie den Laserschneiden-Kostenrechner</h2>
+    <ol>
+      <li><b>Geben Sie das Teil an.</b> Laden Sie ein DXF hoch oder wählen Sie eine Schnellform: eine Platte mit gerundeten Ecken und vier Bohrungen, eine Scheibe oder einen Ring, oder einen Flansch mit Lochkreis. Die Seite zeichnet und vermisst das Teil.</li>
+      <li><b>Stellen Sie Metall und Maschine ein.</b> Wählen Sie Stahl, Edelstahl, Aluminium, Messing, Kupfer oder Titan, die Dicke, die Schnittgeschwindigkeit in mm/min und die Einstechzeit. Die Startwerte sind nur Beispiele; tragen Sie ein, was Ihre Maschine bei diesem Metall und dieser Dicke wirklich leistet.</li>
+      <li><b>Fügen Sie Ihre Preise hinzu.</b> Maschinensatz pro Stunde, Materialpreis pro kg, einen Mindestauftragswert und die Menge. Die Seite zeigt Schneidkosten, Materialkosten und den Preis pro Teil.</li>
+    </ol>
+    <h2>So wird der Preis berechnet</h2>
+    <p>Die Schnittlänge ist die Summe aller Schnittwege, Bögen und Kreise werden exakt gemessen. Jede getrennte Kontur ist ein Einstich. Maschinenzeit = Schnittlänge ÷ Geschwindigkeit + Einstiche × Einstechzeit. Schneidkosten = Zeit × Maschinensatz. Gewicht = Nettofläche × Dicke × Dichte, mit der Teilefläche abzüglich der Bohrungen.</p>
+    <p>Die Materialkosten nutzen das Außenrechteck des Teils (Breite × Höhe × Dicke), denn diese Blechfläche kaufen Sie tatsächlich, nicht nur das Nettogewicht. Gesamt = Menge × (Schneidkosten + Materialkosten), nie weniger als der Mindestauftragswert.</p>
+    <p>Beispiel: eine Platte 200 × 100 mm mit 5 mm Eckenradius und vier Bohrungen Ø10, 2 mm Baustahl bei 2000 mm/min, 1 s pro Einstich, 60 pro Stunde und 1,2 pro kg. Schnittlänge 717,1 mm und 5 Einstiche, also 0,44 min Maschinenzeit: Schneidkosten 0,44. Die Platte wiegt netto 0,309 kg und als Rechteck 0,314 kg: Materialkosten 0,38. Ergebnis: <b>0,82 pro Teil</b>, 8,19 für 10.</p>
+    <h2>Fragen</h2>
+    <dl>
+      <dt>Wird mein DXF irgendwohin hochgeladen?</dt><dd>Nein. Die Seite liest die Datei in Ihrem Browser und sendet sie nie an einen Server. Auch die Berechnung läuft im Browser.</dd>
+      <dt>Welche DXF-Elemente werden gelesen?</dt><dd>Linien, Bögen, Kreise, Polylinien (mit Bogensegmenten), Ellipsen, Splines (angenähert) und Blöcke, mit Skalierung, Drehung und Anordnungen. Text, Bemaßungen und Schraffuren werden gezählt, aber nicht geschnitten. Linien, die Ende an Ende liegen, werden zu einer Kontur verbunden.</dd>
+      <dt>Wie ist es mit den Einheiten?</dt><dd>Die DXF-Einheit (Zoll, Millimeter, Zentimeter, Meter, Fuß) wird aus der Datei gelesen und umgerechnet. Nennt die Datei keine, werden Millimeter angenommen und Sie sehen eine Warnung.</dd>
+      <dt>Warum warnt es vor offenen Konturen?</dt><dd>Eine Kontur, deren Enden sich nicht treffen, kann kein geschlossenes Teil sein. Meist ist es ein Zeichenfehler, etwa eine Lücke von einem Bruchteil eines Millimeters, und der Laser würde sie als Linie schneiden. Die Warnung nennt die Anzahl; in der Vorschau sind sie rot gestrichelt.</dd>
+      <dt>Ist die Maschinenzeit exakt?</dt><dd>Nein. Sie setzt konstante Geschwindigkeit voraus. Ecken, kleine Löcher, Anschnitte und dicke Bleche sind langsamer, und Eilgänge zwischen Konturen zählen nicht. Nutzen Sie sie fürs Angebot und notieren Sie Ihre echten Zeiten.</dd>
+      <dt>Schachtelt es Teile auf dem Blech?</dt><dd>Nein. Es kalkuliert eine Zeichnung und berechnet das Material ihres Außenrechtecks. Für Verschachtelung, Reststücke, Zuschnittlisten und speicherbare Angebote nutzen Sie die App 0X Cut.</dd>
+      <dt>Ist es kostenlos?</dt><dd>Ja. Ohne Anmeldung, ohne Werbung, und Ihre Zahlen bleiben im Browser.</dd>
+      <dt>Brauchen Sie das Gewicht einer Platte oder Stange?</dt><dd>Nutzen Sie den <a href="/de/gewichtsrechner-metall/">Metallgewicht-Rechner</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Keine Cookies, kein Tracking. Die Berechnung läuft in Ihrem Browser; Ihre Maße werden nirgendwohin gesendet.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"decimalComma":true,"materials":[{"id":"steel","name":"Baustahl"},{"id":"stainless","name":"Edelstahl"},{"id":"aluminium","name":"Aluminium"},{"id":"brass","name":"Messing"},{"id":"copper","name":"Kupfer"},{"id":"titanium","name":"Titan"}],"example":{"shape":"plate","mat":"steel","pw":200,"ph":100,"pr":5,"phd":10,"pin":15,"do":100,"di":0,"fo":150,"fi":60,"fb":110,"fn":4,"fh":14,"thk":2,"speed":2000,"pierce":1,"rate":60,"price":1.2,"minc":5,"qty":10},"strings":{"needFile":"Wählen Sie eine DXF-Datei zum Einlesen.","needInput":"Geben Sie Dicke und Geschwindigkeit größer als 0 und gültige Preise ein; die Menge muss eine ganze Zahl ab 1 sein.","tooBig":"Die Datei ist für den Browser zu groß (über 8 MB). Exportieren Sie nur die Schnittebene.","readFail":"Die Datei konnte nicht als DXF gelesen werden.","empty":"Keine Schnittlinien gefunden. Prüfen Sie, ob die Zeichnung Linien, Bögen, Kreise oder Polylinien enthält (nicht nur Text).","previewAlt":"Zeichnungsvorschau","layers":"Ebenen der Datei. Entfernen Sie den Haken, um eine Ebene wegzulassen, etwa den Blechrand oder Notizen.","warnUnit":"Die Datei nennt keine Einheit, daher werden Millimeter angenommen. Wirkt die Größe falsch, exportieren Sie das DXF erneut mit gesetzten Einheiten.","infoUnit":"Einheit aus der Datei gelesen; Größen in Millimeter umgerechnet (1 Einheit = {f} mm).","warnOpen":"{n} Kontur(en) sind nicht geschlossen. Eine offene Linie zählt als Schnitt und Einstich, aber nicht als Teil, und kann ein Zeichenfehler sein.","warnUnsupported":"Nicht gelesen: {list}. Was hier fehlt, ist nicht in der Schnittlänge.","warnApprox":"{n} Spline(s) sind angenähert, die Länge ist daher leicht unsicher.","infoIgnored":"Weggelassen, nicht geschnitten: {list}.","warnNoParts":"Kein geschlossenes Teil gefunden, daher sind Fläche und Gewicht 0.","minApplied":"Der Mindestauftragswert liegt über dem berechneten Preis und gilt daher für den ganzen Auftrag.","formula":"{qty} × {each} = {total}. Das Material wird für das Außenrechteck berechnet ({box} kg pro Teil), nicht nur für das Teil.","copied":"Link kopiert","err_SIZE":"Ein Maß fehlt oder ist nicht größer als 0.","err_RADIUS":"Der Eckenradius muss kleiner als die halbe kürzere Seite sein.","err_HOLE_EDGE":"Eine Bohrung liegt zu nah am Rand oder außerhalb des Teils.","err_HOLES_OVERLAP":"Zwei Bohrungen überlappen sich oder liegen zu nah beieinander.","err_INNER":"Der Innendurchmesser muss kleiner als der äußere sein, mit etwas Wand.","err_BOLT_CIRCLE":"Die Schraubenlöcher passen nicht zwischen Bohrung und Außenrand."}}</script>
+<script src="/assets/calc/laser.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

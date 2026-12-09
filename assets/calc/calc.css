@@ -201,3 +201,9 @@ p.fine { font-size: 13px; color: var(--muted); margin: 8px 0 0; }
 .rrow .lbl { font-size: 13px; color: var(--muted); }
 .rrow input[hidden] { visibility: hidden; display: block; }
 .btn:disabled { opacity: .45; cursor: default; }
+
+/* Lazer maliyet hesaplayıcısı: çizim, dosya seçici, katman kutuları. */
+.laser-fig svg { max-width: 460px; }
+.f input[type="file"] { width: 100%; box-sizing: border-box; padding: 8px; border-radius: 10px; border: 1px dashed var(--faint); background: transparent; color: inherit; font: inherit; }
+.chk { display: inline-flex; align-items: center; gap: 4px; margin: 4px 12px 0 0; font-size: 14px; }
+.opts[hidden], #panel-dxf[hidden], #panel-shape[hidden], #layers[hidden] { display: none; }

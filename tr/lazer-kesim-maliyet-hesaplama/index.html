@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lazer Kesim Maliyet Hesaplama – DXF ile Kesim Boyu, Süre ve Parça Fiyatı | 0X Studio</title>
+<meta name="description" content="Ücretsiz lazer kesim fiyat hesaplayıcı: DXF yükleyin ya da hazır şekil seçin, sac cinsi ve kalınlığı girin; kesim boyu, delme sayısı, makine süresi, ağırlık, malzeme maliyeti ve parça başı fiyatı görün. Tarayıcıda çalışır, dosyanız yüklenmez.">
+<link rel="canonical" href="https://0xstudioapps.github.io/tr/lazer-kesim-maliyet-hesaplama/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/laser-cutting-cost-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/laser-cutting-cost-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/laserschneiden-kostenrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-costo-de-corte-laser/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-cout-decoupe-laser/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/laser-cutting-cost-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-custo-de-corte-a-laser/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-stoimosti-lazernoy-rezki/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/lazer-kesim-maliyet-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/laser-cutting-cost-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Lazer Kesim Maliyet Hesaplama">
+<meta property="og:description" content="Ücretsiz lazer kesim fiyat hesaplayıcı: DXF yükleyin ya da hazır şekil seçin, sac cinsi ve kalınlığı girin; kesim boyu, delme sayısı, makine süresi, ağırlık, malzeme maliyeti ve parça başı fiyatı görün. Tarayıcıda çalışır, dosyanız yüklenmez.">
+<meta property="og:url" content="https://0xstudioapps.github.io/tr/lazer-kesim-maliyet-hesaplama/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Lazer Kesim Maliyet Hesaplama", "url": "https://0xstudioapps.github.io/tr/lazer-kesim-maliyet-hesaplama/", "description": "Ücretsiz lazer kesim fiyat hesaplayıcı: DXF yükleyin ya da hazır şekil seçin, sac cinsi ve kalınlığı girin; kesim boyu, delme sayısı, makine süresi, ağırlık, malzeme maliyeti ve parça başı fiyatı görün. Tarayıcıda çalışır, dosyanız yüklenmez.", "inLanguage": "tr", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Dil"><a href="/en/laser-cutting-cost-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/laser-cutting-cost-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/laserschneiden-kostenrechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-costo-de-corte-laser/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-cout-decoupe-laser/" hreflang="fr" lang="fr">FR</a><a href="/hi/laser-cutting-cost-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-custo-de-corte-a-laser/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-stoimosti-lazernoy-rezki/" hreflang="ru" lang="ru">RU</a><a href="/tr/lazer-kesim-maliyet-hesaplama/" hreflang="tr" lang="tr" aria-current="page">TR</a></nav>
+  </header>
+
+  <h1>Lazer Kesim Maliyet Hesaplama</h1>
+  <p class="lead">DXF çiziminizi yükleyin ya da hazır bir şekil seçin; metali, kalınlığı, kesim hızını ve makine ücretinizi girin. Kesim boyu, delme sayısı, makine süresi, ağırlık ile işin ve her parçanın maliyetini görün. Ücretsiz, üyeliksiz; dosyanız cihazınızdan çıkmaz.</p>
+
+  <section class="card" aria-labelledby="part-h">
+    <div class="card-title">
+      <h2 id="part-h">Parça</h2>
+      <div class="seg" id="src" role="group" aria-label="Parça"><button type="button" data-src="shape">Hazır şekil</button><button type="button" data-src="dxf">DXF</button></div>
+    </div>
+    <div id="panel-shape">
+      <label class="f"><span>Şekil</span><select id="shape"><option value="plate">Plaka (köşe yarıçapı, 4 köşe deliği)</option><option value="disc">Disk ya da pul</option><option value="flange">Flanş (delik dairesi)</option></select></label>
+      <div class="opts" data-shape="plate">
+        <label class="f"><span>En (mm)</span><input type="text" id="pw" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Boy (mm)</span><input type="text" id="ph" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Köşe yarıçapı (mm)</span><input type="text" id="pr" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Köşe deliği Ø (0 = yok) (mm)</span><input type="text" id="phd" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Delik merkezi kenardan (mm)</span><input type="text" id="pin" inputmode="decimal" autocomplete="off"></label>
+      </div>
+      <div class="opts" data-shape="disc" hidden>
+        <label class="f"><span>Dış Ø (mm)</span><input type="text" id="do" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>İç Ø (0 = düz disk) (mm)</span><input type="text" id="di" inputmode="decimal" autocomplete="off"></label>
+      </div>
+      <div class="opts" data-shape="flange" hidden>
+        <label class="f"><span>Dış Ø (mm)</span><input type="text" id="fo" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>İç Ø (0 = düz disk) (mm)</span><input type="text" id="fi" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Delik dairesi Ø (mm)</span><input type="text" id="fb" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Cıvata deliği sayısı</span><input type="text" id="fn" inputmode="numeric" autocomplete="off"></label>
+        <label class="f"><span>Cıvata deliği Ø (mm)</span><input type="text" id="fh" inputmode="decimal" autocomplete="off"></label>
+      </div>
+    </div>
+    <div id="panel-dxf" hidden>
+      <label class="f"><span>DXF dosyası</span><input type="file" id="file" accept=".dxf,.DXF"></label>
+      <p class="fine"><b id="fname"></b></p>
+      <p class="fine">Çizim tarayıcınızda, 0X Cut uygulamasındaki DXF okuyucuyla okunur. Hiçbir şey bir sunucuya yüklenmez.</p>
+      <div id="layers" hidden></div>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="mat-h">
+    <div class="card-title"><h2 id="mat-h">Malzeme ve kalınlık</h2></div>
+    <div class="opts">
+      <label class="f"><span>Malzeme</span><select id="mat"></select></label>
+      <label class="f"><span>Kalınlık (mm)</span><input type="text" id="thk" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="mach-h">
+    <div class="card-title"><h2 id="mach-h">Kesim hızı ve delme</h2></div>
+    <p class="fine">Bunlar örnek değerlerdir, makinenizin gerçeği değil: hız lazer gücüne, gaza, metale ve kalınlığa göre değişir. Kendi değerlerinizi yazın.</p>
+    <div class="opts">
+      <label class="f"><span>Kesim hızı (mm/min)</span><input type="text" id="speed" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Delik başına delme süresi (s)</span><input type="text" id="pierce" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="price-h">
+    <div class="card-title"><h2 id="price-h">Fiyatlar ve adet</h2></div>
+    <div class="opts">
+      <label class="f"><span>Makine saat ücreti</span><input type="text" id="rate" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Malzeme fiyatı (kg başına)</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>İş için asgari ücret</span><input type="text" id="minc" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Adet (bu çizimden kaç tane)</span><input type="text" id="qty" inputmode="numeric" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Sonuç</h2></div>
+    <figure class="bend-fig laser-fig" id="preview"></figure>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-len">–</b><span>Kesim boyu</span></div>
+      <div class="stat"><b id="r-pierce">–</b><span>Delme sayısı</span></div>
+      <div class="stat"><b id="r-parts">–</b><span>Çizimdeki parça</span></div>
+      <div class="stat"><b id="r-size">–</b><span>Ölçü</span></div>
+      <div class="stat"><b id="r-area">–</b><span>Net alan</span></div>
+      <div class="stat"><b id="r-time">–</b><span>Makine süresi</span></div>
+      <div class="stat"><b id="r-weight">–</b><span>Parça ağırlığı (net)</span></div>
+      <div class="stat"><b id="r-cut">–</b><span>Kesim maliyeti</span></div>
+      <div class="stat"><b id="r-mat">–</b><span>Malzeme maliyeti (dış kutu)</span></div>
+      <div class="stat"><b id="r-total">–</b><span>Toplam</span></div>
+      <div class="stat"><b id="r-each">–</b><span>Parça başı</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <p class="fine">Bu bir teklif tahminidir, makine programı değildir: gerçek süre köşelerdeki ivmeye, giriş yollarına, kalın sacda ısınmaya ve parçaların dizilişine de bağlıdır. Tutarlar, fiyatları hangi para biriminde yazdıysanız o birimdedir.</p>
+    <noscript><p class="warn">Bu hesaplayıcı JavaScript gerektirir.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Bu hesabı paylaş</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Bunu telefonunuzda 0X Cut ile yapın</h2><p>0X Cut, Android için ücretsiz uygulama</p></div>
+    </div>
+    <ul><li>Her müşteri için teklifleri kaydedin</li><li>Logolu tek sayfalık PDF teklif</li><li>Makine profilleri: hız, delme süresi ve ücret</li><li>Atölyede internetsiz çalışır</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dlaser_cost_tr">Google Play&#x27;den indirin</a>
+    <p class="fine">Ücretsiz, hesap yok, reklam yok. İsteğe bağlı Pro; artık stoğu, logolu teklif, QR etiket ve dolap modülü ekler.</p>
+  </section>
+
+  <article>
+<h2>Lazer kesim maliyet hesaplayıcı nasıl kullanılır</h2>
+    <ol>
+      <li><b>Parçayı verin.</b> DXF yükleyin ya da hazır şekil seçin: yuvarlak köşeli ve dört köşe delikli plaka, disk ya da pul, delik daireli flanş. Sayfa parçayı çizer ve ölçer.</li>
+      <li><b>Metali ve makineyi ayarlayın.</b> Çelik, paslanmaz, alüminyum, pirinç, bakır ya da titanyumu, kalınlığı, mm/dk cinsinden kesim hızını ve delme süresini girin. Başta görünen değerler yalnız örnektir; makinenizin o metal ve kalınlıkta gerçekte yaptığını yazın.</li>
+      <li><b>Fiyatlarınızı ekleyin.</b> Saatlik makine ücreti, kg başına malzeme fiyatı, asgari ücret ve adet. Sayfa kesim maliyetini, malzeme maliyetini ve parça başı fiyatı gösterir.</li>
+    </ol>
+    <h2>Fiyat nasıl hesaplanır</h2>
+    <p>Kesim boyu, bütün kesim yollarının toplamıdır; yaylar ve daireler tam formülle ölçülür. Her ayrı kontur bir delmedir. Makine süresi = kesim boyu ÷ kesim hızı + delme sayısı × delme süresi. Kesim maliyeti = makine süresi × makine ücreti. Ağırlık = net alan × kalınlık × yoğunluk; net alan, parça alanından delikler çıkarılarak bulunur.</p>
+    <p>Malzeme maliyeti parçanın dış kutusunu (en × boy × kalınlık) kullanır, çünkü satın aldığınız şey yalnız net ağırlık değil, o plakadır. Toplam = adet × (kesim maliyeti + malzeme maliyeti) ve asgari ücretten az olamaz.</p>
+    <p>Örnek: 200 × 100 mm, 5 mm köşe yarıçaplı ve dört Ø10 delikli plaka; 2 mm yapı çeliği, 2000 mm/dk, delme başına 1 sn, saatlik 60 ve kg başına 1,2. Kesim boyu 717,1 mm ve 5 delme, yani makinede 0,44 dk: kesim maliyeti 0,44. Plaka net 0,309 kg, kutu olarak 0,314 kg: malzeme maliyeti 0,38. Sonuç <b>parça başı 0,82</b>, 10 adet için 8,19.</p>
+    <h2>Sık sorulanlar</h2>
+    <dl>
+      <dt>DXF dosyam bir yere yükleniyor mu?</dt><dd>Hayır. Dosya sayfa tarafından tarayıcınızda okunur, hiçbir sunucuya gönderilmez. Hesap da tarayıcıda yapılır.</dd>
+      <dt>DXF'te hangi öğeler okunur?</dt><dd>Çizgi, yay, daire, polyline (yay kenarlar dahil), elips, spline (yaklaşık) ve bloklar; ölçek, döndürme ve diziyle. Yazı, ölçü ve tarama sayılır ama kesilmez. Uç uca değen çizgiler tek konturda birleştirilir.</dd>
+      <dt>Birimler nasıl?</dt><dd>DXF birimi (inç, milimetre, santimetre, metre, fit) dosyadan okunur ve çevrilir. Dosya birim yazmıyorsa milimetre kabul edilir ve uyarı görürsünüz.</dd>
+      <dt>Neden açık kontur uyarısı veriyor?</dt><dd>Uçları birleşmeyen kontur kapalı parça olamaz. Çoğunlukla milimetrenin kesri kadar bir boşluk gibi çizim hatasıdır ve lazer onu çizgi olarak keser. Uyarı kaç tane olduğunu söyler; önizlemede kırmızı kesik çizgiyle görünürler.</dd>
+      <dt>Makine süresi kesin mi?</dt><dd>Hayır. Sabit hız varsayar. Köşeler, küçük delikler, giriş yolları ve kalın sac daha yavaştır; konturlar arası hızlı hareket sayılmaz. Teklif için kullanın, sonra gerçek sürelerinizi not edin.</dd>
+      <dt>Parçaları levhaya diziyor mu?</dt><dd>Hayır. Tek çizimi fiyatlar ve dış kutusunun malzemesini yazar. Dizilim, artık, kesim listesi ve kaydedilebilir teklifler için 0X Cut uygulamasını kullanın.</dd>
+      <dt>Ücretsiz mi?</dt><dd>Evet. Üyelik yok, reklam yok; sayılarınız tarayıcınızda kalır.</dd>
+      <dt>Plaka ya da çubuk ağırlığı mı lazım?</dt><dd><a href="/tr/metal-agirlik-hesaplama/">Metal ağırlık hesaplayıcıyı</a> kullanın.</dd>
+    </dl>
+  </article>
+
+  <footer>Çerez yok, takip yok. Hesap tarayıcınızda yapılır; ölçüleriniz hiçbir yere gönderilmez.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"decimalComma":true,"materials":[{"id":"steel","name":"Yapı çeliği (St37)"},{"id":"stainless","name":"Paslanmaz çelik"},{"id":"aluminium","name":"Alüminyum"},{"id":"brass","name":"Pirinç"},{"id":"copper","name":"Bakır"},{"id":"titanium","name":"Titanyum"}],"example":{"shape":"plate","mat":"steel","pw":200,"ph":100,"pr":5,"phd":10,"pin":15,"do":100,"di":0,"fo":150,"fi":60,"fb":110,"fn":4,"fh":14,"thk":2,"speed":2000,"pierce":1,"rate":60,"price":1.2,"minc":5,"qty":10},"strings":{"needFile":"Okunacak bir DXF dosyası seçin.","needInput":"0'dan büyük kalınlık ve hız ile geçerli fiyatlar girin; adet 1'den başlayan tam sayı olmalı.","tooBig":"Bu dosya tarayıcı için çok büyük (8 MB üstü). Yalnız kesim katmanını dışa aktarın.","readFail":"Dosya DXF olarak okunamadı.","empty":"Kesim çizgisi bulunamadı. Çizimde çizgi, yay, daire ya da polyline olduğundan emin olun (yalnız yazı olmasın).","previewAlt":"Çizim önizlemesi","layers":"Dosyadaki katmanlar. Dışarıda kalsın istediğinizin (levha çerçevesi, notlar gibi) işaretini kaldırın.","warnUnit":"Dosya hangi birimi kullandığını söylemiyor, bu yüzden milimetre kabul edildi. Ölçü yanlış görünüyorsa DXF'i birim ayarlı olarak yeniden dışa aktarın.","infoUnit":"Birim dosyadan okundu; ölçüler milimetreye çevrildi (1 birim = {f} mm).","warnOpen":"{n} kontur kapalı değil. Açık bir çizgi kesim ve delme olarak sayılır ama parça sayılmaz; çizim hatası olabilir.","warnUnsupported":"Okunamadı: {list}. Burada eksik olan her şey kesim boyuna girmez.","warnApprox":"{n} spline yaklaşık hesaplandı, uzunluk biraz belirsiz.","infoIgnored":"Dışarıda bırakıldı, kesilmez: {list}.","warnNoParts":"Kapalı parça bulunamadı, bu yüzden alan ve ağırlık 0.","minApplied":"Asgari ücret hesaplanan fiyattan yüksek, bu yüzden tüm iş için o kullanıldı.","formula":"{qty} × {each} = {total}. Malzeme yalnız parça için değil, dış kutu için fiyatlandı (parça başı {box} kg).","copied":"Bağlantı kopyalandı","err_SIZE":"Bir ölçü eksik ya da 0'dan büyük değil.","err_RADIUS":"Köşe yarıçapı kısa kenarın yarısından küçük olmalı.","err_HOLE_EDGE":"Bir delik kenara çok yakın ya da parçanın dışında.","err_HOLES_OVERLAP":"İki delik üst üste biniyor ya da çok yakın.","err_INNER":"İç çap dış çaptan küçük olmalı, arada et kalmalı.","err_BOLT_CIRCLE":"Cıvata delikleri iç delik ile dış kenar arasına sığmıyor."}}</script>
+<script src="/assets/calc/laser.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

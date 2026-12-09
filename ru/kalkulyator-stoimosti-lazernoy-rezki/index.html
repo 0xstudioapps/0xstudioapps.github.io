@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Калькулятор стоимости лазерной резки – длина реза, время и цена детали | 0X Studio</title>
+<meta name="description" content="Бесплатный калькулятор стоимости лазерной резки: загрузите DXF или выберите готовую форму, укажите металл и толщину, получите длину реза, число проколов, время работы станка, вес, стоимость материала и цену детали. Работает в браузере, файл не загружается.">
+<link rel="canonical" href="https://0xstudioapps.github.io/ru/kalkulyator-stoimosti-lazernoy-rezki/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/laser-cutting-cost-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/laser-cutting-cost-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/laserschneiden-kostenrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-costo-de-corte-laser/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-cout-decoupe-laser/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/laser-cutting-cost-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-custo-de-corte-a-laser/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-stoimosti-lazernoy-rezki/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/lazer-kesim-maliyet-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/laser-cutting-cost-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Калькулятор стоимости лазерной резки">
+<meta property="og:description" content="Бесплатный калькулятор стоимости лазерной резки: загрузите DXF или выберите готовую форму, укажите металл и толщину, получите длину реза, число проколов, время работы станка, вес, стоимость материала и цену детали. Работает в браузере, файл не загружается.">
+<meta property="og:url" content="https://0xstudioapps.github.io/ru/kalkulyator-stoimosti-lazernoy-rezki/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Калькулятор стоимости лазерной резки", "url": "https://0xstudioapps.github.io/ru/kalkulyator-stoimosti-lazernoy-rezki/", "description": "Бесплатный калькулятор стоимости лазерной резки: загрузите DXF или выберите готовую форму, укажите металл и толщину, получите длину реза, число проколов, время работы станка, вес, стоимость материала и цену детали. Работает в браузере, файл не загружается.", "inLanguage": "ru", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Язык"><a href="/en/laser-cutting-cost-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/laser-cutting-cost-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/laserschneiden-kostenrechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-costo-de-corte-laser/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-cout-decoupe-laser/" hreflang="fr" lang="fr">FR</a><a href="/hi/laser-cutting-cost-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-custo-de-corte-a-laser/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-stoimosti-lazernoy-rezki/" hreflang="ru" lang="ru" aria-current="page">RU</a><a href="/tr/lazer-kesim-maliyet-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Калькулятор стоимости лазерной резки</h1>
+  <p class="lead">Загрузите чертёж DXF или выберите готовую форму, укажите металл, толщину, скорость резки и ставку станка. Вы получите длину реза, число проколов, время станка, вес и стоимость заказа и одной детали. Бесплатно, без регистрации, файл не покидает ваше устройство.</p>
+
+  <section class="card" aria-labelledby="part-h">
+    <div class="card-title">
+      <h2 id="part-h">Деталь</h2>
+      <div class="seg" id="src" role="group" aria-label="Деталь"><button type="button" data-src="shape">Готовая форма</button><button type="button" data-src="dxf">DXF</button></div>
+    </div>
+    <div id="panel-shape">
+      <label class="f"><span>Форма</span><select id="shape"><option value="plate">Пластина (радиус углов, 4 отверстия)</option><option value="disc">Диск или кольцо</option><option value="flange">Фланец (окружность отверстий)</option></select></label>
+      <div class="opts" data-shape="plate">
+        <label class="f"><span>Ширина (mm)</span><input type="text" id="pw" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Высота (mm)</span><input type="text" id="ph" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Радиус углов (mm)</span><input type="text" id="pr" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Отверстие в углу Ø (0 = нет) (mm)</span><input type="text" id="phd" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Центр отверстия от края (mm)</span><input type="text" id="pin" inputmode="decimal" autocomplete="off"></label>
+      </div>
+      <div class="opts" data-shape="disc" hidden>
+        <label class="f"><span>Внешний Ø (mm)</span><input type="text" id="do" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Внутренний Ø (0 = сплошной диск) (mm)</span><input type="text" id="di" inputmode="decimal" autocomplete="off"></label>
+      </div>
+      <div class="opts" data-shape="flange" hidden>
+        <label class="f"><span>Внешний Ø (mm)</span><input type="text" id="fo" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Внутренний Ø (0 = сплошной диск) (mm)</span><input type="text" id="fi" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Ø окружности отверстий (mm)</span><input type="text" id="fb" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Число отверстий</span><input type="text" id="fn" inputmode="numeric" autocomplete="off"></label>
+        <label class="f"><span>Ø отверстий (mm)</span><input type="text" id="fh" inputmode="decimal" autocomplete="off"></label>
+      </div>
+    </div>
+    <div id="panel-dxf" hidden>
+      <label class="f"><span>Файл DXF</span><input type="file" id="file" accept=".dxf,.DXF"></label>
+      <p class="fine"><b id="fname"></b></p>
+      <p class="fine">Чертёж читается в вашем браузере тем же DXF-ридером, что и в приложении 0X Cut. Ничего не загружается на сервер.</p>
+      <div id="layers" hidden></div>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="mat-h">
+    <div class="card-title"><h2 id="mat-h">Материал и толщина</h2></div>
+    <div class="opts">
+      <label class="f"><span>Материал</span><select id="mat"></select></label>
+      <label class="f"><span>Толщина (mm)</span><input type="text" id="thk" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="mach-h">
+    <div class="card-title"><h2 id="mach-h">Скорость резки и прокол</h2></div>
+    <p class="fine">Это примерные значения, а не данные вашего станка: скорость зависит от мощности лазера, газа, металла и толщины. Подставьте свои.</p>
+    <div class="opts">
+      <label class="f"><span>Скорость резки (mm/min)</span><input type="text" id="speed" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Время прокола на отверстие (s)</span><input type="text" id="pierce" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="price-h">
+    <div class="card-title"><h2 id="price-h">Цены и количество</h2></div>
+    <div class="opts">
+      <label class="f"><span>Ставка станка в час</span><input type="text" id="rate" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Цена материала за кг</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Минимальная сумма заказа</span><input type="text" id="minc" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Количество (копий этого чертежа)</span><input type="text" id="qty" inputmode="numeric" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Результат</h2></div>
+    <figure class="bend-fig laser-fig" id="preview"></figure>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-len">–</b><span>Длина реза</span></div>
+      <div class="stat"><b id="r-pierce">–</b><span>Проколы</span></div>
+      <div class="stat"><b id="r-parts">–</b><span>Деталей в чертеже</span></div>
+      <div class="stat"><b id="r-size">–</b><span>Размер</span></div>
+      <div class="stat"><b id="r-area">–</b><span>Чистая площадь</span></div>
+      <div class="stat"><b id="r-time">–</b><span>Время станка</span></div>
+      <div class="stat"><b id="r-weight">–</b><span>Вес детали (нетто)</span></div>
+      <div class="stat"><b id="r-cut">–</b><span>Стоимость резки</span></div>
+      <div class="stat"><b id="r-mat">–</b><span>Стоимость материала (габарит)</span></div>
+      <div class="stat"><b id="r-total">–</b><span>Итого</span></div>
+      <div class="stat"><b id="r-each">–</b><span>За деталь</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <p class="fine">Это оценка для коммерческого предложения, а не программа станка: реальное время зависит ещё от разгона в углах, врезок, прогрева толстого листа и раскладки деталей. Суммы в той валюте, в какой вы ввели цены.</p>
+    <noscript><p class="warn">Для этого калькулятора нужен JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Поделиться расчётом</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Сделайте это на телефоне в 0X Cut</h2><p>0X Cut, бесплатное приложение для Android</p></div>
+    </div>
+    <ul><li>Сохраняйте предложения для каждого клиента</li><li>PDF-предложение на одной странице с вашим логотипом</li><li>Профили станков: скорость, время прокола и ставка</li><li>Работает офлайн в цеху</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dlaser_cost_ru">Скачать в Google Play</a>
+    <p class="fine">Бесплатно, без аккаунта и без рекламы. Pro по желанию: склад обрезков, сметы с вашим логотипом, QR-этикетки и модуль корпусной мебели.</p>
+  </section>
+
+  <article>
+<h2>Как пользоваться калькулятором стоимости лазерной резки</h2>
+    <ol>
+      <li><b>Задайте деталь.</b> Загрузите DXF или выберите готовую форму: пластину со скруглёнными углами и четырьмя отверстиями, диск или кольцо, фланец с окружностью отверстий. Страница нарисует деталь и измерит её.</li>
+      <li><b>Укажите металл и станок.</b> Выберите сталь, нержавейку, алюминий, латунь, медь или титан, толщину, скорость резки в мм/мин и время прокола. Значения при открытии — лишь примеры; введите то, что ваш станок реально делает с этим металлом и толщиной.</li>
+      <li><b>Добавьте свои цены.</b> Ставка станка в час, цена материала за кг, минимальная сумма и количество. Страница покажет стоимость резки, стоимость материала и цену детали.</li>
+    </ol>
+    <h2>Как считается цена</h2>
+    <p>Длина реза — сумма всех путей резки, дуги и окружности считаются точно. Каждый отдельный контур — один прокол. Время станка = длина реза ÷ скорость + число проколов × время прокола. Стоимость резки = время × ставка станка. Вес = чистая площадь × толщина × плотность, где площадь — это деталь за вычетом отверстий.</p>
+    <p>Стоимость материала считается по габаритному прямоугольнику детали (ширина × высота × толщина), потому что вы покупаете именно такой кусок листа, а не только чистый вес. Итого = количество × (стоимость резки + стоимость материала), но не меньше минимальной суммы.</p>
+    <p>Пример: пластина 200 × 100 мм с радиусом углов 5 мм и четырьмя отверстиями Ø10, сталь 2 мм, 2000 мм/мин, 1 с на прокол, 60 в час и 1,2 за кг. Длина реза 717,1 мм и 5 проколов, то есть 0,44 мин работы станка: стоимость резки 0,44. Пластина весит 0,309 кг нетто и 0,314 кг по габариту: материал 0,38. Итог: <b>0,82 за деталь</b>, 8,19 за 10 штук.</p>
+    <h2>Вопросы</h2>
+    <dl>
+      <dt>Мой DXF куда-нибудь загружается?</dt><dd>Нет. Страница читает файл в вашем браузере и никогда не отправляет его на сервер. Расчёт тоже выполняется в браузере.</dd>
+      <dt>Какие объекты DXF читаются?</dt><dd>Отрезки, дуги, окружности, полилинии (с дуговыми сегментами), эллипсы, сплайны (приближённо) и блоки с масштабом, поворотом и массивами. Текст, размеры и штриховки учитываются, но не режутся. Отрезки, стыкующиеся концами, объединяются в один контур.</dd>
+      <dt>А единицы измерения?</dt><dd>Единицы DXF (дюймы, миллиметры, сантиметры, метры, футы) читаются из файла и переводятся. Если в файле их нет, принимаются миллиметры и появляется предупреждение.</dd>
+      <dt>Почему предупреждает о незамкнутых контурах?</dt><dd>Контур, концы которого не сходятся, не может быть замкнутой деталью. Обычно это ошибка чертежа, например зазор в доли миллиметра, и лазер прорежет его как линию. Предупреждение показывает, сколько таких контуров; на чертеже они красные пунктирные.</dd>
+      <dt>Время станка точное?</dt><dd>Нет. Оно считается при постоянной скорости. Углы, малые отверстия, врезки и толстый лист медленнее, а быстрые перемещения между контурами не учитываются. Используйте для расчёта цены и записывайте реальное время.</dd>
+      <dt>Он раскладывает детали на листе?</dt><dd>Нет. Он считает один чертёж и берёт материал по его габариту. Для раскладки, остатков, карт раскроя и сохраняемых предложений используйте приложение 0X Cut.</dd>
+      <dt>Это бесплатно?</dt><dd>Да. Без регистрации и рекламы, ваши числа остаются в браузере.</dd>
+      <dt>Нужен вес листа или прутка?</dt><dd>Используйте <a href="/ru/kalkulyator-metalla/">калькулятор веса металла</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Без cookies и слежки. Расчёт идёт в вашем браузере; ваши размеры никуда не отправляются.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"decimalComma":true,"materials":[{"id":"steel","name":"Углеродистая сталь"},{"id":"stainless","name":"Нержавеющая сталь"},{"id":"aluminium","name":"Алюминий"},{"id":"brass","name":"Латунь"},{"id":"copper","name":"Медь"},{"id":"titanium","name":"Титан"}],"example":{"shape":"plate","mat":"steel","pw":200,"ph":100,"pr":5,"phd":10,"pin":15,"do":100,"di":0,"fo":150,"fi":60,"fb":110,"fn":4,"fh":14,"thk":2,"speed":2000,"pierce":1,"rate":60,"price":1.2,"minc":5,"qty":10},"strings":{"needFile":"Выберите файл DXF.","needInput":"Укажите толщину и скорость больше 0 и корректные цены; количество — целое число от 1.","tooBig":"Файл слишком велик для браузера (больше 8 МБ). Экспортируйте только слой резки.","readFail":"Не удалось прочитать файл как DXF.","empty":"Линии реза не найдены. Проверьте, что в чертеже есть линии, дуги, окружности или полилинии (а не только текст).","previewAlt":"Предпросмотр чертежа","layers":"Слои файла. Снимите галочку, чтобы исключить слой, например контур листа или заметки.","warnUnit":"Файл не указывает единицы, поэтому приняты миллиметры. Если размер выглядит неверно, экспортируйте DXF заново с заданными единицами.","infoUnit":"Единицы прочитаны из файла; размеры переведены в миллиметры (1 единица = {f} мм).","warnOpen":"Незамкнутых контуров: {n}. Открытая линия считается резом и проколом, но не деталью; возможно, это ошибка чертежа.","warnUnsupported":"Не прочитано: {list}. Всё, чего здесь не хватает, не входит в длину реза.","warnApprox":"Сплайнов, посчитанных приближённо: {n}; длина немного неточна.","infoIgnored":"Пропущено, не режется: {list}.","warnNoParts":"Замкнутых деталей не найдено, поэтому площадь и вес равны 0.","minApplied":"Минимальная сумма больше расчётной, поэтому применена она ко всему заказу.","formula":"{qty} × {each} = {total}. Материал считается по габаритному прямоугольнику ({box} кг на деталь), а не только по детали.","copied":"Ссылка скопирована","err_SIZE":"Не указан размер или он не больше 0.","err_RADIUS":"Радиус углов должен быть меньше половины короткой стороны.","err_HOLE_EDGE":"Отверстие слишком близко к краю или вне детали.","err_HOLES_OVERLAP":"Два отверстия перекрываются или слишком близки.","err_INNER":"Внутренний диаметр должен быть меньше внешнего, с запасом стенки.","err_BOLT_CIRCLE":"Отверстия под болты не помещаются между центральным отверстием и внешним краем."}}</script>
+<script src="/assets/calc/laser.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

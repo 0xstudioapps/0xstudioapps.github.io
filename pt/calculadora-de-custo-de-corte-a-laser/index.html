@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="pt" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de Custo de Corte a Laser – Comprimento de Corte, Tempo e Preço por Peça | 0X Studio</title>
+<meta name="description" content="Calculadora grátis de preço de corte a laser: envie um DXF ou escolha uma forma rápida, informe o metal e a espessura e veja comprimento de corte, perfurações, tempo de máquina, peso, custo do material e preço por peça. Roda no navegador; o arquivo não é enviado.">
+<link rel="canonical" href="https://0xstudioapps.github.io/pt/calculadora-de-custo-de-corte-a-laser/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/laser-cutting-cost-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/laser-cutting-cost-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/laserschneiden-kostenrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-costo-de-corte-laser/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-cout-decoupe-laser/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/laser-cutting-cost-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-custo-de-corte-a-laser/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-stoimosti-lazernoy-rezki/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/lazer-kesim-maliyet-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/laser-cutting-cost-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Calculadora de Custo de Corte a Laser">
+<meta property="og:description" content="Calculadora grátis de preço de corte a laser: envie um DXF ou escolha uma forma rápida, informe o metal e a espessura e veja comprimento de corte, perfurações, tempo de máquina, peso, custo do material e preço por peça. Roda no navegador; o arquivo não é enviado.">
+<meta property="og:url" content="https://0xstudioapps.github.io/pt/calculadora-de-custo-de-corte-a-laser/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de Custo de Corte a Laser", "url": "https://0xstudioapps.github.io/pt/calculadora-de-custo-de-corte-a-laser/", "description": "Calculadora grátis de preço de corte a laser: envie um DXF ou escolha uma forma rápida, informe o metal e a espessura e veja comprimento de corte, perfurações, tempo de máquina, peso, custo do material e preço por peça. Roda no navegador; o arquivo não é enviado.", "inLanguage": "pt", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Idioma"><a href="/en/laser-cutting-cost-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/laser-cutting-cost-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/laserschneiden-kostenrechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-costo-de-corte-laser/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-cout-decoupe-laser/" hreflang="fr" lang="fr">FR</a><a href="/hi/laser-cutting-cost-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-custo-de-corte-a-laser/" hreflang="pt" lang="pt" aria-current="page">PT</a><a href="/ru/kalkulyator-stoimosti-lazernoy-rezki/" hreflang="ru" lang="ru">RU</a><a href="/tr/lazer-kesim-maliyet-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Calculadora de Custo de Corte a Laser</h1>
+  <p class="lead">Carregue um desenho DXF ou escolha uma forma rápida; informe o metal, a espessura, a velocidade de corte e a taxa da sua máquina. Você vê o comprimento de corte, as perfurações, o tempo de máquina, o peso e o custo do trabalho e de cada peça. Grátis, sem cadastro, e o arquivo não sai do seu dispositivo.</p>
+
+  <section class="card" aria-labelledby="part-h">
+    <div class="card-title">
+      <h2 id="part-h">A peça</h2>
+      <div class="seg" id="src" role="group" aria-label="A peça"><button type="button" data-src="shape">Forma rápida</button><button type="button" data-src="dxf">DXF</button></div>
+    </div>
+    <div id="panel-shape">
+      <label class="f"><span>Forma</span><select id="shape"><option value="plate">Chapa (raio de canto, 4 furos)</option><option value="disc">Disco ou anel</option><option value="flange">Flange (círculo de parafusos)</option></select></label>
+      <div class="opts" data-shape="plate">
+        <label class="f"><span>Largura (mm)</span><input type="text" id="pw" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Altura (mm)</span><input type="text" id="ph" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Raio de canto (mm)</span><input type="text" id="pr" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Furo de canto Ø (0 = nenhum) (mm)</span><input type="text" id="phd" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Centro do furo à borda (mm)</span><input type="text" id="pin" inputmode="decimal" autocomplete="off"></label>
+      </div>
+      <div class="opts" data-shape="disc" hidden>
+        <label class="f"><span>Ø externo (mm)</span><input type="text" id="do" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Ø interno (0 = disco liso) (mm)</span><input type="text" id="di" inputmode="decimal" autocomplete="off"></label>
+      </div>
+      <div class="opts" data-shape="flange" hidden>
+        <label class="f"><span>Ø externo (mm)</span><input type="text" id="fo" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Ø interno (0 = disco liso) (mm)</span><input type="text" id="fi" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Ø do círculo de parafusos (mm)</span><input type="text" id="fb" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Número de furos</span><input type="text" id="fn" inputmode="numeric" autocomplete="off"></label>
+        <label class="f"><span>Ø dos furos (mm)</span><input type="text" id="fh" inputmode="decimal" autocomplete="off"></label>
+      </div>
+    </div>
+    <div id="panel-dxf" hidden>
+      <label class="f"><span>Arquivo DXF</span><input type="file" id="file" accept=".dxf,.DXF"></label>
+      <p class="fine"><b id="fname"></b></p>
+      <p class="fine">O desenho é lido no seu navegador, com o mesmo leitor de DXF do app 0X Cut. Nada é enviado a um servidor.</p>
+      <div id="layers" hidden></div>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="mat-h">
+    <div class="card-title"><h2 id="mat-h">Material e espessura</h2></div>
+    <div class="opts">
+      <label class="f"><span>Material</span><select id="mat"></select></label>
+      <label class="f"><span>Espessura (mm)</span><input type="text" id="thk" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="mach-h">
+    <div class="card-title"><h2 id="mach-h">Velocidade de corte e perfuração</h2></div>
+    <p class="fine">São valores de exemplo, não dados da sua máquina: a velocidade depende da potência do laser, do gás, do metal e da espessura. Coloque os seus.</p>
+    <div class="opts">
+      <label class="f"><span>Velocidade de corte (mm/min)</span><input type="text" id="speed" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Tempo de perfuração por furo (s)</span><input type="text" id="pierce" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="price-h">
+    <div class="card-title"><h2 id="price-h">Preços e quantidade</h2></div>
+    <div class="opts">
+      <label class="f"><span>Taxa da máquina por hora</span><input type="text" id="rate" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Preço do material por kg</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Cobrança mínima do trabalho</span><input type="text" id="minc" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Quantidade (cópias deste desenho)</span><input type="text" id="qty" inputmode="numeric" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Resultado</h2></div>
+    <figure class="bend-fig laser-fig" id="preview"></figure>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-len">–</b><span>Comprimento de corte</span></div>
+      <div class="stat"><b id="r-pierce">–</b><span>Perfurações</span></div>
+      <div class="stat"><b id="r-parts">–</b><span>Peças no desenho</span></div>
+      <div class="stat"><b id="r-size">–</b><span>Tamanho</span></div>
+      <div class="stat"><b id="r-area">–</b><span>Área líquida</span></div>
+      <div class="stat"><b id="r-time">–</b><span>Tempo de máquina</span></div>
+      <div class="stat"><b id="r-weight">–</b><span>Peso da peça (líquido)</span></div>
+      <div class="stat"><b id="r-cut">–</b><span>Custo de corte</span></div>
+      <div class="stat"><b id="r-mat">–</b><span>Custo do material (caixa externa)</span></div>
+      <div class="stat"><b id="r-total">–</b><span>Total</span></div>
+      <div class="stat"><b id="r-each">–</b><span>Por peça</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <p class="fine">É uma estimativa para orçamento, não um programa de máquina: o tempo real também depende da aceleração nos cantos, das entradas, do aquecimento em chapa grossa e do aninhamento. Os valores estão na moeda em que você digitou os preços.</p>
+    <noscript><p class="warn">Esta calculadora precisa de JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Compartilhar este cálculo</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Faça isso no celular com o 0X Cut</h2><p>0X Cut, um app gratuito para Android</p></div>
+    </div>
+    <ul><li>Salve orçamentos de cada cliente</li><li>Orçamento em PDF de uma página com seu logotipo</li><li>Perfis de máquina: velocidade, perfuração e taxa</li><li>Funciona offline na oficina</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dlaser_cost_pt">Baixe no Google Play</a>
+    <p class="fine">Grátis, sem conta e sem anúncios. Pro opcional: estoque de sobras, orçamentos com sua logo, etiquetas QR e o módulo de armários.</p>
+  </section>
+
+  <article>
+<h2>Como usar a calculadora de custo de corte a laser</h2>
+    <ol>
+      <li><b>Informe a peça.</b> Envie um DXF ou escolha uma forma rápida: uma chapa com cantos arredondados e quatro furos, um disco ou anel, ou um flange com círculo de parafusos. A página desenha e mede a peça.</li>
+      <li><b>Ajuste o metal e a máquina.</b> Escolha aço, inox, alumínio, latão, cobre ou titânio, a espessura, a velocidade de corte em mm/min e o tempo de perfuração. Os valores iniciais são só exemplos; digite o que sua máquina realmente faz com aquele metal e espessura.</li>
+      <li><b>Coloque seus preços.</b> Taxa da máquina por hora, preço do material por kg, uma cobrança mínima e a quantidade. A página mostra o custo de corte, o custo do material e o preço por peça.</li>
+    </ol>
+    <h2>Como o preço é calculado</h2>
+    <p>O comprimento de corte é a soma de todos os caminhos de corte, com arcos e círculos medidos com exatidão. Cada contorno separado é uma perfuração. Tempo de máquina = comprimento de corte ÷ velocidade + perfurações × tempo de perfuração. Custo de corte = tempo × taxa da máquina. Peso = área líquida × espessura × densidade, com a área da peça menos os furos.</p>
+    <p>O custo do material usa a caixa externa da peça (largura × altura × espessura), porque é essa a chapa que você de fato compra, não só o peso líquido. Total = quantidade × (custo de corte + custo do material), nunca menos que a cobrança mínima.</p>
+    <p>Exemplo: chapa de 200 × 100 mm com raio de canto de 5 mm e quatro furos Ø10, aço de 2 mm a 2000 mm/min, 1 s por perfuração, 60 por hora e 1,2 por kg. Comprimento de corte 717,1 mm e 5 perfurações, ou seja 0,44 min de máquina: custo de corte 0,44. A chapa pesa 0,309 kg líquido e 0,314 kg como caixa: custo do material 0,38. Resultado: <b>0,82 por peça</b>, 8,19 para 10.</p>
+    <h2>Perguntas</h2>
+    <dl>
+      <dt>Meu DXF é enviado para algum lugar?</dt><dd>Não. A página lê o arquivo no seu navegador e nunca o envia a um servidor. O cálculo também roda no navegador.</dd>
+      <dt>Quais entidades DXF são lidas?</dt><dd>Linhas, arcos, círculos, polilinhas (com trechos curvos), elipses, splines (aproximadas) e blocos, com escala, rotação e matrizes. Texto, cotas e hachuras são contados, mas não cortados. Linhas que se tocam ponta a ponta são unidas em um contorno.</dd>
+      <dt>E as unidades?</dt><dd>A unidade do DXF (polegada, milímetro, centímetro, metro, pé) é lida do arquivo e convertida. Se o arquivo não informar, assumem-se milímetros e você recebe um aviso.</dd>
+      <dt>Por que avisa sobre contornos abertos?</dt><dd>Um contorno cujas pontas não se encontram não pode ser uma peça fechada. Normalmente é erro de desenho, como uma folga de uma fração de milímetro, e o laser cortaria como linha. O aviso diz quantos há e eles aparecem em vermelho tracejado.</dd>
+      <dt>O tempo de máquina é exato?</dt><dd>Não. Ele supõe velocidade constante. Cantos, furos pequenos, entradas e chapa grossa são mais lentos, e o deslocamento rápido entre contornos não é contado. Use para orçar e anote seus tempos reais.</dd>
+      <dt>Ele encaixa as peças na chapa?</dt><dd>Não. Ele precifica um desenho e cobra o material da sua caixa externa. Para aninhamento, sobras, listas de corte e orçamentos salvos, use o app 0X Cut.</dd>
+      <dt>É grátis?</dt><dd>Sim. Sem cadastro, sem anúncios, e seus números ficam no navegador.</dd>
+      <dt>Precisa do peso de uma chapa ou barra?</dt><dd>Use a <a href="/pt/peso-de-metais/">calculadora de peso de metais</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Sem cookies e sem rastreamento. O cálculo roda no seu navegador; suas medidas não são enviadas para lugar nenhum.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"decimalComma":true,"materials":[{"id":"steel","name":"Aço carbono"},{"id":"stainless","name":"Aço inoxidável"},{"id":"aluminium","name":"Alumínio"},{"id":"brass","name":"Latão"},{"id":"copper","name":"Cobre"},{"id":"titanium","name":"Titânio"}],"example":{"shape":"plate","mat":"steel","pw":200,"ph":100,"pr":5,"phd":10,"pin":15,"do":100,"di":0,"fo":150,"fi":60,"fb":110,"fn":4,"fh":14,"thk":2,"speed":2000,"pierce":1,"rate":60,"price":1.2,"minc":5,"qty":10},"strings":{"needFile":"Escolha um arquivo DXF para ler.","needInput":"Informe espessura e velocidade maiores que 0 e preços válidos; a quantidade deve ser um número inteiro a partir de 1.","tooBig":"O arquivo é grande demais para o navegador (mais de 8 MB). Exporte só a camada de corte.","readFail":"Não foi possível ler o arquivo como DXF.","empty":"Nenhuma linha de corte encontrada. Verifique se o desenho tem linhas, arcos, círculos ou polilinhas (não só texto).","previewAlt":"Pré-visualização do desenho","layers":"Camadas do arquivo. Desmarque uma camada para deixá-la de fora, por exemplo o contorno da chapa ou anotações.","warnUnit":"O arquivo não informa a unidade, então foram assumidos milímetros. Se o tamanho parecer errado, exporte o DXF de novo com as unidades definidas.","infoUnit":"Unidade lida do arquivo; os tamanhos foram convertidos para milímetros (1 unidade = {f} mm).","warnOpen":"{n} contorno(s) não estão fechados. Uma linha aberta conta como corte e perfuração, mas não como peça, e pode ser erro de desenho.","warnUnsupported":"Não lido: {list}. O que faltar aqui não entra no comprimento de corte.","warnApprox":"{n} spline(s) foram aproximadas, então o comprimento é um pouco incerto.","infoIgnored":"Deixado de fora, não é cortado: {list}.","warnNoParts":"Nenhuma peça fechada foi encontrada, então área e peso são 0.","minApplied":"A cobrança mínima é maior que o preço calculado, então ela vale para todo o trabalho.","formula":"{qty} × {each} = {total}. O material é cobrado pela caixa externa ({box} kg por peça), não só pela peça.","copied":"Link copiado","err_SIZE":"Falta uma medida ou ela não é maior que 0.","err_RADIUS":"O raio de canto deve ser menor que a metade do lado menor.","err_HOLE_EDGE":"Um furo está perto demais da borda ou fora da peça.","err_HOLES_OVERLAP":"Dois furos se sobrepõem ou estão muito próximos.","err_INNER":"O diâmetro interno deve ser menor que o externo, deixando alguma parede.","err_BOLT_CIRCLE":"Os furos dos parafusos não cabem entre o furo central e a borda externa."}}</script>
+<script src="/assets/calc/laser.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

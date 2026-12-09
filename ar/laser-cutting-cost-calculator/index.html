@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حاسبة تكلفة القطع بالليزر – طول القطع والوقت وسعر القطعة من ملف DXF | 0X Studio</title>
+<meta name="description" content="حاسبة مجانية لسعر القطع بالليزر: ارفع ملف DXF أو اختر شكلاً جاهزاً، وحدد المعدن والسماكة لتحصل على طول القطع وعدد الثقوب الأولية ووقت الماكينة والوزن وتكلفة الخامة وسعر القطعة. تعمل داخل المتصفح ولا يُرفع ملفك.">
+<link rel="canonical" href="https://0xstudioapps.github.io/ar/laser-cutting-cost-calculator/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/laser-cutting-cost-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/laser-cutting-cost-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/laserschneiden-kostenrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-costo-de-corte-laser/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-cout-decoupe-laser/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/laser-cutting-cost-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-custo-de-corte-a-laser/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-stoimosti-lazernoy-rezki/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/lazer-kesim-maliyet-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/laser-cutting-cost-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="حاسبة تكلفة القطع بالليزر">
+<meta property="og:description" content="حاسبة مجانية لسعر القطع بالليزر: ارفع ملف DXF أو اختر شكلاً جاهزاً، وحدد المعدن والسماكة لتحصل على طول القطع وعدد الثقوب الأولية ووقت الماكينة والوزن وتكلفة الخامة وسعر القطعة. تعمل داخل المتصفح ولا يُرفع ملفك.">
+<meta property="og:url" content="https://0xstudioapps.github.io/ar/laser-cutting-cost-calculator/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "حاسبة تكلفة القطع بالليزر", "url": "https://0xstudioapps.github.io/ar/laser-cutting-cost-calculator/", "description": "حاسبة مجانية لسعر القطع بالليزر: ارفع ملف DXF أو اختر شكلاً جاهزاً، وحدد المعدن والسماكة لتحصل على طول القطع وعدد الثقوب الأولية ووقت الماكينة والوزن وتكلفة الخامة وسعر القطعة. تعمل داخل المتصفح ولا يُرفع ملفك.", "inLanguage": "ar", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="اللغة"><a href="/en/laser-cutting-cost-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/laser-cutting-cost-calculator/" hreflang="ar" lang="ar" aria-current="page">AR</a><a href="/de/laserschneiden-kostenrechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-costo-de-corte-laser/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-cout-decoupe-laser/" hreflang="fr" lang="fr">FR</a><a href="/hi/laser-cutting-cost-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-custo-de-corte-a-laser/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-stoimosti-lazernoy-rezki/" hreflang="ru" lang="ru">RU</a><a href="/tr/lazer-kesim-maliyet-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>حاسبة تكلفة القطع بالليزر</h1>
+  <p class="lead">حمّل رسم DXF أو اختر شكلاً جاهزاً، ثم حدد المعدن والسماكة وسرعة القطع وسعر ساعة الماكينة. ستظهر لك أطوال القطع وعدد الثقوب الأولية ووقت الماكينة والوزن وتكلفة العمل وتكلفة كل قطعة. مجاني وبلا تسجيل، والملف لا يغادر جهازك.</p>
+
+  <section class="card" aria-labelledby="part-h">
+    <div class="card-title">
+      <h2 id="part-h">القطعة</h2>
+      <div class="seg" id="src" role="group" aria-label="القطعة"><button type="button" data-src="shape">شكل جاهز</button><button type="button" data-src="dxf">DXF</button></div>
+    </div>
+    <div id="panel-shape">
+      <label class="f"><span>الشكل</span><select id="shape"><option value="plate">لوح (نصف قطر الزوايا، 4 ثقوب)</option><option value="disc">قرص أو حلقة</option><option value="flange">شفة (دائرة الثقوب)</option></select></label>
+      <div class="opts" data-shape="plate">
+        <label class="f"><span>العرض (mm)</span><input type="text" id="pw" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>الارتفاع (mm)</span><input type="text" id="ph" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>نصف قطر الزاوية (mm)</span><input type="text" id="pr" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>قطر ثقب الزاوية Ø (0 = بدون) (mm)</span><input type="text" id="phd" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>مركز الثقب من الحافة (mm)</span><input type="text" id="pin" inputmode="decimal" autocomplete="off"></label>
+      </div>
+      <div class="opts" data-shape="disc" hidden>
+        <label class="f"><span>القطر الخارجي Ø (mm)</span><input type="text" id="do" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>القطر الداخلي Ø (0 = قرص مصمت) (mm)</span><input type="text" id="di" inputmode="decimal" autocomplete="off"></label>
+      </div>
+      <div class="opts" data-shape="flange" hidden>
+        <label class="f"><span>القطر الخارجي Ø (mm)</span><input type="text" id="fo" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>القطر الداخلي Ø (0 = قرص مصمت) (mm)</span><input type="text" id="fi" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>قطر دائرة الثقوب Ø (mm)</span><input type="text" id="fb" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>عدد الثقوب</span><input type="text" id="fn" inputmode="numeric" autocomplete="off"></label>
+        <label class="f"><span>قطر الثقب Ø (mm)</span><input type="text" id="fh" inputmode="decimal" autocomplete="off"></label>
+      </div>
+    </div>
+    <div id="panel-dxf" hidden>
+      <label class="f"><span>ملف DXF</span><input type="file" id="file" accept=".dxf,.DXF"></label>
+      <p class="fine"><b id="fname"></b></p>
+      <p class="fine">يُقرأ الرسم داخل متصفحك بنفس قارئ DXF المستخدم في تطبيق 0X Cut. لا يُرفع أي شيء إلى خادم.</p>
+      <div id="layers" hidden></div>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="mat-h">
+    <div class="card-title"><h2 id="mat-h">الخامة والسماكة</h2></div>
+    <div class="opts">
+      <label class="f"><span>الخامة</span><select id="mat"></select></label>
+      <label class="f"><span>السماكة (mm)</span><input type="text" id="thk" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="mach-h">
+    <div class="card-title"><h2 id="mach-h">سرعة القطع والثقب</h2></div>
+    <p class="fine">هذه قيم مثال وليست بيانات ماكينتك: تعتمد السرعة على قدرة الليزر والغاز والمعدن والسماكة. اكتب قيمك أنت.</p>
+    <div class="opts">
+      <label class="f"><span>سرعة القطع (mm/min)</span><input type="text" id="speed" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>زمن الثقب لكل ثقب (s)</span><input type="text" id="pierce" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="price-h">
+    <div class="card-title"><h2 id="price-h">الأسعار والكمية</h2></div>
+    <div class="opts">
+      <label class="f"><span>سعر ساعة الماكينة</span><input type="text" id="rate" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>سعر الخامة لكل كغ</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>الحد الأدنى لسعر العمل</span><input type="text" id="minc" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>الكمية (نسخ من هذا الرسم)</span><input type="text" id="qty" inputmode="numeric" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">النتيجة</h2></div>
+    <figure class="bend-fig laser-fig" id="preview"></figure>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-len">–</b><span>طول القطع</span></div>
+      <div class="stat"><b id="r-pierce">–</b><span>الثقوب الأولية</span></div>
+      <div class="stat"><b id="r-parts">–</b><span>القطع في الرسم</span></div>
+      <div class="stat"><b id="r-size">–</b><span>الأبعاد</span></div>
+      <div class="stat"><b id="r-area">–</b><span>المساحة الصافية</span></div>
+      <div class="stat"><b id="r-time">–</b><span>وقت الماكينة</span></div>
+      <div class="stat"><b id="r-weight">–</b><span>وزن القطعة (صافي)</span></div>
+      <div class="stat"><b id="r-cut">–</b><span>تكلفة القطع</span></div>
+      <div class="stat"><b id="r-mat">–</b><span>تكلفة الخامة (المستطيل الخارجي)</span></div>
+      <div class="stat"><b id="r-total">–</b><span>الإجمالي</span></div>
+      <div class="stat"><b id="r-each">–</b><span>للقطعة</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <p class="fine">هذا تقدير لعرض السعر وليس برنامج ماكينة: الوقت الفعلي يتأثر أيضاً بالتسارع عند الزوايا ونقاط الدخول وتسخين الصفائح السميكة وطريقة ترتيب القطع. المبالغ بالعملة التي كتبت بها الأسعار.</p>
+    <noscript><p class="warn">هذه الحاسبة تحتاج إلى JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">مشاركة هذا الحساب</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">نفّذ هذا على هاتفك مع 0X Cut</h2><p>0X Cut، تطبيق مجاني لأندرويد</p></div>
+    </div>
+    <ul><li>احفظ عروض الأسعار لكل عميل</li><li>عرض سعر PDF من صفحة واحدة بشعارك</li><li>ملفات تعريف الماكينات: السرعة وزمن الثقب والسعر</li><li>يعمل دون إنترنت في الورشة</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dlaser_cost_ar">حمّله من Google Play</a>
+    <p class="fine">مجاني، بدون حساب وبدون إعلانات. نسخة Pro اختيارية: مخزن البواقي، عروض أسعار بشعارك، ملصقات QR ووحدة الدواليب والمطابخ.</p>
+  </section>
+
+  <article>
+<h2>كيف تستخدم حاسبة تكلفة القطع بالليزر</h2>
+    <ol>
+      <li><b>حدّد القطعة.</b> ارفع ملف DXF أو اختر شكلاً جاهزاً: لوحاً بزوايا مستديرة وأربعة ثقوب، أو قرصاً أو حلقة، أو شفة بدائرة ثقوب. ترسم الصفحة القطعة وتقيسها.</li>
+      <li><b>اضبط المعدن والماكينة.</b> اختر الصلب أو الستانلس أو الألمنيوم أو النحاس الأصفر أو الأحمر أو التيتانيوم، ثم السماكة وسرعة القطع بالمم/دقيقة وزمن الثقب. القيم الأولية مجرد أمثلة؛ اكتب ما تفعله ماكينتك فعلاً مع هذا المعدن وهذه السماكة.</li>
+      <li><b>أضف أسعارك.</b> سعر ساعة الماكينة وسعر الخامة لكل كغ وحداً أدنى للسعر والكمية. تعرض الصفحة تكلفة القطع وتكلفة الخامة وسعر القطعة.</li>
+    </ol>
+    <h2>كيف يُحسب السعر</h2>
+    <p>طول القطع هو مجموع كل مسارات القطع، وتُقاس الأقواس والدوائر بدقة. كل كنتور منفصل يعني ثقباً أولياً واحداً. وقت الماكينة = طول القطع ÷ السرعة + عدد الثقوب × زمن الثقب. تكلفة القطع = الوقت × سعر ساعة الماكينة. الوزن = المساحة الصافية × السماكة × الكثافة، والمساحة الصافية هي مساحة القطعة مطروحاً منها الثقوب.</p>
+    <p>تعتمد تكلفة الخامة على المستطيل الخارجي للقطعة (العرض × الارتفاع × السماكة)، لأن هذا هو الجزء الذي تشتريه فعلاً وليس الوزن الصافي فقط. الإجمالي = الكمية × (تكلفة القطع + تكلفة الخامة) ولا يقل عن الحد الأدنى.</p>
+    <p>مثال: لوح 200 × 100 مم بنصف قطر زاوية 5 مم وأربعة ثقوب Ø10، من الصلب بسماكة 2 مم بسرعة 2000 مم/دقيقة، وثانية واحدة لكل ثقب، و60 للساعة و1.2 للكيلوغرام. طول القطع 717.1 مم و5 ثقوب أولية، أي 0.44 دقيقة على الماكينة: تكلفة القطع 0.44. وزن اللوح الصافي 0.309 كغ وكمستطيل 0.314 كغ: تكلفة الخامة 0.38. الناتج <b>0.82 للقطعة</b>، و8.19 لعشر قطع.</p>
+    <h2>أسئلة</h2>
+    <dl>
+      <dt>هل يُرفع ملف DXF إلى أي مكان؟</dt><dd>لا. تقرأ الصفحة الملف داخل متصفحك ولا ترسله إلى أي خادم. والحساب يتم في المتصفح أيضاً.</dd>
+      <dt>ما عناصر DXF التي تُقرأ؟</dt><dd>الخطوط والأقواس والدوائر والبوليلاين (بما فيها المقاطع المنحنية) والقطوع الناقصة والمنحنيات (تقريباً) والكتل مع القياس والدوران والمصفوفات. يُحصى النص والأبعاد والتهشير لكنها لا تُقطع. الخطوط المتلاصقة طرفاً بطرف تُدمج في كنتور واحد.</dd>
+      <dt>ماذا عن الوحدات؟</dt><dd>تُقرأ وحدة DXF (بوصة أو ملّيمتر أو سنتيمتر أو متر أو قدم) من الملف وتُحوّل. إذا لم يذكرها الملف تُفترض الملّيمترات ويظهر تحذير.</dd>
+      <dt>لماذا يحذّر من الكنتورات المفتوحة؟</dt><dd>الكنتور الذي لا تلتقي نهايتاه لا يمكن أن يكون قطعة مغلقة. غالباً هو خطأ رسم، مثل فجوة بجزء من الملّيمتر، وسيقطعه الليزر كخط. يذكر التحذير عددها وتظهر في المعاينة بخط أحمر متقطع.</dd>
+      <dt>هل وقت الماكينة دقيق؟</dt><dd>لا. يفترض سرعة ثابتة. الزوايا والثقوب الصغيرة ونقاط الدخول والصفائح السميكة أبطأ، ولا تُحسب الحركة السريعة بين الكنتورات. استخدمه لعرض السعر ثم دوّن أوقاتك الفعلية.</dd>
+      <dt>هل يرتّب القطع على الصفيحة؟</dt><dd>لا. يحسب رسماً واحداً ويحاسب على خامة مستطيله الخارجي. للترتيب والبقايا وقوائم القطع وعروض الأسعار المحفوظة استخدم تطبيق 0X Cut.</dd>
+      <dt>هل هي مجانية؟</dt><dd>نعم. بلا تسجيل وبلا إعلانات، وأرقامك تبقى في متصفحك.</dd>
+      <dt>تحتاج وزن لوح أو قضيب؟</dt><dd>استخدم <a href="/ar/metal-weight-calculator/">حاسبة وزن المعادن</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>بدون كوكيز وبدون تتبع. الحساب يتم داخل متصفحك، ومقاساتك لا تُرسل إلى أي مكان.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"decimalComma":false,"materials":[{"id":"steel","name":"صلب عادي"},{"id":"stainless","name":"ستانلس ستيل"},{"id":"aluminium","name":"ألمنيوم"},{"id":"brass","name":"نحاس أصفر"},{"id":"copper","name":"نحاس أحمر"},{"id":"titanium","name":"تيتانيوم"}],"example":{"shape":"plate","mat":"steel","pw":200,"ph":100,"pr":5,"phd":10,"pin":15,"do":100,"di":0,"fo":150,"fi":60,"fb":110,"fn":4,"fh":14,"thk":2,"speed":2000,"pierce":1,"rate":60,"price":1.2,"minc":5,"qty":10},"strings":{"needFile":"اختر ملف DXF لقراءته.","needInput":"أدخل سماكة وسرعة أكبر من 0 وأسعاراً صحيحة؛ ويجب أن تكون الكمية عدداً صحيحاً من 1.","tooBig":"الملف كبير جداً للمتصفح (أكثر من 8 ميغابايت). صدّر طبقة القطع فقط.","readFail":"تعذّرت قراءة الملف كـ DXF.","empty":"لم يُعثر على خطوط قطع. تأكد أن الرسم يحتوي خطوطاً أو أقواساً أو دوائر أو بوليلاين (وليس نصاً فقط).","previewAlt":"معاينة الرسم","layers":"طبقات الملف. ألغِ تحديد طبقة لاستبعادها، مثل إطار الصفيحة أو الملاحظات.","warnUnit":"لا يذكر الملف وحدته، لذلك افتُرضت الملّيمترات. إذا بدا الحجم خاطئاً فصدّر ملف DXF من جديد مع تحديد الوحدات.","infoUnit":"قُرئت الوحدة من الملف وحُوّلت الأبعاد إلى ملّيمتر (الوحدة الواحدة = {f} مم).","warnOpen":"{n} من الكنتورات غير مغلقة. الخط المفتوح يُحسب قطعاً وثقباً أولياً لكنه لا يُحسب قطعة، وقد يكون خطأ في الرسم.","warnUnsupported":"لم تُقرأ: {list}. أي شيء ناقص هنا غير داخل في طول القطع.","warnApprox":"{n} من المنحنيات (spline) حُسبت تقريباً، لذا الطول غير دقيق تماماً.","infoIgnored":"تم تجاهلها ولا تُقطع: {list}.","warnNoParts":"لم يُعثر على قطعة مغلقة، لذا المساحة والوزن 0.","minApplied":"الحد الأدنى أعلى من السعر المحسوب، لذلك طُبّق على العمل كله.","formula":"{qty} × {each} = {total}. تُحسب الخامة للمستطيل الخارجي ({box} كغ للقطعة) وليس للقطعة فقط.","copied":"تم نسخ الرابط","err_SIZE":"بُعد ناقص أو ليس أكبر من 0.","err_RADIUS":"يجب أن يكون نصف قطر الزاوية أقل من نصف الضلع الأقصر.","err_HOLE_EDGE":"ثقب قريب جداً من الحافة أو خارج القطعة.","err_HOLES_OVERLAP":"ثقبان متداخلان أو متقاربان جداً.","err_INNER":"يجب أن يكون القطر الداخلي أصغر من الخارجي مع بقاء جدار.","err_BOLT_CIRCLE":"لا تتسع ثقوب البراغي بين الثقب المركزي والحافة الخارجية."}}</script>
+<script src="/assets/calc/laser.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

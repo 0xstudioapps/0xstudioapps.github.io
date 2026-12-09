@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laser Cutting Cost Calculator – DXF Cut Length, Time and Price per Part | 0X Studio</title>
+<meta name="description" content="Free laser cutting price calculator: upload a DXF or pick a quick shape, choose the metal and thickness, and get cut length, pierces, machine time, weight, material cost and the price per piece. Runs in your browser; your file is never uploaded.">
+<link rel="canonical" href="https://0xstudioapps.github.io/en/laser-cutting-cost-calculator/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/laser-cutting-cost-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/laser-cutting-cost-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/laserschneiden-kostenrechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-costo-de-corte-laser/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-cout-decoupe-laser/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/laser-cutting-cost-calculator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-custo-de-corte-a-laser/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/kalkulyator-stoimosti-lazernoy-rezki/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/lazer-kesim-maliyet-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/laser-cutting-cost-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Laser Cutting Cost Calculator">
+<meta property="og:description" content="Free laser cutting price calculator: upload a DXF or pick a quick shape, choose the metal and thickness, and get cut length, pierces, machine time, weight, material cost and the price per piece. Runs in your browser; your file is never uploaded.">
+<meta property="og:url" content="https://0xstudioapps.github.io/en/laser-cutting-cost-calculator/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Laser Cutting Cost Calculator", "url": "https://0xstudioapps.github.io/en/laser-cutting-cost-calculator/", "description": "Free laser cutting price calculator: upload a DXF or pick a quick shape, choose the metal and thickness, and get cut length, pierces, machine time, weight, material cost and the price per piece. Runs in your browser; your file is never uploaded.", "inLanguage": "en", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Language"><a href="/en/laser-cutting-cost-calculator/" hreflang="en" lang="en" aria-current="page">EN</a><a href="/ar/laser-cutting-cost-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/laserschneiden-kostenrechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-costo-de-corte-laser/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-cout-decoupe-laser/" hreflang="fr" lang="fr">FR</a><a href="/hi/laser-cutting-cost-calculator/" hreflang="hi" lang="hi">HI</a><a href="/pt/calculadora-de-custo-de-corte-a-laser/" hreflang="pt" lang="pt">PT</a><a href="/ru/kalkulyator-stoimosti-lazernoy-rezki/" hreflang="ru" lang="ru">RU</a><a href="/tr/lazer-kesim-maliyet-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Laser Cutting Cost Calculator</h1>
+  <p class="lead">Load a DXF drawing or pick a quick shape, set the metal, thickness, cutting speed and your machine rate. You get the cut length, pierce count, machine time, weight and the cost of the job and of each piece. Free, no sign-up, and the file never leaves your device.</p>
+
+  <section class="card" aria-labelledby="part-h">
+    <div class="card-title">
+      <h2 id="part-h">The part</h2>
+      <div class="seg" id="src" role="group" aria-label="The part"><button type="button" data-src="shape">Quick shape</button><button type="button" data-src="dxf">DXF</button></div>
+    </div>
+    <div id="panel-shape">
+      <label class="f"><span>Shape</span><select id="shape"><option value="plate">Plate (corner radius, 4 corner holes)</option><option value="disc">Disc or ring</option><option value="flange">Flange (bolt circle)</option></select></label>
+      <div class="opts" data-shape="plate">
+        <label class="f"><span>Width (mm)</span><input type="text" id="pw" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Height (mm)</span><input type="text" id="ph" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Corner radius (mm)</span><input type="text" id="pr" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Corner hole Ø (0 = none) (mm)</span><input type="text" id="phd" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Hole centre from edge (mm)</span><input type="text" id="pin" inputmode="decimal" autocomplete="off"></label>
+      </div>
+      <div class="opts" data-shape="disc" hidden>
+        <label class="f"><span>Outer Ø (mm)</span><input type="text" id="do" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Inner Ø (0 = plain disc) (mm)</span><input type="text" id="di" inputmode="decimal" autocomplete="off"></label>
+      </div>
+      <div class="opts" data-shape="flange" hidden>
+        <label class="f"><span>Outer Ø (mm)</span><input type="text" id="fo" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Inner Ø (0 = plain disc) (mm)</span><input type="text" id="fi" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Bolt circle Ø (mm)</span><input type="text" id="fb" inputmode="decimal" autocomplete="off"></label>
+        <label class="f"><span>Number of bolt holes</span><input type="text" id="fn" inputmode="numeric" autocomplete="off"></label>
+        <label class="f"><span>Bolt hole Ø (mm)</span><input type="text" id="fh" inputmode="decimal" autocomplete="off"></label>
+      </div>
+    </div>
+    <div id="panel-dxf" hidden>
+      <label class="f"><span>DXF file</span><input type="file" id="file" accept=".dxf,.DXF"></label>
+      <p class="fine"><b id="fname"></b></p>
+      <p class="fine">The drawing is read in your browser, with the same DXF reader as the 0X Cut app. Nothing is uploaded to a server.</p>
+      <div id="layers" hidden></div>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="mat-h">
+    <div class="card-title"><h2 id="mat-h">Material and thickness</h2></div>
+    <div class="opts">
+      <label class="f"><span>Material</span><select id="mat"></select></label>
+      <label class="f"><span>Thickness (mm)</span><input type="text" id="thk" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="mach-h">
+    <div class="card-title"><h2 id="mach-h">Cutting speed and piercing</h2></div>
+    <p class="fine">Example values, not facts about your machine: speed depends on the laser power, gas, metal and thickness. Replace them with your own.</p>
+    <div class="opts">
+      <label class="f"><span>Cutting speed (mm/min)</span><input type="text" id="speed" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Pierce time per hole (s)</span><input type="text" id="pierce" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="price-h">
+    <div class="card-title"><h2 id="price-h">Prices and quantity</h2></div>
+    <div class="opts">
+      <label class="f"><span>Machine rate per hour</span><input type="text" id="rate" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Material price per kg</span><input type="text" id="price" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Minimum charge for the job</span><input type="text" id="minc" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Quantity (copies of this drawing)</span><input type="text" id="qty" inputmode="numeric" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Result</h2></div>
+    <figure class="bend-fig laser-fig" id="preview"></figure>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-len">–</b><span>Cut length</span></div>
+      <div class="stat"><b id="r-pierce">–</b><span>Pierces</span></div>
+      <div class="stat"><b id="r-parts">–</b><span>Parts in the drawing</span></div>
+      <div class="stat"><b id="r-size">–</b><span>Size</span></div>
+      <div class="stat"><b id="r-area">–</b><span>Net area</span></div>
+      <div class="stat"><b id="r-time">–</b><span>Machine time</span></div>
+      <div class="stat"><b id="r-weight">–</b><span>Part weight (net)</span></div>
+      <div class="stat"><b id="r-cut">–</b><span>Cutting cost</span></div>
+      <div class="stat"><b id="r-mat">–</b><span>Material cost (outer box)</span></div>
+      <div class="stat"><b id="r-total">–</b><span>Total</span></div>
+      <div class="stat"><b id="r-each">–</b><span>Per piece</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <p class="fine">A quote estimate, not a machine program: real time also depends on acceleration at corners, lead-ins, heating on thick plate and how parts are nested. Amounts are in whatever currency you typed the prices in.</p>
+    <noscript><p class="warn">This calculator needs JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Share this calculation</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Do this on your phone with 0X Cut</h2><p>0X Cut, a free app for Android</p></div>
+    </div>
+    <ul><li>Save quotes for every customer</li><li>One-page PDF quote with your logo</li><li>Machine profiles: speed, pierce time and rate</li><li>Works offline on the shop floor</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dlaser_cost_en">Get it on Google Play</a>
+    <p class="fine">Free, no account, no ads. Optional Pro adds offcut inventory, quotes with your logo, QR labels and the cabinet module.</p>
+  </section>
+
+  <article>
+<h2>How to use the laser cutting cost calculator</h2>
+    <ol>
+      <li><b>Give it the part.</b> Upload a DXF, or pick a quick shape: a plate with rounded corners and four corner holes, a disc or ring, or a flange with a bolt circle. The page draws the part and measures it.</li>
+      <li><b>Set the metal and the machine.</b> Choose steel, stainless, aluminium, brass, copper or titanium, the thickness, the cutting speed in mm/min and the pierce time. The values shown at the start are only examples; type what your machine really does for that metal and thickness.</li>
+      <li><b>Add your prices.</b> Machine rate per hour, material price per kg, a minimum charge and the quantity. The page shows the cutting cost, the material cost and the price per piece.</li>
+    </ol>
+    <h2>How the price is worked out</h2>
+    <p>Cut length is the sum of every cutting path, with arcs and circles measured exactly. Every separate contour is one pierce. Machine time = cut length ÷ cutting speed + pierces × pierce time. Cutting cost = machine time × machine rate. Weight = net area × thickness × density, with the part area minus the holes.</p>
+    <p>Material cost uses the outer box of the part (width × height × thickness), because that is the plate you actually buy, not only the net weight. Total = quantity × (cutting cost + material cost), and never less than the minimum charge.</p>
+    <p>Example: a 200 × 100 mm plate with 5 mm corner radius and four Ø10 holes, 2 mm mild steel at 2000 mm/min, 1 s per pierce, 60 per hour and 1.2 per kg. Cut length 717.1 mm and 5 pierces, so 0.44 min on the machine: cutting cost 0.44. The plate weighs 0.309 kg net and 0.314 kg as a box: material cost 0.38. That is <b>0.82 per piece</b>, 8.19 for 10.</p>
+    <h2>Questions</h2>
+    <dl>
+      <dt>Is my DXF uploaded anywhere?</dt><dd>No. The file is read by the page in your browser and is never sent to a server. The calculation also runs in the browser.</dd>
+      <dt>Which DXF entities are read?</dt><dd>Lines, arcs, circles, polylines (including arc segments), ellipses, splines (approximated) and blocks, with scale, rotation and arrays. Text, dimensions and hatches are counted but not cut. Lines that touch end to end are joined into one contour.</dd>
+      <dt>What about the units?</dt><dd>The DXF unit (inch, millimetre, centimetre, metre, foot) is read from the file and converted. If the file does not state a unit, millimetres are assumed and you get a warning.</dd>
+      <dt>Why does it warn about open contours?</dt><dd>A contour whose ends do not meet cannot be a closed part. It is usually a drawing mistake, such as a gap of a fraction of a millimetre, and the laser would cut it as a line. The warning shows how many there are, and they are drawn dashed in red.</dd>
+      <dt>Is the machine time exact?</dt><dd>No. It assumes constant speed. Corners, small holes, lead-ins and thick plate are slower, and fast travel between contours is not counted. Use it to quote, then keep a note of your real times.</dd>
+      <dt>Does it nest parts on a sheet?</dt><dd>No. It prices one drawing and charges the material of its outer box. For nesting and offcuts, cut lists and quotes you can save, use the 0X Cut app.</dd>
+      <dt>Is it free?</dt><dd>Yes. No sign-up, no ads, and your numbers stay in your browser.</dd>
+      <dt>Need the weight of a plate or bar?</dt><dd>Use the <a href="/en/metal-weight-calculator/">metal weight calculator</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>No cookies, no tracking. The calculation runs in your browser; your sizes are not sent anywhere.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"decimalComma":false,"materials":[{"id":"steel","name":"Mild steel"},{"id":"stainless","name":"Stainless steel"},{"id":"aluminium","name":"Aluminium"},{"id":"brass","name":"Brass"},{"id":"copper","name":"Copper"},{"id":"titanium","name":"Titanium"}],"example":{"shape":"plate","mat":"steel","pw":200,"ph":100,"pr":5,"phd":10,"pin":15,"do":100,"di":0,"fo":150,"fi":60,"fb":110,"fn":4,"fh":14,"thk":2,"speed":2000,"pierce":1,"rate":60,"price":1.2,"minc":5,"qty":10},"strings":{"needFile":"Choose a DXF file to read.","needInput":"Enter a thickness above 0, a speed above 0 and valid prices; the quantity must be a whole number from 1.","tooBig":"This file is too large for the browser (over 8 MB). Export only the cutting layer.","readFail":"The file could not be read as a DXF.","empty":"No cutting lines were found. Check that the drawing has lines, arcs, circles or polylines (not only text).","previewAlt":"Drawing preview","layers":"Layers in the file. Untick a layer to leave it out, for example a sheet outline or notes.","warnUnit":"The file does not say which unit it uses, so millimetres are assumed. If the size looks wrong, export the DXF again with units set.","infoUnit":"Units read from the file; sizes are converted to millimetres (1 unit = {f} mm).","warnOpen":"{n} contour(s) are not closed. An open line is counted as a cut and a pierce but not as a part, and it may be a drawing error.","warnUnsupported":"Not read: {list}. Anything missing here is not in the cut length.","warnApprox":"{n} spline(s) are approximated, so the length is slightly uncertain.","infoIgnored":"Left out, not cut: {list}.","warnNoParts":"No closed part was found, so area and weight are 0.","minApplied":"The minimum charge is higher than the calculated price, so it is used for the whole job.","formula":"{qty} × {each} = {total}. Material is priced for the outer box ({box} kg per piece), not just the part.","copied":"Link copied","err_SIZE":"A size is missing or not above 0.","err_RADIUS":"The corner radius must be less than half of the shorter side.","err_HOLE_EDGE":"A hole is too close to the edge or outside the part.","err_HOLES_OVERLAP":"Two holes overlap or are too close together.","err_INNER":"The inner diameter must be smaller than the outer one, with some wall left.","err_BOLT_CIRCLE":"The bolt holes do not fit between the bore and the outer edge."}}</script>
+<script src="/assets/calc/laser.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>
