@@ -207,3 +207,6 @@ p.fine { font-size: 13px; color: var(--muted); margin: 8px 0 0; }
 .f input[type="file"] { width: 100%; box-sizing: border-box; padding: 8px; border-radius: 10px; border: 1px dashed var(--faint); background: transparent; color: inherit; font: inherit; }
 .chk { display: inline-flex; align-items: center; gap: 4px; margin: 4px 12px 0 0; font-size: 14px; }
 .opts[hidden], #panel-dxf[hidden], #panel-shape[hidden], #layers[hidden] { display: none; }
+
+.dl { margin: 14px 0 0; font-size: 15px; }
+.dl a { font-weight: 600; }
