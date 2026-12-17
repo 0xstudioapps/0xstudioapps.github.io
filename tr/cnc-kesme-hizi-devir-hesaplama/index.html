@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CNC Kesme Hızı ve Devir Hesaplama – İlerleme, Diş Başı Talaş ve Talaş Kaldırma | 0X Studio</title>
+<meta name="description" content="Ücretsiz CNC kesme hızı ve devir hesaplama: malzemeyi ve frezeyi seçin, çapı ve ağız sayısını girin; iş mili devrini, ilerlemeyi, talaş kaldırma hızını ve talaş incelmesini görün. m/dk ya da SFM, mm ya da inç. Tarayıcınızda çalışır.">
+<link rel="canonical" href="https://0xstudioapps.github.io/tr/cnc-kesme-hizi-devir-hesaplama/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/feeds-and-speeds-calculator/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/cnc-kesme-hizi-devir-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/feeds-and-speeds-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="CNC Kesme Hızı ve Devir Hesaplama">
+<meta property="og:description" content="Ücretsiz CNC kesme hızı ve devir hesaplama: malzemeyi ve frezeyi seçin, çapı ve ağız sayısını girin; iş mili devrini, ilerlemeyi, talaş kaldırma hızını ve talaş incelmesini görün. m/dk ya da SFM, mm ya da inç. Tarayıcınızda çalışır.">
+<meta property="og:url" content="https://0xstudioapps.github.io/tr/cnc-kesme-hizi-devir-hesaplama/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "CNC Kesme Hızı ve Devir Hesaplama", "url": "https://0xstudioapps.github.io/tr/cnc-kesme-hizi-devir-hesaplama/", "description": "Ücretsiz CNC kesme hızı ve devir hesaplama: malzemeyi ve frezeyi seçin, çapı ve ağız sayısını girin; iş mili devrini, ilerlemeyi, talaş kaldırma hızını ve talaş incelmesini görün. m/dk ya da SFM, mm ya da inç. Tarayıcınızda çalışır.", "inLanguage": "tr", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Dil"><a href="/en/feeds-and-speeds-calculator/" hreflang="en" lang="en">EN</a><a href="/tr/cnc-kesme-hizi-devir-hesaplama/" hreflang="tr" lang="tr" aria-current="page">TR</a></nav>
+  </header>
+
+  <h1>CNC Kesme Hızı ve Devir Hesaplama</h1>
+  <p class="lead">Malzemeyi ve takımı seçin, çapı ve ağız sayısını girin. CNC freze ya da router için iş mili devrini ve ilerlemeyi görün; mil sınırı, talaş incelmesi ve talaş kaldırma hızı da hesaplanır. Ücretsiz, üyelik yok, ölçüleriniz cihazınızdan çıkmaz.</p>
+
+  <section class="card" aria-labelledby="tool-h">
+    <div class="card-title">
+      <h2 id="tool-h">Malzeme ve takım</h2>
+      <div class="seg" id="units" role="group" aria-label="Birim"><button type="button" data-unit="m">mm</button><button type="button" data-unit="i">in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>İş parçası malzemesi</span><select id="mat"></select></label>
+      <label class="f"><span>Takım malzemesi</span><select id="tool"></select></label>
+      <label class="f"><span>Takım çapı D (<span data-u>mm</span>)</span><input type="text" id="d" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Ağız sayısı z</span><input type="text" id="z" inputmode="numeric" autocomplete="off"></label>
+      <label class="f"><span>Kesme hızı Vc (<span data-uv>m/min</span>)</span><input type="text" id="vc" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Diş başı ilerleme fz (<span data-u>mm</span>)</span><input type="text" id="fz" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>İş mili en yüksek devri (isteğe bağlı)</span><input type="text" id="max" inputmode="numeric" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="cut-h">
+    <div class="card-title"><h2 id="cut-h">Kesme derinliği ve genişliği (isteğe bağlı)</h2></div>
+    <div class="opts">
+      <label class="f"><span>Kesme derinliği ap (<span data-u>mm</span>)</span><input type="text" id="ap" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Kesme genişliği ae (<span data-u>mm</span>)</span><input type="text" id="ae" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Devir ve ilerleme</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-rpm">–</b><span>Devir (dev/dk)</span></div>
+      <div class="stat"><b id="r-feed">–</b><span>İlerleme F</span></div>
+      <div class="stat"><b id="r-v">–</b><span>Bu devirdeki kesme hızı</span></div>
+      <div class="stat"><b id="r-q">–</b><span>Talaş kaldırma hızı</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <p class="fine">Bunlar sağlam bir makine ve keskin bir takım için başlangıç değerleridir. Talaşa bakın, sesi dinleyin: takım yanıyor ya da çabuk aşınıyorsa devri düşürün, sürtüyor ya da ötüyorsa ilerlemeyi artırın.</p>
+    <noscript><p class="warn">Bu hesaplayıcı JavaScript gerektirir.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Bu hesabı paylaş</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Plakadan parça da mı kesiyorsunuz?</h2><p>0X Cut, Android için ücretsiz uygulama</p></div>
+    </div>
+    <ul><li>Sunta, MDF, kontrplak, pleksi ve sac için kesim planı</li><li>Her plakada kesim payı ve artık parçalar hesaplanır</li><li>PDF kesim listesi ve parça etiketleri</li><li>Atölyede internetsiz çalışır</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dfeeds_speeds_tr">Google Play&#x27;den indirin</a>
+    <p class="fine">Ücretsiz, hesap yok, reklam yok. İsteğe bağlı Pro; artık stoğu, logolu teklif, QR etiket ve dolap modülü ekler.</p>
+  </section>
+
+  <article>
+<h2>Kesme hızı ve devir hesaplayıcısı nasıl kullanılır?</h2>
+    <ol>
+      <li><b>Birimi, malzemeyi ve takımı seçin.</b> Milimetre ile m/dk ya da inç ile SFM. Her malzeme karbür ya da HSS için tipik bir kesme hızı ve takım çapıyla büyüyen bir diş başı ilerleme getirir. Takım üreticisinin kataloğundaki değerleri kendiniz de yazabilirsiniz.</li>
+      <li><b>Takımı girin.</b> Çap ve ağız (kesici kenar) sayısı. İş milinizin bir üst devir sınırı varsa onu da yazın: hesap o devirle yapılır ve aynı talaş kalınlığı için ilerleme düşürülür.</li>
+      <li><b>İsterseniz kesimi ekleyin.</b> Kesme derinliği ve genişliğiyle talaş kaldırma hızını da görürsünüz; genişlik çapın yarısından azsa talaş incelmesine göre artırılmış ilerleme de yazılır.</li>
+    </ol>
+    <h2>Formüller ve örnek</h2>
+    <p>Devir n = Vc × 1000 ÷ (π × D); Vc m/dk, D mm. İnçte n = SFM × 12 ÷ (π × D), yaklaşık SFM × 3,82 ÷ D. İlerleme F = n × ağız sayısı × diş başı ilerleme. Talaş kaldırma hızı Q = ap × ae × F ÷ 1000 (cm³/dk). Talaş incelmesi katsayısı = D ÷ (2 × √(D × ae − ae²)); yalnızca ae, D ÷ 2'den küçükse kullanılır.</p>
+    <p>Örnek: alüminyumda 6 mm, 3 ağızlı karbür parmak freze; Vc 300 m/dk, diş başı 0,06 mm. n = 300 × 1000 ÷ (π × 6) = <b>15915 dev/dk</b>. F = 15915 × 3 × 0,06 = <b>2865 mm/dk</b>. 6 mm derinlik ve 1,5 mm genişlikte yan kesim Q = 6 × 1,5 × 2865 ÷ 1000 = 25,8 cm³/dk talaş kaldırır. Bu genişlik çapın dörtte biri; talaş incelmesi katsayısı 1,155, ilerleme 3308 mm/dk değerine çıkabilir.</p>
+    <h2>Başlangıç kesme hızları ve diş başı ilerlemeler</h2>
+    <p>Sağlam bir makinede kaplamasız takım için temkinli değerler. Kaplamalı karbür, yüksek verimli takım yolları ve üreticinin kendi tablosu bunların çok üstüne çıkabilir; küçük hobi makineleri ve uzun takımlar daha azını isteyebilir.</p>
+    <table>
+      <tr><th>Malzeme</th><th>Karbür (m/dk)</th><th>HSS (m/dk)</th><th>Diş başı, 3 mm</th><th>Diş başı, 6 mm</th><th>Diş başı, 12 mm</th></tr>
+      <tr><td>Alüminyum</td><td>300</td><td>90</td><td>0,03 mm</td><td>0,06 mm</td><td>0,12 mm</td></tr>
+      <tr><td>Pirinç</td><td>180</td><td>60</td><td>0,024 mm</td><td>0,048 mm</td><td>0,096 mm</td></tr>
+      <tr><td>Yumuşak çelik</td><td>120</td><td>30</td><td>0,018 mm</td><td>0,036 mm</td><td>0,072 mm</td></tr>
+      <tr><td>Paslanmaz çelik</td><td>70</td><td>15</td><td>0,012 mm</td><td>0,024 mm</td><td>0,048 mm</td></tr>
+      <tr><td>Plastik (pleksi, PVC, PE)</td><td>250</td><td>100</td><td>0,036 mm</td><td>0,072 mm</td><td>0,144 mm</td></tr>
+      <tr><td>Ahşap, MDF, kontrplak</td><td>500</td><td>200</td><td>0,06 mm</td><td>0,12 mm</td><td>0,24 mm</td></tr>
+    </table>
+    <h2>Sorular</h2>
+    <dl>
+      <dt>Diş başı ilerleme (talaş yükü) nedir?</dt><dd>Her kesici kenarın takımın bir turunda aldığı talaşın kalınlığıdır. Çok küçükse kenar sürter, ısınır ve körelir; çok büyükse kırılır ya da çatlar. İlerlemeyi o belirler: F = devir × ağız sayısı × diş başı ilerleme.</dd>
+      <dt>Mil sınırı neden ilerlemeyi düşürüyor?</dt><dd>Küçük takımlar kesme hızına ulaşmak için çok yüksek devir ister. İş mili o kadar dönemiyorsa takım daha düşük kesme hızında çalışır, bu güvenlidir. Ama diş başı ilerleme aynı kalmalı; bu yüzden ilerleme devirle aynı oranda düşer.</dd>
+      <dt>Talaş incelmesi nedir?</dt><dd>Dar bir yan kesimde her kenar yalnızca kısa bir yay boyunca keser, talaş diş başı ilerlemeden ince çıkar ve takım kesmek yerine sürter. İlerlemeyi incelme katsayısıyla artırmak gerçek talaşı yeniden istenen kalınlığa getirir. Adaptif ve yüksek verimli frezeleme bu yüzden bu kadar hızlıdır.</dd>
+      <dt>Karbür mü HSS mi?</dt><dd>Karbür yaklaşık üç-dört kat hızlı çalışır ve CNC'de standarttır. HSS daha ucuz ve daha tok; yavaş ya da az rijit makinelerde iş görür.</dd>
+      <dt>Sonuç kesin mi?</dt><dd>Hayır. Makinenin rijitliği, takımın boyu, kaplama, soğutma ve pens en iyi değeri değiştirir. Buradan başlayın, takım üreticisinin tablosuna bakın, sonra talaşa ve sese göre ayarlayın.</dd>
+      <dt>Ücretsiz mi?</dt><dd>Evet. Üyelik yok, reklam yok; ölçüleriniz tarayıcınızda kalır.</dd>
+      <dt>Plakadan parça mı kesiyorsunuz?</dt><dd>Plaka yerleşimini <a href="/tr/sunta-mdf-kesim-plani/">sunta ve MDF kesim planı</a> ile çıkarın ya da lazer işinin fiyatını <a href="/tr/lazer-kesim-maliyet-hesaplama/">lazer kesim maliyet hesaplayıcısı</a> ile hesaplayın.</dd>
+    </dl>
+  </article>
+
+  <footer>Çerez yok, takip yok. Hesap tarayıcınızda yapılır; ölçüleriniz hiçbir yere gönderilmez.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"mode":"m","decimalComma":true,"units":{"m":{"v":"m/dk","f":"mm/dk","q":"cm³/dk"},"i":{"v":"SFM","f":"in/dk","q":"in³/dk"}},"materials":[{"id":"aluminium","name":"Alüminyum","vc":{"c":300,"h":90},"k":0.01},{"id":"brass","name":"Pirinç","vc":{"c":180,"h":60},"k":0.008},{"id":"steel","name":"Yumuşak çelik","vc":{"c":120,"h":30},"k":0.006},{"id":"stainless","name":"Paslanmaz çelik","vc":{"c":70,"h":15},"k":0.004},{"id":"plastic","name":"Plastik (pleksi, PVC, PE)","vc":{"c":250,"h":100},"k":0.012},{"id":"wood","name":"Ahşap, MDF, kontrplak","vc":{"c":500,"h":200},"k":0.02}],"example":{"mat":"aluminium","tool":"c","d":6,"z":3,"ap":6,"ae":1.5},"strings":{"needInput":"Çapı, ağız sayısını, kesme hızını ve diş başı ilerlemeyi girin. İsteğe bağlı alanlar sıfırdan büyük sayı olmalı.","flutesRange":"Ağız sayısı 1 ile 12 arasında tam sayı olmalı.","aeTooBig":"Kesme genişliği takım çapından büyük olamaz.","limited":"Mil sınırı: bu kesim {ideal} dev/dk istiyor, hesap {max} dev/dk ile yapıldı. Gerçek kesme hızı {v} {uv} değerine düşer; diş başı ilerleme aynı kaldığı için ilerleme de düşer.","formula":"İlerleme = {n} dev/dk × {z} ağız × {fz} {u} = {f} {uf}.","thin":"Kesme genişliği ({ae} {u}) çapın yarısından az, bu yüzden talaş diş başı ilerlemeden ince çıkar. Aynı talaş kalınlığı için ilerlemeyi {f} {uf} değerine çıkarabilirsiniz (diş başı {fz} {u}).","copied":"Bağlantı kopyalandı","toolC":"Karbür","toolH":"HSS (yüksek hız çeliği)"}}</script>
+<script src="/assets/calc/cnc.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

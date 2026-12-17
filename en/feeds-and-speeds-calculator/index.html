@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feeds and Speeds Calculator – CNC Spindle RPM, Feed Rate and Chip Load for Milling and Routing | 0X Studio</title>
+<meta name="description" content="Free CNC feeds and speeds calculator: pick the material and the end mill, enter the diameter and the flutes, and get spindle RPM, feed rate, material removal rate and chip thinning. SFM or m/min, inches or mm. Runs in your browser.">
+<link rel="canonical" href="https://0xstudioapps.github.io/en/feeds-and-speeds-calculator/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/feeds-and-speeds-calculator/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/cnc-kesme-hizi-devir-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/feeds-and-speeds-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Feeds and Speeds Calculator">
+<meta property="og:description" content="Free CNC feeds and speeds calculator: pick the material and the end mill, enter the diameter and the flutes, and get spindle RPM, feed rate, material removal rate and chip thinning. SFM or m/min, inches or mm. Runs in your browser.">
+<meta property="og:url" content="https://0xstudioapps.github.io/en/feeds-and-speeds-calculator/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Feeds and Speeds Calculator", "url": "https://0xstudioapps.github.io/en/feeds-and-speeds-calculator/", "description": "Free CNC feeds and speeds calculator: pick the material and the end mill, enter the diameter and the flutes, and get spindle RPM, feed rate, material removal rate and chip thinning. SFM or m/min, inches or mm. Runs in your browser.", "inLanguage": "en", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Language"><a href="/en/feeds-and-speeds-calculator/" hreflang="en" lang="en" aria-current="page">EN</a><a href="/tr/cnc-kesme-hizi-devir-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Feeds and Speeds Calculator</h1>
+  <p class="lead">Choose the material and the tool, then enter the diameter and the number of flutes. See the spindle speed and the feed rate to set on your CNC mill or router, with a spindle limit, chip thinning and the material removal rate. Free, no sign-up, and your numbers never leave your device.</p>
+
+  <section class="card" aria-labelledby="tool-h">
+    <div class="card-title">
+      <h2 id="tool-h">Material and tool</h2>
+      <div class="seg" id="units" role="group" aria-label="Unit"><button type="button" data-unit="m">mm</button><button type="button" data-unit="i">in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Workpiece material</span><select id="mat"></select></label>
+      <label class="f"><span>Tool material</span><select id="tool"></select></label>
+      <label class="f"><span>Tool diameter D (<span data-u>mm</span>)</span><input type="text" id="d" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Flutes z</span><input type="text" id="z" inputmode="numeric" autocomplete="off"></label>
+      <label class="f"><span>Cutting speed (<span data-uv>m/min</span>)</span><input type="text" id="vc" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Chip load per tooth (<span data-u>mm</span>)</span><input type="text" id="fz" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Spindle max rpm (optional)</span><input type="text" id="max" inputmode="numeric" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="cut-h">
+    <div class="card-title"><h2 id="cut-h">Depth and width of cut (optional)</h2></div>
+    <div class="opts">
+      <label class="f"><span>Depth of cut ap (<span data-u>mm</span>)</span><input type="text" id="ap" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Width of cut ae (<span data-u>mm</span>)</span><input type="text" id="ae" inputmode="decimal" autocomplete="off"></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Speeds and feeds</h2></div>
+    <div class="stats" aria-live="polite">
+      <div class="stat"><b id="r-rpm">–</b><span>Spindle speed (rpm)</span></div>
+      <div class="stat"><b id="r-feed">–</b><span>Feed rate</span></div>
+      <div class="stat"><b id="r-v">–</b><span>Cutting speed at this rpm</span></div>
+      <div class="stat"><b id="r-q">–</b><span>Material removal rate</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <div class="warn" id="warn" hidden></div>
+    <p class="fine">These are starting values for a rigid machine and a sharp tool. Watch the chips and listen to the cut: lower the speed if the tool burns or wears fast, raise the feed if it rubs or squeals.</p>
+    <noscript><p class="warn">This calculator needs JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Share this calculation</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Cutting parts from sheets too?</h2><p>0X Cut, a free app for Android</p></div>
+    </div>
+    <ul><li>Cut plans for plywood, MDF, acrylic and metal sheets</li><li>Kerf and offcuts counted for every sheet</li><li>PDF cut lists and part labels</li><li>Works offline in the shop</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dfeeds_speeds_en">Get it on Google Play</a>
+    <p class="fine">Free, no account, no ads. Optional Pro adds offcut inventory, quotes with your logo, QR labels and the cabinet module.</p>
+  </section>
+
+  <article>
+<h2>How to use the feeds and speeds calculator</h2>
+    <ol>
+      <li><b>Pick the units, the material and the tool.</b> Inches with SFM, or millimeters with m/min. Each material loads a typical cutting speed for carbide or HSS and a chip load that grows with the tool diameter. You can type your own values from the tool maker's catalog.</li>
+      <li><b>Enter the tool.</b> The diameter and the number of flutes (cutting edges). If your spindle has a top speed, enter it: the calculator then works at that speed and lowers the feed to keep the same chip load.</li>
+      <li><b>Add the cut if you like.</b> With the depth and the width of cut you also get the material removal rate, and a chip thinning feed when the width is under half the diameter.</li>
+    </ol>
+    <h2>The formulas, with an example</h2>
+    <p>Spindle speed RPM = SFM × 12 ÷ (π × D), about SFM × 3.82 ÷ D, with D in inches. In metric, RPM = Vc × 1000 ÷ (π × D), with Vc in m/min and D in mm. Feed rate = RPM × flutes × chip load. Material removal rate = depth of cut × width of cut × feed rate. Chip thinning factor = D ÷ (2 × √(D × ae − ae²)), used only when the width of cut ae is under D ÷ 2.</p>
+    <p>Example: a 0.25 in, 3-flute carbide end mill in aluminium at 985 SFM and 0.0025 in per tooth. RPM = 985 × 12 ÷ (π × 0.25) = <b>15050 rpm</b>. Feed = 15050 × 3 × 0.0025 = <b>112.9 in/min</b>. A side cut 0.25 in deep and 0.0625 in wide removes 0.25 × 0.0625 × 112.9 = 1.76 in³/min. That width is a quarter of the diameter, so the chip thinning factor is 1.155 and the feed can go up to 130.3 in/min.</p>
+    <h2>Starting cutting speeds and chip loads</h2>
+    <p>Conservative values for uncoated tools on a rigid machine. Coated carbide, high-efficiency toolpaths and the tool maker's own data can go well above them; small hobby machines and long tools may need less.</p>
+    <table>
+      <tr><th>Material</th><th>Carbide (SFM)</th><th>HSS (SFM)</th><th>Chip load, 1/8 in</th><th>Chip load, 1/4 in</th><th>Chip load, 1/2 in</th></tr>
+      <tr><td>Aluminium</td><td>985</td><td>295</td><td>0.0013 in</td><td>0.0025 in</td><td>0.005 in</td></tr>
+      <tr><td>Brass</td><td>590</td><td>195</td><td>0.001 in</td><td>0.002 in</td><td>0.004 in</td></tr>
+      <tr><td>Mild steel</td><td>395</td><td>100</td><td>0.0008 in</td><td>0.0015 in</td><td>0.003 in</td></tr>
+      <tr><td>Stainless steel</td><td>230</td><td>50</td><td>0.0005 in</td><td>0.001 in</td><td>0.002 in</td></tr>
+      <tr><td>Plastic (acrylic, PVC, HDPE)</td><td>820</td><td>330</td><td>0.0015 in</td><td>0.003 in</td><td>0.006 in</td></tr>
+      <tr><td>Wood, MDF, plywood</td><td>1640</td><td>655</td><td>0.0025 in</td><td>0.005 in</td><td>0.01 in</td></tr>
+    </table>
+    <h2>Questions</h2>
+    <dl>
+      <dt>What is chip load?</dt><dd>The thickness of material each cutting edge takes per turn of the tool, also called feed per tooth. Too small and the edge rubs, heats up and dulls; too big and it chips or breaks. The chip load sets the feed: feed = RPM × flutes × chip load.</dd>
+      <dt>Why does the spindle limit lower the feed?</dt><dd>Small tools need very high RPM to reach the cutting speed. If your spindle cannot turn that fast, the tool runs at a lower cutting speed, which is safe. But the chip load must stay the same, so the feed falls in step with the RPM.</dd>
+      <dt>What is chip thinning?</dt><dd>With a narrow side cut, each edge touches only a short arc, so the chip is thinner than the feed per tooth. The tool rubs instead of cutting. Raising the feed by the thinning factor brings the real chip back to the chip load. This is how adaptive and high-efficiency milling run so fast.</dd>
+      <dt>Carbide or HSS?</dt><dd>Carbide runs about three to four times faster and is the norm on CNC machines. HSS is cheaper and tougher, and fine on slower or less rigid machines.</dd>
+      <dt>Is it exact?</dt><dd>No. Machine rigidity, tool stick-out, coating, coolant and the holder all change the best values. Start here, check the tool maker's chart, then adjust by the chips and the sound.</dd>
+      <dt>Is it free?</dt><dd>Yes. No sign-up, no ads, and your numbers stay in your browser.</dd>
+      <dt>Cutting parts from sheets?</dt><dd>Plan the sheet layout with the <a href="/en/cut-list-optimizer/">cut list optimizer</a>, or price a laser job with the <a href="/en/laser-cutting-cost-calculator/">laser cutting cost calculator</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>No cookies, no tracking. The calculation runs in your browser; your sizes are not sent anywhere.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"mode":"i","decimalComma":false,"units":{"m":{"v":"m/min","f":"mm/min","q":"cm³/min"},"i":{"v":"SFM","f":"in/min","q":"in³/min"}},"materials":[{"id":"aluminium","name":"Aluminium","vc":{"c":300,"h":90},"k":0.01},{"id":"brass","name":"Brass","vc":{"c":180,"h":60},"k":0.008},{"id":"steel","name":"Mild steel","vc":{"c":120,"h":30},"k":0.006},{"id":"stainless","name":"Stainless steel","vc":{"c":70,"h":15},"k":0.004},{"id":"plastic","name":"Plastic (acrylic, PVC, HDPE)","vc":{"c":250,"h":100},"k":0.012},{"id":"wood","name":"Wood, MDF, plywood","vc":{"c":500,"h":200},"k":0.02}],"example":{"mat":"aluminium","tool":"c","d":0.25,"z":3,"ap":0.25,"ae":0.0625},"strings":{"needInput":"Enter the diameter, the flutes, the cutting speed and the chip load. Optional fields must be numbers above zero.","flutesRange":"The number of flutes must be a whole number from 1 to 12.","aeTooBig":"The width of cut cannot be larger than the tool diameter.","limited":"Spindle limit: this cut wants {ideal} rpm, so it is worked out at {max} rpm. The real cutting speed drops to {v} {uv}; the chip load stays the same, so the feed drops too.","formula":"Feed = {n} rpm × {z} flutes × {fz} {u} = {f} {uf}.","thin":"The width of cut ({ae} {u}) is under half the diameter, so the chips come out thinner than the chip load. To keep the chip load you can raise the feed to {f} {uf} ({fz} {u} per tooth).","copied":"Link copied","toolC":"Carbide","toolH":"HSS (high-speed steel)"}}</script>
+<script src="/assets/calc/cnc.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>
