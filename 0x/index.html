@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>0X — tools for people who cut things</title>
+<meta name="description" content="0X makes cutting software for people who cut things: panels, profiles, tile, CNC. Type your sizes and watch a real sheet get cut, live.">
+<meta name="theme-color" content="#050608">
+<link rel="canonical" href="https://0xstudioapps.github.io/0x/">
+<meta property="og:url" content="https://0xstudioapps.github.io/0x/">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="0X — tools for people who cut things">
+<meta property="og:description" content="Type your sizes and watch a real sheet get cut, live. 0X Cut is free on Google Play.">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script>document.documentElement.classList.add(matchMedia('(prefers-reduced-motion: reduce)').matches ? 'rm' : 'intro-on'); if (!document.documentElement.classList.contains('rm')) document.documentElement.classList.add('hold');</script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<canvas id="stars" aria-hidden="true"></canvas>
+<div class="saw" id="saw" aria-hidden="true"></div>
+
+<!-- Açılış perdesi: turuncu testere çizgisi ekranı ikiye böler, yarılar açılır. -->
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="half up"></div><div class="half down"></div>
+  <div class="cutline"><i></i></div>
+  <img class="intro-logo" src="assets/logo.svg" alt="">
+</div>
+
+<!-- Açılış: Dünya ufkunun arkasından dev 0X doğar; kaydırınca üstünden uçulur. -->
+<section class="pin opening" id="opening" aria-label="0X Studio">
+  <div class="sticky">
+    <div class="sky" id="sky0"></div>
+    <img class="giant" id="giant0" src="assets/logo.svg" alt="0X Studio">
+    <div class="planet2" id="planet0"></div>
+    <p class="open-line" id="open-line">Tools for people who <em>cut</em> things.</p>
+    <p class="scroll-hint" aria-hidden="true">Scroll <span></span></p>
+  </div>
+</section>
+
+<div class="hero-wrap">
+  <div class="planet" aria-hidden="true"></div>
+  <header class="top">
+    <a class="brand" href="#"><img src="assets/logo.svg" alt="0X Studio" height="28"></a>
+    <span class="proto">Prototype · local</span>
+  </header>
+
+  <main class="hero">
+    <section class="copy">
+      <p class="kicker">0X Cut · cut list optimizer</p>
+      <h1>Type your parts.<br>Watch the board <em>cut</em> itself.</h1>
+
+      <div class="editor" aria-label="Parts">
+        <div id="rows"></div>
+        <button id="add" class="add" type="button">+ add a size</button>
+        <p class="board-line">from a
+          <input class="num" id="bl" inputmode="numeric" aria-label="Board length" value="2800"> ×
+          <input class="num" id="bw" inputmode="numeric" aria-label="Board width" value="2070"> mm board
+        </p>
+      </div>
+
+      <dl class="stats">
+        <div><dt>Boards</dt><dd id="s-boards">–</dd></div>
+        <div><dt>Waste</dt><dd id="s-waste">–</dd></div>
+        <div><dt>Offcuts kept</dt><dd id="s-off">–</dd></div>
+        <div><dt>Cuts</dt><dd id="s-cuts">–</dd></div>
+      </dl>
+      <p class="compare" id="compare" aria-live="polite"></p>
+
+      <a class="cta" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan">Get 0X Cut — free on Google Play</a>
+      <p class="fine">The real 0X Cut engine, running in your browser. Nothing is uploaded.</p>
+    </section>
+
+    <section class="stage" id="stage" aria-label="Cutting plan">
+      <div class="tilt" id="tilt"><div class="boards" id="boards"></div></div>
+    </section>
+  </main>
+  <p class="scroll-hint" aria-hidden="true">Scroll <span></span></p>
+</div>
+
+<!-- Kaydırmaya bağlı dev yazı bandı -->
+<section class="marquee" aria-label="What 0X cuts">
+  <div class="mq-row"><div class="mq-in">PANELS<b></b>PROFILES<b></b>TILES<b></b>FRAMES<b></b>G-CODE<b></b>LASER<b></b></div></div>
+  <div class="mq-row ghost"><div class="mq-in">CUT MORE<b></b>WASTE LESS<b></b>KEEP THE OFFCUTS<b></b></div></div>
+</section>
+
+<!-- "0" maskesi: dev 0X büyür, 0'ın içinden sonraki sahne açılır. -->
+<section class="pin zoom" id="zoom" aria-label="One engine">
+  <div class="sticky">
+    <div class="zscene" id="zscene"></div>
+    <div class="zhead">
+      <p class="kicker">Inside the 0</p>
+      <h2 data-split="pin">One engine.<br><em>Every</em> material.</h2>
+      <p class="lede">The same cutting engine plans wood, aluminium, PVC and tile. Offline, on your own device.</p>
+    </div>
+    <svg class="zmask" id="zmask" viewBox="0 155 1000 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g id="zg">
+        <path fill="#050608" fill-rule="evenodd" d="M-30000-30000H30000V30000H-30000Z M283,360 H337 A48,48 0 0 1 385,408 V502 A48,48 0 0 1 337,550 H283 A48,48 0 0 1 235,502 V408 A48,48 0 0 1 283,360 Z"/>
+        <rect x="205" y="330" width="210" height="250" rx="78" fill="none" stroke="#f2efe9" stroke-width="60"/>
+        <polygon points="505,300 585,300 825,610 745,610" fill="#f2efe9"/>
+        <polygon points="745,300 825,300 585,610 505,610" fill="#f2efe9"/>
+      </g>
+    </svg>
+    <p class="zhint" id="zhint">Look inside the 0 ↓</p>
+  </div>
+</section>
+
+<!-- Yatay malzeme şeridi: dikey kaydırma yatay hareket eder, planlar çizilir. -->
+<section class="pin materials" id="materials" aria-label="Materials">
+  <div class="sticky">
+    <div class="track" id="track">
+      <article class="mat">
+        <span class="big-i">01</span>
+        <div class="mat-copy">
+          <p class="kicker">01 · Wood &amp; board</p>
+          <h3 data-split="pin">Sheets that come out <em>full</em>.</h3>
+          <p>Carcasses, shelves, drawers. Saw kerf and edge trim counted on every cut. Leftovers kept as real, usable pieces.</p>
+          <dl class="mstats" id="m-wood"></dl>
+        </div>
+        <div class="mat-art" id="art-wood"></div>
+      </article>
+      <article class="mat">
+        <span class="big-i">02</span>
+        <div class="mat-copy">
+          <p class="kicker">02 · Aluminium &amp; PVC</p>
+          <h3 data-split="pin">Six metres. <em>Fewer</em> saw passes.</h3>
+          <p>Profiles packed onto stock bars, longest first. Reusable offcuts marked, scrap kept short.</p>
+          <dl class="mstats" id="m-bars"></dl>
+        </div>
+        <div class="mat-art" id="art-bars"></div>
+      </article>
+      <article class="mat">
+        <span class="big-i">03</span>
+        <div class="mat-copy">
+          <p class="kicker">03 · Tile</p>
+          <h3 data-split="pin">Every cut tile, <em>counted</em>.</h3>
+          <p>Half bond, third bond or straight, centred on the room. Boxes rounded up, breakage included.</p>
+          <dl class="mstats" id="m-tile"></dl>
+        </div>
+        <div class="mat-art" id="art-tile"></div>
+      </article>
+      <article class="mat">
+        <span class="big-i">04</span>
+        <div class="mat-copy">
+          <p class="kicker">04 · CNC</p>
+          <h3 data-split="pin">The plan becomes a <em>toolpath</em>.</h3>
+          <p>0X Cut for Windows turns the same plan into G-code for your router. Below: the path, traced from the wood plan.</p>
+          <dl class="mstats" id="m-cnc"></dl>
+        </div>
+        <div class="mat-art cnc" id="art-cnc"><pre class="gcode" id="gcode"></pre></div>
+      </article>
+    </div>
+    <ol class="mat-nav" id="mat-nav"><li>Wood</li><li>Profiles</li><li>Tile</li><li>CNC</li></ol>
+  </div>
+</section>
+
+<!-- Kavisli 3B galeri: gerçek uygulama ekranları -->
+<section class="pin gallery" id="gallery" aria-label="The apps">
+  <div class="sticky">
+    <div class="g-head">
+      <p class="kicker">The 0X family</p>
+      <h2 data-split>Not one app. <em>A family</em> of tools.</h2>
+    </div>
+    <div class="g-stage"><div class="g-ring" id="ring"></div></div>
+  </div>
+</section>
+
+<section class="numbers" aria-label="Numbers">
+  <div class="n"><b data-count="178">0</b><span>countries on Google Play</span></div>
+  <div class="n"><b data-count="1500" data-plus>0</b><span>installs so far</span></div>
+  <div class="n"><b data-count="3">0</b><span>apps, one engine</span></div>
+  <div class="n"><b data-count="0">0</b><span>bytes uploaded. It runs on your device.</span></div>
+</section>
+
+<!-- Final: ufuk Dünya mavisinden Mars turuncusuna döner, merdiven yanar. -->
+<section class="pin finale" id="finale" aria-label="What comes next">
+  <div class="sticky">
+    <div class="sky" id="sky"></div>
+    <div class="planet2" id="planet2"></div>
+    <div class="ladder">
+      <p class="kicker">The ladder</p>
+      <h2 data-split="pin">Cutting is <em>step one</em>.</h2>
+      <ol id="steps">
+        <li><b>Panel saw</b><span>0X Cut · live</span></li>
+        <li><b>Profile saw</b><span>0X Frame · coming soon</span></li>
+        <li><b>Tile cutter</b><span>0X Tile · coming soon</span></li>
+        <li><b>CNC router</b><span>G-code · Windows</span></li>
+        <li><b>Laser</b><span>next</span></li>
+        <li><b>…</b><span>then wherever the science goes</span></li>
+      </ol>
+      <a class="cta" id="final-cta" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan">Start with 0X Cut — free</a>
+    </div>
+    <img class="giant" id="giant" src="assets/logo.svg" alt="">
+  </div>
+</section>
+
+<footer class="foot">© 2026 0X Studio · <a href="../">Free calculators</a></footer>
+
+<script type="module" src="assets/hero.js"></script>
+<script type="module" src="assets/scenes.js"></script>
+</body>
+</html>
