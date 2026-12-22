@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Schweißnaht-Rechner – Drahtverbrauch, Elektroden, Schutzgas und Lichtbogenzeit | 0X Studio</title>
+<meta name="description" content="Kostenloser Schweißnaht-Rechner: Nahtart wählen, Nahtmaß und Länge eingeben und Schweißgut, Drahtverbrauch oder Elektroden, Schutzgas und Lichtbogenzeit ablesen. Kehlnaht, V-, X-, HV- und I-Naht; E-Hand, MIG/MAG, Fülldraht und WIG.">
+<link rel="canonical" href="https://0xstudioapps.github.io/de/schweissnaht-rechner/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/welding-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/welding-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/schweissnaht-rechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-soldadura/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-soudure/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-solda/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/raschet-rashoda-elektrodov/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/kaynak-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/welding-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Schweißnaht-Rechner">
+<meta property="og:description" content="Kostenloser Schweißnaht-Rechner: Nahtart wählen, Nahtmaß und Länge eingeben und Schweißgut, Drahtverbrauch oder Elektroden, Schutzgas und Lichtbogenzeit ablesen. Kehlnaht, V-, X-, HV- und I-Naht; E-Hand, MIG/MAG, Fülldraht und WIG.">
+<meta property="og:url" content="https://0xstudioapps.github.io/de/schweissnaht-rechner/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/frame.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Schweißnaht-Rechner", "url": "https://0xstudioapps.github.io/de/schweissnaht-rechner/", "description": "Kostenloser Schweißnaht-Rechner: Nahtart wählen, Nahtmaß und Länge eingeben und Schweißgut, Drahtverbrauch oder Elektroden, Schutzgas und Lichtbogenzeit ablesen. Kehlnaht, V-, X-, HV- und I-Naht; E-Hand, MIG/MAG, Fülldraht und WIG.", "inLanguage": "de", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/tools/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Sprache"><a href="/en/welding-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/welding-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/schweissnaht-rechner/" hreflang="de" lang="de" aria-current="page">DE</a><a href="/es/calculadora-de-soldadura/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-soudure/" hreflang="fr" lang="fr">FR</a><a href="/pt/calculadora-de-solda/" hreflang="pt" lang="pt">PT</a><a href="/ru/raschet-rashoda-elektrodov/" hreflang="ru" lang="ru">RU</a><a href="/tr/kaynak-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Schweißnaht-Rechner</h1>
+  <p class="lead">Nahtart, Verfahren und Werkstoff wählen, dann Nahtmaß und Länge eingeben. Sie sehen, wie viel Draht oder wie viele Kilo Elektroden Sie brauchen, dazu Schutzgas, Lichtbogenzeit und Arbeitszeit, mit maßstäblichem Nahtquerschnitt. Kostenlos, ohne Anmeldung, und Ihre Werte verlassen Ihr Gerät nicht.</p>
+
+  <section class="card" aria-labelledby="tool-h">
+    <div class="card-title">
+      <h2 id="tool-h">Naht und Verfahren</h2>
+      <div class="seg" id="units" role="group" aria-label="Einheit"><button type="button" data-unit="m">mm</button><button type="button" data-unit="i">in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Naht</span><select id="joint"></select></label>
+      <label class="f"><span>Verfahren</span><select id="process"></select></label>
+      <label class="f"><span>Werkstoff</span><select id="metal"></select></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="size-h">
+    <div class="card-title"><h2 id="size-h">Nahtmaß und Länge</h2></div>
+    <figure class="bend-fig"><svg id="fig" viewBox="0 0 420 230" role="img" aria-label="Nahtquerschnitt mit Maßen"></svg></figure>
+    <div class="opts">
+      <label class="f"><span>Schenkellänge z (<span data-u="s"></span>)</span><input type="text" id="leg" inputmode="text" autocomplete="off"></label>
+      <label class="f"><span>Blechdicke t (<span data-u="s"></span>)</span><input type="text" id="t" inputmode="text" autocomplete="off"></label>
+      <label class="f"><span>Öffnungswinkel (°)</span><input type="text" id="angle" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Spalt (<span data-u="s"></span>)</span><input type="text" id="gap" inputmode="text" autocomplete="off"></label>
+      <label class="f"><span>Steg (<span data-u="s"></span>)</span><input type="text" id="face" inputmode="text" autocomplete="off"></label>
+      <label class="f"><span>Länge je Naht (<span data-u="l"></span>)</span><input type="text" id="len" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Anzahl Nähte</span><input type="text" id="seams" inputmode="numeric" autocomplete="off"></label>
+      <label class="f"><span>Nahtüberhöhung (%)</span><input type="text" id="excess" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    <details class="more"><summary>Verfahrenswerte</summary>
+    <div class="opts">
+      <label class="f"><span>Ausbringung (%)</span><input type="text" id="eff" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Abschmelzleistung (<span data-u="d"></span>)</span><input type="text" id="dep" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Lichtbogenzeitanteil (%)</span><input type="text" id="op" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Gasmenge (<span data-u="g"></span>)</span><input type="text" id="gas" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    </details>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Bedarf für die Arbeit</h2></div>
+    <div class="stats six native" aria-live="polite">
+      <div class="stat"><b id="r-buy">–</b><span>Draht / Elektroden zum Kaufen</span></div>
+      <div class="stat"><b id="r-gas">–</b><span>Schutzgas</span></div>
+      <div class="stat"><b id="r-arc">–</b><span>Lichtbogenzeit</span></div>
+      <div class="stat"><b id="r-work">–</b><span>Arbeitszeit</span></div>
+      <div class="stat"><b id="r-metal">–</b><span>Schweißgut</span></div>
+      <div class="stat"><b id="r-area">–</b><span>Nahtquerschnitt</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <p class="fine">Typische Werte zur Planung. Für genaue Werte trage die Angaben aus dem Datenblatt deines Drahts oder deiner Elektrode ein.</p>
+    <noscript><p class="warn">Dieser Rechner braucht JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Diese Berechnung teilen</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/frame.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Mehrere Nähte in einem Auftrag?</h2><p>0X Join, kostenlose App für Android</p></div>
+    </div>
+    <ul><li>Alle Nähte eines Auftrags in einer Liste, eine Summe zum Einkaufen</li><li>Kosten mit Ihren Preisen für Draht, Gas und Arbeit</li><li>Nahtliste als PDF oder Nachricht</li><li>Läuft in der Werkstatt ohne Internet</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.frame&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dweld_de">Bei Google Play laden</a>
+    <p class="fine">Kostenlos, ohne Konto und ohne Werbung. Die App rechnet genauso wie diese Seite.</p>
+  </section>
+
+  <article>
+<h2>So benutzen Sie den Schweißnaht-Rechner</h2>
+    <ol>
+      <li><b>Nahtart, Verfahren und Werkstoff wählen.</b> Kehlnaht für Ecken und T-Stöße; V-, X- oder HV-Naht für vorbereitete Stumpfstöße; I-Naht für dünnes Blech mit Spalt.</li>
+      <li><b>Nahtmaß und Länge eingeben.</b> Bei der Kehlnaht die Schenkellänge z; bei Stumpfnähten Blechdicke, Öffnungswinkel, Spalt und Steg. Danach die Länge je Naht und die Anzahl.</li>
+      <li><b>Verfahrenswerte prüfen.</b> Ausbringung, Abschmelzleistung, Lichtbogenzeitanteil und Gasmenge starten mit üblichen Werkstattwerten. Mit den Angaben aus Ihrem Draht- oder Elektrodendatenblatt wird das Ergebnis genauer.</li>
+    </ol>
+    <h2>Die Formeln mit einem Beispiel</h2>
+    <p>Querschnitt der Kehlnaht = z² ÷ 2. V-Naht = (t − Steg)² × tan(Winkel ÷ 2) + Spalt × t. Die Nahtüberhöhung kommt als Prozentwert dazu. Schweißgut = Querschnitt × Länge × Dichte. Draht oder Elektroden = Schweißgut ÷ Ausbringung. Lichtbogenzeit = Schweißgut ÷ Abschmelzleistung. Gas = Gasmenge × Lichtbogenzeit.</p>
+    <p>Beispiel: 4 Kehlnähte mit z = 5 mm, je 2 m, MIG/MAG in Stahl mit 10 % Überhöhung. Schweißgut = <b>0,864 kg</b>. Bei 93 % Ausbringung brauchen Sie <b>0,928 kg</b> Draht. Der Lichtbogen brennt etwa 17 Min. und verbraucht 259 L Schutzgas; mit Vorbereitung dauert die Arbeit etwa 43 Min..</p>
+    <h2>Drahtverbrauch und Elektroden je Meter Kehlnaht</h2>
+    <p>Baustahl mit 10 % Überhöhung. Draht mit 93 % Ausbringung, Stabelektroden mit 60 % wegen Stummel, Schlacke und Spritzern.</p>
+    <div class="tw"><table>
+      <tr><th>Kehlnaht, z</th><th>Schweißgut</th><th>MIG/MAG-Draht</th><th>Stabelektroden</th></tr>
+      <tr><td>3 mm</td><td>0,039 kg/m</td><td>0,042 kg/m</td><td>0,065 kg/m</td></tr>
+      <tr><td>4 mm</td><td>0,069 kg/m</td><td>0,074 kg/m</td><td>0,115 kg/m</td></tr>
+      <tr><td>5 mm</td><td>0,108 kg/m</td><td>0,116 kg/m</td><td>0,18 kg/m</td></tr>
+      <tr><td>6 mm</td><td>0,155 kg/m</td><td>0,167 kg/m</td><td>0,259 kg/m</td></tr>
+      <tr><td>8 mm</td><td>0,276 kg/m</td><td>0,297 kg/m</td><td>0,461 kg/m</td></tr>
+      <tr><td>10 mm</td><td>0,432 kg/m</td><td>0,464 kg/m</td><td>0,72 kg/m</td></tr>
+    </table></div>
+    <h2>Fragen</h2>
+    <dl>
+      <dt>Warum brauche ich mehr als das reine Schweißgut?</dt><dd>Ein Teil kommt nie in der Naht an. Die Umhüllung der Elektrode wird zu Schlacke, und im Halter bleibt ein Stummel; nur etwa 60 % landen in der Naht. Massivdraht kommt auf etwa 93 %, Fülldraht auf etwa 85 %.</dd>
+      <dt>Wie lange reicht eine Gasflasche?</dt><dd>Flascheninhalt durch Gasmenge teilen. Eine 50-Liter-Flasche mit 200 bar enthält etwa 10 m³; bei 15 L/min sind das etwa 11 Stunden Lichtbogenzeit. Undichtigkeiten sowie Gasvor- und -nachströmung kosten ebenfalls Gas.</dd>
+      <dt>Schenkellänge z oder Nahtdicke a?</dt><dd>In Zeichnungen steht mal das eine, mal das andere. Bei gleichschenkliger Kehlnaht ist a = 0,707 × z: 5 mm Schenkel ergeben a = 3,5 mm. Diese Seite fragt nach z und zeigt a an.</dd>
+      <dt>V-Naht oder X-Naht?</dt><dd>Bei dickem Blech braucht die X-Naht etwa halb so viel Füllung der Fuge wie eine V-Naht mit gleichem Winkel: weniger Draht, weniger Zeit, weniger Verzug. Dafür müssen beide Seiten zugänglich sein.</dd>
+      <dt>Wird auch die Festigkeit der Naht berechnet?</dt><dd>Nein. Der Rechner ermittelt Material und Zeit. Das Nahtmaß muss aus der Zeichnung, der Norm oder vom Statiker kommen.</dd>
+      <dt>Ist das kostenlos?</dt><dd>Ja. Keine Anmeldung, keine Werbung, und Ihre Werte bleiben in Ihrem Browser.</dd>
+      <dt>Sie kanten auch oder kaufen Material ein?</dt><dd>Die Zuschnittlänge liefert der <a href="/de/biegeverkuerzung-rechner/">Biegeverkürzung-Rechner</a>, das Gewicht von Blechen und Profilen der <a href="/de/gewichtsrechner-metall/">Metallgewicht-Rechner</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Keine Cookies, kein Tracking. Die Berechnung läuft in Ihrem Browser; Ihre Maße werden nirgendwohin gesendet.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"mode":"m","decimalComma":true,"strings":{"needInput":"Nahtmaß und Länge eingeben, um das Ergebnis zu sehen.","throat":"Nahtdicke a = {a}","hm":"{0} Std. {1} Min.","min":"{0} Min.","joint_fillet":"Kehlnaht","joint_v":"V-Naht","joint_x":"X-Naht (Doppel-V)","joint_bevel":"HV-Naht","joint_square":"I-Naht","process_stick":"Stabelektrode (E-Hand)","process_mig":"MIG/MAG","process_flux":"Fülldraht","process_tig":"WIG","metal_steel":"Stahl","metal_stainless":"Edelstahl","metal_aluminium":"Aluminium","uMm":"mm","uM":"m","uKg":"kg","uL":"L","uMm2":"mm²","uKgh":"kg/h","uLpm":"L/min","uFt":"ft","uIn":"Zoll","uLb":"lb","uFt3":"ft³","uIn2":"Zoll²","uLbh":"lb/h","uCfh":"ft³/h","noGas":"kein Gas","copied":"Link kopiert"}}</script>
+<script src="/assets/calc/weld.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

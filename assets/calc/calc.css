@@ -210,3 +210,8 @@ p.fine { font-size: 13px; color: var(--muted); margin: 8px 0 0; }
 
 .dl { margin: 14px 0 0; font-size: 15px; }
 .dl a { font-weight: 600; }
+/* Kaynak sayfası: seçilen birleşimde olmayan ölçü alanı gizlenir; Arapçada süre ve birim sağdan sola okunur. */
+label.f[hidden] { display: none; }
+/* Uzun başlıklı tablo dar ekranda sayfayı değil kendini kaydırır. */
+.tw { overflow-x: auto; }
+[dir=rtl] .stats.native .stat b { direction: rtl; }

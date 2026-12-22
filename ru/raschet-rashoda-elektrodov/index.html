@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Расчёт расхода электродов и сварочной проволоки – газ и время дуги | 0X Studio</title>
+<meta name="description" content="Бесплатный расчёт расхода сварочных материалов: выберите соединение, введите размер и длину шва и узнайте массу наплавленного металла, сколько купить проволоки или электродов, расход защитного газа и время горения дуги. Угловой, V, X, с одним скосом, без разделки; MMA, MIG/MAG, порошковая проволока, TIG.">
+<link rel="canonical" href="https://0xstudioapps.github.io/ru/raschet-rashoda-elektrodov/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/welding-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/welding-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/schweissnaht-rechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-soldadura/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-soudure/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-solda/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/raschet-rashoda-elektrodov/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/kaynak-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/welding-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Расчёт расхода электродов и сварочной проволоки">
+<meta property="og:description" content="Бесплатный расчёт расхода сварочных материалов: выберите соединение, введите размер и длину шва и узнайте массу наплавленного металла, сколько купить проволоки или электродов, расход защитного газа и время горения дуги. Угловой, V, X, с одним скосом, без разделки; MMA, MIG/MAG, порошковая проволока, TIG.">
+<meta property="og:url" content="https://0xstudioapps.github.io/ru/raschet-rashoda-elektrodov/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/frame.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Расчёт расхода электродов и сварочной проволоки", "url": "https://0xstudioapps.github.io/ru/raschet-rashoda-elektrodov/", "description": "Бесплатный расчёт расхода сварочных материалов: выберите соединение, введите размер и длину шва и узнайте массу наплавленного металла, сколько купить проволоки или электродов, расход защитного газа и время горения дуги. Угловой, V, X, с одним скосом, без разделки; MMA, MIG/MAG, порошковая проволока, TIG.", "inLanguage": "ru", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/tools/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Язык"><a href="/en/welding-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/welding-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/schweissnaht-rechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-soldadura/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-soudure/" hreflang="fr" lang="fr">FR</a><a href="/pt/calculadora-de-solda/" hreflang="pt" lang="pt">PT</a><a href="/ru/raschet-rashoda-elektrodov/" hreflang="ru" lang="ru" aria-current="page">RU</a><a href="/tr/kaynak-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Расчёт расхода электродов и сварочной проволоки</h1>
+  <p class="lead">Выберите соединение, способ и металл, затем введите размер и длину шва. Вы увидите, сколько проволоки или килограммов электродов купить, расход защитного газа, время горения дуги и время работы, а сечение шва будет нарисовано в масштабе. Бесплатно, без регистрации, ваши данные не покидают устройство.</p>
+
+  <section class="card" aria-labelledby="tool-h">
+    <div class="card-title">
+      <h2 id="tool-h">Соединение и способ</h2>
+      <div class="seg" id="units" role="group" aria-label="Единицы"><button type="button" data-unit="m">mm</button><button type="button" data-unit="i">in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Соединение</span><select id="joint"></select></label>
+      <label class="f"><span>Способ</span><select id="process"></select></label>
+      <label class="f"><span>Металл</span><select id="metal"></select></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="size-h">
+    <div class="card-title"><h2 id="size-h">Размер и длина шва</h2></div>
+    <figure class="bend-fig"><svg id="fig" viewBox="0 0 420 230" role="img" aria-label="Сечение шва с размерами"></svg></figure>
+    <div class="opts">
+      <label class="f"><span>Катет z (<span data-u="s"></span>)</span><input type="text" id="leg" inputmode="text" autocomplete="off"></label>
+      <label class="f"><span>Толщина металла t (<span data-u="s"></span>)</span><input type="text" id="t" inputmode="text" autocomplete="off"></label>
+      <label class="f"><span>Угол разделки (°)</span><input type="text" id="angle" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Зазор (<span data-u="s"></span>)</span><input type="text" id="gap" inputmode="text" autocomplete="off"></label>
+      <label class="f"><span>Притупление (<span data-u="s"></span>)</span><input type="text" id="face" inputmode="text" autocomplete="off"></label>
+      <label class="f"><span>Длина одного шва (<span data-u="l"></span>)</span><input type="text" id="len" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Количество швов</span><input type="text" id="seams" inputmode="numeric" autocomplete="off"></label>
+      <label class="f"><span>Усиление шва (%)</span><input type="text" id="excess" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    <details class="more"><summary>Параметры способа</summary>
+    <div class="opts">
+      <label class="f"><span>Коэффициент наплавки (%)</span><input type="text" id="eff" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Производительность наплавки (<span data-u="d"></span>)</span><input type="text" id="dep" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Доля горения дуги (%)</span><input type="text" id="op" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Расход газа (<span data-u="g"></span>)</span><input type="text" id="gas" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    </details>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Что нужно для работы</h2></div>
+    <div class="stats six native" aria-live="polite">
+      <div class="stat"><b id="r-buy">–</b><span>Проволока / электроды к покупке</span></div>
+      <div class="stat"><b id="r-gas">–</b><span>Защитный газ</span></div>
+      <div class="stat"><b id="r-arc">–</b><span>Время горения дуги</span></div>
+      <div class="stat"><b id="r-work">–</b><span>Время работы</span></div>
+      <div class="stat"><b id="r-metal">–</b><span>Наплавленный металл</span></div>
+      <div class="stat"><b id="r-area">–</b><span>Сечение шва</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <p class="fine">Типовые значения для планирования. Для точных цифр введите данные из паспорта вашей проволоки или электрода.</p>
+    <noscript><p class="warn">Для этого калькулятора нужен JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Поделиться расчётом</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/frame.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">В заказе несколько швов?</h2><p>0X Join, бесплатное приложение для Android</p></div>
+    </div>
+    <ul><li>Все швы заказа в одном списке и один итог для закупки</li><li>Стоимость по вашим ценам на проволоку, газ и работу</li><li>Список швов в PDF или сообщением</li><li>Работает в цехе без интернета</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.frame&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dweld_ru">Скачать в Google Play</a>
+    <p class="fine">Бесплатно, без аккаунта и без рекламы. Приложение считает так же, как эта страница.</p>
+  </section>
+
+  <article>
+<h2>Как пользоваться расчётом</h2>
+    <ol>
+      <li><b>Выберите соединение, способ и металл.</b> Угловой шов для углов и тавровых соединений; V, X или один скос для стыков с разделкой; без разделки для тонкого листа с зазором.</li>
+      <li><b>Введите размер и длину.</b> Для углового шва это катет z; для стыка с разделкой толщина, угол, зазор и притупление. Затем длина одного шва и количество швов.</li>
+      <li><b>Проверьте параметры способа.</b> Коэффициент наплавки, производительность, доля горения дуги и расход газа заданы типовыми значениями для мастерской. Для более точного результата введите данные из паспорта вашей проволоки или электродов.</li>
+    </ol>
+    <h2>Формулы и пример</h2>
+    <p>Сечение углового шва = z² ÷ 2. V-образный стык = (t − притупление)² × tg(угол ÷ 2) + зазор × t. Усиление шва добавляется в процентах. Масса наплавленного металла = сечение × длина × плотность. Проволока или электроды к покупке = наплавленный металл ÷ коэффициент наплавки. Время дуги = наплавленный металл ÷ производительность. Газ = расход × время дуги.</p>
+    <p>Пример: угловые швы с катетом 5 мм, 4 шт. по 2 м, MIG/MAG по стали, усиление 10 %. Наплавленный металл = <b>0,864 кг</b>. При коэффициенте 93 % нужно купить <b>0,928 кг</b> проволоки. Дуга горит около 17 мин и расходует 259 л газа; вместе с подготовкой работа займёт около 43 мин.</p>
+    <h2>Расход проволоки и электродов на 1 метр углового шва</h2>
+    <p>Углеродистая сталь, усиление 10 %. Проволока с коэффициентом 93 %, электроды с 60 % из-за огарков, шлака и разбрызгивания.</p>
+    <div class="tw"><table>
+      <tr><th>Угловой шов, катет</th><th>Наплавленный металл</th><th>Проволока MIG/MAG</th><th>Электроды</th></tr>
+      <tr><td>3 мм</td><td>0,039 кг/м</td><td>0,042 кг/м</td><td>0,065 кг/м</td></tr>
+      <tr><td>4 мм</td><td>0,069 кг/м</td><td>0,074 кг/м</td><td>0,115 кг/м</td></tr>
+      <tr><td>5 мм</td><td>0,108 кг/м</td><td>0,116 кг/м</td><td>0,18 кг/м</td></tr>
+      <tr><td>6 мм</td><td>0,155 кг/м</td><td>0,167 кг/м</td><td>0,259 кг/м</td></tr>
+      <tr><td>8 мм</td><td>0,276 кг/м</td><td>0,297 кг/м</td><td>0,461 кг/м</td></tr>
+      <tr><td>10 мм</td><td>0,432 кг/м</td><td>0,464 кг/м</td><td>0,72 кг/м</td></tr>
+    </table></div>
+    <h2>Вопросы</h2>
+    <dl>
+      <dt>Почему покупать нужно больше, чем масса шва?</dt><dd>Часть материала не попадает в шов. Покрытие электрода превращается в шлак, а в держателе остаётся огарок, поэтому в шов уходит около 60 %. У сплошной проволоки это около 93 %, у порошковой около 85 %.</dd>
+      <dt>На сколько хватает баллона газа?</dt><dd>Разделите объём газа на расход. В баллоне 50 литров при 200 бар около 10 м³ газа; при 15 л/мин это примерно 11 часов горения дуги. Утечки и продувка до и после сварки тоже расходуют газ.</dd>
+      <dt>Катет или расчётная высота?</dt><dd>На чертежах бывает и то и другое. У шва с равными катетами высота a = 0,707 × z: катет 5 мм даёт высоту 3,5 мм. Здесь вводится катет, а высота показывается.</dd>
+      <dt>V или X?</dt><dd>На толстом листе X-образная разделка требует примерно вдвое меньше металла в разделке, чем V с тем же углом: меньше проволоки, времени и деформаций. Но нужен доступ с двух сторон.</dd>
+      <dt>Проверяется ли прочность шва?</dt><dd>Нет. Считаются материалы и время. Размер шва должен быть взят из чертежа, норм или у инженера.</dd>
+      <dt>Это бесплатно?</dt><dd>Да. Без регистрации и рекламы, ваши данные остаются в браузере.</dd>
+      <dt>Гнёте лист или закупаете металл?</dt><dd>Длину заготовки даст <a href="/ru/kalkulyator-razvertki-gibki/">калькулятор развёртки гибки</a>, а массу листов и профилей <a href="/ru/kalkulyator-metalla/">калькулятор веса металла</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Без cookies и слежки. Расчёт идёт в вашем браузере; ваши размеры никуда не отправляются.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"mode":"m","decimalComma":true,"strings":{"needInput":"Введите размер и длину шва, чтобы увидеть результат.","throat":"Расчётная высота a = {a}","hm":"{0} ч {1} мин","min":"{0} мин","joint_fillet":"Угловой шов","joint_v":"Стыковой V-образный","joint_x":"Стыковой X-образный","joint_bevel":"Стыковой с одним скосом","joint_square":"Стыковой без разделки","process_stick":"Штучный электрод (MMA)","process_mig":"MIG/MAG","process_flux":"Порошковая проволока","process_tig":"TIG","metal_steel":"Сталь","metal_stainless":"Нержавейка","metal_aluminium":"Алюминий","uMm":"мм","uM":"м","uKg":"кг","uL":"л","uMm2":"мм²","uKgh":"кг/ч","uLpm":"л/мин","uFt":"фут","uIn":"дюйм","uLb":"фунт","uFt3":"фут³","uIn2":"дюйм²","uLbh":"фунт/ч","uCfh":"фут³/ч","noGas":"без газа","copied":"Ссылка скопирована"}}</script>
+<script src="/assets/calc/weld.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

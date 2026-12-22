@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calcul de soudure – Consommation de fil, électrodes, gaz et temps d&#x27;arc | 0X Studio</title>
+<meta name="description" content="Calculateur de soudure gratuit : choisissez l&#x27;assemblage, saisissez la cote et la longueur du cordon et obtenez le métal déposé, le fil ou les électrodes à acheter, le gaz de protection et le temps d&#x27;arc. Angle, V, X, demi-V et bords droits ; électrode, MIG/MAG, fil fourré et TIG.">
+<link rel="canonical" href="https://0xstudioapps.github.io/fr/calcul-soudure/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/welding-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/welding-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/schweissnaht-rechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-soldadura/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-soudure/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-solda/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/raschet-rashoda-elektrodov/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/kaynak-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/welding-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Calcul de soudure">
+<meta property="og:description" content="Calculateur de soudure gratuit : choisissez l&#x27;assemblage, saisissez la cote et la longueur du cordon et obtenez le métal déposé, le fil ou les électrodes à acheter, le gaz de protection et le temps d&#x27;arc. Angle, V, X, demi-V et bords droits ; électrode, MIG/MAG, fil fourré et TIG.">
+<meta property="og:url" content="https://0xstudioapps.github.io/fr/calcul-soudure/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/frame.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calcul de soudure", "url": "https://0xstudioapps.github.io/fr/calcul-soudure/", "description": "Calculateur de soudure gratuit : choisissez l'assemblage, saisissez la cote et la longueur du cordon et obtenez le métal déposé, le fil ou les électrodes à acheter, le gaz de protection et le temps d'arc. Angle, V, X, demi-V et bords droits ; électrode, MIG/MAG, fil fourré et TIG.", "inLanguage": "fr", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/tools/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Langue"><a href="/en/welding-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/welding-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/schweissnaht-rechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-soldadura/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-soudure/" hreflang="fr" lang="fr" aria-current="page">FR</a><a href="/pt/calculadora-de-solda/" hreflang="pt" lang="pt">PT</a><a href="/ru/raschet-rashoda-elektrodov/" hreflang="ru" lang="ru">RU</a><a href="/tr/kaynak-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Calcul de soudure</h1>
+  <p class="lead">Choisissez l&#x27;assemblage, le procédé et le métal, puis saisissez la cote et la longueur du cordon. Vous voyez combien de fil ou de kilos d&#x27;électrodes acheter, le gaz de protection, le temps d&#x27;arc et le temps de travail, avec la section du cordon dessinée à l&#x27;échelle. Gratuit, sans inscription, et vos valeurs ne quittent pas votre appareil.</p>
+
+  <section class="card" aria-labelledby="tool-h">
+    <div class="card-title">
+      <h2 id="tool-h">Assemblage et procédé</h2>
+      <div class="seg" id="units" role="group" aria-label="Unité"><button type="button" data-unit="m">mm</button><button type="button" data-unit="i">in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Assemblage</span><select id="joint"></select></label>
+      <label class="f"><span>Procédé</span><select id="process"></select></label>
+      <label class="f"><span>Matériau</span><select id="metal"></select></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="size-h">
+    <div class="card-title"><h2 id="size-h">Cote et longueur du cordon</h2></div>
+    <figure class="bend-fig"><svg id="fig" viewBox="0 0 420 230" role="img" aria-label="Section du cordon avec ses cotes"></svg></figure>
+    <div class="opts">
+      <label class="f"><span>Côté z (<span data-u="s"></span>)</span><input type="text" id="leg" inputmode="text" autocomplete="off"></label>
+      <label class="f"><span>Épaisseur t (<span data-u="s"></span>)</span><input type="text" id="t" inputmode="text" autocomplete="off"></label>
+      <label class="f"><span>Angle d&#x27;ouverture (°)</span><input type="text" id="angle" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Écartement (<span data-u="s"></span>)</span><input type="text" id="gap" inputmode="text" autocomplete="off"></label>
+      <label class="f"><span>Talon (<span data-u="s"></span>)</span><input type="text" id="face" inputmode="text" autocomplete="off"></label>
+      <label class="f"><span>Longueur par cordon (<span data-u="l"></span>)</span><input type="text" id="len" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Nombre de cordons</span><input type="text" id="seams" inputmode="numeric" autocomplete="off"></label>
+      <label class="f"><span>Surépaisseur (%)</span><input type="text" id="excess" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    <details class="more"><summary>Valeurs du procédé</summary>
+    <div class="opts">
+      <label class="f"><span>Rendement de dépôt (%)</span><input type="text" id="eff" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Taux de dépôt (<span data-u="d"></span>)</span><input type="text" id="dep" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Part du temps d&#x27;arc (%)</span><input type="text" id="op" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Débit de gaz (<span data-u="g"></span>)</span><input type="text" id="gas" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    </details>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Ce que demande le travail</h2></div>
+    <div class="stats six native" aria-live="polite">
+      <div class="stat"><b id="r-buy">–</b><span>Fil / électrodes à acheter</span></div>
+      <div class="stat"><b id="r-gas">–</b><span>Gaz de protection</span></div>
+      <div class="stat"><b id="r-arc">–</b><span>Temps d&#x27;arc</span></div>
+      <div class="stat"><b id="r-work">–</b><span>Temps de travail</span></div>
+      <div class="stat"><b id="r-metal">–</b><span>Métal déposé</span></div>
+      <div class="stat"><b id="r-area">–</b><span>Section du cordon</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <p class="fine">Valeurs typiques pour la planification. Pour des chiffres exacts, saisissez les valeurs de la fiche technique de votre fil ou de vos électrodes.</p>
+    <noscript><p class="warn">Ce calculateur a besoin de JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Partager ce calcul</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/frame.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Plusieurs cordons dans un même travail ?</h2><p>0X Join, appli gratuite pour Android</p></div>
+    </div>
+    <ul><li>Tous les cordons dans une liste, un seul total à acheter</li><li>Coût avec vos prix de fil, de gaz et de main-d&#x27;œuvre</li><li>Liste de soudure en PDF ou par message</li><li>Fonctionne sans internet à l&#x27;atelier</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.frame&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dweld_fr">Télécharger sur Google Play</a>
+    <p class="fine">Gratuit, sans compte et sans publicité. L&#x27;appli utilise le même calcul que cette page.</p>
+  </section>
+
+  <article>
+<h2>Comment utiliser le calcul de soudure</h2>
+    <ol>
+      <li><b>Choisissez l'assemblage, le procédé et le métal.</b> Soudure d'angle pour les coins et les assemblages en T ; V, X ou demi-V pour les bouts à bouts chanfreinés ; bords droits pour la tôle fine avec écartement.</li>
+      <li><b>Saisissez la cote et la longueur.</b> Pour l'angle, c'est le côté z ; pour un chanfrein, l'épaisseur, l'angle, l'écartement et le talon. Ensuite, la longueur par cordon et le nombre de cordons.</li>
+      <li><b>Vérifiez les valeurs du procédé.</b> Le rendement, le taux de dépôt, la part du temps d'arc et le débit de gaz partent de valeurs courantes en atelier. Reprenez celles de la fiche technique de votre fil ou de vos électrodes pour un résultat plus proche.</li>
+    </ol>
+    <h2>Les formules, avec un exemple</h2>
+    <p>Section d'une soudure d'angle = z² ÷ 2. Bout à bout en V = (t − talon)² × tan(angle ÷ 2) + écartement × t. La surépaisseur s'ajoute en pourcentage. Métal déposé = section × longueur × masse volumique. Fil ou électrodes à acheter = métal déposé ÷ rendement. Temps d'arc = métal déposé ÷ taux de dépôt. Gaz = débit × temps d'arc.</p>
+    <p>Exemple : 4 cordons d'angle de 5 mm, longs de 2 m chacun, en MIG/MAG sur acier avec 10 % de surépaisseur. Métal déposé = <b>0,864 kg</b>. Avec un rendement de 93 %, il faut <b>0,928 kg</b> de fil. L'arc brûle environ 17 min et consomme 259 L de gaz ; avec la préparation, le travail prend environ 43 min.</p>
+    <h2>Fil et électrodes par mètre de soudure d'angle</h2>
+    <p>Acier de construction, avec 10 % de surépaisseur. Fil avec 93 % de rendement ; électrodes avec 60 %, à cause des mégots, du laitier et des projections.</p>
+    <div class="tw"><table>
+      <tr><th>Soudure d'angle, z</th><th>Métal déposé</th><th>Fil MIG/MAG</th><th>Électrodes</th></tr>
+      <tr><td>3 mm</td><td>0,039 kg/m</td><td>0,042 kg/m</td><td>0,065 kg/m</td></tr>
+      <tr><td>4 mm</td><td>0,069 kg/m</td><td>0,074 kg/m</td><td>0,115 kg/m</td></tr>
+      <tr><td>5 mm</td><td>0,108 kg/m</td><td>0,116 kg/m</td><td>0,18 kg/m</td></tr>
+      <tr><td>6 mm</td><td>0,155 kg/m</td><td>0,167 kg/m</td><td>0,259 kg/m</td></tr>
+      <tr><td>8 mm</td><td>0,276 kg/m</td><td>0,297 kg/m</td><td>0,461 kg/m</td></tr>
+      <tr><td>10 mm</td><td>0,432 kg/m</td><td>0,464 kg/m</td><td>0,72 kg/m</td></tr>
+    </table></div>
+    <h2>Questions</h2>
+    <dl>
+      <dt>Pourquoi acheter plus que le métal déposé ?</dt><dd>Une partie de l'achat n'arrive jamais dans le joint. L'enrobage devient du laitier et il reste un mégot dans la pince : environ 60 % seulement finit dans le cordon. Le fil plein atteint environ 93 %, le fil fourré environ 85 %.</dd>
+      <dt>Combien de temps dure une bouteille de gaz ?</dt><dd>Divisez le gaz de la bouteille par le débit. Une bouteille de 50 litres à 200 bar contient environ 10 m³ ; à 15 L/min, cela donne environ 11 heures d'arc. Les fuites, le pré-gaz et le post-gaz consomment aussi.</dd>
+      <dt>Côté ou gorge ?</dt><dd>Les plans utilisent les deux. Pour une soudure d'angle à côtés égaux, la gorge vaut 0,707 × z : un côté de 5 mm donne une gorge de 3,5 mm. Cette page demande le côté et affiche la gorge.</dd>
+      <dt>V ou X ?</dt><dd>Sur tôle épaisse, le X demande environ la moitié du remplissage du chanfrein d'un V de même angle : moins de fil, moins de temps, moins de déformation. Il faut en revanche pouvoir souder des deux côtés.</dd>
+      <dt>Le calcul vérifie-t-il la résistance ?</dt><dd>Non. Il compte la matière et le temps. La cote du cordon doit venir du plan, de la norme ou d'un ingénieur.</dd>
+      <dt>Est-ce gratuit ?</dt><dd>Oui. Sans inscription, sans publicité, et vos valeurs restent dans votre navigateur.</dd>
+      <dt>Vous pliez ou achetez aussi le métal ?</dt><dd>Trouvez la longueur développée avec le <a href="/fr/calcul-developpe-tolerie/">calcul de développé en tôlerie</a> et le poids des tôles et profilés avec le <a href="/fr/calcul-poids-metal/">calculateur de poids des métaux</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Sans cookies ni pistage. Le calcul se fait dans votre navigateur ; vos mesures ne sont envoyées nulle part.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"mode":"m","decimalComma":true,"strings":{"needInput":"Saisissez la taille et la longueur de soudure pour voir le résultat.","throat":"Gorge a = {a}","hm":"{0} h {1} min","min":"{0} min","joint_fillet":"Soudure d'angle","joint_v":"Bout à bout en V","joint_x":"Bout à bout en X (double V)","joint_bevel":"Bout à bout en demi-V","joint_square":"Bout à bout bords droits","process_stick":"Électrode enrobée (MMA)","process_mig":"MIG/MAG","process_flux":"Fil fourré","process_tig":"TIG","metal_steel":"Acier","metal_stainless":"Inox","metal_aluminium":"Aluminium","uMm":"mm","uM":"m","uKg":"kg","uL":"L","uMm2":"mm²","uKgh":"kg/h","uLpm":"L/min","uFt":"pi","uIn":"po","uLb":"lb","uFt3":"ft³","uIn2":"po²","uLbh":"lb/h","uCfh":"ft³/h","noGas":"sans gaz","copied":"Lien copié"}}</script>
+<script src="/assets/calc/weld.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

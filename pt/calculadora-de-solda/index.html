@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="pt" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de solda – Consumo de arame, eletrodo, gás e tempo de arco | 0X Studio</title>
+<meta name="description" content="Calculadora de solda grátis: escolha a junta, digite a medida e o comprimento do cordão e veja o metal depositado, o arame ou os eletrodos a comprar, o gás de proteção e o tempo de arco. Filete, V, X, meio V e reto; eletrodo revestido, MIG/MAG, tubular e TIG.">
+<link rel="canonical" href="https://0xstudioapps.github.io/pt/calculadora-de-solda/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/welding-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/welding-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/schweissnaht-rechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-soldadura/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-soudure/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-solda/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/raschet-rashoda-elektrodov/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/kaynak-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/welding-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Calculadora de solda">
+<meta property="og:description" content="Calculadora de solda grátis: escolha a junta, digite a medida e o comprimento do cordão e veja o metal depositado, o arame ou os eletrodos a comprar, o gás de proteção e o tempo de arco. Filete, V, X, meio V e reto; eletrodo revestido, MIG/MAG, tubular e TIG.">
+<meta property="og:url" content="https://0xstudioapps.github.io/pt/calculadora-de-solda/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/frame.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de solda", "url": "https://0xstudioapps.github.io/pt/calculadora-de-solda/", "description": "Calculadora de solda grátis: escolha a junta, digite a medida e o comprimento do cordão e veja o metal depositado, o arame ou os eletrodos a comprar, o gás de proteção e o tempo de arco. Filete, V, X, meio V e reto; eletrodo revestido, MIG/MAG, tubular e TIG.", "inLanguage": "pt", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/tools/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Idioma"><a href="/en/welding-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/welding-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/schweissnaht-rechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-soldadura/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-soudure/" hreflang="fr" lang="fr">FR</a><a href="/pt/calculadora-de-solda/" hreflang="pt" lang="pt" aria-current="page">PT</a><a href="/ru/raschet-rashoda-elektrodov/" hreflang="ru" lang="ru">RU</a><a href="/tr/kaynak-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Calculadora de solda</h1>
+  <p class="lead">Escolha a junta, o processo e o metal e digite a medida e o comprimento do cordão. Veja quanto arame ou quantos quilos de eletrodo comprar, o gás de proteção, o tempo de arco e o tempo de trabalho, com a seção do cordão desenhada em escala. Grátis, sem cadastro, e seus números não saem do seu aparelho.</p>
+
+  <section class="card" aria-labelledby="tool-h">
+    <div class="card-title">
+      <h2 id="tool-h">Junta e processo</h2>
+      <div class="seg" id="units" role="group" aria-label="Unidade"><button type="button" data-unit="m">mm</button><button type="button" data-unit="i">in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Junta</span><select id="joint"></select></label>
+      <label class="f"><span>Processo</span><select id="process"></select></label>
+      <label class="f"><span>Material</span><select id="metal"></select></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="size-h">
+    <div class="card-title"><h2 id="size-h">Medida e comprimento do cordão</h2></div>
+    <figure class="bend-fig"><svg id="fig" viewBox="0 0 420 230" role="img" aria-label="Seção do cordão com as medidas"></svg></figure>
+    <div class="opts">
+      <label class="f"><span>Perna z (<span data-u="s"></span>)</span><input type="text" id="leg" inputmode="text" autocomplete="off"></label>
+      <label class="f"><span>Espessura da chapa t (<span data-u="s"></span>)</span><input type="text" id="t" inputmode="text" autocomplete="off"></label>
+      <label class="f"><span>Ângulo do chanfro (°)</span><input type="text" id="angle" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Abertura da raiz (<span data-u="s"></span>)</span><input type="text" id="gap" inputmode="text" autocomplete="off"></label>
+      <label class="f"><span>Nariz (<span data-u="s"></span>)</span><input type="text" id="face" inputmode="text" autocomplete="off"></label>
+      <label class="f"><span>Comprimento por cordão (<span data-u="l"></span>)</span><input type="text" id="len" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Número de cordões</span><input type="text" id="seams" inputmode="numeric" autocomplete="off"></label>
+      <label class="f"><span>Reforço do cordão (%)</span><input type="text" id="excess" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    <details class="more"><summary>Valores do processo</summary>
+    <div class="opts">
+      <label class="f"><span>Rendimento de deposição (%)</span><input type="text" id="eff" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Taxa de deposição (<span data-u="d"></span>)</span><input type="text" id="dep" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Fator de arco aberto (%)</span><input type="text" id="op" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Vazão de gás (<span data-u="g"></span>)</span><input type="text" id="gas" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    </details>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">O que o serviço precisa</h2></div>
+    <div class="stats six native" aria-live="polite">
+      <div class="stat"><b id="r-buy">–</b><span>Arame / eletrodos a comprar</span></div>
+      <div class="stat"><b id="r-gas">–</b><span>Gás de proteção</span></div>
+      <div class="stat"><b id="r-arc">–</b><span>Tempo de arco</span></div>
+      <div class="stat"><b id="r-work">–</b><span>Tempo de trabalho</span></div>
+      <div class="stat"><b id="r-metal">–</b><span>Metal depositado</span></div>
+      <div class="stat"><b id="r-area">–</b><span>Seção do cordão</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <p class="fine">Valores típicos para planejamento. Para números exatos, digite os valores da ficha técnica do seu arame ou eletrodo.</p>
+    <noscript><p class="warn">Esta calculadora precisa de JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Compartilhar este cálculo</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/frame.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Vários cordões no mesmo serviço?</h2><p>0X Join, app grátis para Android</p></div>
+    </div>
+    <ul><li>Todos os cordões em uma lista, com um só total a comprar</li><li>Custo com os seus preços de arame, gás e mão de obra</li><li>Lista de solda em PDF ou por mensagem</li><li>Funciona sem internet na oficina</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.frame&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dweld_pt">Baixe no Google Play</a>
+    <p class="fine">Grátis, sem conta e sem anúncios. O app usa o mesmo cálculo desta página.</p>
+  </section>
+
+  <article>
+<h2>Como usar a calculadora de solda</h2>
+    <ol>
+      <li><b>Escolha a junta, o processo e o metal.</b> Filete para cantos e juntas em T; V, X ou meio V para juntas de topo com chanfro; reto para chapa fina com abertura.</li>
+      <li><b>Digite a medida e o comprimento.</b> No filete é a perna z; na junta com chanfro, a espessura, o ângulo, a abertura da raiz e o nariz. Depois, o comprimento por cordão e o número de cordões.</li>
+      <li><b>Confira os valores do processo.</b> Rendimento, taxa de deposição, fator de arco aberto e vazão de gás começam em valores típicos de oficina. Digite os da ficha técnica do seu arame ou eletrodo para um resultado mais próximo.</li>
+    </ol>
+    <h2>As fórmulas, com um exemplo</h2>
+    <p>Seção do filete = z² ÷ 2. Topo em V = (t − nariz)² × tan(ângulo ÷ 2) + abertura × t. O reforço é somado em porcentagem. Metal depositado = seção × comprimento × densidade. Arame ou eletrodos a comprar = metal depositado ÷ rendimento. Tempo de arco = metal depositado ÷ taxa de deposição. Gás = vazão × tempo de arco.</p>
+    <p>Exemplo: 4 cordões de filete com perna de 5 mm, 2 m cada, MIG/MAG em aço com 10% de reforço. Metal depositado = <b>0,864 kg</b>. Com 93% de rendimento você compra <b>0,928 kg</b> de arame. O arco fica aberto cerca de 17 min e gasta 259 L de gás; com a preparação, o serviço leva cerca de 43 min.</p>
+    <h2>Arame e eletrodo por metro de solda de filete</h2>
+    <p>Aço carbono, com 10% de reforço. Arame com 93% de rendimento; eletrodo com 60%, por causa das pontas, da escória e dos respingos.</p>
+    <div class="tw"><table>
+      <tr><th>Filete, perna z</th><th>Metal depositado</th><th>Arame MIG/MAG</th><th>Eletrodo</th></tr>
+      <tr><td>3 mm</td><td>0,039 kg/m</td><td>0,042 kg/m</td><td>0,065 kg/m</td></tr>
+      <tr><td>4 mm</td><td>0,069 kg/m</td><td>0,074 kg/m</td><td>0,115 kg/m</td></tr>
+      <tr><td>5 mm</td><td>0,108 kg/m</td><td>0,116 kg/m</td><td>0,18 kg/m</td></tr>
+      <tr><td>6 mm</td><td>0,155 kg/m</td><td>0,167 kg/m</td><td>0,259 kg/m</td></tr>
+      <tr><td>8 mm</td><td>0,276 kg/m</td><td>0,297 kg/m</td><td>0,461 kg/m</td></tr>
+      <tr><td>10 mm</td><td>0,432 kg/m</td><td>0,464 kg/m</td><td>0,72 kg/m</td></tr>
+    </table></div>
+    <h2>Perguntas</h2>
+    <dl>
+      <dt>Por que comprar mais do que o metal depositado?</dt><dd>Parte do que você compra não chega à junta. O revestimento do eletrodo vira escória e sobra uma ponta no porta-eletrodo, então só cerca de 60% vai para o cordão. O arame sólido chega a cerca de 93% e o tubular a cerca de 85%.</dd>
+      <dt>Quanto dura um cilindro de gás?</dt><dd>Divida o gás do cilindro pela vazão. Um cilindro de 50 litros a 200 bar tem cerca de 10 m³; a 15 L/min dá cerca de 11 horas de arco aberto. Vazamentos, pré-gás e pós-gás também gastam.</dd>
+      <dt>Perna ou garganta?</dt><dd>Os desenhos usam as duas. No filete de pernas iguais a garganta é 0,707 × z: uma perna de 5 mm dá garganta de 3,5 mm. Esta página pede a perna e mostra a garganta.</dd>
+      <dt>V ou X?</dt><dd>Em chapa grossa, o X precisa de cerca de metade do enchimento do chanfro de um V com o mesmo ângulo: menos arame, menos tempo e menos deformação. Mas é preciso soldar pelos dois lados.</dd>
+      <dt>Ela calcula a resistência da solda?</dt><dd>Não. Ela calcula material e tempo. A medida do cordão deve vir do desenho, da norma ou de um engenheiro.</dd>
+      <dt>É grátis?</dt><dd>Sim. Sem cadastro, sem anúncios, e seus números ficam no seu navegador.</dd>
+      <dt>Também dobra ou compra o material?</dt><dd>Ache o comprimento planificado com a <a href="/pt/calculadora-de-desenvolvimento-de-chapa/">calculadora de desenvolvimento de chapa</a> e o peso de chapas e perfis com a <a href="/pt/peso-de-metais/">calculadora de peso de metais</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Sem cookies e sem rastreamento. O cálculo roda no seu navegador; suas medidas não são enviadas para lugar nenhum.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"mode":"m","decimalComma":true,"strings":{"needInput":"Digite o tamanho e o comprimento da solda para ver o resultado.","throat":"Garganta a = {a}","hm":"{0} h {1} min","min":"{0} min","joint_fillet":"Solda de filete","joint_v":"Topo em V","joint_x":"Topo em X (duplo V)","joint_bevel":"Topo em meio V","joint_square":"Topo reto","process_stick":"Eletrodo revestido","process_mig":"MIG/MAG","process_flux":"Arame tubular","process_tig":"TIG","metal_steel":"Aço","metal_stainless":"Inox","metal_aluminium":"Alumínio","uMm":"mm","uM":"m","uKg":"kg","uL":"L","uMm2":"mm²","uKgh":"kg/h","uLpm":"L/min","uFt":"pés","uIn":"pol","uLb":"lb","uFt3":"ft³","uIn2":"pol²","uLbh":"lb/h","uCfh":"ft³/h","noGas":"sem gás","copied":"Link copiado"}}</script>
+<script src="/assets/calc/weld.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

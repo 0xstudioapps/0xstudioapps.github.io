@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kaynak Hesaplama – Kaynak Teli, Elektrot, Gaz Tüketimi ve Ark Süresi | 0X Studio</title>
+<meta name="description" content="Ücretsiz kaynak hesaplama: birleşimi seçin, dikiş ölçüsünü ve boyunu yazın; kaynak metalini, alınacak kaynak telini ya da elektrodu, koruyucu gaz tüketimini ve ark süresini görün. Köşe, V, X, yarım V ve düz alın; elektrot, MIG/MAG, özlü tel, TIG.">
+<link rel="canonical" href="https://0xstudioapps.github.io/tr/kaynak-hesaplama/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/welding-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/welding-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/schweissnaht-rechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-soldadura/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-soudure/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-solda/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/raschet-rashoda-elektrodov/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/kaynak-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/welding-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Kaynak Hesaplama">
+<meta property="og:description" content="Ücretsiz kaynak hesaplama: birleşimi seçin, dikiş ölçüsünü ve boyunu yazın; kaynak metalini, alınacak kaynak telini ya da elektrodu, koruyucu gaz tüketimini ve ark süresini görün. Köşe, V, X, yarım V ve düz alın; elektrot, MIG/MAG, özlü tel, TIG.">
+<meta property="og:url" content="https://0xstudioapps.github.io/tr/kaynak-hesaplama/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/frame.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Kaynak Hesaplama", "url": "https://0xstudioapps.github.io/tr/kaynak-hesaplama/", "description": "Ücretsiz kaynak hesaplama: birleşimi seçin, dikiş ölçüsünü ve boyunu yazın; kaynak metalini, alınacak kaynak telini ya da elektrodu, koruyucu gaz tüketimini ve ark süresini görün. Köşe, V, X, yarım V ve düz alın; elektrot, MIG/MAG, özlü tel, TIG.", "inLanguage": "tr", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/tools/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Dil"><a href="/en/welding-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/welding-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/schweissnaht-rechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-soldadura/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-soudure/" hreflang="fr" lang="fr">FR</a><a href="/pt/calculadora-de-solda/" hreflang="pt" lang="pt">PT</a><a href="/ru/raschet-rashoda-elektrodov/" hreflang="ru" lang="ru">RU</a><a href="/tr/kaynak-hesaplama/" hreflang="tr" lang="tr" aria-current="page">TR</a></nav>
+  </header>
+
+  <h1>Kaynak Hesaplama</h1>
+  <p class="lead">Birleşimi, yöntemi ve malzemeyi seçin, dikiş ölçüsünü ve boyunu yazın. Kaç kilo tel ya da elektrot alacağınızı, koruyucu gazı, ark süresini ve iş süresini görün; dikiş kesiti ölçekli çizilir. Ücretsiz, üyelik yok, ölçüleriniz cihazınızdan çıkmaz.</p>
+
+  <section class="card" aria-labelledby="tool-h">
+    <div class="card-title">
+      <h2 id="tool-h">Birleşim ve yöntem</h2>
+      <div class="seg" id="units" role="group" aria-label="Birim"><button type="button" data-unit="m">mm</button><button type="button" data-unit="i">in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Birleşim</span><select id="joint"></select></label>
+      <label class="f"><span>Yöntem</span><select id="process"></select></label>
+      <label class="f"><span>Malzeme</span><select id="metal"></select></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="size-h">
+    <div class="card-title"><h2 id="size-h">Dikiş ölçüsü ve boyu</h2></div>
+    <figure class="bend-fig"><svg id="fig" viewBox="0 0 420 230" role="img" aria-label="Ölçüleriyle dikiş kesiti"></svg></figure>
+    <div class="opts">
+      <label class="f"><span>Bacak boyu z (<span data-u="s"></span>)</span><input type="text" id="leg" inputmode="text" autocomplete="off"></label>
+      <label class="f"><span>Sac kalınlığı t (<span data-u="s"></span>)</span><input type="text" id="t" inputmode="text" autocomplete="off"></label>
+      <label class="f"><span>Ağız açısı (°)</span><input type="text" id="angle" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Kök aralığı (<span data-u="s"></span>)</span><input type="text" id="gap" inputmode="text" autocomplete="off"></label>
+      <label class="f"><span>Kök yüksekliği (<span data-u="s"></span>)</span><input type="text" id="face" inputmode="text" autocomplete="off"></label>
+      <label class="f"><span>Dikiş boyu (<span data-u="l"></span>)</span><input type="text" id="len" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Dikiş sayısı</span><input type="text" id="seams" inputmode="numeric" autocomplete="off"></label>
+      <label class="f"><span>Kep fazlası (%)</span><input type="text" id="excess" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    <details class="more"><summary>Yöntem değerleri</summary>
+    <div class="opts">
+      <label class="f"><span>Verim (%)</span><input type="text" id="eff" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Yığma hızı (<span data-u="d"></span>)</span><input type="text" id="dep" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Ark süresi payı (%)</span><input type="text" id="op" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Gaz debisi (<span data-u="g"></span>)</span><input type="text" id="gas" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    </details>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">İş için gerekenler</h2></div>
+    <div class="stats six native" aria-live="polite">
+      <div class="stat"><b id="r-buy">–</b><span>Alınacak tel / elektrot</span></div>
+      <div class="stat"><b id="r-gas">–</b><span>Koruyucu gaz</span></div>
+      <div class="stat"><b id="r-arc">–</b><span>Ark süresi</span></div>
+      <div class="stat"><b id="r-work">–</b><span>İş süresi</span></div>
+      <div class="stat"><b id="r-metal">–</b><span>Kaynak metali</span></div>
+      <div class="stat"><b id="r-area">–</b><span>Dikiş kesiti</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <p class="fine">Planlama için tipik değerler. Kesin sonuç için tel ya da elektrot kataloğunuzdaki değerleri yazın.</p>
+    <noscript><p class="warn">Bu hesaplayıcı JavaScript gerektirir.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Bu hesabı paylaş</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/frame.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Bir işte birden çok dikiş mi var?</h2><p>0X Join, Android için ücretsiz uygulama</p></div>
+    </div>
+    <ul><li>İşin bütün dikişleri tek listede, alınacaklar tek toplamda</li><li>Kendi tel, gaz ve işçilik fiyatlarınızla maliyet</li><li>Kaynak listesi PDF ya da mesaj olarak</li><li>Atölyede internetsiz çalışır</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.frame&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dweld_tr">Google Play&#x27;den indirin</a>
+    <p class="fine">Ücretsiz, hesap yok, reklam yok. Uygulama bu sayfayla aynı hesabı kullanır.</p>
+  </section>
+
+  <article>
+<h2>Kaynak hesaplayıcısı nasıl kullanılır?</h2>
+    <ol>
+      <li><b>Birleşimi, yöntemi ve malzemeyi seçin.</b> Köşe ve T birleşimleri için köşe dikişi; ağız açılmış alın birleşimleri için V, X ya da yarım V; aralıklı ince sac için düz alın.</li>
+      <li><b>Ölçüyü ve boyu yazın.</b> Köşe dikişinde bacak boyu; ağızlı dikişte sac kalınlığı, ağız açısı, kök aralığı ve kök yüksekliği. Sonra bir dikişin boyu ve dikiş sayısı.</li>
+      <li><b>Yöntem değerlerine bakın.</b> Verim, yığma hızı, ark süresi payı ve gaz debisi tipik atölye değerleriyle gelir. Daha yakın sonuç için kendi tel ya da elektrot kataloğunuzdaki sayıları yazın.</li>
+    </ol>
+    <h2>Formüller ve örnek</h2>
+    <p>Köşe dikişinin kesiti = z² ÷ 2. V alın = (t − kök yüksekliği)² × tan(açı ÷ 2) + kök aralığı × t. Kep fazlası yüzde olarak eklenir. Kaynak metali = kesit × boy × yoğunluk. Alınacak tel ya da elektrot = kaynak metali ÷ verim. Ark süresi = kaynak metali ÷ yığma hızı. Gaz = debi × ark süresi.</p>
+    <p>Örnek: çelikte 5 mm bacaklı, her biri 2 m olan 4 köşe dikişi, MIG/MAG, %10 kep fazlası. Kaynak metali = <b>0,864 kg</b>. %93 verimle alınacak tel <b>0,928 kg</b>. Ark yaklaşık 17 dk yanar ve 259 L koruyucu gaz harcar; hazırlıkla birlikte iş yaklaşık 43 dk sürer.</p>
+    <h2>Bir metre köşe dikişi için kaynak teli ve elektrot</h2>
+    <p>Yapı çeliği, %10 kep fazlasıyla. Tel %93 verimle, elektrot ise koçan, cüruf ve sıçrama kaybı yüzünden %60 verimle hesaplandı.</p>
+    <div class="tw"><table>
+      <tr><th>Köşe dikişi, z</th><th>Kaynak metali</th><th>MIG/MAG teli</th><th>Elektrot</th></tr>
+      <tr><td>3 mm</td><td>0,039 kg/m</td><td>0,042 kg/m</td><td>0,065 kg/m</td></tr>
+      <tr><td>4 mm</td><td>0,069 kg/m</td><td>0,074 kg/m</td><td>0,115 kg/m</td></tr>
+      <tr><td>5 mm</td><td>0,108 kg/m</td><td>0,116 kg/m</td><td>0,18 kg/m</td></tr>
+      <tr><td>6 mm</td><td>0,155 kg/m</td><td>0,167 kg/m</td><td>0,259 kg/m</td></tr>
+      <tr><td>8 mm</td><td>0,276 kg/m</td><td>0,297 kg/m</td><td>0,461 kg/m</td></tr>
+      <tr><td>10 mm</td><td>0,432 kg/m</td><td>0,464 kg/m</td><td>0,72 kg/m</td></tr>
+    </table></div>
+    <h2>Sorular</h2>
+    <dl>
+      <dt>Neden kaynak metalinden fazlasını almak gerekiyor?</dt><dd>Aldığınızın bir kısmı dikişe ulaşmaz. Elektrodun örtüsü cüruf olur, ucu pensede koçan olarak kalır; bu yüzden yaklaşık %60'ı dikişe geçer. Dolu MIG telinde bu oran yaklaşık %93, özlü telde %85'tir.</dd>
+      <dt>Bir gaz tüpü ne kadar dayanır?</dt><dd>Tüpteki gazı debiye bölün. 50 litrelik, 200 bar dolu bir tüpte yaklaşık 10 m³ gaz vardır; 15 L/dk ile ark yanarken yaklaşık 11 saat eder. Kaçaklar, ön ve son gaz süresi de gaz harcar.</dd>
+      <dt>Bacak boyu mu, boğaz kalınlığı mı?</dt><dd>Resimlerde ikisi de kullanılır. Eşit bacaklı köşe dikişinde boğaz a = 0,707 × z; yani 5 mm bacak 3,5 mm boğaz verir. Bu sayfa bacak boyunu alır, boğazı da gösterir.</dd>
+      <dt>V ağız mı, X ağız mı?</dt><dd>Kalın sacda X ağız, aynı açılı V ağzın yaklaşık yarısı kadar ağız dolgusu ister: daha az tel, daha az süre, daha az çarpılma. Ama iki yandan da kaynak yapabilmeniz gerekir.</dd>
+      <dt>Dikişin dayanımını da hesaplıyor mu?</dt><dd>Hayır. Malzemeyi ve süreyi hesaplar. Dikiş ölçüsü teknik resimden, standarttan ya da mühendisten gelmelidir.</dd>
+      <dt>Ücretsiz mi?</dt><dd>Evet. Üyelik yok, reklam yok; ölçüleriniz tarayıcınızda kalır.</dd>
+      <dt>Sacı büküyor ya da malzeme mi alıyorsunuz?</dt><dd>Açınım boyunu <a href="/tr/sac-bukum-payi-hesaplama/">sac büküm payı hesaplama</a> ile, sac ve profil ağırlığını <a href="/tr/metal-agirlik-hesaplama/">metal ağırlık hesaplama</a> ile bulun.</dd>
+    </dl>
+  </article>
+
+  <footer>Çerez yok, takip yok. Hesap tarayıcınızda yapılır; ölçüleriniz hiçbir yere gönderilmez.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"mode":"m","decimalComma":true,"strings":{"needInput":"Sonucu görmek için dikiş ölçüsünü ve boyunu girin.","throat":"Boğaz a = {a}","hm":"{0} sa {1} dk","min":"{0} dk","joint_fillet":"Köşe","joint_v":"V alın","joint_x":"X alın (çift V)","joint_bevel":"Yarım V alın","joint_square":"Düz alın","process_stick":"Elektrot","process_mig":"MIG/MAG","process_flux":"Özlü tel","process_tig":"TIG","metal_steel":"Çelik","metal_stainless":"Paslanmaz","metal_aluminium":"Alüminyum","uMm":"mm","uM":"m","uKg":"kg","uL":"L","uMm2":"mm²","uKgh":"kg/sa","uLpm":"L/dk","uFt":"ft","uIn":"inç","uLb":"lb","uFt3":"ft³","uIn2":"inç²","uLbh":"lb/sa","uCfh":"ft³/sa","noGas":"yok","copied":"Bağlantı kopyalandı"}}</script>
+<script src="/assets/calc/weld.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

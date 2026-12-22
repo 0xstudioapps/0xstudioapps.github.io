@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حاسبة اللحام – استهلاك السلك والأقطاب والغاز وزمن القوس | 0X Studio</title>
+<meta name="description" content="حاسبة لحام مجانية: اختر نوع الوصلة واكتب مقاس اللحام وطوله لتعرف معدن اللحام والسلك أو الأقطاب المطلوب شراؤها وغاز الحماية وزمن القوس. زاوية وV وX ونصف V ومستقيم، مع القطب الكهربائي وMIG/MAG والسلك بقلب مساعد وTIG.">
+<link rel="canonical" href="https://0xstudioapps.github.io/ar/welding-calculator/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/welding-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/welding-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/schweissnaht-rechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-soldadura/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-soudure/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-solda/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/raschet-rashoda-elektrodov/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/kaynak-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/welding-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="حاسبة اللحام">
+<meta property="og:description" content="حاسبة لحام مجانية: اختر نوع الوصلة واكتب مقاس اللحام وطوله لتعرف معدن اللحام والسلك أو الأقطاب المطلوب شراؤها وغاز الحماية وزمن القوس. زاوية وV وX ونصف V ومستقيم، مع القطب الكهربائي وMIG/MAG والسلك بقلب مساعد وTIG.">
+<meta property="og:url" content="https://0xstudioapps.github.io/ar/welding-calculator/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/frame.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "حاسبة اللحام", "url": "https://0xstudioapps.github.io/ar/welding-calculator/", "description": "حاسبة لحام مجانية: اختر نوع الوصلة واكتب مقاس اللحام وطوله لتعرف معدن اللحام والسلك أو الأقطاب المطلوب شراؤها وغاز الحماية وزمن القوس. زاوية وV وX ونصف V ومستقيم، مع القطب الكهربائي وMIG/MAG والسلك بقلب مساعد وTIG.", "inLanguage": "ar", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/tools/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="اللغة"><a href="/en/welding-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/welding-calculator/" hreflang="ar" lang="ar" aria-current="page">AR</a><a href="/de/schweissnaht-rechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-soldadura/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-soudure/" hreflang="fr" lang="fr">FR</a><a href="/pt/calculadora-de-solda/" hreflang="pt" lang="pt">PT</a><a href="/ru/raschet-rashoda-elektrodov/" hreflang="ru" lang="ru">RU</a><a href="/tr/kaynak-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>حاسبة اللحام</h1>
+  <p class="lead">اختر الوصلة والطريقة والمعدن، ثم اكتب مقاس اللحام وطوله. ستعرف كم تشتري من السلك أو الأقطاب، وغاز الحماية، وزمن القوس وزمن العمل، مع رسم مقطع اللحام بمقاساته. مجانية، بدون تسجيل، وأرقامك لا تغادر جهازك.</p>
+
+  <section class="card" aria-labelledby="tool-h">
+    <div class="card-title">
+      <h2 id="tool-h">الوصلة والطريقة</h2>
+      <div class="seg" id="units" role="group" aria-label="الوحدة"><button type="button" data-unit="m">mm</button><button type="button" data-unit="i">in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>نوع الوصلة</span><select id="joint"></select></label>
+      <label class="f"><span>الطريقة</span><select id="process"></select></label>
+      <label class="f"><span>المادة</span><select id="metal"></select></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="size-h">
+    <div class="card-title"><h2 id="size-h">مقاس اللحام وطوله</h2></div>
+    <figure class="bend-fig"><svg id="fig" viewBox="0 0 420 230" role="img" aria-label="مقطع اللحام بمقاساته"></svg></figure>
+    <div class="opts">
+      <label class="f"><span>طول الساق z (<span data-u="s"></span>)</span><input type="text" id="leg" inputmode="text" autocomplete="off"></label>
+      <label class="f"><span>سماكة اللوح t (<span data-u="s"></span>)</span><input type="text" id="t" inputmode="text" autocomplete="off"></label>
+      <label class="f"><span>زاوية الشطف (°)</span><input type="text" id="angle" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>فتحة الجذر (<span data-u="s"></span>)</span><input type="text" id="gap" inputmode="text" autocomplete="off"></label>
+      <label class="f"><span>وجه الجذر (<span data-u="s"></span>)</span><input type="text" id="face" inputmode="text" autocomplete="off"></label>
+      <label class="f"><span>طول الخط الواحد (<span data-u="l"></span>)</span><input type="text" id="len" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>عدد الخطوط</span><input type="text" id="seams" inputmode="numeric" autocomplete="off"></label>
+      <label class="f"><span>زيادة التقوية (%)</span><input type="text" id="excess" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    <details class="more"><summary>قيم الطريقة</summary>
+    <div class="opts">
+      <label class="f"><span>كفاءة الترسيب (%)</span><input type="text" id="eff" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>معدل الترسيب (<span data-u="d"></span>)</span><input type="text" id="dep" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>نسبة زمن القوس (%)</span><input type="text" id="op" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>تدفق الغاز (<span data-u="g"></span>)</span><input type="text" id="gas" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    </details>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">ما يحتاجه العمل</h2></div>
+    <div class="stats six native" aria-live="polite">
+      <div class="stat"><b id="r-buy">–</b><span>السلك / الأقطاب المطلوبة</span></div>
+      <div class="stat"><b id="r-gas">–</b><span>غاز الحماية</span></div>
+      <div class="stat"><b id="r-arc">–</b><span>زمن القوس</span></div>
+      <div class="stat"><b id="r-work">–</b><span>زمن العمل</span></div>
+      <div class="stat"><b id="r-metal">–</b><span>معدن اللحام</span></div>
+      <div class="stat"><b id="r-area">–</b><span>مقطع اللحام</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <p class="fine">قيم نموذجية للتخطيط. للحصول على أرقام دقيقة أدخل قيم النشرة الفنية للسلك أو القطب.</p>
+    <noscript><p class="warn">هذه الحاسبة تحتاج إلى JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">مشاركة هذا الحساب</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/frame.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">عدة خطوط لحام في عمل واحد؟</h2><p>0X Join، تطبيق مجاني لأندرويد</p></div>
+    </div>
+    <ul><li>كل خطوط اللحام في قائمة واحدة ومجموع واحد للشراء</li><li>التكلفة بأسعارك للسلك والغاز وأجرة العمل</li><li>قائمة اللحام بصيغة PDF أو رسالة</li><li>يعمل في الورشة بدون إنترنت</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.frame&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dweld_ar">حمّله من Google Play</a>
+    <p class="fine">مجاني، بدون حساب وبدون إعلانات. التطبيق يستخدم نفس حساب هذه الصفحة.</p>
+  </section>
+
+  <article>
+<h2>طريقة استخدام حاسبة اللحام</h2>
+    <ol>
+      <li><b>اختر الوصلة والطريقة والمعدن.</b> لحام الزاوية للأركان ووصلات حرف T، وV أو X أو نصف V للوصلات التناكبية المشطوفة، والمستقيم للصاج الرفيع مع فتحة.</li>
+      <li><b>اكتب المقاس والطول.</b> في لحام الزاوية هو طول الساق z، وفي الوصلة المشطوفة السماكة والزاوية وفتحة الجذر ووجه الجذر. ثم طول الخط الواحد وعدد الخطوط.</li>
+      <li><b>راجع قيم الطريقة.</b> كفاءة الترسيب ومعدل الترسيب ونسبة زمن القوس وتدفق الغاز تبدأ بقيم ورش معتادة. اكتب قيم النشرة الفنية للسلك أو القطب عندك لنتيجة أقرب.</li>
+    </ol>
+    <h2>المعادلات مع مثال</h2>
+    <p>مقطع لحام الزاوية = z² ÷ 2. تناكبي V = (t − وجه الجذر)² × ظا(الزاوية ÷ 2) + فتحة الجذر × t. زيادة التقوية تضاف كنسبة مئوية. معدن اللحام = المقطع × الطول × الكثافة. السلك أو الأقطاب المطلوبة = معدن اللحام ÷ كفاءة الترسيب. زمن القوس = معدن اللحام ÷ معدل الترسيب. الغاز = التدفق × زمن القوس.</p>
+    <p>مثال: عدد 4 خطوط لحام زاوية بساق 5 مم وطول 2 م لكل خط، بطريقة MIG/MAG على الفولاذ وزيادة تقوية 10%. معدن اللحام = <b>0.864 كغ</b>. بكفاءة 93% تشتري <b>0.928 كغ</b> من السلك. يعمل القوس حوالي 17 د ويستهلك 259 لتر من الغاز، ومع التجهيز يستغرق العمل حوالي 43 د.</p>
+    <h2>السلك والأقطاب لكل متر من لحام الزاوية</h2>
+    <p>فولاذ عادي مع زيادة تقوية 10%. السلك بكفاءة 93%، والأقطاب بكفاءة 60% بسبب بقايا القطب والخبث والتطاير.</p>
+    <div class="tw"><table>
+      <tr><th>لحام زاوية، الساق z</th><th>معدن اللحام</th><th>سلك MIG/MAG</th><th>أقطاب كهربائية</th></tr>
+      <tr><td>3 مم</td><td>0.039 كغ/م</td><td>0.042 كغ/م</td><td>0.065 كغ/م</td></tr>
+      <tr><td>4 مم</td><td>0.069 كغ/م</td><td>0.074 كغ/م</td><td>0.115 كغ/م</td></tr>
+      <tr><td>5 مم</td><td>0.108 كغ/م</td><td>0.116 كغ/م</td><td>0.18 كغ/م</td></tr>
+      <tr><td>6 مم</td><td>0.155 كغ/م</td><td>0.167 كغ/م</td><td>0.259 كغ/م</td></tr>
+      <tr><td>8 مم</td><td>0.276 كغ/م</td><td>0.297 كغ/م</td><td>0.461 كغ/م</td></tr>
+      <tr><td>10 مم</td><td>0.432 كغ/م</td><td>0.464 كغ/م</td><td>0.72 كغ/م</td></tr>
+    </table></div>
+    <h2>أسئلة</h2>
+    <dl>
+      <dt>لماذا أشتري أكثر من معدن اللحام؟</dt><dd>جزء مما تشتريه لا يصل إلى الوصلة. غلاف القطب يتحول إلى خبث ويبقى جزء منه في الماسك، فيصل حوالي 60% فقط إلى اللحام. السلك المصمت يصل إلى حوالي 93% والسلك بقلب مساعد إلى حوالي 85%.</dd>
+      <dt>كم تدوم أسطوانة الغاز؟</dt><dd>اقسم كمية الغاز على التدفق. أسطوانة 50 لتر بضغط 200 بار فيها حوالي 10 م³، وعند 15 لتر في الدقيقة تكفي حوالي 11 ساعة من زمن القوس. التسريب وتدفق الغاز قبل اللحام وبعده يستهلكان أيضًا.</dd>
+      <dt>طول الساق أم سماكة الحلق؟</dt><dd>الرسومات تستخدم الاثنين. في لحام زاوية متساوي الساقين يكون الحلق a = 0.707 × z، فساق 5 مم تعطي حلقًا 3.5 مم. هذه الصفحة تطلب الساق وتعرض الحلق.</dd>
+      <dt>V أم X؟</dt><dd>في الألواح السميكة تحتاج X إلى حوالي نصف معدن الشطف الذي تحتاجه V بنفس الزاوية: سلك أقل ووقت أقل وتشوه أقل. لكن يجب أن تتمكن من اللحام من الجهتين.</dd>
+      <dt>هل تحسب قوة اللحام؟</dt><dd>لا. تحسب المواد والوقت فقط. مقاس اللحام يجب أن يأتي من الرسم أو المواصفة أو المهندس.</dd>
+      <dt>هل هي مجانية؟</dt><dd>نعم. بدون تسجيل وبدون إعلانات، وأرقامك تبقى في متصفحك.</dd>
+      <dt>هل تثني الصاج أو تشتري المعدن أيضًا؟</dt><dd>احسب الطول المفرود من <a href="/ar/bend-allowance-calculator/">حاسبة ثني الصاج</a> ووزن الصاج والقطاعات من <a href="/ar/metal-weight-calculator/">حاسبة وزن المعادن</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>بدون كوكيز وبدون تتبع. الحساب يتم داخل متصفحك، ومقاساتك لا تُرسل إلى أي مكان.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"mode":"m","decimalComma":false,"strings":{"needInput":"أدخل مقاس اللحام وطوله لرؤية النتيجة.","throat":"سماكة الحلق a = {a}","hm":"{0} س {1} د","min":"{0} د","joint_fillet":"زاوية","joint_v":"تناكبي V","joint_x":"تناكبي X (V مزدوج)","joint_bevel":"تناكبي نصف V","joint_square":"تناكبي مستقيم","process_stick":"قطب كهربائي","process_mig":"MIG/MAG","process_flux":"سلك بقلب مساعد","process_tig":"TIG","metal_steel":"فولاذ","metal_stainless":"ستانلس","metal_aluminium":"ألمنيوم","uMm":"مم","uM":"م","uKg":"كغ","uL":"لتر","uMm2":"مم²","uKgh":"كغ/س","uLpm":"لتر/د","uFt":"قدم","uIn":"بوصة","uLb":"رطل","uFt3":"قدم³","uIn2":"بوصة²","uLbh":"رطل/س","uCfh":"قدم³/س","noGas":"بدون غاز","copied":"تم نسخ الرابط"}}</script>
+<script src="/assets/calc/weld.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

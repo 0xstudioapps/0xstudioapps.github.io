@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="es" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de soldadura – Consumo de alambre, electrodos, gas y tiempo de arco | 0X Studio</title>
+<meta name="description" content="Calculadora de soldadura gratis: elige la unión, escribe la medida y la longitud del cordón y obtén el metal depositado, el alambre o los electrodos a comprar, el gas de protección y el tiempo de arco. Filete, V, X, medio V y recto; electrodo, MIG/MAG, tubular y TIG.">
+<link rel="canonical" href="https://0xstudioapps.github.io/es/calculadora-de-soldadura/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/welding-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/welding-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/schweissnaht-rechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-soldadura/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-soudure/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-solda/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/raschet-rashoda-elektrodov/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/kaynak-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/welding-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Calculadora de soldadura">
+<meta property="og:description" content="Calculadora de soldadura gratis: elige la unión, escribe la medida y la longitud del cordón y obtén el metal depositado, el alambre o los electrodos a comprar, el gas de protección y el tiempo de arco. Filete, V, X, medio V y recto; electrodo, MIG/MAG, tubular y TIG.">
+<meta property="og:url" content="https://0xstudioapps.github.io/es/calculadora-de-soldadura/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/frame.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de soldadura", "url": "https://0xstudioapps.github.io/es/calculadora-de-soldadura/", "description": "Calculadora de soldadura gratis: elige la unión, escribe la medida y la longitud del cordón y obtén el metal depositado, el alambre o los electrodos a comprar, el gas de protección y el tiempo de arco. Filete, V, X, medio V y recto; electrodo, MIG/MAG, tubular y TIG.", "inLanguage": "es", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/tools/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Idioma"><a href="/en/welding-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/welding-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/schweissnaht-rechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-soldadura/" hreflang="es" lang="es" aria-current="page">ES</a><a href="/fr/calcul-soudure/" hreflang="fr" lang="fr">FR</a><a href="/pt/calculadora-de-solda/" hreflang="pt" lang="pt">PT</a><a href="/ru/raschet-rashoda-elektrodov/" hreflang="ru" lang="ru">RU</a><a href="/tr/kaynak-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Calculadora de soldadura</h1>
+  <p class="lead">Elige la unión, el proceso y el metal, y escribe la medida y la longitud del cordón. Verás cuánto alambre o cuántos kilos de electrodo comprar, el gas de protección, el tiempo de arco y el tiempo de trabajo, con la sección del cordón dibujada a escala. Gratis, sin registro, y tus datos no salen de tu dispositivo.</p>
+
+  <section class="card" aria-labelledby="tool-h">
+    <div class="card-title">
+      <h2 id="tool-h">Unión y proceso</h2>
+      <div class="seg" id="units" role="group" aria-label="Unidad"><button type="button" data-unit="m">mm</button><button type="button" data-unit="i">in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Unión</span><select id="joint"></select></label>
+      <label class="f"><span>Proceso</span><select id="process"></select></label>
+      <label class="f"><span>Material</span><select id="metal"></select></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="size-h">
+    <div class="card-title"><h2 id="size-h">Medida y longitud del cordón</h2></div>
+    <figure class="bend-fig"><svg id="fig" viewBox="0 0 420 230" role="img" aria-label="Sección del cordón con sus medidas"></svg></figure>
+    <div class="opts">
+      <label class="f"><span>Lado z (<span data-u="s"></span>)</span><input type="text" id="leg" inputmode="text" autocomplete="off"></label>
+      <label class="f"><span>Espesor t (<span data-u="s"></span>)</span><input type="text" id="t" inputmode="text" autocomplete="off"></label>
+      <label class="f"><span>Ángulo del chaflán (°)</span><input type="text" id="angle" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Separación de raíz (<span data-u="s"></span>)</span><input type="text" id="gap" inputmode="text" autocomplete="off"></label>
+      <label class="f"><span>Talón (<span data-u="s"></span>)</span><input type="text" id="face" inputmode="text" autocomplete="off"></label>
+      <label class="f"><span>Longitud por cordón (<span data-u="l"></span>)</span><input type="text" id="len" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Número de cordones</span><input type="text" id="seams" inputmode="numeric" autocomplete="off"></label>
+      <label class="f"><span>Sobreespesor (%)</span><input type="text" id="excess" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    <details class="more"><summary>Valores del proceso</summary>
+    <div class="opts">
+      <label class="f"><span>Rendimiento de depósito (%)</span><input type="text" id="eff" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Tasa de depósito (<span data-u="d"></span>)</span><input type="text" id="dep" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Factor de marcha (%)</span><input type="text" id="op" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Caudal de gas (<span data-u="g"></span>)</span><input type="text" id="gas" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    </details>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Lo que necesita el trabajo</h2></div>
+    <div class="stats six native" aria-live="polite">
+      <div class="stat"><b id="r-buy">–</b><span>Hilo / electrodos a comprar</span></div>
+      <div class="stat"><b id="r-gas">–</b><span>Gas de protección</span></div>
+      <div class="stat"><b id="r-arc">–</b><span>Tiempo de arco</span></div>
+      <div class="stat"><b id="r-work">–</b><span>Tiempo de trabajo</span></div>
+      <div class="stat"><b id="r-metal">–</b><span>Metal depositado</span></div>
+      <div class="stat"><b id="r-area">–</b><span>Sección del cordón</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <p class="fine">Valores típicos para planificar. Para cifras exactas, usa los datos de la ficha de tu hilo o electrodo.</p>
+    <noscript><p class="warn">Esta calculadora necesita JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Compartir este cálculo</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/frame.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">¿Varios cordones en un trabajo?</h2><p>0X Join, app gratis para Android</p></div>
+    </div>
+    <ul><li>Todos los cordones en una lista, con un solo total a comprar</li><li>Costo con tus precios de alambre, gas y mano de obra</li><li>Lista de soldadura en PDF o por mensaje</li><li>Funciona sin internet en el taller</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.frame&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dweld_es">Descárgala en Google Play</a>
+    <p class="fine">Gratis, sin cuenta y sin anuncios. La app usa el mismo cálculo que esta página.</p>
+  </section>
+
+  <article>
+<h2>Cómo usar la calculadora de soldadura</h2>
+    <ol>
+      <li><b>Elige la unión, el proceso y el metal.</b> Filete para esquinas y uniones en T; V, X o medio V para uniones a tope con bisel; recto para chapa fina con separación.</li>
+      <li><b>Escribe la medida y la longitud.</b> En el filete es el lado z; en una unión con bisel, el espesor, el ángulo, la separación de raíz y el talón. Después, la longitud por cordón y el número de cordones.</li>
+      <li><b>Revisa los valores del proceso.</b> El rendimiento, la tasa de depósito, el factor de marcha y el caudal de gas empiezan en valores típicos de taller. Escribe los de la ficha de tu alambre o electrodo para un resultado más cercano.</li>
+    </ol>
+    <h2>Las fórmulas, con un ejemplo</h2>
+    <p>Sección de un filete = z² ÷ 2. A tope en V = (t − talón)² × tan(ángulo ÷ 2) + separación × t. El sobreespesor se suma como porcentaje. Metal depositado = sección × longitud × densidad. Alambre o electrodos a comprar = metal depositado ÷ rendimiento. Tiempo de arco = metal depositado ÷ tasa de depósito. Gas = caudal × tiempo de arco.</p>
+    <p>Ejemplo: 4 cordones de filete de 5 mm, de 2 m cada uno, con MIG/MAG en acero y 10 % de sobreespesor. Metal depositado = <b>0,864 kg</b>. Con 93 % de rendimiento compras <b>0,928 kg</b> de alambre. El arco está encendido unos 17 min y gasta 259 L de gas; con la preparación, el trabajo lleva unos 43 min.</p>
+    <h2>Alambre y electrodo por metro de filete</h2>
+    <p>Acero al carbono, con 10 % de sobreespesor. Alambre con 93 % de rendimiento; electrodo con 60 %, por las colillas, la escoria y las salpicaduras.</p>
+    <div class="tw"><table>
+      <tr><th>Filete, lado z</th><th>Metal depositado</th><th>Alambre MIG/MAG</th><th>Electrodo</th></tr>
+      <tr><td>3 mm</td><td>0,039 kg/m</td><td>0,042 kg/m</td><td>0,065 kg/m</td></tr>
+      <tr><td>4 mm</td><td>0,069 kg/m</td><td>0,074 kg/m</td><td>0,115 kg/m</td></tr>
+      <tr><td>5 mm</td><td>0,108 kg/m</td><td>0,116 kg/m</td><td>0,18 kg/m</td></tr>
+      <tr><td>6 mm</td><td>0,155 kg/m</td><td>0,167 kg/m</td><td>0,259 kg/m</td></tr>
+      <tr><td>8 mm</td><td>0,276 kg/m</td><td>0,297 kg/m</td><td>0,461 kg/m</td></tr>
+      <tr><td>10 mm</td><td>0,432 kg/m</td><td>0,464 kg/m</td><td>0,72 kg/m</td></tr>
+    </table></div>
+    <h2>Preguntas</h2>
+    <dl>
+      <dt>¿Por qué hay que comprar más que el metal depositado?</dt><dd>Una parte de lo que compras no llega a la unión. El revestimiento del electrodo se vuelve escoria y queda una colilla en la pinza, así que solo cerca del 60 % termina en el cordón. El alambre macizo llega a un 93 % y el tubular a un 85 %.</dd>
+      <dt>¿Cuánto dura una botella de gas?</dt><dd>Divide el gas de la botella entre el caudal. Una botella de 50 litros a 200 bar tiene unos 10 m³; a 15 L/min da unas 11 horas de arco encendido. Las fugas y el pregás y posgás también gastan.</dd>
+      <dt>¿Lado o garganta?</dt><dd>En los planos aparecen los dos. En un filete de lados iguales la garganta es 0,707 × z: un lado de 5 mm da una garganta de 3,5 mm. Esta página pide el lado y muestra la garganta.</dd>
+      <dt>¿V o X?</dt><dd>En chapa gruesa, la X necesita cerca de la mitad del relleno del bisel que una V con el mismo ángulo: menos alambre, menos tiempo y menos deformación. Eso sí, hay que poder soldar por los dos lados.</dd>
+      <dt>¿Calcula la resistencia de la soldadura?</dt><dd>No. Calcula material y tiempo. La medida del cordón debe venir del plano, de la norma o de un ingeniero.</dd>
+      <dt>¿Es gratis?</dt><dd>Sí. Sin registro, sin anuncios, y tus datos se quedan en tu navegador.</dd>
+      <dt>¿También doblas o compras el material?</dt><dd>Saca el desarrollo con la <a href="/es/calculadora-de-desarrollo-de-chapa/">calculadora de desarrollo de chapa</a> y el peso de chapas y perfiles con la <a href="/es/calculadora-peso-metal/">calculadora de peso de metales</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Sin cookies ni seguimiento. El cálculo se hace en tu navegador; tus medidas no se envían a ningún lado.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"mode":"m","decimalComma":true,"strings":{"needInput":"Introduce la medida y la longitud del cordón para ver el resultado.","throat":"Garganta a = {a}","hm":"{0} h {1} min","min":"{0} min","joint_fillet":"Filete","joint_v":"A tope en V","joint_x":"A tope en X (doble V)","joint_bevel":"A tope en medio V","joint_square":"A tope recto","process_stick":"Electrodo (MMA)","process_mig":"MIG/MAG","process_flux":"Alambre tubular","process_tig":"TIG","metal_steel":"Acero","metal_stainless":"Inoxidable","metal_aluminium":"Aluminio","uMm":"mm","uM":"m","uKg":"kg","uL":"L","uMm2":"mm²","uKgh":"kg/h","uLpm":"L/min","uFt":"pies","uIn":"pulg","uLb":"lb","uFt3":"ft³","uIn2":"in²","uLbh":"lb/h","uCfh":"ft³/h","noGas":"sin gas","copied":"Enlace copiado"}}</script>
+<script src="/assets/calc/weld.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

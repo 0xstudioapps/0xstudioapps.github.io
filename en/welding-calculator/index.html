@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Welding Calculator – Wire, Electrodes, Shielding Gas and Arc Time per Weld | 0X Studio</title>
+<meta name="description" content="Free welding calculator: pick the joint, enter the weld size and length, and get the weld metal, the welding wire or electrodes to buy, the shielding gas and the arc time. Fillet, V, X, bevel and square butt welds; stick, MIG, flux-cored and TIG. Inches or mm.">
+<link rel="canonical" href="https://0xstudioapps.github.io/en/welding-calculator/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/welding-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/welding-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/schweissnaht-rechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-de-soldadura/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-soudure/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-de-solda/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/raschet-rashoda-elektrodov/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/kaynak-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/welding-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Welding Calculator">
+<meta property="og:description" content="Free welding calculator: pick the joint, enter the weld size and length, and get the weld metal, the welding wire or electrodes to buy, the shielding gas and the arc time. Fillet, V, X, bevel and square butt welds; stick, MIG, flux-cored and TIG. Inches or mm.">
+<meta property="og:url" content="https://0xstudioapps.github.io/en/welding-calculator/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/frame.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Welding Calculator", "url": "https://0xstudioapps.github.io/en/welding-calculator/", "description": "Free welding calculator: pick the joint, enter the weld size and length, and get the weld metal, the welding wire or electrodes to buy, the shielding gas and the arc time. Fillet, V, X, bevel and square butt welds; stick, MIG, flux-cored and TIG. Inches or mm.", "inLanguage": "en", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/tools/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Language"><a href="/en/welding-calculator/" hreflang="en" lang="en" aria-current="page">EN</a><a href="/ar/welding-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/schweissnaht-rechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-de-soldadura/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-soudure/" hreflang="fr" lang="fr">FR</a><a href="/pt/calculadora-de-solda/" hreflang="pt" lang="pt">PT</a><a href="/ru/raschet-rashoda-elektrodov/" hreflang="ru" lang="ru">RU</a><a href="/tr/kaynak-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Welding Calculator</h1>
+  <p class="lead">Choose the joint, the process and the metal, then enter the weld size and the length. See how much wire or how many pounds of electrodes to buy, the shielding gas, the arc time and the work time, with the weld cross-section drawn to scale. Free, no sign-up, and your numbers never leave your device.</p>
+
+  <section class="card" aria-labelledby="tool-h">
+    <div class="card-title">
+      <h2 id="tool-h">Joint and process</h2>
+      <div class="seg" id="units" role="group" aria-label="Unit"><button type="button" data-unit="m">mm</button><button type="button" data-unit="i">in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Joint</span><select id="joint"></select></label>
+      <label class="f"><span>Process</span><select id="process"></select></label>
+      <label class="f"><span>Material</span><select id="metal"></select></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="size-h">
+    <div class="card-title"><h2 id="size-h">Weld size and length</h2></div>
+    <figure class="bend-fig"><svg id="fig" viewBox="0 0 420 230" role="img" aria-label="Weld cross-section with its sizes"></svg></figure>
+    <div class="opts">
+      <label class="f"><span>Leg length z (<span data-u="s"></span>)</span><input type="text" id="leg" inputmode="text" autocomplete="off"></label>
+      <label class="f"><span>Plate thickness t (<span data-u="s"></span>)</span><input type="text" id="t" inputmode="text" autocomplete="off"></label>
+      <label class="f"><span>Groove angle (°)</span><input type="text" id="angle" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Root gap (<span data-u="s"></span>)</span><input type="text" id="gap" inputmode="text" autocomplete="off"></label>
+      <label class="f"><span>Root face (<span data-u="s"></span>)</span><input type="text" id="face" inputmode="text" autocomplete="off"></label>
+      <label class="f"><span>Length per seam (<span data-u="l"></span>)</span><input type="text" id="len" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Number of seams</span><input type="text" id="seams" inputmode="numeric" autocomplete="off"></label>
+      <label class="f"><span>Reinforcement (%)</span><input type="text" id="excess" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    <details class="more"><summary>Process values</summary>
+    <div class="opts">
+      <label class="f"><span>Deposition efficiency (%)</span><input type="text" id="eff" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Deposition rate (<span data-u="d"></span>)</span><input type="text" id="dep" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Arc-on time share (%)</span><input type="text" id="op" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Gas flow (<span data-u="g"></span>)</span><input type="text" id="gas" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    </details>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">What the job needs</h2></div>
+    <div class="stats six native" aria-live="polite">
+      <div class="stat"><b id="r-buy">–</b><span>Wire / electrodes to buy</span></div>
+      <div class="stat"><b id="r-gas">–</b><span>Shielding gas</span></div>
+      <div class="stat"><b id="r-arc">–</b><span>Arc time</span></div>
+      <div class="stat"><b id="r-work">–</b><span>Work time</span></div>
+      <div class="stat"><b id="r-metal">–</b><span>Weld metal</span></div>
+      <div class="stat"><b id="r-area">–</b><span>Weld cross-section</span></div>
+    </div>
+    <p class="status" id="status"></p>
+    <p class="fine">Typical values for planning. For exact figures, enter the values from your wire or electrode data sheet.</p>
+    <noscript><p class="warn">This calculator needs JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Share this calculation</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/frame.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Several welds in one job?</h2><p>0X Join, a free app for Android</p></div>
+    </div>
+    <ul><li>All seams of a job in one list, with one total to buy</li><li>Cost from your own wire, gas and labour prices</li><li>Weld list as PDF or message</li><li>Works offline in the shop</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.frame&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dweld_en">Get it on Google Play</a>
+    <p class="fine">Free, no account, no ads. The app uses the same calculation as this page.</p>
+  </section>
+
+  <article>
+<h2>How to use the welding calculator</h2>
+    <ol>
+      <li><b>Pick the joint, the process and the metal.</b> Fillet for corners and T-joints, V, X or bevel for prepared butt joints, square for thin sheet with a gap.</li>
+      <li><b>Enter the size and the length.</b> For a fillet that is the leg length; for a groove weld it is the plate thickness, the angle, the root gap and the root face. Then the length per seam and how many seams there are. Fractions such as 3/16 work.</li>
+      <li><b>Check the process values.</b> Deposition efficiency, deposition rate, arc-on share and gas flow start at typical shop values. Type the numbers from your own wire or electrode data sheet for a closer result.</li>
+    </ol>
+    <h2>The formulas, with an example</h2>
+    <p>Cross-section of a fillet = leg² ÷ 2. Single V = (t − root face)² × tan(angle ÷ 2) + gap × t. The reinforcement is added as a percentage. Weld metal = cross-section × length × density. Wire or electrodes to buy = weld metal ÷ deposition efficiency. Arc time = weld metal ÷ deposition rate. Gas = gas flow × arc time.</p>
+    <p>Example: 4 fillet seams, 3/16 in leg, 5 ft each, MIG on steel with 10% reinforcement. Weld metal = <b>1.32 lb</b>. At 93% efficiency you buy <b>1.42 lb</b> of wire. The arc burns for about 12 min and uses 6.32 ft³ of shielding gas; with setup and handling the job takes about 30 min.</p>
+    <h2>Welding wire and electrodes per foot of fillet weld</h2>
+    <p>Mild steel, with 10% reinforcement. Wire at 93% efficiency, stick electrodes at 60% because of the stubs, the slag and the spatter.</p>
+    <div class="tw"><table>
+      <tr><th>Fillet leg</th><th>Weld metal</th><th>MIG wire</th><th>Stick electrodes</th></tr>
+      <tr><td>1/8 in</td><td>0.029 lb/ft</td><td>0.031 lb/ft</td><td>0.049 lb/ft</td></tr>
+      <tr><td>3/16 in</td><td>0.066 lb/ft</td><td>0.071 lb/ft</td><td>0.11 lb/ft</td></tr>
+      <tr><td>1/4 in</td><td>0.117 lb/ft</td><td>0.126 lb/ft</td><td>0.195 lb/ft</td></tr>
+      <tr><td>5/16 in</td><td>0.183 lb/ft</td><td>0.197 lb/ft</td><td>0.305 lb/ft</td></tr>
+      <tr><td>3/8 in</td><td>0.263 lb/ft</td><td>0.283 lb/ft</td><td>0.439 lb/ft</td></tr>
+      <tr><td>1/2 in</td><td>0.468 lb/ft</td><td>0.503 lb/ft</td><td>0.78 lb/ft</td></tr>
+    </table></div>
+    <h2>Questions</h2>
+    <dl>
+      <dt>Why do I buy more than the weld metal?</dt><dd>Part of what you buy never reaches the joint. A stick electrode loses its coating as slag and leaves a stub in the holder, so only about 60% ends up in the weld. Solid MIG wire reaches about 93%, flux-cored wire about 85%.</dd>
+      <dt>How long does a gas cylinder last?</dt><dd>Divide the cylinder volume by the flow. An 80 ft³ cylinder at 32 CFH gives about 2.5 hours with the arc on. Leaks and long pre-flow and post-flow use gas too.</dd>
+      <dt>Leg length or throat?</dt><dd>Drawings use both. For an equal-leg fillet the throat is 0.707 × the leg, so a 3/16 in leg gives a throat of 0.133 in. This page takes the leg and shows the throat.</dd>
+      <dt>Single V or double V?</dt><dd>On thick plate a double V needs about half the groove metal of a single V with the same angle, so less wire, less time and less distortion. You need access to both sides.</dd>
+      <dt>Does it check the strength of the weld?</dt><dd>No. It counts material and time. The weld size must come from the drawing, the code or an engineer.</dd>
+      <dt>Is it free?</dt><dd>Yes. No sign-up, no ads, and your numbers stay in your browser.</dd>
+      <dt>Bending or buying the steel too?</dt><dd>Get the flat length with the <a href="/en/bend-allowance-calculator/">bend allowance calculator</a> and the weight of plates and bars with the <a href="/en/metal-weight-calculator/">metal weight calculator</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>No cookies, no tracking. The calculation runs in your browser; your sizes are not sent anywhere.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"mode":"i","decimalComma":false,"strings":{"needInput":"Enter the weld size and length to see the result.","throat":"Throat a = {a}","hm":"{0} h {1} min","min":"{0} min","joint_fillet":"Fillet","joint_v":"Single-V butt","joint_x":"Double-V butt","joint_bevel":"Single-bevel butt","joint_square":"Square butt","process_stick":"Stick (MMA)","process_mig":"MIG/MAG","process_flux":"Flux-cored","process_tig":"TIG","metal_steel":"Steel","metal_stainless":"Stainless","metal_aluminium":"Aluminium","uMm":"mm","uM":"m","uKg":"kg","uL":"L","uMm2":"mm²","uKgh":"kg/h","uLpm":"L/min","uFt":"ft","uIn":"in","uLb":"lb","uFt3":"ft³","uIn2":"in²","uLbh":"lb/h","uCfh":"CFH","noGas":"none","copied":"Link copied"}}</script>
+<script src="/assets/calc/weld.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>
