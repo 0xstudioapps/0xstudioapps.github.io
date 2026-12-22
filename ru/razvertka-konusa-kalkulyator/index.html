@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Развёртка конуса – калькулятор усечённого конуса из листа | 0X Studio</title>
+<meta name="description" content="Бесплатный калькулятор развёртки конуса и усечённого конуса из листового металла: введите два диаметра, высоту и толщину. Получите оба радиуса, угол сектора, хорду для разметки и нужный размер листа.">
+<link rel="canonical" href="https://0xstudioapps.github.io/ru/razvertka-konusa-kalkulyator/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/cone-flat-pattern-calculator/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/cone-flat-pattern-calculator/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/kegelstumpf-abwicklung-rechner/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/calculadora-desarrollo-de-cono/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/calcul-developpe-cone/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/cone-flat-pattern-calculator/">
+<link rel="alternate" hreflang="it" href="https://0xstudioapps.github.io/it/calcolo-sviluppo-cono/">
+<link rel="alternate" hreflang="pl" href="https://0xstudioapps.github.io/pl/rozwiniecie-stozka-kalkulator/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/calculadora-planificacao-de-cone/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/razvertka-konusa-kalkulyator/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/koni-acinimi-hesaplama/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/cone-flat-pattern-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Калькулятор развёртки конуса">
+<meta property="og:description" content="Бесплатный калькулятор развёртки конуса и усечённого конуса из листового металла: введите два диаметра, высоту и толщину. Получите оба радиуса, угол сектора, хорду для разметки и нужный размер листа.">
+<meta property="og:url" content="https://0xstudioapps.github.io/ru/razvertka-konusa-kalkulyator/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/layplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Калькулятор развёртки конуса", "url": "https://0xstudioapps.github.io/ru/razvertka-konusa-kalkulyator/", "description": "Бесплатный калькулятор развёртки конуса и усечённого конуса из листового металла: введите два диаметра, высоту и толщину. Получите оба радиуса, угол сектора, хорду для разметки и нужный размер листа.", "inLanguage": "ru", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/tools/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Studio</span></a>
+    <nav class="langs" aria-label="Язык"><a href="/en/cone-flat-pattern-calculator/" hreflang="en" lang="en">EN</a><a href="/ar/cone-flat-pattern-calculator/" hreflang="ar" lang="ar">AR</a><a href="/de/kegelstumpf-abwicklung-rechner/" hreflang="de" lang="de">DE</a><a href="/es/calculadora-desarrollo-de-cono/" hreflang="es" lang="es">ES</a><a href="/fr/calcul-developpe-cone/" hreflang="fr" lang="fr">FR</a><a href="/hi/cone-flat-pattern-calculator/" hreflang="hi" lang="hi">HI</a><a href="/it/calcolo-sviluppo-cono/" hreflang="it" lang="it">IT</a><a href="/pl/rozwiniecie-stozka-kalkulator/" hreflang="pl" lang="pl">PL</a><a href="/pt/calculadora-planificacao-de-cone/" hreflang="pt" lang="pt">PT</a><a href="/ru/razvertka-konusa-kalkulyator/" hreflang="ru" lang="ru" aria-current="page">RU</a><a href="/tr/koni-acinimi-hesaplama/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Калькулятор развёртки конуса</h1>
+  <p class="lead">Введите два диаметра, высоту и толщину листа. Вы увидите радиусы, угол и хорду, по которым развёртка размечается на листе. Бесплатно, без регистрации.</p>
+
+  <section class="card" aria-labelledby="size-h">
+    <div class="card-title">
+      <h2 id="size-h">Размеры конуса</h2>
+      <div class="seg" id="units" role="group" aria-label="Единицы"><button type="button" data-unit="m">mm</button><button type="button" data-unit="i">in</button></div>
+    </div>
+    <div class="opts">
+      <label class="f"><span>Большой диаметр D (<span data-u>mm</span>)</span><input type="text" id="i-D" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Малый диаметр d (<span data-u>mm</span>)</span><input type="text" id="i-d" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Высота H (<span data-u>mm</span>)</span><input type="text" id="i-H" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Толщина T (<span data-u>mm</span>)</span><input type="text" id="i-T" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Диаметры измерены</span><select id="side"><option value="o">снаружи</option><option value="i">внутри</option></select></label>
+    </div>
+  </section>
+
+  <section class="card" aria-labelledby="res-h">
+    <div class="card-title"><h2 id="res-h">Развёртка</h2></div>
+    <div class="stats six" aria-live="polite">
+      <div class="stat"><b id="r-R">–</b><span>Наружный радиус R</span></div>
+      <div class="stat"><b id="r-r">–</b><span>Внутренний радиус r</span></div>
+      <div class="stat"><b id="r-a">–</b><span>Угол сектора</span></div>
+      <div class="stat"><b id="r-s">–</b><span>Образующая</span></div>
+      <div class="stat"><b id="r-c">–</b><span>Хорда наружной дуги</span></div>
+      <div class="stat"><b id="r-b">–</b><span>Помещается на лист</span></div>
+    </div>
+    <figure class="bend-fig" id="flat"></figure>
+    <p class="status" id="status"></p>
+    <p class="fine">Кромки сходятся встык, без нахлёста. Припуск на нахлёст, фальц или заклёпки добавьте сами. Для полного конуса введите малый диаметр 0.</p>
+    <noscript><p class="warn">Для этого калькулятора нужен JavaScript.</p></noscript>
+    <div class="share"><button type="button" class="btn ghost" id="share">Поделиться расчётом</button><small id="share-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/layplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Гнёте не одну деталь?</h2><p>0X Form, бесплатное приложение для Android</p></div>
+    </div>
+    <ul><li>Развёртка для 2–8 полок под любым углом</li><li>Усилие листогиба, V-матрица и минимальная полка</li><li>Карта гибки в PDF, развёртка в DXF</li><li>Сохраняет каждую деталь, работает без интернета</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.layplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dcone_ru">Скачать в Google Play</a>
+    <p class="fine">Бесплатно, без аккаунта и без рекламы.</p>
+  </section>
+
+  <article>
+<h2>Как разметить усечённый конус</h2>
+    <ol>
+      <li><b>Введите размеры.</b> Большой диаметр D, малый диаметр d, вертикальная высота H (не наклонная сторона) и толщина T. Укажите, снаружи или внутри измерены диаметры.</li>
+      <li><b>Проведите две дуги.</b> У них общий центр. Радиус наружной дуги R, внутренней r.</li>
+      <li><b>Отметьте концы.</b> Отложите хорду на наружной дуге и соедините обе точки с центром. На крупных деталях это точнее транспортира.</li>
+      <li><b>Вырежьте и согните.</b> Наружная дуга станет большим отверстием, внутренняя малым.</li>
+    </ol>
+    <h2>Формулы и пример</h2>
+    <p>Половина угла конуса: tan(a) = (D − d) ÷ (2 × H). При вальцовке длина не меняется в середине толщины, поэтому из наружного диаметра вычитают T × cos(a), а к внутреннему прибавляют. Со средними диаметрами Dm и dm: R = Dm ÷ (2 × sin a), r = dm ÷ (2 × sin a), угол сектора = 360° × sin a.</p>
+    <p>Пример: D 300 мм, d 150 мм, H 200 мм, лист 2 мм, размеры снаружи. R = 424,5 мм, r = 210,9 мм, угол 126,4°, хорда 757,9 мм. Развёртка помещается на лист <b>757,9 × 329,4 мм</b>.</p>
+    <h2>Вопросы</h2>
+    <dl>
+      <dt>Почему важна толщина?</dt><dd>При вальцовке наружная сторона растягивается, внутренняя сжимается, а середина сохраняет длину. На тонком листе разница мала; при 6 мм без этой поправки окружность получится примерно на 19 мм длиннее.</dd>
+      <dt>Подходит ли для цилиндра и полного конуса?</dt><dd>Да. При равных диаметрах страница показывает прямоугольник для цилиндра. При малом диаметре 0 — развёртку острого конуса.</dd>
+      <dt>А для эксцентрических переходов и переходов с квадрата на круг?</dt><dd>Нет. Расчёт верен для прямого конуса с параллельными отверстиями на одной оси. Другие детали размечают методом треугольников.</dd>
+      <dt>Развёртка больше моего листа?</dt><dd>Разделите угол сектора на число частей и разметьте столько же равных сегментов. На каждый шов нужен свой припуск.</dd>
+      <dt>Нужна развёртка гнутой детали?</dt><dd>Откройте <a href="/ru/kalkulyator-razvertki-gibki/">калькулятор развёртки гибки</a>.</dd>
+    </dl>
+  </article>
+
+  <footer>Без cookies и слежки. Расчёт идёт в вашем браузере; ваши размеры никуда не отправляются.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"mode":"m","decimalComma":true,"example":{"D":300,"d":150,"H":200,"T":2},"strings":{"needInput":"Введите большой диаметр, малый диаметр (0 для полного конуса), высоту и толщину.","cylinder":"Диаметры равны, значит это цилиндр: вырежьте прямоугольник {w} × {h} {u}.","mark":"Разметка: из одного центра проведите дуги радиусом {R} и {r} {u}. На наружной дуге отложите хорду {c} {u} и соедините оба её конца с центром.","markFull":"Разметка: проведите дугу радиусом {R} {u}. Отложите на ней хорду {c} {u} и соедините оба её конца с центром.","larger":"Развёртка — большая из двух частей.","figAlt":"Развёртка конуса","copied":"Ссылка скопирована"}}</script>
+<script src="/assets/calc/cone.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>
