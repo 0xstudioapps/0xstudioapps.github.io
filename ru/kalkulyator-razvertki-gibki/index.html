@@ -25,7 +25,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="/cutplan.png">
+<link rel="icon" href="/layplan.png">
 <link rel="stylesheet" href="/assets/calc/calc.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Калькулятор развертки гибки листового металла", "url": "https://0xstudioapps.github.io/ru/kalkulyator-razvertki-gibki/", "description": "Бесплатный калькулятор развертки листового металла: введите толщину, внутренний радиус, коэффициент K и наружные длины полок. Получите припуск на изгиб (BA), вычет на изгиб (BD), наружное смещение и длину развертки для стали, нержавейки и алюминия. Работает в браузере.", "inLanguage": "ru", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
 </head>
@@ -78,12 +78,12 @@
 
   <section class="card cta" aria-labelledby="cta-h">
     <div class="cta-head">
-      <img src="/cutplan.png" alt="" width="52" height="52">
-      <div><h2 id="cta-h">Режете хлысты, трубы или профиль?</h2><p>0X Cut, бесплатное приложение для Android</p></div>
+      <img src="/layplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Гнёте не одну деталь?</h2><p>0X Form, бесплатное приложение для Android</p></div>
     </div>
-    <ul><li>Раскрой из хлыстов со склада (6 м)</li><li>Пропил, остатки и наименьшее число хлыстов</li><li>Пошаговые резы с отметками от конца хлыста</li><li>Работает без интернета</li></ul>
-    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dbend_allowance_ru">Скачать в Google Play</a>
-    <p class="fine">Бесплатно, без аккаунта и без рекламы. Pro по желанию: склад обрезков, сметы с вашим логотипом, QR-этикетки и модуль корпусной мебели.</p>
+    <ul><li>Развёртка для 2–8 полок под любым углом</li><li>Усилие листогиба, V-матрица и минимальная полка</li><li>Карта гибки в PDF, развёртка в DXF</li><li>Сохраняет каждую деталь, работает без интернета</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.layplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dbend_allowance_ru">Скачать в Google Play</a>
+    <p class="fine">Бесплатно, без аккаунта и без рекламы.</p>
   </section>
 
   <article>
@@ -98,7 +98,7 @@
     <p>Пример: стальной лист 2 мм, внутренний радиус 2 мм, K 0,44, один гиб на 90°, наружные полки 50 мм и 30 мм. BA = 4,524 мм, OSSB = 4,000 мм, BD = 3,476 мм, значит длина развертки 80 − 3,476 = <b>76,524 мм</b>.</p>
     <h2>Наименьший внутренний радиус (ориентир)</h2>
     <p>При меньшем радиусе снаружи гиба возможны трещины. Эти значения — осторожные отправные точки для распространённых мягких марок; твёрдые состояния (например, алюминий 6061-T6) и толстые листы требуют заметно большего радиуса. Всегда сверяйтесь с данными поставщика металла.</p>
-    <table>
+    <div class="tw"><table>
       <tr><th>Толщина</th><th>Сталь (1 × T)</th><th>Нержавейка (1,5 × T)</th><th>Алюминий мягкий (1,5 × T)</th></tr>
       <tr><td>1 мм</td><td>1 мм</td><td>1,5 мм</td><td>1,5 мм</td></tr>
       <tr><td>1,5 мм</td><td>1,5 мм</td><td>2,25 мм</td><td>2,25 мм</td></tr>
@@ -106,7 +106,7 @@
       <tr><td>3 мм</td><td>3 мм</td><td>4,5 мм</td><td>4,5 мм</td></tr>
       <tr><td>4 мм</td><td>4 мм</td><td>6 мм</td><td>6 мм</td></tr>
       <tr><td>6 мм</td><td>6 мм</td><td>9 мм</td><td>9 мм</td></tr>
-    </table>
+    </table></div>
     <h2>Вопросы</h2>
     <dl>
       <dt>Что такое коэффициент K?</dt><dd>Он задаёт положение нейтрального слоя, который не растягивается и не сжимается, как долю толщины от внутренней стороны гиба. K = 0,5 — середина листа. При гибке в «воздух» он обычно меньше: примерно от 0,33 до 0,50 в зависимости от радиуса, материала и оснастки.</dd>

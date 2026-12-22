@@ -25,7 +25,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="/cutplan.png">
+<link rel="icon" href="/layplan.png">
 <link rel="stylesheet" href="/assets/calc/calc.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "حاسبة طي الصاج (الطول المفرود)", "url": "https://0xstudioapps.github.io/ar/bend-allowance-calculator/", "description": "حاسبة مجانية لطي الصاج: أدخل السماكة ونصف القطر الداخلي ومعامل K والأطوال الخارجية للأضلاع. احصل على بدل الثني (BA) وخصم الثني (BD) والإزاحة الخارجية والطول المفرود للحديد والستانلس والألمنيوم. تعمل داخل متصفحك.", "inLanguage": "ar", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
 </head>
@@ -78,12 +78,12 @@
 
   <section class="card cta" aria-labelledby="cta-h">
     <div class="cta-head">
-      <img src="/cutplan.png" alt="" width="52" height="52">
-      <div><h2 id="cta-h">تقطع أعواد أو مواسير أو بروفيلات؟</h2><p>0X Cut، تطبيق مجاني لأندرويد</p></div>
+      <img src="/layplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">عندك أكثر من قطعة للثني؟</h2><p>0X Form، تطبيق مجاني لأندرويد</p></div>
     </div>
-    <ul><li>قائمة تقطيع من أعواد المخزن (6 م)</li><li>سمك المنشار، البواقي، وأقل عدد من الأعواد</li><li>تقطيع خطوة بخطوة بعلامات من طرف العود</li><li>يعمل بدون إنترنت</li></ul>
-    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dbend_allowance_ar">حمّله من Google Play</a>
-    <p class="fine">مجاني، بدون حساب وبدون إعلانات. نسخة Pro اختيارية: مخزن البواقي، عروض أسعار بشعارك، ملصقات QR ووحدة الدواليب والمطابخ.</p>
+    <ul><li>الطول المفرود من ضلعين إلى 8 أضلاع وبأي زاوية</li><li>قوة مكبس الثني وقالب V وأقصر ضلع</li><li>ورقة الثني PDF والشكل المفرود DXF</li><li>يحفظ كل قطعة ويعمل بدون إنترنت</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.layplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dbend_allowance_ar">حمّله من Google Play</a>
+    <p class="fine">مجاني، بدون حساب وبدون إعلانات.</p>
   </section>
 
   <article>
@@ -98,7 +98,7 @@
     <p>مثال: صاج حديد سماكته 2 مم، نصف القطر الداخلي 2 مم، K يساوي 0.44، ثنية واحدة 90°، وضلعان خارجيان 50 مم و30 مم. BA = 4.524 مم وOSSB = 4.000 مم وBD = 3.476 مم، فيكون الطول المفرود 80 − 3.476 = <b>76.524 مم</b>.</p>
     <h2>أصغر نصف قطر داخلي (للاستئناس)</h2>
     <p>نصف القطر الأصغر قد يسبب تشققًا في الجهة الخارجية من الثنية. هذه القيم نقاط بداية متحفظة للأنواع اللينة الشائعة، أما الأنواع القاسية (مثل ألمنيوم 6061-T6) والألواح السميكة فتحتاج نصف قطر أكبر بكثير. راجع دائمًا بيانات مورّد الخامة.</p>
-    <table>
+    <div class="tw"><table>
       <tr><th>السماكة</th><th>حديد طري (1 × T)</th><th>ستانلس (1.5 × T)</th><th>ألمنيوم لين (1.5 × T)</th></tr>
       <tr><td>1 مم</td><td>1 مم</td><td>1.5 مم</td><td>1.5 مم</td></tr>
       <tr><td>1.5 مم</td><td>1.5 مم</td><td>2.25 مم</td><td>2.25 مم</td></tr>
@@ -106,7 +106,7 @@
       <tr><td>3 مم</td><td>3 مم</td><td>4.5 مم</td><td>4.5 مم</td></tr>
       <tr><td>4 مم</td><td>4 مم</td><td>6 مم</td><td>6 مم</td></tr>
       <tr><td>6 مم</td><td>6 مم</td><td>9 مم</td><td>9 مم</td></tr>
-    </table>
+    </table></div>
     <h2>أسئلة</h2>
     <dl>
       <dt>ما هو معامل K؟</dt><dd>هو موضع المحور المحايد، الخط الذي لا يستطيل ولا يقصر، ككسر من السماكة مقاسًا من الجهة الداخلية للثنية. K = 0.5 هو منتصف الصاج. في الثني بالهواء يكون عادة أقل: من 0.33 إلى 0.50 حسب نصف القطر والخامة والعدة.</dd>

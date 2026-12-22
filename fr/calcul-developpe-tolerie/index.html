@@ -25,7 +25,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="/cutplan.png">
+<link rel="icon" href="/layplan.png">
 <link rel="stylesheet" href="/assets/calc/calc.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calcul de développé de tôlerie", "url": "https://0xstudioapps.github.io/fr/calcul-developpe-tolerie/", "description": "Calcul gratuit du développé de tôlerie : saisissez l’épaisseur, le rayon intérieur, le facteur K et les longueurs extérieures des ailes. Obtenez la longueur de pli (BA), la déduction de pliage (BD), le retrait extérieur et la longueur à plat pour acier, inox et aluminium. Fonctionne dans votre navigateur.", "inLanguage": "fr", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
 </head>
@@ -78,12 +78,12 @@
 
   <section class="card cta" aria-labelledby="cta-h">
     <div class="cta-head">
-      <img src="/cutplan.png" alt="" width="52" height="52">
-      <div><h2 id="cta-h">Vous coupez des barres, tubes ou profilés ?</h2><p>0X Cut, appli gratuite pour Android</p></div>
+      <img src="/layplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Plus d’une pièce à plier ?</h2><p>0X Form, appli gratuite pour Android</p></div>
     </div>
-    <ul><li>Liste de coupe depuis des barres de stock (6 m)</li><li>Trait de scie, chutes et le moins de barres possible</li><li>Coupe pas à pas avec repères depuis le bout de la barre</li><li>Fonctionne hors ligne</li></ul>
-    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dbend_allowance_fr">Télécharger sur Google Play</a>
-    <p class="fine">Gratuit, sans compte et sans publicité. Pro en option : stock de chutes, devis avec votre logo, étiquettes QR et module meubles.</p>
+    <ul><li>Développé pour 2 à 8 ailes, à tout angle</li><li>Force de presse plieuse, vé et aile minimale</li><li>Fiche de pliage en PDF, développé en DXF</li><li>Enregistre chaque pièce et fonctionne hors ligne</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.layplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dbend_allowance_fr">Télécharger sur Google Play</a>
+    <p class="fine">Gratuit, sans compte et sans publicité.</p>
   </section>
 
   <article>
@@ -98,7 +98,7 @@
     <p>Exemple : tôle d’acier de 2 mm, rayon intérieur 2 mm, K 0,44, un pli à 90°, ailes extérieures de 50 mm et 30 mm. BA = 4,524 mm, OSSB = 4,000 mm et BD = 3,476 mm, donc la longueur à plat est 80 − 3,476 = <b>76,524 mm</b>.</p>
     <h2>Rayon intérieur minimal, à titre indicatif</h2>
     <p>Un rayon plus petit risque de fissurer l’extérieur du pli. Ces valeurs sont des points de départ prudents pour les nuances tendres courantes ; les états durs (comme l’aluminium 6061-T6) et les tôles épaisses demandent un rayon bien plus grand. Vérifiez toujours les données de votre fournisseur.</p>
-    <table>
+    <div class="tw"><table>
       <tr><th>Épaisseur</th><th>Acier doux (1 × T)</th><th>Inox (1,5 × T)</th><th>Aluminium tendre (1,5 × T)</th></tr>
       <tr><td>1 mm</td><td>1 mm</td><td>1,5 mm</td><td>1,5 mm</td></tr>
       <tr><td>1,5 mm</td><td>1,5 mm</td><td>2,25 mm</td><td>2,25 mm</td></tr>
@@ -106,7 +106,7 @@
       <tr><td>3 mm</td><td>3 mm</td><td>4,5 mm</td><td>4,5 mm</td></tr>
       <tr><td>4 mm</td><td>4 mm</td><td>6 mm</td><td>6 mm</td></tr>
       <tr><td>6 mm</td><td>6 mm</td><td>9 mm</td><td>9 mm</td></tr>
-    </table>
+    </table></div>
     <h2>Questions</h2>
     <dl>
       <dt>Qu’est-ce que le facteur K ?</dt><dd>Il situe la fibre neutre, celle qui ne s’allonge ni ne se raccourcit, comme une fraction de l’épaisseur mesurée depuis l’intérieur du pli. K = 0,5 est le milieu de la tôle. En pliage en l’air il est en général plus bas : de 0,33 à 0,50 selon le rayon, le matériau et l’outillage.</dd>

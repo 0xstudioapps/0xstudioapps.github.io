@@ -25,7 +25,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="/cutplan.png">
+<link rel="icon" href="/layplan.png">
 <link rel="stylesheet" href="/assets/calc/calc.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Bend Allowance Calculator", "url": "https://0xstudioapps.github.io/en/bend-allowance-calculator/", "description": "Free sheet metal bend allowance calculator: enter thickness, inside radius, K-factor and the outside flange lengths. Get bend allowance (BA), bend deduction (BD), outside setback and the flat pattern length for steel, stainless and aluminium. Runs in your browser.", "inLanguage": "en", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
 </head>
@@ -78,12 +78,12 @@
 
   <section class="card cta" aria-labelledby="cta-h">
     <div class="cta-head">
-      <img src="/cutplan.png" alt="" width="52" height="52">
-      <div><h2 id="cta-h">Cutting bars, tubes or profiles?</h2><p>0X Cut, a free app for Android</p></div>
+      <img src="/layplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Bending more than one part?</h2><p>0X Form, a free app for Android</p></div>
     </div>
-    <ul><li>Cut list from stock lengths (6 m, 20 ft)</li><li>Saw kerf, offcuts and the fewest bars to buy</li><li>Step-by-step cutting with marks from the bar start</li><li>Works offline</li></ul>
-    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dbend_allowance_en">Get it on Google Play</a>
-    <p class="fine">Free, no account, no ads. Optional Pro adds offcut inventory, quotes with your logo, QR labels and the cabinet module.</p>
+    <ul><li>Flat length for 2 to 8 flanges, any angle</li><li>Press brake force, V die and shortest flange</li><li>Bending sheet as PDF, flat pattern as DXF</li><li>Saves every part and works offline</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.layplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dbend_allowance_en">Get it on Google Play</a>
+    <p class="fine">Free, no account, no ads.</p>
   </section>
 
   <article>
@@ -98,14 +98,14 @@
     <p>Example: 16 gauge steel (0.0598 in thick), inside radius 0.0625 in, K 0.44, one 90° bend, flanges of 2 in and 1.5 in on the outside. BA = 0.1395 in, OSSB = 0.1223 in and BD = 0.1051 in, so the flat length is 3.5 − 0.1051 = <b>3.3949 in</b>.</p>
     <h2>Smallest inside radius, as a guide</h2>
     <p>Smaller radii risk cracking on the outside of the bend. These values are conservative starting points for common soft grades; hard tempers (such as 6061-T6 aluminium) and heavy plate need a much larger radius. Always check the material supplier's data.</p>
-    <table>
+    <div class="tw"><table>
       <tr><th>Thickness</th><th>Mild steel (1 × T)</th><th>Stainless (1.5 × T)</th><th>Aluminium, soft (1.5 × T)</th></tr>
       <tr><td>20 ga (0.0359 in)</td><td>0.0359 in</td><td>0.0539 in</td><td>0.0539 in</td></tr>
       <tr><td>16 ga (0.0598 in)</td><td>0.0598 in</td><td>0.0897 in</td><td>0.0897 in</td></tr>
       <tr><td>14 ga (0.0747 in)</td><td>0.0747 in</td><td>0.1121 in</td><td>0.1121 in</td></tr>
       <tr><td>11 ga (0.1196 in)</td><td>0.1196 in</td><td>0.1794 in</td><td>0.1794 in</td></tr>
       <tr><td>3/16 in (0.1875 in)</td><td>0.1875 in</td><td>0.2812 in</td><td>0.2812 in</td></tr>
-    </table>
+    </table></div>
     <h2>Questions</h2>
     <dl>
       <dt>What is the K-factor?</dt><dd>It places the neutral axis, the line that neither stretches nor shrinks, as a fraction of the thickness measured from the inside of the bend. K = 0.5 is the middle of the sheet. In air bending it is usually lower: about 0.33 to 0.50 depending on radius, material and tooling.</dd>

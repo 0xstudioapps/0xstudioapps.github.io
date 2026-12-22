@@ -25,7 +25,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
-<link rel="icon" href="/cutplan.png">
+<link rel="icon" href="/layplan.png">
 <link rel="stylesheet" href="/assets/calc/calc.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Sac Büküm Payı Hesaplama", "url": "https://0xstudioapps.github.io/tr/sac-bukum-payi-hesaplama/", "description": "Ücretsiz sac büküm payı hesaplama: kalınlık, iç büküm yarıçapı, K faktörü ve dıştan flanş boylarını girin. Çelik, paslanmaz ve alüminyum için büküm payı (BA), büküm düşümü (BD), dış geri çekilme ve açınım (düz) boyu çıkar. Tarayıcınızda çalışır.", "inLanguage": "tr", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
 </head>
@@ -78,12 +78,12 @@
 
   <section class="card cta" aria-labelledby="cta-h">
     <div class="cta-head">
-      <img src="/cutplan.png" alt="" width="52" height="52">
-      <div><h2 id="cta-h">Profil, boru ya da çubuk mu kesiyorsunuz?</h2><p>0X Cut, Android için ücretsiz uygulama</p></div>
+      <img src="/layplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Birden çok parça mı büküyorsunuz?</h2><p>0X Form, Android için ücretsiz uygulama</p></div>
     </div>
-    <ul><li>6 m stok boylardan kesim listesi</li><li>Testere payı, artıklar ve en az boy</li><li>Boyun başından işaretli, adım adım kesim</li><li>İnternetsiz çalışır</li></ul>
-    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dbend_allowance_tr">Google Play&#x27;den indirin</a>
-    <p class="fine">Ücretsiz, hesap yok, reklam yok. İsteğe bağlı Pro; artık stoğu, logolu teklif, QR etiket ve dolap modülü ekler.</p>
+    <ul><li>2-8 flanş, her açı için açınım boyu</li><li>Abkant kuvveti, V kalıp ve en kısa flanş</li><li>Büküm föyü PDF, açınım DXF olarak</li><li>Her parçayı saklar, internetsiz çalışır</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.layplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dbend_allowance_tr">Google Play&#x27;den indirin</a>
+    <p class="fine">Ücretsiz, hesap yok, reklam yok.</p>
   </section>
 
   <article>
@@ -98,7 +98,7 @@
     <p>Örnek: 2 mm çelik sac, iç yarıçap 2 mm, K 0,44, tek 90° büküm, dıştan 50 mm ve 30 mm kenarlar. BA = 4,524 mm, OSSB = 4,000 mm ve BD = 3,476 mm; açınım boyu 80 − 3,476 = <b>76,524 mm</b>.</p>
     <h2>En küçük iç yarıçap (kılavuz)</h2>
     <p>Daha küçük yarıçapta bükümün dış yüzü çatlayabilir. Bu değerler yaygın yumuşak sac kaliteleri için temkinli başlangıç noktalarıdır; sert temperler (6061-T6 alüminyum gibi) ve kalın levhalar çok daha büyük yarıçap ister. Malzeme tedarikçinizin verisini mutlaka kontrol edin.</p>
-    <table>
+    <div class="tw"><table>
       <tr><th>Kalınlık</th><th>Yumuşak çelik (1 × T)</th><th>Paslanmaz (1,5 × T)</th><th>Alüminyum, yumuşak (1,5 × T)</th></tr>
       <tr><td>1 mm</td><td>1 mm</td><td>1,5 mm</td><td>1,5 mm</td></tr>
       <tr><td>1,5 mm</td><td>1,5 mm</td><td>2,25 mm</td><td>2,25 mm</td></tr>
@@ -106,7 +106,7 @@
       <tr><td>3 mm</td><td>3 mm</td><td>4,5 mm</td><td>4,5 mm</td></tr>
       <tr><td>4 mm</td><td>4 mm</td><td>6 mm</td><td>6 mm</td></tr>
       <tr><td>6 mm</td><td>6 mm</td><td>9 mm</td><td>9 mm</td></tr>
-    </table>
+    </table></div>
     <h2>Sorular</h2>
     <dl>
       <dt>K faktörü nedir?</dt><dd>Ne uzayan ne kısalan tarafsız eksenin yerini, bükümün iç yüzünden başlayarak kalınlığın bir kesri olarak verir. K = 0,5 sacın tam ortasıdır. Havada bükmede genellikle daha düşüktür: yarıçapa, malzemeye ve kalıba göre yaklaşık 0,33 ile 0,50.</dd>
