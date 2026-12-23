@@ -18,6 +18,35 @@
   const rows = $('rows');
   let unit = C.unit;
 
+  // ---- kesimhane bağlantısı ------------------------------------------------------------------
+  // "#n=Ad&w=numara&m=e-posta" (/en/cut-list-form-for-shops/ üretir): sayfa o kesimhanenin sipariş formuna döner.
+  // Bağlantıyı herkes yazabilir: ad düz yazı olarak basılır, numara ve adres biçime uymazsa kesimhane sayılmaz.
+  function fields() {
+    const q = {};
+    for (const kv of location.hash.slice(1).split('&')) {
+      const i = kv.indexOf('=');
+      if (i > 0) q[kv.slice(0, i)] = kv.slice(i + 1);
+    }
+    return q;
+  }
+  const plain = (s) => {
+    try {
+      return decodeURIComponent(s || '').trim();
+    } catch (err) {
+      return '';
+    }
+  };
+  const shop = (() => {
+    const q = fields();
+    const name = plain(q.n).slice(0, 40);
+    const phone = /^[1-9]\d{7,14}$/.test(q.w || '') ? q.w : '';
+    const m = plain(q.m);
+    const mail = m.length <= 80 && /^[\w.+-]+@[\w-]+(\.[\w-]+)+$/.test(m) ? m : '';
+    if (!name || !(phone || mail)) return null;
+    const link = `n=${encodeURIComponent(name)}` + (phone && `&w=${phone}`) + (mail && `&m=${encodeURIComponent(mail)}`);
+    return { name, phone, mail, link };
+  })();
+
   // ---- sayılar -------------------------------------------------------------------------------
   /** "12,5", "12.5", "23 5/8", "5/8" -> sayı (geçerli birimde). Boşsa ya da okunamıyorsa NaN. */
   function parse(s) {
@@ -205,6 +234,7 @@
     const sheet = { length: toMm($('sl').value), width: toMm($('sw').value), grain };
     const parts = [];
     const rowOf = [];
+    const missing = []; // yarım yazılmış satırlar: hesaba girmez, sipariş gönderirken söylenir
     let pieces = 0;
     let bad = false;
     [...rows.children].forEach((r, i) => {
@@ -216,7 +246,7 @@
         parts.push({ label: n.value.trim() || letter(i), length: L, width: W, quantity: Q, grain });
         rowOf.push(i);
         pieces += Q;
-      }
+      } else if (l.value.trim() || w.value.trim() || n.value.trim()) missing.push(i + 1);
     });
     const opt = (id, def) => {
       const s = $(id).value.trim();
@@ -229,6 +259,7 @@
     const trim = Math.min(opt('trim', 0), 100);
     return {
       bad,
+      missing,
       pieces,
       rowOf,
       input: {
@@ -249,8 +280,14 @@
   let shown = null;
   let engine = null;
 
+  let fresh = false; // çizilen plan şu anki listenin mi
+  function changed(isFresh) {
+    fresh = isFresh;
+    if (shop && window.CUT.onChange) window.CUT.onChange();
+  }
   function schedule(delay = 300) {
     clearTimeout(timer);
+    changed(false);
     timer = setTimeout(run, delay);
   }
   function getWorker() {
@@ -314,6 +351,7 @@
     }
     shown = { r: d.result, rowOf: current.rowOf };
     render();
+    changed(true);
   }
   function setStatus(s) {
     $('status').textContent = s;
@@ -327,6 +365,7 @@
     $('warn').hidden = !warn;
     $('warn').innerHTML = warn ? `<p>${esc(message)}</p>` : '';
     setStatus(warn ? '' : message);
+    changed(false);
   }
   function meter(u, o, w) {
     const m = $('meter').children;
@@ -458,7 +497,7 @@
     const i = c.input;
     const p = i.parts.map((x) => [encodeURIComponent(x.label), num(x.length), num(x.width), x.quantity].join(',')).join(';');
     const s = i.sheet.length > 0 && i.sheet.width > 0 ? `${num(i.sheet.length)}x${num(i.sheet.width)}` : '';
-    const h = `u=${unit}&s=${s}&k=${num(i.kerf)}&t=${num(i.trim)}&g=${i.sheet.grain ? 1 : 0}&p=${p}`;
+    const h = `u=${unit}&s=${s}&k=${num(i.kerf)}&t=${num(i.trim)}&g=${i.sheet.grain ? 1 : 0}&p=${p}` + (shop ? '&' + shop.link : '');
     try {
       history.replaceState(null, '', '#' + h);
     } catch (err) {
@@ -466,15 +505,9 @@
     }
   }
   function loadHash() {
-    const raw = location.hash.slice(1);
-    if (!raw) return false;
-    const q = {};
-    for (const kv of raw.split('&')) {
-      const i = kv.indexOf('=');
-      if (i > 0) q[kv.slice(0, i)] = kv.slice(i + 1);
-    }
-    if (!q.p) return false;
-    const parts = q.p.split(';').map((r) => {
+    const q = fields();
+    if (!q.p && !shop) return false;
+    const parts = (q.p || '').split(';').map((r) => {
       const f = r.split(',');
       let name = '';
       try {
@@ -484,7 +517,7 @@
       }
       return { name: name.slice(0, 24), l: +f[1], w: +f[2], q: Math.min(9999, Math.floor(+f[3]) || 1) };
     }).filter((p) => p.l > 0 && p.w > 0).slice(0, MAX_ROWS);
-    if (!parts.length) return false;
+    if (!parts.length && !shop) return false;
     unit = UNIT[q.u] ? q.u : C.unit;
     const [sl, sw] = (q.s || '').split('x').map(Number);
     setup({ sheet: [sl > 0 ? sl : C.sheet[0], sw > 0 ? sw : C.sheet[1]], kerf: +q.k >= 0 ? +q.k : C.kerf, trim: +q.t >= 0 ? +q.t : 0, grain: q.g === '1', parts });
@@ -499,6 +532,7 @@
     rows.textContent = '';
     for (const p of d.parts) addRow(p);
     if (rows.children.length < 3) addRow();
+    while (shop && rows.children.length < 4) addRow();
   }
   $('share').addEventListener('click', async () => {
     const url = location.href;
@@ -530,5 +564,23 @@
   showUnit();
   drawPresets();
   lastWidth = $('sheets').clientWidth;
+  if (shop) {
+    window.CUT = {
+      shop,
+      onChange: null,
+      /** Şu anki liste; plan yalnız bu listeninse. Gönderilecek parça yoksa null. */
+      state: () => {
+        const c = collect();
+        const ok = c.input.sheet.length > 0 && c.input.sheet.width > 0 && c.input.parts.length > 0;
+        return { ready: ok && !c.missing.length, missing: c.missing, input: c.input, result: fresh && shown ? shown.r : null, unit, show };
+      },
+    };
+    for (const name of ['shop-texts.js', 'cut-shop.js']) {
+      const e = document.createElement('script');
+      e.src = new URL(name, BASE).href;
+      e.async = false; // sırayla çalışsın
+      document.body.appendChild(e);
+    }
+  }
   run();
 })();

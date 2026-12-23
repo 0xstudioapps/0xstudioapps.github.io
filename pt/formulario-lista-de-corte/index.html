@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pt" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Formulário de lista de corte para madeireiras e marcenarias – Link e QR code grátis | 0X Cut</title>
+<meta name="description" content="Formulário de corte grátis para quem corta chapas: o cliente digita as medidas, vê o plano e envia uma lista clara pelo WhatsApp ou por e-mail. Sem cadastro.">
+<link rel="canonical" href="https://0xstudioapps.github.io/pt/formulario-lista-de-corte/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/cut-list-form-for-shops/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/cut-list-form-for-shops/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/zuschnitt-formular/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/formulario-lista-de-corte/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/formulaire-liste-de-debit/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/cut-list-form-for-shops/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/formulario-lista-de-corte/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/forma-zakaza-raskroya/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/kesimhane-siparis-formu/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/cut-list-form-for-shops/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Um formulário de corte para a sua empresa">
+<meta property="og:description" content="Formulário de corte grátis para quem corta chapas: o cliente digita as medidas, vê o plano e envia uma lista clara pelo WhatsApp ou por e-mail. Sem cadastro.">
+<meta property="og:url" content="https://0xstudioapps.github.io/pt/formulario-lista-de-corte/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<style>
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
+.two label.f + label.f, .sheet-dims label.f + label.f { margin-top: 0; }
+.two + .sheet-dims, .sheet-dims + .two { margin-top: 10px; }
+.link { overflow-wrap: anywhere; background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; font-size: 14px; margin: 0; }
+#poster { background: #fff; color: #15181d; border: 1px solid var(--line); border-radius: 14px; padding: 26px 20px; text-align: center; max-width: 380px; margin: 0 auto; }
+#poster .n { font-size: 26px; font-weight: 800; line-height: 1.15; overflow-wrap: anywhere; margin: 0; }
+#poster .h { font-size: 18px; font-weight: 600; margin: 6px 0 0; }
+#poster svg { display: block; width: 72%; margin: 14px auto; }
+#poster .t { font-size: 15px; margin: 0; color: #333; }
+#poster .b { font-size: 12px; margin: 16px 0 0; color: #666; }
+[hidden] { display: none !important; }
+@media (max-width: 520px) { .two { grid-template-columns: 1fr; } }
+@media print {
+  @page { margin: 14mm; }
+  html, body { background: #fff; }
+  main > *, #out > * { display: none !important; }
+  main > #out, #out > #sign { display: block !important; border: 0; padding: 0; background: #fff; }
+  #sign > * { display: none !important; }
+  #sign > #poster { display: block !important; border: 0; max-width: none; }
+  #poster .n { font-size: 44pt; }
+  #poster .h { font-size: 26pt; }
+  #poster svg { width: 115mm; margin: 10mm auto; }
+  #poster .t { font-size: 18pt; }
+  #poster .b { font-size: 11pt; margin-top: 12mm; }
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Um formulário de corte para a sua empresa", "url": "https://0xstudioapps.github.io/pt/formulario-lista-de-corte/", "description": "Formulário de corte grátis para quem corta chapas: o cliente digita as medidas, vê o plano e envia uma lista clara pelo WhatsApp ou por e-mail. Sem cadastro.", "inLanguage": "pt", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/tools/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Cut</span></a>
+    <nav class="langs" aria-label="Idioma"><a href="/en/cut-list-form-for-shops/" hreflang="en" lang="en">EN</a><a href="/ar/cut-list-form-for-shops/" hreflang="ar" lang="ar">AR</a><a href="/de/zuschnitt-formular/" hreflang="de" lang="de">DE</a><a href="/es/formulario-lista-de-corte/" hreflang="es" lang="es">ES</a><a href="/fr/formulaire-liste-de-debit/" hreflang="fr" lang="fr">FR</a><a href="/hi/cut-list-form-for-shops/" hreflang="hi" lang="hi">HI</a><a href="/pt/formulario-lista-de-corte/" hreflang="pt" lang="pt" aria-current="page">PT</a><a href="/ru/forma-zakaza-raskroya/" hreflang="ru" lang="ru">RU</a><a href="/tr/kesimhane-siparis-formu/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Um formulário de corte para a sua empresa</h1>
+  <p class="lead">Crie o seu próprio link. O cliente digita as medidas, vê o plano e envia uma lista clara pelo WhatsApp ou por e-mail. Grátis, sem cadastro.</p>
+
+  <section class="card" aria-labelledby="form-h">
+    <div class="card-title"><h2 id="form-h">Sua empresa</h2></div>
+    <label class="f"><span>Nome da empresa</span><input type="text" id="name" maxlength="40" autocomplete="organization"></label>
+    <div class="two">
+      <label class="f"><span>Número do WhatsApp</span><input type="text" id="phone" inputmode="tel" dir="ltr" autocomplete="off" placeholder="+"></label>
+      <label class="f"><span>E-mail</span><input type="text" id="mail" inputmode="email" dir="ltr" autocomplete="off" maxlength="80"></label>
+    </div>
+    <div class="card-title" style="margin:16px 0 6px">
+      <h2>A chapa que você mais usa</h2>
+      <div class="seg" id="units" role="group" aria-label="Unidade"><button type="button" data-unit="mm">mm</button><button type="button" data-unit="cm">cm</button><button type="button" data-unit="in">in</button></div>
+    </div>
+    <div class="sheet-dims">
+      <label class="f"><span>Comprimento</span><input type="text" id="sl" inputmode="decimal" autocomplete="off"></label>
+      <span class="x">×</span>
+      <label class="f"><span>Largura</span><input type="text" id="sw" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    <div class="two">
+      <label class="f"><span>Espessura da serra</span><input type="text" id="kerf" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Idioma dos seus clientes</span><select id="lang"></select></label>
+    </div>
+    <p class="status" id="status" aria-live="polite"></p>
+  </section>
+  <noscript><p class="warn">Esta calculadora precisa de JavaScript.</p></noscript>
+
+  <div id="out" hidden>
+    <section class="card" aria-labelledby="link-h">
+      <div class="card-title"><h2 id="link-h">Seu link</h2></div>
+      <p class="link" id="link" dir="ltr"></p>
+      <div class="share"><button type="button" class="btn" id="copy">Copiar link</button><a class="btn ghost" id="open" target="_blank" rel="noopener">Ver como cliente</a><a class="btn ghost" id="wa" target="_blank" rel="noopener">Compartilhar no WhatsApp</a><button type="button" class="btn ghost" id="html">Copiar para o meu site</button><small id="msg" aria-live="polite"></small></div>
+    </section>
+    <section class="card" id="sign" aria-labelledby="sign-h">
+      <div class="card-title"><h2 id="sign-h">Cartaz para o balcão</h2><button type="button" class="btn ghost" id="print" style="padding:5px 12px;font-size:14px">Imprimir</button></div>
+      <div id="poster"><p class="n"></p><p class="h"></p><div class="q"></div><p class="t"></p><p class="b">0X Cut · 0xstudioapps.github.io</p></div>
+    </section>
+  </div>
+
+  <article>
+<h2>Como funciona</h2>
+<ol><li>Digite o nome da empresa e o seu número de WhatsApp ou e-mail.</li><li>Coloque o link no seu site ou no perfil do WhatsApp, e o QR code no balcão.</li><li>O cliente digita as medidas uma vez só. Você recebe uma lista legível com o plano de corte.</li></ol>
+<h2>Bom saber</h2>
+<dl><dt>Para onde vão as listas?</dt><dd>Direto para você, do WhatsApp ou do e-mail do próprio cliente. Nós nunca vemos.</dd><dt>Posso usar a lista no meu programa?</dt><dd>Pode. O link do plano abre em qualquer navegador; lá você imprime o plano ou salva a lista de peças para o Excel.</dd><dt>Preciso cortar igual ao plano?</dt><dd>Não. O plano mostra ao cliente quantas chapas ele vai precisar. Como cortar é com você.</dd><dt>Quem vê o meu número?</dt><dd>Qualquer pessoa que tenha o link, porque o número faz parte dele. Use o número da empresa.</dd><dt>Meu número mudou, e agora?</dt><dd>Crie um link e um cartaz novos. O link antigo continua com o número antigo.</dd></dl>
+  </article>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Leve o plano para a serra</h2><p>0X Cut, app grátis para Android</p></div>
+    </div>
+    <ul><li>Cada corte na ordem da oficina, com a largura da tira para ajustar a serra</li><li>PDF em A4 ou Carta, imagens para WhatsApp, Excel e etiquetas de peças</li><li>Vários materiais num projeto, fita de borda, triângulos e círculos</li><li>Salva seus projetos e funciona sem internet</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dshop%26utm_campaign%3Dshop_pt">Baixe no Google Play</a>
+  </section>
+
+  <nav class="related" aria-labelledby="rel-h"><h2 id="rel-h">Calculadoras grátis</h2><ul><li><a href="/pt/plano-de-corte/">Otimizador de corte (chapas)</a></li><li><a href="/pt/corte-linear/">Otimizador de corte linear (barras, tubos, perfis)</a></li><li><a href="/pt/calculadora-de-piso-laminado/">Calculadora de piso laminado</a></li><li><a href="/pt/calculadora-de-volume-de-madeira/">Calculadora de volume de madeira</a></li></ul></nav>
+
+  <footer>Sem cookies e sem rastreamento. O link é criado no seu navegador; seus dados não chegam até nós.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"decimalComma":true,"sheet":[2750,1850],"kerf":3.2,"languages":{"en":"English","ar":"العربية","de":"Deutsch","es":"Español","fr":"Français","hi":"हिन्दी","pt":"Português","ru":"Русский","tr":"Türkçe"},"paths":{"en":"/en/cut-list-optimizer/","ar":"/ar/cut-list-optimizer/","de":"/de/zuschnittoptimierung/","es":"/es/optimizador-de-cortes/","fr":"/fr/optimisation-decoupe-panneaux/","hi":"/hi/cut-list-optimizer/","pt":"/pt/plano-de-corte/","ru":"/ru/raskroy-ldsp/","tr":"/tr/sunta-mdf-kesim-plani/"},"strings":{"need":"Digite o nome da empresa e um número de WhatsApp ou um e-mail.","badPhone":"Comece o número com + e o código do país, por exemplo +55.","badMail":"Confira o e-mail.","badSize":"Confira a medida da chapa e a espessura da serra.","copied":"Link copiado"}}</script>
+<script src="/assets/calc/shop-texts.js" defer></script>
+<script src="/assets/calc/qr.js" defer></script>
+<script src="/assets/calc/shop.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

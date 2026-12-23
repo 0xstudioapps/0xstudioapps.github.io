@@ -172,11 +172,16 @@
     return plan;
   }
   function open(hash) {
-    try {
-      return parse(JSON.parse(new TextDecoder().decode(inflate(bytes(hash.replace(/^#/, '').replace(/[^\w-]/g, ''))))));
-    } catch (err) {
-      return null;
+    const h = hash.replace(/^#/, '').replace(/[^\w-]/g, '');
+    // 0X Cut 1.0.46'nın bağlantısı '-' ya da '_' ile bitebiliyordu; mesaj uygulaması o harfi bağlantının dışında bırakmış olabilir.
+    for (const end of h.length % 4 === 3 ? ['', '-', '_'] : ['']) {
+      try {
+        return parse(JSON.parse(new TextDecoder().decode(inflate(bytes(h + end)))));
+      } catch (err) {
+        /* sıradaki */
+      }
     }
+    return null;
   }
 
   // ---- ölçü yazımı: uygulamadaki LengthUnit.format ile aynı -----------------------------------
@@ -239,6 +244,8 @@
   $('promo').textContent = t('pdf_promo_title');
   $('own').textContent = t('own');
   $('own').href = (plan && plan.bars ? T.barsPath : T.cutPath);
+  $('shop').textContent = T.shop;
+  $('shop').href = T.shopPath;
   if (!plan) {
     $('title').textContent = t('broken');
     $('actions').hidden = true;

@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="de" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zuschnittliste-Formular für Zuschnittbetriebe – Link &amp; QR-Code gratis | 0X Cut</title>
+<meta name="description" content="Kostenloses Zuschnitt-Formular für Betriebe: Kunden geben ihre Maße ein, sehen den Schnittplan und senden eine saubere Liste per WhatsApp oder E-Mail. Ohne Anmeldung.">
+<link rel="canonical" href="https://0xstudioapps.github.io/de/zuschnitt-formular/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/cut-list-form-for-shops/">
+<link rel="alternate" hreflang="ar" href="https://0xstudioapps.github.io/ar/cut-list-form-for-shops/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/zuschnitt-formular/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/formulario-lista-de-corte/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/formulaire-liste-de-debit/">
+<link rel="alternate" hreflang="hi" href="https://0xstudioapps.github.io/hi/cut-list-form-for-shops/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/formulario-lista-de-corte/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/forma-zakaza-raskroya/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/kesimhane-siparis-formu/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/cut-list-form-for-shops/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Ein Zuschnitt-Formular für Ihren Betrieb">
+<meta property="og:description" content="Kostenloses Zuschnitt-Formular für Betriebe: Kunden geben ihre Maße ein, sehen den Schnittplan und senden eine saubere Liste per WhatsApp oder E-Mail. Ohne Anmeldung.">
+<meta property="og:url" content="https://0xstudioapps.github.io/de/zuschnitt-formular/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<style>
+.two { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
+.two label.f + label.f, .sheet-dims label.f + label.f { margin-top: 0; }
+.two + .sheet-dims, .sheet-dims + .two { margin-top: 10px; }
+.link { overflow-wrap: anywhere; background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; font-size: 14px; margin: 0; }
+#poster { background: #fff; color: #15181d; border: 1px solid var(--line); border-radius: 14px; padding: 26px 20px; text-align: center; max-width: 380px; margin: 0 auto; }
+#poster .n { font-size: 26px; font-weight: 800; line-height: 1.15; overflow-wrap: anywhere; margin: 0; }
+#poster .h { font-size: 18px; font-weight: 600; margin: 6px 0 0; }
+#poster svg { display: block; width: 72%; margin: 14px auto; }
+#poster .t { font-size: 15px; margin: 0; color: #333; }
+#poster .b { font-size: 12px; margin: 16px 0 0; color: #666; }
+[hidden] { display: none !important; }
+@media (max-width: 520px) { .two { grid-template-columns: 1fr; } }
+@media print {
+  @page { margin: 14mm; }
+  html, body { background: #fff; }
+  main > *, #out > * { display: none !important; }
+  main > #out, #out > #sign { display: block !important; border: 0; padding: 0; background: #fff; }
+  #sign > * { display: none !important; }
+  #sign > #poster { display: block !important; border: 0; max-width: none; }
+  #poster .n { font-size: 44pt; }
+  #poster .h { font-size: 26pt; }
+  #poster svg { width: 115mm; margin: 10mm auto; }
+  #poster .t { font-size: 18pt; }
+  #poster .b { font-size: 11pt; margin-top: 12mm; }
+}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Ein Zuschnitt-Formular für Ihren Betrieb", "url": "https://0xstudioapps.github.io/de/zuschnitt-formular/", "description": "Kostenloses Zuschnitt-Formular für Betriebe: Kunden geben ihre Maße ein, sehen den Schnittplan und senden eine saubere Liste per WhatsApp oder E-Mail. Ohne Anmeldung.", "inLanguage": "de", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/tools/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Cut</span></a>
+    <nav class="langs" aria-label="Sprache"><a href="/en/cut-list-form-for-shops/" hreflang="en" lang="en">EN</a><a href="/ar/cut-list-form-for-shops/" hreflang="ar" lang="ar">AR</a><a href="/de/zuschnitt-formular/" hreflang="de" lang="de" aria-current="page">DE</a><a href="/es/formulario-lista-de-corte/" hreflang="es" lang="es">ES</a><a href="/fr/formulaire-liste-de-debit/" hreflang="fr" lang="fr">FR</a><a href="/hi/cut-list-form-for-shops/" hreflang="hi" lang="hi">HI</a><a href="/pt/formulario-lista-de-corte/" hreflang="pt" lang="pt">PT</a><a href="/ru/forma-zakaza-raskroya/" hreflang="ru" lang="ru">RU</a><a href="/tr/kesimhane-siparis-formu/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Ein Zuschnitt-Formular für Ihren Betrieb</h1>
+  <p class="lead">Holen Sie sich Ihren eigenen Link. Kunden geben ihre Maße ein, sehen den Schnittplan und senden Ihnen eine saubere Liste per WhatsApp oder E-Mail. Kostenlos, ohne Anmeldung.</p>
+
+  <section class="card" aria-labelledby="form-h">
+    <div class="card-title"><h2 id="form-h">Ihr Betrieb</h2></div>
+    <label class="f"><span>Name des Betriebs</span><input type="text" id="name" maxlength="40" autocomplete="organization"></label>
+    <div class="two">
+      <label class="f"><span>WhatsApp-Nummer</span><input type="text" id="phone" inputmode="tel" dir="ltr" autocomplete="off" placeholder="+"></label>
+      <label class="f"><span>E-Mail</span><input type="text" id="mail" inputmode="email" dir="ltr" autocomplete="off" maxlength="80"></label>
+    </div>
+    <div class="card-title" style="margin:16px 0 6px">
+      <h2>Ihre übliche Platte</h2>
+      <div class="seg" id="units" role="group" aria-label="Einheit"><button type="button" data-unit="mm">mm</button><button type="button" data-unit="cm">cm</button><button type="button" data-unit="in">in</button></div>
+    </div>
+    <div class="sheet-dims">
+      <label class="f"><span>Länge</span><input type="text" id="sl" inputmode="decimal" autocomplete="off"></label>
+      <span class="x">×</span>
+      <label class="f"><span>Breite</span><input type="text" id="sw" inputmode="decimal" autocomplete="off"></label>
+    </div>
+    <div class="two">
+      <label class="f"><span>Schnittbreite</span><input type="text" id="kerf" inputmode="decimal" autocomplete="off"></label>
+      <label class="f"><span>Sprache Ihrer Kunden</span><select id="lang"></select></label>
+    </div>
+    <p class="status" id="status" aria-live="polite"></p>
+  </section>
+  <noscript><p class="warn">Dieser Rechner braucht JavaScript.</p></noscript>
+
+  <div id="out" hidden>
+    <section class="card" aria-labelledby="link-h">
+      <div class="card-title"><h2 id="link-h">Ihr Link</h2></div>
+      <p class="link" id="link" dir="ltr"></p>
+      <div class="share"><button type="button" class="btn" id="copy">Link kopieren</button><a class="btn ghost" id="open" target="_blank" rel="noopener">Als Kunde ansehen</a><a class="btn ghost" id="wa" target="_blank" rel="noopener">Per WhatsApp teilen</a><button type="button" class="btn ghost" id="html">Für meine Website kopieren</button><small id="msg" aria-live="polite"></small></div>
+    </section>
+    <section class="card" id="sign" aria-labelledby="sign-h">
+      <div class="card-title"><h2 id="sign-h">Schild für die Theke</h2><button type="button" class="btn ghost" id="print" style="padding:5px 12px;font-size:14px">Drucken</button></div>
+      <div id="poster"><p class="n"></p><p class="h"></p><div class="q"></div><p class="t"></p><p class="b">0X Cut · 0xstudioapps.github.io</p></div>
+    </section>
+  </div>
+
+  <article>
+<h2>So funktioniert es</h2>
+<ol><li>Geben Sie den Namen Ihres Betriebs und Ihre WhatsApp-Nummer oder E-Mail ein.</li><li>Setzen Sie den Link auf Ihre Website oder in Ihr WhatsApp-Profil und den QR-Code auf die Theke.</li><li>Ihr Kunde tippt die Maße einmal ein. Sie bekommen eine lesbare Liste mit Schnittplan.</li></ol>
+<h2>Gut zu wissen</h2>
+<dl><dt>Wohin gehen die Listen?</dt><dd>Direkt an Sie, vom eigenen WhatsApp oder der E-Mail Ihres Kunden. Wir sehen sie nie.</dd><dt>Kann ich die Liste in meiner Software nutzen?</dt><dd>Ja. Der Link zum Schnittplan öffnet sich in jedem Browser. Dort können Sie den Plan drucken oder die Teileliste für Excel speichern.</dd><dt>Muss ich genau so zuschneiden?</dt><dd>Nein. Der Plan zeigt Ihrem Kunden, mit wie vielen Platten er rechnen muss. Wie Sie zuschneiden, entscheiden Sie.</dd><dt>Wer sieht meine Nummer?</dt><dd>Jeder, der den Link hat, denn die Nummer steht darin. Verwenden Sie Ihre geschäftliche Nummer.</dd><dt>Meine Nummer hat sich geändert. Was nun?</dt><dd>Erstellen Sie einen neuen Link und ein neues Schild. Im alten Link bleibt die alte Nummer.</dd></dl>
+  </article>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Nehmen Sie den Plan mit an die Säge</h2><p>0X Cut, kostenlose App für Android</p></div>
+    </div>
+    <ul><li>Jeder Schnitt in Werkstattreihenfolge, mit Streifenbreite für Ihre Säge</li><li>PDF in A4 oder Letter, Bilder für WhatsApp, Excel und Teileetiketten</li><li>Mehrere Materialien in einem Auftrag, Kanten, Dreiecke und Kreise</li><li>Speichert Ihre Aufträge und funktioniert offline</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dshop%26utm_campaign%3Dshop_de">Bei Google Play laden</a>
+  </section>
+
+  <nav class="related" aria-labelledby="rel-h"><h2 id="rel-h">Kostenlose Rechner</h2><ul><li><a href="/de/zuschnittoptimierung/">Zuschnittoptimierer (Platten)</a></li><li><a href="/de/stangen-zuschnitt/">Längenzuschnitt-Optimierer (Stäbe, Rohre, Profile)</a></li><li><a href="/de/laminatrechner/">Laminatrechner</a></li><li><a href="/de/holzvolumen-rechner/">Holzvolumen-Rechner</a></li></ul></nav>
+
+  <footer>Keine Cookies, kein Tracking. Der Link entsteht in Ihrem Browser; Ihre Angaben werden nicht an uns gesendet.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"decimalComma":true,"sheet":[2800,2070],"kerf":3.2,"languages":{"en":"English","ar":"العربية","de":"Deutsch","es":"Español","fr":"Français","hi":"हिन्दी","pt":"Português","ru":"Русский","tr":"Türkçe"},"paths":{"en":"/en/cut-list-optimizer/","ar":"/ar/cut-list-optimizer/","de":"/de/zuschnittoptimierung/","es":"/es/optimizador-de-cortes/","fr":"/fr/optimisation-decoupe-panneaux/","hi":"/hi/cut-list-optimizer/","pt":"/pt/plano-de-corte/","ru":"/ru/raskroy-ldsp/","tr":"/tr/sunta-mdf-kesim-plani/"},"strings":{"need":"Geben Sie den Namen des Betriebs und eine WhatsApp-Nummer oder E-Mail ein.","badPhone":"Beginnen Sie die Nummer mit + und der Landesvorwahl, zum Beispiel +49.","badMail":"Bitte prüfen Sie die E-Mail-Adresse.","badSize":"Bitte prüfen Sie Plattenmaß und Schnittbreite.","copied":"Link kopiert"}}</script>
+<script src="/assets/calc/shop-texts.js" defer></script>
+<script src="/assets/calc/qr.js" defer></script>
+<script src="/assets/calc/shop.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

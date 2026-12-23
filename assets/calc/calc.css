@@ -219,3 +219,12 @@ label.f[hidden] { display: none; }
 /* Uzun başlıklı tablo dar ekranda sayfayı değil kendini kaydırır. */
 .tw { overflow-x: auto; }
 [dir=rtl] .stats.native .stat b { direction: rtl; }
+
+/* Kesimhane formu (cut-shop.js) ve bağlantı üreten sayfa (shop.js) */
+.card textarea { width: 100%; font: inherit; font-size: 16px; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 8px 9px; resize: vertical; }
+.card textarea::placeholder { color: var(--faint); }
+.card textarea:focus { outline: 2px solid var(--accent); outline-offset: -1px; border-color: transparent; }
+.card > h2 { font-size: 16px; margin: 0 0 10px; }
+.card label.f + label.f { margin-top: 10px; }
+.btn[aria-disabled="true"], .btn:disabled { opacity: .45; cursor: default; pointer-events: none; }
+.share small { white-space: pre-wrap; }
