@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>0X Cut</title>
+<meta name="description" content="A cut plan shared from 0X Cut.">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="0X Cut">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<style>
+main { max-width: 980px; }
+h1 { overflow-wrap: anywhere; }
+#facts { list-style: none; margin: 0 0 14px; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 18px; color: var(--muted); font-size: 14px; }
+#facts li:first-child { flex-basis: 100%; color: var(--ink); font-size: 17px; font-weight: 700; }
+#actions { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 14px; }
+.scroll { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { text-align: start; padding: 7px 10px; border-bottom: 1px solid var(--line-soft); }
+th { font-size: 12px; color: var(--muted); font-weight: 600; }
+.n { text-align: end; font-variant-numeric: tabular-nums; white-space: nowrap; }
+figure.sheet figcaption { flex-wrap: wrap; }
+#warn { margin: 0 0 14px; }
+#sheets { margin-top: 0; }
+.band { stroke: #c2410c; }
+.made { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; color: var(--muted); font-size: 14px; }
+.made p { margin: 0; flex: 1 1 260px; }
+[hidden] { display: none !important; }
+@media print {
+  @page { margin: 12mm; }
+  :root { --bg: #fff; --card: #fff; --ink: #000; --muted: #333; --faint: #666; --line: #999; --line-soft: #ccc; --board: #eee; --hatch: #ccc; --good: #15803d; --good-soft: #e3f4e7; }
+  body { background: #fff; }
+  main { max-width: none; padding: 0; }
+  #actions, .top, .made .btn { display: none; }
+  .card { border: 0; padding: 0; }
+  figure.sheet, tr { break-inside: avoid; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
+</style>
+</head>
+<body>
+<main>
+  <header class="top"><a class="brand" href="/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Cut</span></a></header>
+  <h1 id="title"></h1>
+  <div id="body" hidden>
+    <ul id="facts"></ul>
+    <div id="actions"><button class="btn" type="button" id="print"></button><button class="btn ghost" type="button" id="csv"></button></div>
+    <div class="warn" id="warn" hidden></div>
+    <section class="card"><div class="sheets" id="sheets"></div></section>
+    <section class="card"><div class="card-title"><h2 id="parts-title"></h2></div><div class="scroll"><table id="parts"></table></div></section>
+    <p class="hint" id="privacy"></p>
+  </div>
+  <section class="card made"><p id="promo"></p><a class="btn ghost" id="own" href="/en/cut-list-optimizer/"></a><a class="btn" id="get" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dplan%26utm_medium%3Dshare%26utm_campaign%3D0xcut">Google Play</a></section>
+</main>
+<script src="/assets/calc/plan-texts.js"></script>
+<script src="/assets/calc/plan.js"></script>
+</body>
+</html>
