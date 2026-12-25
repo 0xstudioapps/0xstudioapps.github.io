@@ -7,24 +7,31 @@
 <meta name="robots" content="noindex">
 <link rel="icon" href="../cutplan.png">
 <script>
-  // 0X Cut'tan paylaşılan planlardaki QR ve linkin hedefi. Basılmış QR'lar bu adresi taşır; hedef buradan değişir.
-  // Mağaza açılınca LIVE = true: Play'e gider, kaynak (pdf / mesaj) Play Console'da UTM ile ayrı görünür.
-  var LIVE = true;
-  var source = location.search.indexOf('pdf') >= 0 ? 'pdf' : 'message';
-  var target = LIVE
-    ? 'https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&referrer=' +
-      encodeURIComponent('utm_source=' + source + '&utm_medium=share&utm_campaign=0xcut')
-    : '../';
-  location.replace(target);
+  // 0X Cut'tan paylaşılan planlardaki QR ve linkin, ayrıca Instagram profilinin hedefi. Basılmış QR'lar bu adresi
+  // taşır; hedef buradan değişir. Android Play'e gider (kaynak Play Console'da UTM ile ayrı görünür), iPhone ve
+  // bilgisayar uygulamayı kuramadığı için tarayıcıda çalışan kesim aracına gider.
+  var q = location.search;
+  var from = q.indexOf('ig') >= 0 ? ['instagram', 'bio', 'profile'] : [q.indexOf('pdf') >= 0 ? 'pdf' : 'message', 'share', '0xcut'];
+  var play = 'https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&referrer=' +
+    encodeURIComponent('utm_source=' + from[0] + '&utm_medium=' + from[1] + '&utm_campaign=' + from[2]);
+  var tools = {
+    en: 'en/cut-list-optimizer', tr: 'tr/sunta-mdf-kesim-plani', de: 'de/zuschnittoptimierung', es: 'es/optimizador-de-cortes',
+    fr: 'fr/optimisation-decoupe-panneaux', pt: 'pt/plano-de-corte', ru: 'ru/raskroy-ldsp', ar: 'ar/cut-list-optimizer', hi: 'hi/cut-list-optimizer'
+  };
+  var tool = '../' + (tools[(navigator.language || 'en').slice(0, 2).toLowerCase()] || tools.en) + '/';
+  location.replace(/Android/i.test(navigator.userAgent) ? play : tool);
 </script>
-<noscript><meta http-equiv="refresh" content="0; url=../"></noscript>
 <style>
-  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #0b0c0f; color: #f2f3f5;
-         font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
-  a { color: #e2783a; font-weight: 700; }
+  body { margin: 0; min-height: 100vh; display: grid; place-content: center; gap: 14px; padding: 24px; text-align: center;
+         background: #0b0c0f; color: #f2f3f5; font: 16px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  h1 { margin: 0; font-size: 28px; }
+  a { display: block; padding: 14px 20px; border-radius: 12px; background: #e2783a; color: #14100d; font-weight: 700; text-decoration: none; }
+  a + a { background: #23262d; color: #f2f3f5; }
 </style>
 </head>
 <body>
-  <a href="../">0X Cut</a>
+  <h1>0X Cut</h1>
+  <a href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan">Android: get the app</a>
+  <a href="../en/cut-list-optimizer/">iPhone or computer: open the cutting tool</a>
 </body>
 </html>
