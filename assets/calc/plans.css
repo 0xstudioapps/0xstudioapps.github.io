@@ -20,10 +20,10 @@ select { width: 100%; min-width: 0; font: inherit; font-size: 16px; color: var(-
 .view { --a: #e7c79c; --b: #c98a63; }
 .view g { --c: var(--a); }
 .view g.acc { --c: var(--b); }
-.view .front { fill: var(--c); } .view .top { fill: color-mix(in srgb, var(--c) 72%, #fff); } .view .side { fill: color-mix(in srgb, var(--c) 78%, #000); }
+.view .face { fill: color-mix(in srgb, var(--m) var(--k), var(--c)); } .view .front { fill: var(--c); } .view .top { fill: color-mix(in srgb, var(--c) 72%, #fff); } .view .side { fill: color-mix(in srgb, var(--c) 78%, #000); }
 .view.pick g { opacity: .22; }
 .view.pick g.on { opacity: 1; }
-.view.pick g.on .front { fill: #fb923c; } .view.pick g.on .side { fill: #c2410c; } .view.pick g.on .top { fill: #fdba74; }
+.view.pick g.on .front { fill: #fb923c; } .view.pick g.on .face { fill: color-mix(in srgb, var(--m) var(--k), #fb923c); } .view.pick g.on .side { fill: #c2410c; } .view.pick g.on .top { fill: #fdba74; }
 .dim { stroke: var(--faint); }
 .dimt { fill: var(--ink); font-weight: 600; font-variant-numeric: tabular-nums; }
 #slots .front { fill: #e7c79c; stroke: var(--part-line); }

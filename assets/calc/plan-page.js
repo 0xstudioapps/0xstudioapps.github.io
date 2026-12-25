@@ -1,18 +1,33 @@
 // Hazır plan sayfası: ölçüler -> parça listesi, 3B çizim, kanal yerleri, levha planı. Hesap ziyaretçinin tarayıcısında olur.
-(() => {
+(async () => {
   'use strict';
   const BASE = document.currentScript.src;
   const C = JSON.parse(document.getElementById('calc-config').textContent);
   const T = C.strings;
-  const P = Plans.PLANS[C.plan];
   const $ = (id) => document.getElementById(id);
+  const W = PlanWords;
+  // Tarifli planlar (C.recipe) uygulamanın motoruyla çizilir; ilk 8 planın hesabı plans.js'te durur.
+  let core = null;
+  if (C.recipe) {
+    try { core = await import(new URL('engine.js', BASE).href); } catch (err) { $('warn').hidden = false; $('warn').textContent = T.error; return; }
+  }
+  const P = core ? recipePlan() : Plans.PLANS[C.plan];
+  function recipePlan() {
+    const build = (v) => {
+      const m = core.planRecipe({ recipe: C.recipe, values: v, board: v.board });
+      return { ...m, allParts: m.parts, parts: m.parts.filter((p) => !p.ready), cells: m.possible ? m.cells : [0] };
+    };
+    const info = build({}), pick = (f) => Object.fromEntries(info.inputs.map((i) => [i.key, f(i)]));
+    return { kind: info.kind, style: info.style, stock: info.stock, build, defaults: { ...pick((i) => i.value), board: 'birch' }, limits: pick((i) => [i.min, i.max]) };
+  }
   const UNIT = { mm: 1, cm: 10, in: 25.4 };
   const FILLS = ['#E8C39E', '#B5D6A7', '#A9C8E8', '#E8A9A9', '#D4B5E8', '#F2D58A', '#9FD8CF', '#E8B98F', '#C9C9A3', '#B9C4D8'];
   const STOCK = P.stock || 'sheet', BAR = STOCK === 'wood' || STOCK === 'steel';
   // Satın alınan boy: levha (boy x en), kereste ya da çelik profil (yalnız boy); kumaşta top eni seçenektir.
   const SHEETS = { sheet: [[2440, 1220], [2500, 1250], [2800, 2070], [1525, 1525], [3050, 1525]], wood: [[4000], [3000], [5000], [2438.4], [3657.6], [4876.8]], steel: [[6000], [3000], [6096], [7315.2]], roll: [[0]] }[STOCK];
-  const COUNT = new Set(['rows', 'cols', 'bays']);
-  const KERF = STOCK === 'steel' ? 2 : 3.2;
+  if (C.sold) SHEETS.splice(0, SHEETS.length, BAR ? [C.sold[0]] : C.sold.slice(0, 2));
+  const COUNT = W.COUNTS;
+  const KERF = C.saw === false ? 0 : STOCK === 'steel' ? 2 : 3.2;
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
   const fill = (s, v) => s.replace(/\{(\w+)\}/g, (_, k) => (k in v ? v[k] : ''));
 
@@ -20,7 +35,16 @@
   if (C.lang === 'en' && /^en-(US|CA)$/i.test(navigator.language || '')) unit = 'in';
   const v = { ...P.defaults, sheet: 0, pal: 0 };
   if (unit === 'in' && 'lum' in v) { v.lum = 1; v.sheet = 4; }
-  for (const el of document.querySelectorAll('[data-stock]')) el.hidden = !el.dataset.stock.split(' ').includes(BAR ? 'bar' : STOCK);
+  if (unit === 'in' && core) {
+    // İnç kullanan yuvarlak ölçülerle başlar (uygulamadaki startValues); boylar da ABD'deki gibi ayakla satılır.
+    for (const [k, [lo, hi_]] of Object.entries(P.limits)) {
+      if (k === 't' && v[k] === 18) v[k] = 18.256;
+      else if (STOCK === 'steel' && k === 'k' && v[k] === 25) v[k] = 25.4;
+      else if (hi_ >= 300 && v[k] >= 150) v[k] = Math.min(hi_, Math.max(lo, Math.round(v[k] / 25.4) * 25.4));
+    }
+    if (!C.sold) v.sheet = STOCK === 'steel' ? 2 : STOCK === 'wood' ? 4 : 0;
+  }
+  for (const el of document.querySelectorAll('[data-stock]')) el.hidden = !el.dataset.stock.split(' ').includes(BAR ? 'bar' : STOCK) || (!!C.stuff && el.dataset.stock === 'sheet') || (!!C.stuff && el.tagName === 'P');
 
   // ---- sayılar -------------------------------------------------------------------------------
   function parse(s) {
@@ -69,7 +93,8 @@
     for (const [k, , opts] of C.choices) {
       const f = $('choices').querySelector(`[data-k=${k}]`);
       for (const b of f.querySelectorAll('button')) b.setAttribute('aria-pressed', +b.dataset.v === v[k] ? 'true' : 'false');
-      f.querySelector('.hint').textContent = opts.find((o) => o[0] === v[k])[2];
+      f.querySelector('.hint').textContent = local(opts.find((o) => o[0] === v[k])[2]);
+      for (const b of f.querySelectorAll('button')) b.textContent = local(opts.find((o) => o[0] === +b.dataset.v)[1]);
     }
     for (const [k, by, on] of C.off || []) if (inputs[k]) inputs[k].disabled = on === 'more' ? v[by] > 0 : v[by] === on;
   }
@@ -79,7 +104,7 @@
   function drawColors() {
     const [, why, a, b] = C.palettes[v.pal];
     for (const x of $('colors').querySelectorAll('button')) x.setAttribute('aria-pressed', +x.dataset.i === v.pal ? 'true' : 'false');
-    $('color-why').textContent = why;
+    $('color-why').textContent = local(why);
     $('view').style.setProperty('--a', a);
     $('view').style.setProperty('--b', b);
   }
@@ -100,6 +125,7 @@
     for (const b of $('units').querySelectorAll('button')) b.setAttribute('aria-pressed', b.dataset.unit === unit ? 'true' : 'false');
     for (const el of document.querySelectorAll('[data-unit-label]')) el.textContent = unit;
     const s = $('f-sheet');
+    if (C.sold && unit === 'in') SHEETS[0] = SHEETS[0].map((x) => Math.round((BAR ? C.sold[0] : x) / 304.8) * 304.8); else if (C.sold) SHEETS[0] = BAR ? [C.sold[0]] : C.sold.slice(0, 2);
     s.innerHTML = SHEETS.map(([a, b], i) => `<option value="${i}">${show(a)}${b ? ' × ' + show(b) : ''} ${unit}</option>`).join('');
     s.value = v.sheet;
   }
@@ -140,7 +166,7 @@
   const ca = Math.cos(A), sa = Math.sin(A), ce = Math.cos(E), se = Math.sin(E);
   const proj = (x, y, z) => [x * ca + y * sa, -(z * ce + (-x * sa + y * ca) * se)];
   function draw(m) {
-    const [W, D, H] = m.size;
+    const [WD, D, H] = m.size;
     let x0 = 1e9, x1 = -1e9, y0 = 1e9, y1 = -1e9, g = '';
     const poly = (pts, cls) => {
       const s = pts.map((p) => {
@@ -150,26 +176,36 @@
       });
       return `<polygon class="${cls}" points="${s.join(' ')}"/>`;
     };
-    for (const b of Plans.order(m.boxes)) {
+    if (core) {
+      for (const b of m.boxes) {
+        const own = b.free ? C.fills[b.part] : undefined;
+        g += `<g data-part="${b.part}"${C.accent.includes(b.part) ? ' class="acc"' : ''}${own ? ` style="--c:${own}"` : ''}>` + b.faces.map((f) => poly(f.at, `face" style="--k:${Math.round(Math.abs(f.shade) * (f.shade < 0 ? 24 : 26))}%;--m:${f.shade < 0 ? '#000' : '#fff'}`)).join('') + '</g>';
+      }
+    } else for (const b of Plans.order(m.boxes)) {
       const { x, y, z, dx, dy, dz } = b, X = x + dx, Y = y + dy, Z = z + dz;
       g += `<g data-part="${b.part}"${C.accent.includes(b.part) ? ' class="acc"' : ''}>` + poly([[x, y, Z], [X, y, Z], [X, Y, Z], [x, Y, Z]], 'top') + poly([[X, y, z], [X, Y, z], [X, Y, Z], [X, y, Z]], 'side') +
         poly([[x, y, z], [X, y, z], [X, y, Z], [x, y, Z]], 'front') + '</g>';
     }
+    // Çatı saçağı gibi sıfırın dışına taşan parçada ölçü çizgisi de oradan başlar.
+    const low = (i) => (core ? Math.min(0, ...m.boxes.flatMap((b) => b.faces.flatMap((f) => f.at.map((c) => c[i])))) : 0), X = low(0), Y = low(1);
+    // Ölçü çizgileri de çerçevenin içinde kalsın: bazı planda en öndeki köşede parça yoktur.
+    poly([[X, Y, 0], [X + WD, Y, 0], [X + WD, Y + D, 0], [X, Y, m.tall || H]], 'none');
     const px = Math.max(280, $('view').clientWidth || 600), k = (x1 - x0) / (px * 0.8), fs = 14 * k, o = 16 * k;
     const line = (a, b, text, dx, dy, anchor) => {
       const p = proj(...a), q = proj(...b);
       return `<line class="dim" x1="${p[0] + dx}" y1="${p[1] + dy}" x2="${q[0] + dx}" y2="${q[1] + dy}" stroke-width="${1.2 * k}"/>` +
         `<text class="dimt" x="${(p[0] + q[0]) / 2 + dx * 1.35}" y="${(p[1] + q[1]) / 2 + dy * 1.35 + (dy ? fs * 0.7 : 0)}" font-size="${fs}" text-anchor="${anchor}" dominant-baseline="central">${esc(text)}</text>`;
     };
-    g += line([0, 0, 0], [W, 0, 0], show(W), 0, o, 'middle') + line([W, 0, 0], [W, D, 0], show(D), o * 0.7, o, 'start') + line([0, 0, 0], [0, 0, m.tall || H], show(m.tall || H), -o, 0, 'end');
-    const pad = fs * 3.4;
-    $('view').innerHTML = `<svg viewBox="${x0 - pad - o} ${y0 - o * 0.5} ${x1 - x0 + pad * 2 + o} ${y1 - y0 + o * 3.4}" role="img" aria-label="${esc(C.name)} ${esc([W, D, m.tall || H].map((n) => show(n)).join(' × '))} ${unit}">${g}</svg>`;
+    g += line([X, Y, 0], [X + WD, Y, 0], show(WD), 0, o, 'middle') + line([X + WD, Y, 0], [X + WD, Y + D, 0], show(D), o * 0.7, o, 'start') + line([X, Y, 0], [X, Y, m.tall || H], show(m.tall || H), -o, 0, 'end');
+    const pad = fs * Math.max(3.4, Math.max(show(m.tall || H).length, show(D).length) * 0.6);
+    $('view').innerHTML = `<svg viewBox="${x0 - pad - o} ${y0 - o * 0.5} ${x1 - x0 + pad * 2 + o * 2} ${y1 - y0 + o * 4.6}" role="img" aria-label="${esc(C.name)} ${esc([WD, D, m.tall || H].map((n) => show(n)).join(' × '))} ${unit}">${g}</svg>`;
   }
 
   // ---- plana özel sayılar: uzunluklar seçilen birimde, kalanlar olduğu gibi ----
   const LEN = new Set(['high', 'rod', 'upmm']), num = (n) => (C.decimalComma ? String(n).replace('.', ',') : String(n));
   const FT = new Set(['trim', 'liner', 'metres', 'tape']);
   function words(m) {
+    if (core) return W.planWords({ ...m, parts: m.allParts }, v, unit, C.lang, show);
     const o = {};
     for (const [k, x] of Object.entries(m.vars || {})) o[k] = LEN.has(k) ? show(x) + ' ' + unit : FT.has(k) ? (unit === 'in' ? Math.ceil(x / 0.3048) + ' ft' : num(x) + ' m') : num(x);
     if (o.kg && unit === 'in') o.kg = Math.round(m.vars.kg * 2.2046) + ' lb'; else if (o.kg) o.kg += ' kg';
@@ -179,9 +215,17 @@
     if (o.litres) o.litres = unit === 'in' ? Math.round(m.vars.litres / 28.317) + ' ft³' : o.litres + ' L';
     return o;
   }
+  // Metinlerin içindeki ölçüler de seçilen birimde ve o anki tasarımın sayılarıyla yazılır.
+  const local = (s) => (unit === 'in' ? W.inchText(s, C.lang) : s);
+const all = (q) => [...document.querySelectorAll(q)], raw = C.raw && [C.raw.lead, ...C.raw.solved.flat(), ...C.raw.steps.flat(), ...C.raw.tips];
+  const texts = [...all('.hero .lead'), ...all('.solve dt, .solve dd'), ...all('article ol b, article ol span'), ...all('article ul li')].map((el, i) => [el, raw ? raw[i] : el.textContent]);
+  function drawTexts(m) {
+    const w = words(m);
+    for (const [el, raw] of texts) { const t = fill(local(raw), w); if (el.textContent !== t) el.textContent = t; }
+  }
 
   // ---- parça listesi -------------------------------------------------------------------------
-  const sheetPart = (p) => p.key !== 'slat';
+  const sheetPart = (p) => !!core || p.key !== 'slat';
   const section = (p) => `${show(p.t)} × ${show(p.w)}`;
   function list(m) {
     $('parts').innerHTML = `<thead><tr><th>${esc(T.part)}</th><th class="n">${esc(BAR ? T.length : T.size)} (${unit})</th>${STOCK === 'roll' ? '' : `<th class="n">${esc(BAR ? T.section : T.thick)}</th>`}<th class="n">${esc(T.qty)}</th></tr></thead><tbody>` +
@@ -189,7 +233,8 @@
     const slats = m.parts.filter((p) => !sheetPart(p)).reduce((a, p) => a + (p.l * p.q) / 1000, 0);
     const wheel = v.wheel > 0 ? 1 : 0;
     const vars = { screws: m.screws, records: m.records, led: m.led, slats: Math.ceil(slats * 1.05 * 10) / 10, legs: m.legs ? m.legs.n : 0, legh: m.legs ? show(m.legs.h) + ' ' + unit : '', wheel: wheel ? show(v.wheel) + ' ' + unit : '', ...words(m) };
-    $('hardware').innerHTML = C.hardware.filter(([when]) => !when || (when === 'legs' && m.legs.n) || (when === 'mid' && m.legs.n && m.legs.mid) || v[when] > 0 || (m.vars && m.vars[when] > 0)).map(([, s]) => `<li>${esc(fill(s, vars))}</li>`).join('');
+if (core) $('hardware').innerHTML = C.hardware.filter(([when]) => W.needed(m, v, when)).map(([, s]) => `<li>${esc(fill(local(s), vars))}</li>`).join('');
+    else $('hardware').innerHTML = C.hardware.filter(([when]) => !when || (when === 'legs' && m.legs.n) || (when === 'mid' && m.legs.n && m.legs.mid) || v[when] > 0 || (m.vars && m.vars[when] > 0)).map(([, s]) => `<li>${esc(fill(local(s), vars))}</li>`).join('');
   }
   document.addEventListener('pointerover', hi);
   document.addEventListener('focusin', hi);
@@ -251,7 +296,7 @@
   }
   function textIn(x, y, w, h, lines, fs, cls) {
     const tall = h > w * 1.4, along = tall ? h : w, across = tall ? w : h;
-    for (const k of [1, 0.8, 0.62]) for (const ls of [lines, [lines.join(' ')], [lines[0]]]) {
+    for (const k of [1, 0.8, 0.62]) for (const ls of [lines, [lines[0].split(',')[0], ...lines.slice(1)], [lines.join(' ')], [lines[0].split(',')[0]]]) {
       const s = fs * k;
       if (across < s * (ls.length * 1.2 + 0.2) || ls.some((l) => (l.length + 1) * s * 0.55 > along)) continue;
       const cx = x + w / 2, cy = y + h / 2;
@@ -323,16 +368,16 @@
     if (BAR) return bars(m);
     if (STOCK === 'roll') return roll(m);
     const my = ++stamp;
-    const [L, W] = SHEETS[v.sheet];
+    const [L, WS] = SHEETS[v.sheet], grained = !C.stuff;
     const groups = [...new Set(m.parts.filter(sheetPart).map((p) => p.t))].sort((a, b) => b - a);
     const res = await Promise.all(groups.map((t) => {
       const rowOf = [], parts = [];
       m.parts.forEach((p, i) => {
         if (p.t !== t || !sheetPart(p)) return;
         rowOf.push(i);
-        parts.push({ label: C.parts[p.key], length: p.l, width: p.w, quantity: p.q, grain: t === v.t });
+        parts.push({ label: C.parts[p.key], length: p.l, width: p.w, quantity: p.q, grain: grained && t === v.t });
       });
-      return ask({ sheet: { length: L, width: W, grain: t === v.t }, parts, kerf: KERF, trim: 0, minOffcutLength: 200, minOffcutWidth: 100 }).then((d) => ({ t, d, rowOf }));
+      return ask({ sheet: { length: L, width: WS, grain: grained && t === v.t }, parts, kerf: KERF, trim: 0, minOffcutLength: 200, minOffcutWidth: 100 }).then((d) => ({ t, d, rowOf }));
     }));
     if (my !== stamp) return;
     let html = '', warn = '';
@@ -347,8 +392,8 @@
       });
     }
     showCut(html, warn, need.join(' + '));
-    const p = m.parts.filter((x) => x.t === v.t).map((x) => [encodeURIComponent(C.parts[x.key]).slice(0, 72), x.l, x.w, x.q].join(',')).join(';');
-    $('to-calc').href = `${C.calc}#u=${unit}&s=${L}x${W}&k=${KERF}&t=0&g=1&p=${p}`;
+    const top = groups.includes(v.t) ? v.t : groups[0], p = m.parts.filter((x) => x.t === top).map((x) => [encodeURIComponent(C.parts[x.key]).slice(0, 72), x.l, x.w, x.q].join(',')).join(';');
+    $('to-calc').href = `${C.calc}#u=${unit}&s=${L}x${WS}&k=${KERF}&t=0&g=1&p=${p}`;
   }
 
   // ---- hepsi ---------------------------------------------------------------------------------
@@ -368,11 +413,12 @@
       draw(m);
       list(m);
       slots(m);
+      drawTexts(m);
       clearTimeout(timer);
       timer = setTimeout(() => sheets(m), 150);
       save();
     }
-    $('span').textContent = C.spanText ? fill(C.spanText, { c: show(m.clear), l: show(m.limit), u: unit, records: m.records, knee: m.knee ? show(m.knee) : '', ...words(m) }) : '';
+    $('span').textContent = C.spanText ? fill(local(C.spanText), { c: show(m.clear), l: show(m.limit), u: unit, records: m.records, knee: m.knee ? show(m.knee) : '', ...words(m) }) : '';
     $('warn').hidden = !msg.length;
     $('warn').innerHTML = msg.map((s) => `<p>${esc(s)}</p>`).join('');
   }
