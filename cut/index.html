@@ -6,14 +6,27 @@
 <title>0X Cut</title>
 <meta name="robots" content="noindex">
 <link rel="icon" href="../cutplan.png">
+<meta name="description" content="Type your parts, see where to cut. Free, works offline.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="0X Cut: free cut list optimizer">
+<meta property="og:description" content="Type your parts, see where to cut. Free, works offline.">
+<meta property="og:url" content="https://0xstudioapps.github.io/cut/">
+<meta property="og:image" content="https://0xstudioapps.github.io/cut/card.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <script>
   // 0X Cut'tan paylaşılan planlardaki QR ve linkin, ayrıca Instagram profilinin hedefi. Basılmış QR'lar bu adresi
   // taşır; hedef buradan değişir. Android Play'e gider (kaynak Play Console'da UTM ile ayrı görünür), iPhone ve
   // bilgisayar uygulamayı kuramadığı için tarayıcıda çalışan kesim aracına gider.
   var q = location.search;
   var from = q.indexOf('ig') >= 0 ? ['instagram', 'bio', 'profile'] : [q.indexOf('pdf') >= 0 ? 'pdf' : 'message', 'share', '0xcut'];
+  // Davet: kod "#" sonrasındadır, sunucuya gitmez; Play uygulamaya "referrer" içinde verir (bkz. 0X Cut Invite.kt).
+  var invite = /^#([2-9A-HJ-NP-Z]{6})$/.exec(location.hash);
+  if (invite) from = ['invite', 'app', 'friend'];
   var play = 'https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&referrer=' +
-    encodeURIComponent('utm_source=' + from[0] + '&utm_medium=' + from[1] + '&utm_campaign=' + from[2]);
+    encodeURIComponent('utm_source=' + from[0] + '&utm_medium=' + from[1] + '&utm_campaign=' + from[2] + (invite ? '&invite=' + invite[1] : ''));
   var tools = {
     en: 'en/cut-list-optimizer', tr: 'tr/sunta-mdf-kesim-plani', de: 'de/zuschnittoptimierung', es: 'es/optimizador-de-cortes',
     fr: 'fr/optimisation-decoupe-panneaux', pt: 'pt/plano-de-corte', ru: 'ru/raskroy-ldsp', ar: 'ar/cut-list-optimizer', hi: 'hi/cut-list-optimizer'
