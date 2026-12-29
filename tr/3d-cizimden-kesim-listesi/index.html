@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="tr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3D Çizimden Kesim Listesi – Ücretsiz STL ve OBJ Parça Listesi | 0X Cut</title>
+<meta name="description" content="3D mobilya çiziminizi ücretsiz kesim listesine çevirin. SketchUp, Fusion, FreeCAD ya da Blender’dan aldığınız STL veya OBJ dosyasını açın: her levha ölçülür, kalınlığa göre ayrılır, kesim planına hazır olur. Dosya cihazınızda kalır.">
+<link rel="canonical" href="https://0xstudioapps.github.io/tr/3d-cizimden-kesim-listesi/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/3d-model-to-cut-list/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/zuschnittliste-aus-3d-modell/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/lista-de-corte-desde-modelo-3d/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/liste-de-debit-depuis-modele-3d/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/lista-de-corte-de-modelo-3d/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/raskroy-iz-3d-modeli/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/3d-cizimden-kesim-listesi/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/3d-model-to-cut-list/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="3D Çizimden Kesim Listesi">
+<meta property="og:description" content="3D mobilya çiziminizi ücretsiz kesim listesine çevirin. SketchUp, Fusion, FreeCAD ya da Blender’dan aldığınız STL veya OBJ dosyasını açın: her levha ölçülür, kalınlığa göre ayrılır, kesim planına hazır olur. Dosya cihazınızda kalır.">
+<meta property="og:url" content="https://0xstudioapps.github.io/tr/3d-cizimden-kesim-listesi/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<style>
+.drop { display: grid; gap: 4px; place-items: center; text-align: center; border: 2px dashed var(--line); border-radius: 12px; padding: 26px 16px; cursor: pointer; }
+.drop.over, .drop:hover, .drop:focus-within { border-color: var(--accent); }
+.drop input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.drop b { color: var(--accent); font-size: 17px; }
+.drop span { color: var(--muted); font-size: 14px; }
+#view { display: block; width: 100%; height: 320px; touch-action: pan-y; cursor: grab; border-radius: 10px; background: var(--bg); }
+.file-unit { max-width: 220px; margin-top: 10px; }
+.file-unit select { font: inherit; font-size: 16px; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 8px 9px; }
+.thick { margin-top: 18px; }
+.thick-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.thick-head h3 { margin: 0; }
+.thick-head .btn[hidden] { display: none; }
+.parts { width: 100%; border-collapse: collapse; margin-top: 6px; font-variant-numeric: tabular-nums; }
+.parts th { font-size: 12px; font-weight: 600; color: var(--muted); text-align: start; padding: 4px 6px; }
+.parts td { border-top: 1px solid var(--line-soft); padding: 5px 6px; vertical-align: middle; }
+.parts td:first-child { white-space: nowrap; width: 48px; }
+.parts td.n, .parts th:nth-child(n+3) { text-align: end; white-space: nowrap; }
+.parts .dot { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-inline-start: 6px; }
+.parts input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--accent); vertical-align: middle; }
+.parts input[type="text"] { padding: 5px 7px; font-size: 15px; }
+.parts small { display: block; color: var(--faint); font-size: 12px; margin-top: 2px; }
+.parts tr.off td { opacity: .45; }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "3D Çizimden Kesim Listesi", "url": "https://0xstudioapps.github.io/tr/3d-cizimden-kesim-listesi/", "description": "3D mobilya çiziminizi ücretsiz kesim listesine çevirin. SketchUp, Fusion, FreeCAD ya da Blender’dan aldığınız STL veya OBJ dosyasını açın: her levha ölçülür, kalınlığa göre ayrılır, kesim planına hazır olur. Dosya cihazınızda kalır.", "inLanguage": "tr", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/tools/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Cut</span></a>
+    <nav class="langs" aria-label="Dil"><a href="/en/3d-model-to-cut-list/" hreflang="en" lang="en">EN</a><a href="/de/zuschnittliste-aus-3d-modell/" hreflang="de" lang="de">DE</a><a href="/es/lista-de-corte-desde-modelo-3d/" hreflang="es" lang="es">ES</a><a href="/fr/liste-de-debit-depuis-modele-3d/" hreflang="fr" lang="fr">FR</a><a href="/pt/lista-de-corte-de-modelo-3d/" hreflang="pt" lang="pt">PT</a><a href="/ru/raskroy-iz-3d-modeli/" hreflang="ru" lang="ru">RU</a><a href="/tr/3d-cizimden-kesim-listesi/" hreflang="tr" lang="tr" aria-current="page">TR</a></nav>
+  </header>
+
+  <h1>3D Çizimden Kesim Listesi</h1>
+  <p class="lead">Mobilyanızın STL ya da OBJ dosyasını açın. Her levha ölçülüp sayılır, kalınlığa göre ayrılır ve tek dokunuşla kesim planına dönüşür. Ücretsiz, kayıt yok.</p>
+
+  <section class="card" aria-labelledby="file-h">
+    <div class="card-title"><h2 id="file-h">3D dosyanız</h2></div>
+    <label class="drop" id="drop"><input type="file" id="file" accept=".stl,.obj" multiple><b>STL ya da OBJ dosyası seçin</b><span>ya da buraya bırakın. Dosya cihazınızda kalır.</span></label>
+    <div class="row-actions"><button type="button" class="btn ghost" id="sample">Örnek dolabı dene</button></div>
+    <p class="status" id="status" aria-live="polite"></p>
+    <div class="warn" id="warn" role="alert" hidden></div>
+    <noscript><p class="warn">Bu hesaplayıcı JavaScript ister.</p></noscript>
+  </section>
+
+  <section class="card" id="result" aria-labelledby="res-h" hidden>
+    <div class="card-title">
+      <h2 id="res-h">Bulunan parçalar</h2>
+      <div class="seg" id="units" role="group" aria-label="Birim"><button type="button" data-unit="mm">mm</button><button type="button" data-unit="cm">cm</button><button type="button" data-unit="in">in</button></div>
+    </div>
+    <canvas id="view" tabindex="0" role="img" aria-label="Çizimin 3D resmi"></canvas>
+    <p class="hint">Döndürmek için yana sürükleyin. Kulp ve ayak gibi kesmeyeceklerinizin işaretini kaldırın.</p>
+    <label class="f file-unit"><span>Çizimin birimi</span><select id="file-unit"><option>mm</option><option>cm</option><option>m</option><option>in</option><option>ft</option></select></label>
+    <div id="groups"></div>
+    <div class="share"><button type="button" class="btn ghost" id="copy">Tabloyu kopyala</button><button type="button" class="btn ghost" id="csv">CSV indir</button><small id="copy-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Planı testereye götür</h2><p>0X Cut, Android için ücretsiz uygulama</p></div>
+    </div>
+    <ul><li>Her kesim atölye sırasıyla, testerede ayarlanacak şerit ölçüsüyle</li><li>A4 PDF, WhatsApp için resim, Excel ve parça etiketleri</li><li>Bir işte birden çok malzeme, kenar bandı, üçgen ve daire parçalar</li><li>İşlerini kaydeder, internetsiz çalışır</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dmodel_tr">Google Play&#x27;den indir</a>
+    <p class="fine">Ücretsiz, hesap yok, reklam yok. İsteğe bağlı Pro; artık stoğu, logolu teklif, QR etiket ve dolap modülü ekler.</p>
+  </section>
+
+  <article>
+<h2>Nasıl çalışır?</h2>
+    <ol><li><b>Çizimi STL ya da OBJ olarak dışa aktarın.</b> Her levha ayrı bir gövde, grup ya da bileşen olsun. Levhalar birbirine değebilir.</li><li><b>Dosyayı burada açın.</b> Her levhanın boyu, eni ve kalınlığı ölçülür; eğik duran levha da doğru ölçülür. Aynı levhalar birlikte sayılır.</li><li><b>Birimi kontrol edin.</b> STL ve OBJ dosyasında birim yazmaz; levha kalınlıklarından bulunur. Ölçüler yanlış görünüyorsa değiştirin.</li><li><b>Kesim planını yapın.</b> Her kalınlık, parçaları yazılmış olarak <a href="/tr/sunta-mdf-kesim-plani/">Sunta ve MDF Kesim Planı</a> sayfasında açılır. Levha ölçüsünü ve testere payını orada girin.</li></ol>
+    <h2>Programınızdan dışa aktarma</h2>
+    <ul><li><b>SketchUp Free (web):</b> Menü › Download › STL.</li><li><b>Fusion:</b> Soldaki listede bileşene sağ tıklayın › Save As Mesh › STL. Hepsi tek dosyada ya da her gövde ayrı dosyada olabilir; ikisi de burada açılır.</li><li><b>FreeCAD:</b> Gövdeleri seçin › Dosya › Dışa aktar › STL ya da OBJ.</li><li><b>Blender:</b> File › Export › STL ya da OBJ. OBJ, parça adlarını da taşır.</li></ul>
+    <h2>Sorular</h2>
+    <dl><dt>Birkaç levha neden tek parça çıktı?</dt><dd>Çizimde tek katıda birleştirilmişlerdir (union). Levhaları ayrı bırakıp yeniden dışa aktarın.</dd><dt>Kavisli parçalar ne olur?</dt><dd>Sayfa, parçayı çevreleyen en küçük dikdörtgenin ölçüsünü verir ve işaretler; ne kadar levha gerektiğini görürsünüz.</dd><dt>Geçmeler ölçüye dahil mi?</dt><dd>Çizildiyse evet. Zıvana ya da lamba da levhadan kesileceği için boya katılır.</dd><dt>Ray, vida ve kulplar listeye girer mi?</dt><dd>Yassı levha olmayan küçük parçalar işaretsiz gelir. İstediğiniz satırı işaretleyin ya da kaldırın.</dd><dt>SKP, STEP ya da F3D dosyası açılır mı?</dt><dd>Hayır, yalnız STL ve OBJ. Yukarıdaki programların hepsi bunlardan birini verir.</dd></dl>
+  </article>
+
+  <nav class="related" aria-labelledby="rel-h"><h2 id="rel-h">Ücretsiz hesaplayıcılar</h2><ul><li><a href="/tr/sunta-mdf-kesim-plani/">Sunta ve MDF kesim planı</a></li><li><a href="/tr/profil-kesim-hesaplama/">Profil ve boru kesim hesaplama</a></li><li><a href="/tr/lazer-kesim-maliyet-hesaplama/">Lazer Kesim Maliyet Hesaplama</a></li><li><a href="/tr/cnc-kesme-hizi-devir-hesaplama/">CNC kesme hızı ve devir hesaplama</a></li><li><a href="/tr/kereste-hacmi-hesaplama/">Kereste hacmi hesaplama</a></li></ul></nav>
+
+  <footer>Çerez yok, izleme yok. Dosya tarayıcınızda okunur, hiçbir yere gönderilmez.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"decimalComma":true,"cutPath":"/tr/sunta-mdf-kesim-plani/","strings":{"reading":"Dosya okunuyor…","found":"{file}: {n} parça","files":"{n} dosya","sampleLabel":"Örnek dolap","thick":"{t} {u} kalınlık","plan":"Kesim planını yap","part":"Parça {n}","thickness":"Kalınlık","shaped":"Kavisli ya da oyuklu: çevresindeki dikdörtgenin ölçüsü","copied":"Kopyalandı","big":"Dosya çok büyük. Sınır 48 MB ve 300.000 üçgen.","bad":"Dosya okunamadı. Çizimi STL ya da OBJ olarak yeniden dışa aktarın.","empty":"Bu dosyada katı parça bulunamadı.","wrongType":"Yalnız STL ve OBJ dosyaları açılır.","sampleNames":["Yan","Alt","Raf","Kuşak","Arkalık","Kapak"],"name":"Ad","length":"Boy","width":"En","qty":"Adet"}}</script>
+<script src="/assets/calc/model.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

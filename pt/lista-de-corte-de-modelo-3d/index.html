@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="pt" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lista de corte a partir de modelo 3D – grátis com STL e OBJ | 0X Cut</title>
+<meta name="description" content="Transforme seu modelo 3D em lista de corte de graça. Abra um arquivo STL ou OBJ do SketchUp, Fusion, FreeCAD ou Blender: cada chapa é medida, separada por espessura e fica pronta para o plano de corte. O arquivo não sai do seu aparelho.">
+<link rel="canonical" href="https://0xstudioapps.github.io/pt/lista-de-corte-de-modelo-3d/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/3d-model-to-cut-list/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/zuschnittliste-aus-3d-modell/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/lista-de-corte-desde-modelo-3d/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/liste-de-debit-depuis-modele-3d/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/lista-de-corte-de-modelo-3d/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/raskroy-iz-3d-modeli/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/3d-cizimden-kesim-listesi/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/3d-model-to-cut-list/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Lista de corte a partir de modelo 3D">
+<meta property="og:description" content="Transforme seu modelo 3D em lista de corte de graça. Abra um arquivo STL ou OBJ do SketchUp, Fusion, FreeCAD ou Blender: cada chapa é medida, separada por espessura e fica pronta para o plano de corte. O arquivo não sai do seu aparelho.">
+<meta property="og:url" content="https://0xstudioapps.github.io/pt/lista-de-corte-de-modelo-3d/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<style>
+.drop { display: grid; gap: 4px; place-items: center; text-align: center; border: 2px dashed var(--line); border-radius: 12px; padding: 26px 16px; cursor: pointer; }
+.drop.over, .drop:hover, .drop:focus-within { border-color: var(--accent); }
+.drop input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.drop b { color: var(--accent); font-size: 17px; }
+.drop span { color: var(--muted); font-size: 14px; }
+#view { display: block; width: 100%; height: 320px; touch-action: pan-y; cursor: grab; border-radius: 10px; background: var(--bg); }
+.file-unit { max-width: 220px; margin-top: 10px; }
+.file-unit select { font: inherit; font-size: 16px; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 8px 9px; }
+.thick { margin-top: 18px; }
+.thick-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.thick-head h3 { margin: 0; }
+.thick-head .btn[hidden] { display: none; }
+.parts { width: 100%; border-collapse: collapse; margin-top: 6px; font-variant-numeric: tabular-nums; }
+.parts th { font-size: 12px; font-weight: 600; color: var(--muted); text-align: start; padding: 4px 6px; }
+.parts td { border-top: 1px solid var(--line-soft); padding: 5px 6px; vertical-align: middle; }
+.parts td:first-child { white-space: nowrap; width: 48px; }
+.parts td.n, .parts th:nth-child(n+3) { text-align: end; white-space: nowrap; }
+.parts .dot { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-inline-start: 6px; }
+.parts input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--accent); vertical-align: middle; }
+.parts input[type="text"] { padding: 5px 7px; font-size: 15px; }
+.parts small { display: block; color: var(--faint); font-size: 12px; margin-top: 2px; }
+.parts tr.off td { opacity: .45; }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Lista de corte a partir de modelo 3D", "url": "https://0xstudioapps.github.io/pt/lista-de-corte-de-modelo-3d/", "description": "Transforme seu modelo 3D em lista de corte de graça. Abra um arquivo STL ou OBJ do SketchUp, Fusion, FreeCAD ou Blender: cada chapa é medida, separada por espessura e fica pronta para o plano de corte. O arquivo não sai do seu aparelho.", "inLanguage": "pt", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/tools/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Cut</span></a>
+    <nav class="langs" aria-label="Idioma"><a href="/en/3d-model-to-cut-list/" hreflang="en" lang="en">EN</a><a href="/de/zuschnittliste-aus-3d-modell/" hreflang="de" lang="de">DE</a><a href="/es/lista-de-corte-desde-modelo-3d/" hreflang="es" lang="es">ES</a><a href="/fr/liste-de-debit-depuis-modele-3d/" hreflang="fr" lang="fr">FR</a><a href="/pt/lista-de-corte-de-modelo-3d/" hreflang="pt" lang="pt" aria-current="page">PT</a><a href="/ru/raskroy-iz-3d-modeli/" hreflang="ru" lang="ru">RU</a><a href="/tr/3d-cizimden-kesim-listesi/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Lista de corte a partir de modelo 3D</h1>
+  <p class="lead">Abra o arquivo STL ou OBJ do seu móvel. Cada peça é medida e contada, separada por espessura, e com um toque vira plano de corte. Grátis e sem cadastro.</p>
+
+  <section class="card" aria-labelledby="file-h">
+    <div class="card-title"><h2 id="file-h">Seu arquivo 3D</h2></div>
+    <label class="drop" id="drop"><input type="file" id="file" accept=".stl,.obj" multiple><b>Escolher um arquivo STL ou OBJ</b><span>ou solte aqui. O arquivo não sai do seu aparelho.</span></label>
+    <div class="row-actions"><button type="button" class="btn ghost" id="sample">Testar um armário de exemplo</button></div>
+    <p class="status" id="status" aria-live="polite"></p>
+    <div class="warn" id="warn" role="alert" hidden></div>
+    <noscript><p class="warn">Esta calculadora precisa de JavaScript.</p></noscript>
+  </section>
+
+  <section class="card" id="result" aria-labelledby="res-h" hidden>
+    <div class="card-title">
+      <h2 id="res-h">Peças encontradas</h2>
+      <div class="seg" id="units" role="group" aria-label="Unidade"><button type="button" data-unit="mm">mm</button><button type="button" data-unit="cm">cm</button><button type="button" data-unit="in">in</button></div>
+    </div>
+    <canvas id="view" tabindex="0" role="img" aria-label="Imagem 3D do modelo"></canvas>
+    <p class="hint">Arraste de lado para girar. Desmarque o que você não vai cortar, como puxadores e pés.</p>
+    <label class="f file-unit"><span>Unidade do desenho</span><select id="file-unit"><option>mm</option><option>cm</option><option>m</option><option>in</option><option>ft</option></select></label>
+    <div id="groups"></div>
+    <div class="share"><button type="button" class="btn ghost" id="copy">Copiar a tabela</button><button type="button" class="btn ghost" id="csv">Baixar CSV</button><small id="copy-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Leve o plano para a serra</h2><p>0X Cut, app grátis para Android</p></div>
+    </div>
+    <ul><li>Cada corte na ordem da oficina, com a largura da tira para ajustar a serra</li><li>PDF em A4 ou Carta, imagens para WhatsApp, Excel e etiquetas de peças</li><li>Vários materiais num projeto, fita de borda, triângulos e círculos</li><li>Salva seus projetos e funciona sem internet</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dmodel_pt">Baixe no Google Play</a>
+    <p class="fine">Grátis, sem conta e sem anúncios. Pro opcional: estoque de sobras, orçamentos com sua logo, etiquetas QR e o módulo de armários.</p>
+  </section>
+
+  <article>
+<h2>Como funciona</h2>
+    <ol><li><b>Exporte o modelo em STL ou OBJ.</b> Desenhe cada peça como um corpo, grupo ou componente próprio. As peças podem se encostar.</li><li><b>Abra o arquivo aqui.</b> O comprimento, a largura e a espessura de cada peça são medidos, mesmo que ela esteja inclinada. Peças iguais são contadas juntas.</li><li><b>Confira a unidade.</b> Arquivos STL e OBJ não dizem a unidade; ela é deduzida pelas espessuras. Se as medidas parecerem erradas, troque.</li><li><b>Faça o plano de corte.</b> Cada espessura abre no <a href="/pt/plano-de-corte/">Plano de corte de chapas</a> com as peças já preenchidas. Lá você informa a medida da chapa e a espessura da serra.</li></ol>
+    <h2>Como exportar do seu programa</h2>
+    <ul><li><b>SketchUp Free (web):</b> Menu › Download › STL.</li><li><b>Fusion:</b> Clique com o botão direito no componente do navegador › Save As Mesh › STL. Um arquivo só ou um por corpo: os dois funcionam aqui.</li><li><b>FreeCAD:</b> Selecione os corpos › Arquivo › Exportar › STL ou OBJ.</li><li><b>Blender:</b> File › Export › STL ou OBJ. O OBJ mantém os nomes das peças.</li></ul>
+    <h2>Perguntas</h2>
+    <dl><dt>Por que várias peças saíram como uma só?</dt><dd>No desenho elas foram unidas em um único sólido. Deixe as peças separadas e exporte de novo.</dd><dt>E as peças curvas?</dt><dd>A página dá a medida do menor retângulo em volta da peça e avisa, para você saber quanta chapa ela precisa.</dd><dt>Os encaixes contam na medida?</dt><dd>Sim, se estiverem desenhados. Uma espiga ou lingueta entra no comprimento porque também é cortada da chapa.</dd><dt>Corrediças, parafusos e puxadores aparecem?</dt><dd>Peças pequenas que não são chapas planas vêm desmarcadas. Você pode marcar ou desmarcar qualquer linha.</dd><dt>Posso abrir um arquivo SKP, STEP ou F3D?</dt><dd>Não, só STL e OBJ. Todos os programas acima exportam um dos dois.</dd></dl>
+  </article>
+
+  <nav class="related" aria-labelledby="rel-h"><h2 id="rel-h">Calculadoras grátis</h2><ul><li><a href="/pt/plano-de-corte/">Otimizador de corte (chapas)</a></li><li><a href="/pt/corte-linear/">Otimizador de corte linear (barras, tubos, perfis)</a></li><li><a href="/pt/calculadora-de-custo-de-corte-a-laser/">Calculadora de Custo de Corte a Laser</a></li><li><a href="/pt/calculadora-de-volume-de-madeira/">Calculadora de volume de madeira</a></li></ul></nav>
+
+  <footer>Sem cookies e sem rastreamento. O arquivo é lido no seu navegador e não é enviado a lugar nenhum.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"decimalComma":true,"cutPath":"/pt/plano-de-corte/","strings":{"reading":"Lendo o arquivo…","found":"{file}: {n} peças","files":"{n} arquivos","sampleLabel":"Armário de exemplo","thick":"{t} {u} de espessura","plan":"Fazer o plano de corte","part":"Peça {n}","thickness":"Espessura","shaped":"Curva ou com recorte: medida do retângulo em volta","copied":"Copiado","big":"O arquivo é grande demais. O limite é 48 MB e 300.000 triângulos.","bad":"Não foi possível ler o arquivo. Exporte o modelo de novo em STL ou OBJ.","empty":"Nenhuma peça sólida foi encontrada neste arquivo.","wrongType":"Só é possível abrir arquivos STL e OBJ.","sampleNames":["Lateral","Base","Prateleira","Travessa","Fundo","Porta"],"name":"Nome","length":"Comprimento","width":"Largura","qty":"Qtd."}}</script>
+<script src="/assets/calc/model.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

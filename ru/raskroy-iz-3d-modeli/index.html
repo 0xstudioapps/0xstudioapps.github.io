@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Список раскроя из 3D-модели – бесплатно из STL и OBJ | 0X Cut</title>
+<meta name="description" content="Превратите 3D-модель мебели в список раскроя бесплатно. Откройте файл STL или OBJ из SketchUp, Fusion, FreeCAD или Blender: каждая деталь измеряется, детали делятся по толщине и готовы для карты раскроя. Файл остаётся на вашем устройстве.">
+<link rel="canonical" href="https://0xstudioapps.github.io/ru/raskroy-iz-3d-modeli/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/3d-model-to-cut-list/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/zuschnittliste-aus-3d-modell/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/lista-de-corte-desde-modelo-3d/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/liste-de-debit-depuis-modele-3d/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/lista-de-corte-de-modelo-3d/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/raskroy-iz-3d-modeli/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/3d-cizimden-kesim-listesi/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/3d-model-to-cut-list/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Список раскроя из 3D-модели">
+<meta property="og:description" content="Превратите 3D-модель мебели в список раскроя бесплатно. Откройте файл STL или OBJ из SketchUp, Fusion, FreeCAD или Blender: каждая деталь измеряется, детали делятся по толщине и готовы для карты раскроя. Файл остаётся на вашем устройстве.">
+<meta property="og:url" content="https://0xstudioapps.github.io/ru/raskroy-iz-3d-modeli/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<style>
+.drop { display: grid; gap: 4px; place-items: center; text-align: center; border: 2px dashed var(--line); border-radius: 12px; padding: 26px 16px; cursor: pointer; }
+.drop.over, .drop:hover, .drop:focus-within { border-color: var(--accent); }
+.drop input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.drop b { color: var(--accent); font-size: 17px; }
+.drop span { color: var(--muted); font-size: 14px; }
+#view { display: block; width: 100%; height: 320px; touch-action: pan-y; cursor: grab; border-radius: 10px; background: var(--bg); }
+.file-unit { max-width: 220px; margin-top: 10px; }
+.file-unit select { font: inherit; font-size: 16px; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 8px 9px; }
+.thick { margin-top: 18px; }
+.thick-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.thick-head h3 { margin: 0; }
+.thick-head .btn[hidden] { display: none; }
+.parts { width: 100%; border-collapse: collapse; margin-top: 6px; font-variant-numeric: tabular-nums; }
+.parts th { font-size: 12px; font-weight: 600; color: var(--muted); text-align: start; padding: 4px 6px; }
+.parts td { border-top: 1px solid var(--line-soft); padding: 5px 6px; vertical-align: middle; }
+.parts td:first-child { white-space: nowrap; width: 48px; }
+.parts td.n, .parts th:nth-child(n+3) { text-align: end; white-space: nowrap; }
+.parts .dot { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-inline-start: 6px; }
+.parts input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--accent); vertical-align: middle; }
+.parts input[type="text"] { padding: 5px 7px; font-size: 15px; }
+.parts small { display: block; color: var(--faint); font-size: 12px; margin-top: 2px; }
+.parts tr.off td { opacity: .45; }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Список раскроя из 3D-модели", "url": "https://0xstudioapps.github.io/ru/raskroy-iz-3d-modeli/", "description": "Превратите 3D-модель мебели в список раскроя бесплатно. Откройте файл STL или OBJ из SketchUp, Fusion, FreeCAD или Blender: каждая деталь измеряется, детали делятся по толщине и готовы для карты раскроя. Файл остаётся на вашем устройстве.", "inLanguage": "ru", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/tools/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Cut</span></a>
+    <nav class="langs" aria-label="Язык"><a href="/en/3d-model-to-cut-list/" hreflang="en" lang="en">EN</a><a href="/de/zuschnittliste-aus-3d-modell/" hreflang="de" lang="de">DE</a><a href="/es/lista-de-corte-desde-modelo-3d/" hreflang="es" lang="es">ES</a><a href="/fr/liste-de-debit-depuis-modele-3d/" hreflang="fr" lang="fr">FR</a><a href="/pt/lista-de-corte-de-modelo-3d/" hreflang="pt" lang="pt">PT</a><a href="/ru/raskroy-iz-3d-modeli/" hreflang="ru" lang="ru" aria-current="page">RU</a><a href="/tr/3d-cizimden-kesim-listesi/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Список раскроя из 3D-модели</h1>
+  <p class="lead">Откройте файл STL или OBJ вашей мебели. Каждая деталь измеряется и считается, детали делятся по толщине, и одним касанием получается карта раскроя. Бесплатно и без регистрации.</p>
+
+  <section class="card" aria-labelledby="file-h">
+    <div class="card-title"><h2 id="file-h">Ваш 3D-файл</h2></div>
+    <label class="drop" id="drop"><input type="file" id="file" accept=".stl,.obj" multiple><b>Выбрать файл STL или OBJ</b><span>или перетащите его сюда. Файл остаётся на вашем устройстве.</span></label>
+    <div class="row-actions"><button type="button" class="btn ghost" id="sample">Попробовать на примере шкафа</button></div>
+    <p class="status" id="status" aria-live="polite"></p>
+    <div class="warn" id="warn" role="alert" hidden></div>
+    <noscript><p class="warn">Для этого калькулятора нужен JavaScript.</p></noscript>
+  </section>
+
+  <section class="card" id="result" aria-labelledby="res-h" hidden>
+    <div class="card-title">
+      <h2 id="res-h">Найденные детали</h2>
+      <div class="seg" id="units" role="group" aria-label="Единицы"><button type="button" data-unit="mm">mm</button><button type="button" data-unit="cm">cm</button><button type="button" data-unit="in">in</button></div>
+    </div>
+    <canvas id="view" tabindex="0" role="img" aria-label="3D-изображение модели"></canvas>
+    <p class="hint">Чтобы повернуть, ведите в сторону. Снимите отметку с того, что не нужно пилить, например с ручек и ножек.</p>
+    <label class="f file-unit"><span>Единицы чертежа</span><select id="file-unit"><option>mm</option><option>cm</option><option>m</option><option>in</option><option>ft</option></select></label>
+    <div id="groups"></div>
+    <div class="share"><button type="button" class="btn ghost" id="copy">Скопировать таблицу</button><button type="button" class="btn ghost" id="csv">Скачать CSV</button><small id="copy-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Возьмите раскрой к пиле</h2><p>0X Cut, бесплатное приложение для Android</p></div>
+    </div>
+    <ul><li>Каждый рез в порядке цеха, с шириной полосы для вашей пилы</li><li>PDF A4 или Letter, картинки для WhatsApp, Excel и этикетки деталей</li><li>Несколько материалов в одном заказе, кромка, треугольники и круги</li><li>Сохраняет заказы и работает без интернета</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dmodel_ru">Скачать в Google Play</a>
+    <p class="fine">Бесплатно, без аккаунта и без рекламы. Pro по желанию: склад обрезков, сметы с вашим логотипом, QR-этикетки и модуль корпусной мебели.</p>
+  </section>
+
+  <article>
+<h2>Как это работает</h2>
+    <ol><li><b>Экспортируйте модель в STL или OBJ.</b> Каждая деталь должна быть отдельным телом, группой или компонентом. Детали могут касаться друг друга.</li><li><b>Откройте файл здесь.</b> Измеряются длина, ширина и толщина каждой детали, даже если она стоит под углом. Одинаковые детали считаются вместе.</li><li><b>Проверьте единицы.</b> В файлах STL и OBJ единицы не указаны, они определяются по толщине листа. Если размеры выглядят неверно, измените единицы.</li><li><b>Сделайте карту раскроя.</b> Каждая толщина открывается на странице «<a href="/ru/raskroy-ldsp/">Раскрой ЛДСП онлайн</a>» с уже заполненными деталями. Там укажите размер листа и ширину пропила.</li></ol>
+    <h2>Экспорт из вашей программы</h2>
+    <ul><li><b>SketchUp Free (веб):</b> Меню › Download › STL.</li><li><b>Fusion:</b> Правый клик по компоненту в браузере › Save As Mesh › STL. Один файл или отдельный файл на каждое тело: подходят оба варианта.</li><li><b>FreeCAD:</b> Выберите тела › Файл › Экспортировать › STL или OBJ.</li><li><b>Blender:</b> File › Export › STL или OBJ. В OBJ сохраняются названия деталей.</li></ul>
+    <h2>Вопросы</h2>
+    <dl><dt>Почему несколько деталей стали одной?</dt><dd>В чертеже они объединены в одно тело. Оставьте детали отдельными и экспортируйте ещё раз.</dd><dt>А что с криволинейными деталями?</dt><dd>Страница показывает размер наименьшего прямоугольника вокруг детали и отмечает её, чтобы вы знали, сколько листа нужно.</dd><dt>Входят ли соединения в размер?</dt><dd>Да, если они начерчены. Шип или гребень добавляется к длине, потому что его тоже вырезают из листа.</dd><dt>Попадут ли в список направляющие, винты и ручки?</dt><dd>С мелких деталей, которые не похожи на плоский лист, отметка снята. Любую строку можно включить или выключить.</dd><dt>Можно ли открыть SKP, STEP или F3D?</dt><dd>Нет, только STL и OBJ. Все программы выше умеют сохранять в одном из них.</dd></dl>
+  </article>
+
+  <nav class="related" aria-labelledby="rel-h"><h2 id="rel-h">Бесплатные калькуляторы</h2><ul><li><a href="/ru/raskroy-ldsp/">Оптимизатор раскроя (листы)</a></li><li><a href="/ru/lineyny-raskroy/">Линейный раскрой (прутки, трубы, профили)</a></li><li><a href="/ru/kalkulyator-stoimosti-lazernoy-rezki/">Калькулятор стоимости лазерной резки</a></li><li><a href="/ru/kalkulyator-kubatury-pilomaterialov/">Калькулятор кубатуры пиломатериалов</a></li></ul></nav>
+
+  <footer>Без cookie и слежки. Файл читается в вашем браузере и никуда не отправляется.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"decimalComma":true,"cutPath":"/ru/raskroy-ldsp/","strings":{"reading":"Читаем файл…","found":"{file}: деталей {n}","files":"Файлов: {n}","sampleLabel":"Пример шкафа","thick":"Толщина {t} {u}","plan":"Сделать карту раскроя","part":"Деталь {n}","thickness":"Толщина","shaped":"Кривая или с вырезом: размер прямоугольника вокруг неё","copied":"Скопировано","big":"Файл слишком большой. Предел: 48 МБ и 300 000 треугольников.","bad":"Не удалось прочитать файл. Экспортируйте модель ещё раз в STL или OBJ.","empty":"В этом файле не найдено объёмных деталей.","wrongType":"Можно открыть только файлы STL и OBJ.","sampleNames":["Боковина","Дно","Полка","Планка","Задняя стенка","Дверь"],"name":"Название","length":"Длина","width":"Ширина","qty":"Кол-во"}}</script>
+<script src="/assets/calc/model.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

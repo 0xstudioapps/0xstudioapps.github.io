@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>3D Model to Cut List – Free STL and OBJ Cut List Generator | 0X Cut</title>
+<meta name="description" content="Turn a 3D model into a cut list for free. Open an STL or OBJ file from SketchUp, Fusion, FreeCAD or Blender: every board is measured, grouped by thickness and ready for a cutting plan. The file stays on your device.">
+<link rel="canonical" href="https://0xstudioapps.github.io/en/3d-model-to-cut-list/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/3d-model-to-cut-list/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/zuschnittliste-aus-3d-modell/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/lista-de-corte-desde-modelo-3d/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/liste-de-debit-depuis-modele-3d/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/lista-de-corte-de-modelo-3d/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/raskroy-iz-3d-modeli/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/3d-cizimden-kesim-listesi/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/3d-model-to-cut-list/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="3D Model to Cut List">
+<meta property="og:description" content="Turn a 3D model into a cut list for free. Open an STL or OBJ file from SketchUp, Fusion, FreeCAD or Blender: every board is measured, grouped by thickness and ready for a cutting plan. The file stays on your device.">
+<meta property="og:url" content="https://0xstudioapps.github.io/en/3d-model-to-cut-list/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<style>
+.drop { display: grid; gap: 4px; place-items: center; text-align: center; border: 2px dashed var(--line); border-radius: 12px; padding: 26px 16px; cursor: pointer; }
+.drop.over, .drop:hover, .drop:focus-within { border-color: var(--accent); }
+.drop input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.drop b { color: var(--accent); font-size: 17px; }
+.drop span { color: var(--muted); font-size: 14px; }
+#view { display: block; width: 100%; height: 320px; touch-action: pan-y; cursor: grab; border-radius: 10px; background: var(--bg); }
+.file-unit { max-width: 220px; margin-top: 10px; }
+.file-unit select { font: inherit; font-size: 16px; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 8px 9px; }
+.thick { margin-top: 18px; }
+.thick-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.thick-head h3 { margin: 0; }
+.thick-head .btn[hidden] { display: none; }
+.parts { width: 100%; border-collapse: collapse; margin-top: 6px; font-variant-numeric: tabular-nums; }
+.parts th { font-size: 12px; font-weight: 600; color: var(--muted); text-align: start; padding: 4px 6px; }
+.parts td { border-top: 1px solid var(--line-soft); padding: 5px 6px; vertical-align: middle; }
+.parts td:first-child { white-space: nowrap; width: 48px; }
+.parts td.n, .parts th:nth-child(n+3) { text-align: end; white-space: nowrap; }
+.parts .dot { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-inline-start: 6px; }
+.parts input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--accent); vertical-align: middle; }
+.parts input[type="text"] { padding: 5px 7px; font-size: 15px; }
+.parts small { display: block; color: var(--faint); font-size: 12px; margin-top: 2px; }
+.parts tr.off td { opacity: .45; }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "3D Model to Cut List", "url": "https://0xstudioapps.github.io/en/3d-model-to-cut-list/", "description": "Turn a 3D model into a cut list for free. Open an STL or OBJ file from SketchUp, Fusion, FreeCAD or Blender: every board is measured, grouped by thickness and ready for a cutting plan. The file stays on your device.", "inLanguage": "en", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/tools/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Cut</span></a>
+    <nav class="langs" aria-label="Language"><a href="/en/3d-model-to-cut-list/" hreflang="en" lang="en" aria-current="page">EN</a><a href="/de/zuschnittliste-aus-3d-modell/" hreflang="de" lang="de">DE</a><a href="/es/lista-de-corte-desde-modelo-3d/" hreflang="es" lang="es">ES</a><a href="/fr/liste-de-debit-depuis-modele-3d/" hreflang="fr" lang="fr">FR</a><a href="/pt/lista-de-corte-de-modelo-3d/" hreflang="pt" lang="pt">PT</a><a href="/ru/raskroy-iz-3d-modeli/" hreflang="ru" lang="ru">RU</a><a href="/tr/3d-cizimden-kesim-listesi/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>3D Model to Cut List</h1>
+  <p class="lead">Open the STL or OBJ file of your furniture. Every board is measured and counted, grouped by thickness, and one tap turns it into a cutting plan. Free, no sign-up.</p>
+
+  <section class="card" aria-labelledby="file-h">
+    <div class="card-title"><h2 id="file-h">Your 3D file</h2></div>
+    <label class="drop" id="drop"><input type="file" id="file" accept=".stl,.obj" multiple><b>Choose an STL or OBJ file</b><span>or drop it here. The file stays on your device.</span></label>
+    <div class="row-actions"><button type="button" class="btn ghost" id="sample">Try a sample cabinet</button></div>
+    <p class="status" id="status" aria-live="polite"></p>
+    <div class="warn" id="warn" role="alert" hidden></div>
+    <noscript><p class="warn">This calculator needs JavaScript.</p></noscript>
+  </section>
+
+  <section class="card" id="result" aria-labelledby="res-h" hidden>
+    <div class="card-title">
+      <h2 id="res-h">Parts found</h2>
+      <div class="seg" id="units" role="group" aria-label="Unit"><button type="button" data-unit="mm">mm</button><button type="button" data-unit="cm">cm</button><button type="button" data-unit="in">in</button></div>
+    </div>
+    <canvas id="view" tabindex="0" role="img" aria-label="3D picture of the model"></canvas>
+    <p class="hint">Drag sideways to turn it. Untick what you do not cut, such as handles and legs.</p>
+    <label class="f file-unit"><span>Unit used in the drawing</span><select id="file-unit"><option>mm</option><option>cm</option><option>m</option><option>in</option><option>ft</option></select></label>
+    <div id="groups"></div>
+    <div class="share"><button type="button" class="btn ghost" id="copy">Copy the table</button><button type="button" class="btn ghost" id="csv">Download CSV</button><small id="copy-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Take the plan to the saw</h2><p>0X Cut, a free app for Android</p></div>
+    </div>
+    <ul><li>Every cut in workshop order, with the strip width to set on your saw</li><li>PDF on A4 or Letter, pictures for WhatsApp, Excel and part labels</li><li>Several materials in one job, edge banding, triangles and circles</li><li>Saves your jobs and works offline</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dmodel_en">Get it on Google Play</a>
+    <p class="fine">Free, no account, no ads. Optional Pro adds offcut inventory, quotes with your logo, QR labels and the cabinet module.</p>
+  </section>
+
+  <article>
+<h2>How it works</h2>
+    <ol><li><b>Export your model as STL or OBJ.</b> Draw each board as its own body, group or component. Boards may touch each other.</li><li><b>Open the file here.</b> Length, width and thickness are measured for every board, also when it stands at an angle. Equal boards are counted together.</li><li><b>Check the unit.</b> STL and OBJ files do not say which unit they use, so it is worked out from the board thicknesses. If the sizes look wrong, change it.</li><li><b>Make the cutting plan.</b> Each thickness opens in the <a href="/en/cut-list-optimizer/">Cut List Optimizer</a> with its parts filled in. Set your sheet size and saw kerf there.</li></ol>
+    <h2>Exporting from your program</h2>
+    <ul><li><b>SketchUp Free (web):</b> Menu › Download › STL.</li><li><b>Fusion:</b> Right-click the component in the browser › Save As Mesh › STL. You can choose one file for everything or one file per body; both work here.</li><li><b>FreeCAD:</b> Select the bodies › File › Export › STL or OBJ.</li><li><b>Blender:</b> File › Export › STL or OBJ. OBJ keeps the names of your parts.</li></ul>
+    <h2>Questions</h2>
+    <dl><dt>Why did several boards come out as one part?</dt><dd>They were joined into one solid in the drawing, for example with a union. Keep the boards separate and export again.</dd><dt>What about curved parts?</dt><dd>The page gives the size of the smallest rectangle around the part and marks it, so you know how much sheet it needs.</dd><dt>Are joints included in the size?</dt><dd>Yes, if they are drawn. A tenon or tongue counts toward the length because it has to be cut from the board.</dd><dt>Are drawer slides, screws and handles listed?</dt><dd>Small parts that are not flat boards start unticked. Tick or untick any row.</dd><dt>Can I open an SKP, STEP or F3D file?</dt><dd>No, only STL and OBJ. Every program above can export one of them.</dd></dl>
+  </article>
+
+  <nav class="related" aria-labelledby="rel-h"><h2 id="rel-h">Free calculators</h2><ul><li><a href="/en/cut-list-optimizer/">Cut list optimizer (sheets)</a></li><li><a href="/en/linear-cut-optimizer/">Linear cut optimizer (bars, pipes, profiles)</a></li><li><a href="/en/laser-cutting-cost-calculator/">Laser Cutting Cost Calculator</a></li><li><a href="/en/feeds-and-speeds-calculator/">Feeds and speeds calculator</a></li><li><a href="/en/board-foot-calculator/">Wood volume calculator</a></li></ul></nav>
+
+  <footer>No cookies, no tracking. The file is read in your browser and is not sent anywhere.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"decimalComma":false,"cutPath":"/en/cut-list-optimizer/","strings":{"reading":"Reading the file…","found":"{file}: {n} parts","files":"{n} files","sampleLabel":"Sample cabinet","thick":"{t} {u} thick","plan":"Make the cutting plan","part":"Part {n}","thickness":"Thickness","shaped":"Curved or cut out: size of the rectangle around it","copied":"Copied","big":"This file is too big. The limit is 48 MB and 300,000 triangles.","bad":"This file could not be read. Export the model again as STL or OBJ.","empty":"No solid parts were found in this file.","wrongType":"Only STL and OBJ files can be opened.","sampleNames":["Side","Bottom","Shelf","Rail","Back","Door"],"name":"Name","length":"Length","width":"Width","qty":"Qty"}}</script>
+<script src="/assets/calc/model.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>

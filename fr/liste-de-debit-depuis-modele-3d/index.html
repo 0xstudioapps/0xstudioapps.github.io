@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Liste de débit depuis un modèle 3D – gratuit avec STL et OBJ | 0X Cut</title>
+<meta name="description" content="Transformez gratuitement un modèle 3D en liste de débit. Ouvrez un fichier STL ou OBJ de SketchUp, Fusion, FreeCAD ou Blender : chaque panneau est mesuré, classé par épaisseur et prêt pour le plan de découpe. Le fichier reste sur votre appareil.">
+<link rel="canonical" href="https://0xstudioapps.github.io/fr/liste-de-debit-depuis-modele-3d/">
+<link rel="alternate" hreflang="en" href="https://0xstudioapps.github.io/en/3d-model-to-cut-list/">
+<link rel="alternate" hreflang="de" href="https://0xstudioapps.github.io/de/zuschnittliste-aus-3d-modell/">
+<link rel="alternate" hreflang="es" href="https://0xstudioapps.github.io/es/lista-de-corte-desde-modelo-3d/">
+<link rel="alternate" hreflang="fr" href="https://0xstudioapps.github.io/fr/liste-de-debit-depuis-modele-3d/">
+<link rel="alternate" hreflang="pt" href="https://0xstudioapps.github.io/pt/lista-de-corte-de-modelo-3d/">
+<link rel="alternate" hreflang="ru" href="https://0xstudioapps.github.io/ru/raskroy-iz-3d-modeli/">
+<link rel="alternate" hreflang="tr" href="https://0xstudioapps.github.io/tr/3d-cizimden-kesim-listesi/">
+<link rel="alternate" hreflang="x-default" href="https://0xstudioapps.github.io/en/3d-model-to-cut-list/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="0X Studio">
+<meta property="og:title" content="Liste de débit depuis un modèle 3D">
+<meta property="og:description" content="Transformez gratuitement un modèle 3D en liste de débit. Ouvrez un fichier STL ou OBJ de SketchUp, Fusion, FreeCAD ou Blender : chaque panneau est mesuré, classé par épaisseur et prêt pour le plan de découpe. Le fichier reste sur votre appareil.">
+<meta property="og:url" content="https://0xstudioapps.github.io/fr/liste-de-debit-depuis-modele-3d/">
+<meta property="og:image" content="https://0xstudioapps.github.io/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f4f5f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111317" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/cutplan.png">
+<link rel="stylesheet" href="/assets/calc/calc.css">
+<style>
+.drop { display: grid; gap: 4px; place-items: center; text-align: center; border: 2px dashed var(--line); border-radius: 12px; padding: 26px 16px; cursor: pointer; }
+.drop.over, .drop:hover, .drop:focus-within { border-color: var(--accent); }
+.drop input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.drop b { color: var(--accent); font-size: 17px; }
+.drop span { color: var(--muted); font-size: 14px; }
+#view { display: block; width: 100%; height: 320px; touch-action: pan-y; cursor: grab; border-radius: 10px; background: var(--bg); }
+.file-unit { max-width: 220px; margin-top: 10px; }
+.file-unit select { font: inherit; font-size: 16px; color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 8px 9px; }
+.thick { margin-top: 18px; }
+.thick-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.thick-head h3 { margin: 0; }
+.thick-head .btn[hidden] { display: none; }
+.parts { width: 100%; border-collapse: collapse; margin-top: 6px; font-variant-numeric: tabular-nums; }
+.parts th { font-size: 12px; font-weight: 600; color: var(--muted); text-align: start; padding: 4px 6px; }
+.parts td { border-top: 1px solid var(--line-soft); padding: 5px 6px; vertical-align: middle; }
+.parts td:first-child { white-space: nowrap; width: 48px; }
+.parts td.n, .parts th:nth-child(n+3) { text-align: end; white-space: nowrap; }
+.parts .dot { display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-inline-start: 6px; }
+.parts input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--accent); vertical-align: middle; }
+.parts input[type="text"] { padding: 5px 7px; font-size: 15px; }
+.parts small { display: block; color: var(--faint); font-size: 12px; margin-top: 2px; }
+.parts tr.off td { opacity: .45; }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Liste de débit depuis un modèle 3D", "url": "https://0xstudioapps.github.io/fr/liste-de-debit-depuis-modele-3d/", "description": "Transformez gratuitement un modèle 3D en liste de débit. Ouvrez un fichier STL ou OBJ de SketchUp, Fusion, FreeCAD ou Blender : chaque panneau est mesuré, classé par épaisseur et prêt pour le plan de découpe. Le fichier reste sur votre appareil.", "inLanguage": "fr", "applicationCategory": "DesignApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "0X Studio", "url": "https://0xstudioapps.github.io/"}}</script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <a class="brand" href="/tools/"><img src="/logo.svg" alt="0X Studio" width="39" height="26"><span>0X Cut</span></a>
+    <nav class="langs" aria-label="Langue"><a href="/en/3d-model-to-cut-list/" hreflang="en" lang="en">EN</a><a href="/de/zuschnittliste-aus-3d-modell/" hreflang="de" lang="de">DE</a><a href="/es/lista-de-corte-desde-modelo-3d/" hreflang="es" lang="es">ES</a><a href="/fr/liste-de-debit-depuis-modele-3d/" hreflang="fr" lang="fr" aria-current="page">FR</a><a href="/pt/lista-de-corte-de-modelo-3d/" hreflang="pt" lang="pt">PT</a><a href="/ru/raskroy-iz-3d-modeli/" hreflang="ru" lang="ru">RU</a><a href="/tr/3d-cizimden-kesim-listesi/" hreflang="tr" lang="tr">TR</a></nav>
+  </header>
+
+  <h1>Liste de débit depuis un modèle 3D</h1>
+  <p class="lead">Ouvrez le fichier STL ou OBJ de votre meuble. Chaque panneau est mesuré, compté et classé par épaisseur ; un geste suffit pour obtenir le plan de découpe. Gratuit, sans inscription.</p>
+
+  <section class="card" aria-labelledby="file-h">
+    <div class="card-title"><h2 id="file-h">Votre fichier 3D</h2></div>
+    <label class="drop" id="drop"><input type="file" id="file" accept=".stl,.obj" multiple><b>Choisir un fichier STL ou OBJ</b><span>ou déposez-le ici. Le fichier reste sur votre appareil.</span></label>
+    <div class="row-actions"><button type="button" class="btn ghost" id="sample">Essayer un meuble d’exemple</button></div>
+    <p class="status" id="status" aria-live="polite"></p>
+    <div class="warn" id="warn" role="alert" hidden></div>
+    <noscript><p class="warn">Ce calculateur a besoin de JavaScript.</p></noscript>
+  </section>
+
+  <section class="card" id="result" aria-labelledby="res-h" hidden>
+    <div class="card-title">
+      <h2 id="res-h">Pièces trouvées</h2>
+      <div class="seg" id="units" role="group" aria-label="Unité"><button type="button" data-unit="mm">mm</button><button type="button" data-unit="cm">cm</button><button type="button" data-unit="in">in</button></div>
+    </div>
+    <canvas id="view" tabindex="0" role="img" aria-label="Image 3D du modèle"></canvas>
+    <p class="hint">Faites glisser de côté pour tourner. Décochez ce que vous ne coupez pas, comme les poignées et les pieds.</p>
+    <label class="f file-unit"><span>Unité du dessin</span><select id="file-unit"><option>mm</option><option>cm</option><option>m</option><option>in</option><option>ft</option></select></label>
+    <div id="groups"></div>
+    <div class="share"><button type="button" class="btn ghost" id="copy">Copier le tableau</button><button type="button" class="btn ghost" id="csv">Télécharger le CSV</button><small id="copy-msg" aria-live="polite"></small></div>
+  </section>
+
+  <section class="card cta" aria-labelledby="cta-h">
+    <div class="cta-head">
+      <img src="/cutplan.png" alt="" width="52" height="52">
+      <div><h2 id="cta-h">Emportez le plan à la scie</h2><p>0X Cut, appli gratuite pour Android</p></div>
+    </div>
+    <ul><li>Chaque coupe dans l&#x27;ordre de l&#x27;atelier, avec la largeur de bande pour votre scie</li><li>PDF A4 ou Letter, images pour WhatsApp, Excel et étiquettes de pièces</li><li>Plusieurs matériaux dans un travail, chants, triangles et cercles</li><li>Enregistre vos travaux et fonctionne hors ligne</li></ul>
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan&amp;referrer=utm_source%3Dweb%26utm_medium%3Dcalculator%26utm_campaign%3Dmodel_fr">Télécharger sur Google Play</a>
+    <p class="fine">Gratuit, sans compte et sans publicité. Pro en option : stock de chutes, devis avec votre logo, étiquettes QR et module meubles.</p>
+  </section>
+
+  <article>
+<h2>Comment ça marche</h2>
+    <ol><li><b>Exportez le modèle en STL ou OBJ.</b> Dessinez chaque panneau comme un corps, un groupe ou un composant séparé. Les panneaux peuvent se toucher.</li><li><b>Ouvrez le fichier ici.</b> La longueur, la largeur et l’épaisseur de chaque panneau sont mesurées, même s’il est incliné. Les panneaux identiques sont comptés ensemble.</li><li><b>Vérifiez l’unité.</b> Les fichiers STL et OBJ n’indiquent pas l’unité ; elle est déduite des épaisseurs. Si les dimensions semblent fausses, changez-la.</li><li><b>Faites le plan de découpe.</b> Chaque épaisseur s’ouvre dans l’outil <a href="/fr/optimisation-decoupe-panneaux/">Optimisation de découpe de panneaux</a> avec ses pièces déjà saisies. Indiquez-y le format du panneau et le trait de scie.</li></ol>
+    <h2>Exporter depuis votre logiciel</h2>
+    <ul><li><b>SketchUp Free (web):</b> Menu › Download › STL.</li><li><b>Fusion:</b> Clic droit sur le composant dans le navigateur › Save As Mesh › STL. Un seul fichier ou un par corps : les deux fonctionnent ici.</li><li><b>FreeCAD:</b> Sélectionnez les corps › Fichier › Exporter › STL ou OBJ.</li><li><b>Blender:</b> File › Export › STL ou OBJ. OBJ garde le nom des pièces.</li></ul>
+    <h2>Questions</h2>
+    <dl><dt>Pourquoi plusieurs panneaux forment-ils une seule pièce ?</dt><dd>Ils ont été réunis en un seul solide dans le dessin. Gardez-les séparés et exportez de nouveau.</dd><dt>Et les pièces courbes ?</dt><dd>La page donne les dimensions du plus petit rectangle qui entoure la pièce et la signale. Vous savez ainsi quelle surface de panneau prévoir.</dd><dt>Les assemblages comptent-ils dans la dimension ?</dt><dd>Oui, s’ils sont dessinés. Un tenon ou une languette s’ajoute à la longueur, car il est coupé dans le panneau.</dd><dt>Les coulisses, vis et poignées sont-elles listées ?</dt><dd>Les petites pièces qui ne sont pas des panneaux plats sont décochées au départ. Vous pouvez cocher ou décocher chaque ligne.</dd><dt>Puis-je ouvrir un fichier SKP, STEP ou F3D ?</dt><dd>Non, seulement STL et OBJ. Tous les logiciels ci-dessus peuvent exporter l’un des deux.</dd></dl>
+  </article>
+
+  <nav class="related" aria-labelledby="rel-h"><h2 id="rel-h">Calculateurs gratuits</h2><ul><li><a href="/fr/optimisation-decoupe-panneaux/">Optimiseur de découpe (panneaux)</a></li><li><a href="/fr/optimisation-coupe-barres/">Optimiseur de découpe linéaire (barres, tubes, profilés)</a></li><li><a href="/fr/calcul-cout-decoupe-laser/">Calcul du Coût de Découpe Laser</a></li><li><a href="/fr/calcul-volume-bois/">Calcul volume de bois</a></li></ul></nav>
+
+  <footer>Pas de cookies, pas de suivi. Le fichier est lu dans votre navigateur et n’est envoyé nulle part.<br><a href="/">0X Studio</a> · <a href="mailto:0xstudioapps@gmail.com">0xstudioapps@gmail.com</a></footer>
+</main>
+<script type="application/json" id="calc-config">{"decimalComma":true,"cutPath":"/fr/optimisation-decoupe-panneaux/","strings":{"reading":"Lecture du fichier…","found":"{file} : {n} pièces","files":"{n} fichiers","sampleLabel":"Meuble d’exemple","thick":"Épaisseur {t} {u}","plan":"Faire le plan de découpe","part":"Pièce {n}","thickness":"Épaisseur","shaped":"Courbe ou découpée : dimensions du rectangle qui l’entoure","copied":"Copié","big":"Le fichier est trop gros. La limite est de 48 Mo et 300 000 triangles.","bad":"Impossible de lire le fichier. Exportez de nouveau le modèle en STL ou OBJ.","empty":"Aucune pièce solide trouvée dans ce fichier.","wrongType":"Seuls les fichiers STL et OBJ peuvent être ouverts.","sampleNames":["Côté","Fond bas","Étagère","Traverse","Dos","Porte"],"name":"Nom","length":"Longueur","width":"Largeur","qty":"Qté"}}</script>
+<script src="/assets/calc/model.js" defer></script>
+<script>(function(){var a=document.querySelector('.langs [aria-current]');if(a&&a.parentNode.scrollWidth>a.parentNode.clientWidth)a.scrollIntoView({block:'nearest',inline:'center'});})();</script>
+</body>
+</html>
