@@ -34,6 +34,7 @@
     <div class="sky" id="sky0"></div>
     <img class="giant" id="giant0" src="assets/logo.svg" alt="0X Studio">
     <div class="planet2" id="planet0"></div>
+    <nav class="nav nav-open" aria-label="Site"><a href="#gallery">Apps</a><a href="tools/">Calculators</a><a href="en/plans/">Free plans</a></nav>
     <p class="open-line" id="open-line">Tools for people who <em>cut</em> things.</p>
     <p class="scroll-hint" aria-hidden="true">Scroll <span></span></p>
   </div>
@@ -43,7 +44,7 @@
   <div class="planet" aria-hidden="true"></div>
   <header class="top">
     <a class="brand" href="#"><img src="assets/logo.svg" alt="0X Studio" height="28"></a>
-    <a class="proto" href="tools/">Free calculators</a>
+    <nav class="nav" aria-label="Site"><a href="#gallery">Apps</a><a href="tools/">Calculators</a><a href="en/plans/">Free plans</a></nav>
   </header>
 
   <main class="hero">
@@ -68,7 +69,10 @@
       </dl>
       <p class="compare" id="compare" aria-live="polite"></p>
 
-      <a class="cta" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan">Get 0X Cut — free on Google Play</a>
+      <div class="cta-row">
+        <a class="cta" href="https://play.google.com/store/apps/details?id=com.zeroxstudio.cutplan">Get 0X Cut — free on Google Play</a>
+        <a class="cta ghost" href="#free">Free calculators &amp; plans</a>
+      </div>
       <p class="fine">The real 0X Cut engine, running in your browser. Nothing is uploaded.</p>
     </section>
 
@@ -166,6 +170,28 @@
   </div>
 </section>
 
+<!-- Sitenin geri kalanı: hesaplayıcılar, planlar, dükkânlar için sayfalar -->
+<section class="free" id="free" aria-label="Free calculators and plans">
+  <p class="kicker">Free, in your browser</p>
+  <h2 data-split>More than <em>three apps</em>.</h2>
+  <p class="lede">Calculators and plans that open right here. No account, nothing to install.</p>
+  <div class="f-cols">
+    <div><h3>Cut</h3><ul><li><a href="en/cut-list-optimizer/">Cut list optimizer</a></li><li><a href="en/linear-cut-optimizer/">Bars, pipes &amp; profiles</a></li><li><a href="en/3d-model-to-cut-list/">3D model to cut list</a></li><li><a href="en/window-cut-list-calculator/">Window cut list</a></li><li><a href="en/board-foot-calculator/">Board foot</a></li></ul></div>
+    <div><h3>Bend &amp; join</h3><ul><li><a href="en/bend-allowance-calculator/">Bend allowance</a></li><li><a href="en/cone-flat-pattern-calculator/">Cone flat pattern</a></li><li><a href="en/welding-calculator/">Welding</a></li><li><a href="en/metal-weight-calculator/">Metal weight</a></li></ul></div>
+    <div><h3>Machines &amp; shops</h3><ul><li><a href="en/feeds-and-speeds-calculator/">CNC feeds &amp; speeds</a></li><li><a href="en/laser-cutting-cost-calculator/">Laser cutting cost</a></li><li><a href="en/cut-list-form-for-shops/">Order form for cutting shops</a></li><li><a href="en/cut-list-software-for-windows/">0X Cut for Windows <i>in the works</i></a></li></ul></div>
+    <div><h3>Around the house</h3><ul><li><a href="en/stair-calculator/">Stairs</a></li><li><a href="en/tile-calculator/">Tiles</a></li><li><a href="en/laminate-flooring-calculator/">Laminate flooring</a></li><li><a href="en/paint-calculator/">Paint</a></li><li><a href="en/concrete-calculator/">Concrete</a></li><li><a href="en/rebar-calculator/">Rebar</a></li><li><a href="en/brick-calculator/">Bricks</a></li></ul></div>
+  </div>
+  <div class="f-head"><h3>Plans in your own size</h3><a href="en/plans/">All 44 free plans →</a></div>
+  <div class="f-plans">
+    <a href="en/plans/interlocking-grid-bookshelf/"><img src="assets/plans/grid-shelf-s.jpg" alt="" width="500" height="750" loading="lazy" decoding="async"><span>Grid bookshelf</span></a>
+    <a href="en/plans/vinyl-record-console/"><img src="assets/plans/record-console-s.jpg" alt="" width="500" height="750" loading="lazy" decoding="async"><span>Record console</span></a>
+    <a href="en/plans/steel-firewood-rack/"><img src="assets/plans/log-rack-s.jpg" alt="" width="500" height="750" loading="lazy" decoding="async"><span>Firewood rack</span></a>
+    <a href="en/plans/raised-garden-bed/"><img src="assets/plans/raised-bed-s.jpg" alt="" width="500" height="750" loading="lazy" decoding="async"><span>Raised garden bed</span></a>
+    <a href="en/plans/plywood-workbench/"><img src="assets/plans/workbench-s.jpg" alt="" width="500" height="750" loading="lazy" decoding="async"><span>Workbench</span></a>
+    <a href="en/plans/wooden-lantern/"><img src="assets/plans/lantern-s.jpg" alt="" width="500" height="750" loading="lazy" decoding="async"><span>Wooden lantern</span></a>
+  </div>
+</section>
+
 <section class="numbers" aria-label="Numbers">
   <div class="n"><b data-count="178">0</b><span>countries on Google Play</span></div>
   <div class="n"><b data-count="2000" data-plus>0</b><span>installs so far</span></div>
@@ -196,7 +222,7 @@
 </section>
 
 <footer class="foot">
-  <div>© 2026 0X Studio · <a href="tools/">Free calculators</a></div>
+  <div>© 2026 0X Studio · <a href="tools/">Free calculators</a> · <a href="en/plans/">Free plans</a></div>
   <div class="foot-legal">
     <span>0X Cut: <a href="cutplan/">Privacy</a> · <a href="cutplan/terms/">Terms</a></span>
     <span>0X Form: <a href="layplan/">Privacy</a> · <a href="layplan/terms/">Terms</a></span>

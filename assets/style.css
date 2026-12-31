@@ -344,3 +344,33 @@ a.proto { text-decoration: none; transition: color .2s, border-color .2s; } a.pr
   .dv-copy .mstats { margin-top: 16px; }
   .dv-go { margin-top: 20px; }
 }
+
+/* Üst menü, ikinci düğme ve sitenin geri kalanı */
+.nav { display: flex; gap: clamp(16px, 2.4vw, 34px); }
+.nav a { font: 15px/1 var(--cond); letter-spacing: .1em; text-transform: uppercase; color: var(--ink); text-decoration: none; padding: 10px 0; border-bottom: 1px solid var(--faint); transition: color .2s, border-color .2s; }
+.nav a:hover { color: var(--accent); border-color: var(--accent); }
+.cta-row { display: flex; flex-wrap: wrap; gap: 12px; }
+.cta.ghost { background: transparent; color: var(--ink); box-shadow: inset 0 0 0 1px #5a5c62; }
+.cta.ghost::after { display: none; }
+.cta.ghost:hover { color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.free { position: relative; z-index: 1; padding: 16vh clamp(20px, 5vw, 80px) 14vh; border-top: 1px solid #16181c; }
+.free h2 { font-size: clamp(40px, 6vw, 92px); }
+.free .lede { margin: 18px 0 0; max-width: 46ch; color: var(--dim); font-size: 17px; line-height: 1.5; }
+.free h3 { font-size: clamp(22px, 2vw, 28px); }
+.f-cols { display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px clamp(20px, 3vw, 48px); margin: 56px 0 84px; }
+.f-cols h3 { padding-bottom: 14px; border-bottom: 2px solid var(--accent); }
+.f-cols ul { margin: 0; padding: 0; list-style: none; }
+.f-cols li a { display: block; padding: 12px 0; border-bottom: 1px solid #1b1d21; color: var(--ink); font-size: 16px; line-height: 1.3; text-decoration: none; transition: color .2s, padding-left .2s; }
+.f-cols li a:hover { color: var(--accent); padding-left: 8px; }
+.f-cols i { font-style: normal; color: var(--dim); font-size: 13px; }
+.f-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 10px 30px; margin-bottom: 22px; }
+.f-head a { color: var(--accent); font-size: 17px; text-decoration: none; }
+.f-head a:hover { text-decoration: underline; }
+.f-plans { display: grid; grid-template-columns: repeat(6, 1fr); gap: 14px; }
+.f-plans a { color: var(--ink); text-decoration: none; font-size: 15px; }
+.f-plans img { display: block; width: 100%; height: auto; aspect-ratio: 2 / 3; object-fit: cover; border-radius: 10px; margin-bottom: 10px; transition: transform .3s; }
+.f-plans a:hover { color: var(--accent); } .f-plans a:hover img { transform: translateY(-4px); }
+.free a:focus-visible, .nav a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+@media (max-width: 900px) { .f-cols { grid-template-columns: repeat(2, 1fr); } .f-plans { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 600px) { .nav a { font-size: 13px; letter-spacing: .06em; } .f-cols { gap: 34px 20px; margin: 40px 0 60px; } .f-plans { gap: 18px 10px; grid-template-columns: repeat(2, 1fr); } }
+.nav-open { position: absolute; z-index: 5; top: 22px; right: clamp(20px, 4vw, 56px); }
