@@ -1,6 +1,6 @@
 // Sinematik bölümler: açılış perdesi, kaydırma motoru, "0" maskesi, yazı bandı,
 // malzeme şeridi (gerçek motor planları), kavisli galeri, sayılar, final.
-import { planPanels, planBars, planTiles } from './engine.js';
+import { planPanels, planBars } from './engine.js';
 
 const NS = 'http://www.w3.org/2000/svg';
 const root = document.documentElement;
@@ -249,35 +249,59 @@ function barsPanel() {
   });
 }
 
-function tilePanel() {
-  const r = planTiles({ width: 3600, height: 2700, tileL: 600, tileW: 300, joint: 3, pattern: 'half', start: 'center', perBox: 8, breakage: 5, kerf: 2 });
-  const svg = el('svg', { viewBox: '-30 -30 3660 2760', role: 'img', 'aria-label': 'Tile layout' });
-  hatch(svg, 'mt', 50);
-  el('rect', { width: 3600, height: 2700, fill: 'url(#mt)', stroke: '#34363b', 'stroke-width': 6 }, svg);
-  const ox = r.originX, oy = r.originY;
-  let dmax = 1;
-  const tiles = r.tiles.map((t, i) => {
-    const g = el('g', { opacity: 0 }, svg);
-    for (const p of t.pieces) {
-      el('rect', { x: p.x, y: p.y, width: p.w, height: p.h, fill: t.full ? TONES[(i * 7) % 4] : '#2a2018', stroke: t.full ? '#07080b' : '#e8772e', 'stroke-width': t.full ? 10 : 8 }, g);
-    }
-    const c = t.tile;
-    const d = Math.hypot(c.x + c.w / 2 - ox, c.y + c.h / 2 - oy);
-    dmax = Math.max(dmax, d);
-    g.style.transformBox = 'fill-box';
-    g.style.transformOrigin = 'center';
-    return { g, d };
-  });
-  $('art-tile').append(svg);
-  const st = stat($('m-tile'), [['Tiles to buy', r.tilesToBuy, (v) => String(Math.round(v))], ['Cut tiles', r.cutTiles, (v) => String(Math.round(v))], ['Boxes', r.boxes, (v) => String(Math.round(v))]]);
-  mats.push((t) => {
-    tiles.forEach((q) => {
-      const a = clamp((t - (q.d / dmax) * 0.7) / 0.25);
-      q.g.setAttribute('opacity', a.toFixed(3));
-      q.g.style.transform = `scale(${(0.7 + 0.3 * ease(a)).toFixed(3)})`;
-    });
-    showStats(st, t);
-  });
+const int = (v) => String(Math.round(v));
+// 0X Form: U profil bükümü, uygulamanın Bend.kt formülüyle (çelik 2 mm, R2, K 0,44, 50/30/50, 1 m, V16). 1 mm = 40 birim.
+function formArt(id, ac) {
+  const T = 2, R = 2, K = 0.44, S = 40, a = Math.PI / 2;
+  const ba = a * (R + K * T), bd = 2 * Math.tan(a / 2) * (R + T) - ba, flat = 130 - 2 * bd;
+  const forceKn = 1.42 * 450 * T * T * 1 / 16;
+  const svg = el('svg', { viewBox: '-2700 -2500 5400 3600', role: 'img', 'aria-label': 'Sheet metal bending' });
+  hatch(svg, id, 60);
+  el('rect', { x: -2700, y: 90, width: 5400, height: 520, fill: `url(#${id})`, stroke: '#34363b', 'stroke-width': 8 }, svg);
+  const half = flat * S / 2, web = (30 - T) * S / 2;
+  const ghost = el('rect', { x: -half, y: -T * S / 2, width: 2 * half, height: T * S, fill: 'none', stroke: 'rgba(242,239,233,.5)', 'stroke-width': 10, 'stroke-dasharray': '60 40', opacity: 0 }, svg);
+  const fdim = el('g', { opacity: 0 }, svg);
+  el('path', { d: `M${-half} 760 H${half} M${-half} 700 V820 M${half} 700 V820`, stroke: 'rgba(242,239,233,.7)', 'stroke-width': 10, fill: 'none' }, fdim);
+  text(fdim, 0, 930, 190, `FLAT ${Math.round(flat)} mm`, { fill: '#f2efe9', 'font-weight': 600 });
+  const clip = el('clipPath', { id: id + 'c' }, el('defs', {}, svg));
+  const cr = el('rect', { x: 0, y: -2500, width: 0, height: 3000 }, clip);
+  const g = el('g', { 'clip-path': `url(#${id}c)` }, svg);
+  const part = el('path', { fill: 'none', stroke: '#D8CCB8', 'stroke-width': T * S, 'stroke-linejoin': 'round' }, g);
+  const glow = [-web, web].map((x) => el('circle', { cx: x, cy: 0, r: 150, fill: ac, opacity: 0 }, svg));
+  const dims = el('g', { opacity: 0 }, svg);
+  const top = -(50 - T / 2) * S;
+  el('path', { d: `M-1000 40 V${top} M1000 40 V${top} M-600 -420 H600`, stroke: ac, 'stroke-width': 12, fill: 'none' }, dims);
+  text(dims, -1250, top / 2, 230, '50', { fill: ac, 'font-weight': 600 });
+  text(dims, 1250, top / 2, 230, '50', { fill: ac, 'font-weight': 600 });
+  text(dims, 0, -640, 230, '30', { fill: ac, 'font-weight': 600 });
+  const press = el('g', { opacity: 0 }, svg);
+  el('path', { d: 'M0 -2420 V-900 M-170 -1110 L0 -880 L170 -1110', stroke: '#f2efe9', 'stroke-width': 40, fill: 'none', 'stroke-linejoin': 'round' }, press);
+  text(press, 560, -2260, 170, `${(forceKn / 9.80665).toFixed(1)} t/m`, { fill: '#f2efe9', 'font-weight': 600 });
+  const L0 = half - web, L1 = (50 - T / 2) * S;
+  return {
+    svg,
+    stats: [['Flat length', flat, (v) => v.toFixed(1) + ' mm'], ['Press force', forceKn / 9.80665, (v) => v.toFixed(1) + ' t/m'], ['Bends', 2, int]],
+    caps: ['U channel · 2 mm steel', `${Math.round(flat)} mm flat length · 2 bends`, `${(forceKn / 9.80665).toFixed(1)} t press brake force · V16`],
+    draw(t) {
+      const h = 2700 * ease(clamp(t / 0.1));
+      cr.setAttribute('x', -h); cr.setAttribute('width', 2 * h);
+      const u = [clamp((t - 0.12) / 0.14), clamp((t - 0.27) / 0.14)];
+      const th = u.map((k) => smooth(k) * Math.PI / 2), L = th.map((q) => mix(L0, L1, q / (Math.PI / 2)));
+      part.setAttribute('d', `M${(-web - L[0] * Math.cos(th[0])).toFixed(1)} ${(-L[0] * Math.sin(th[0])).toFixed(1)} L${-web} 0 L${web} 0 L${(web + L[1] * Math.cos(th[1])).toFixed(1)} ${(-L[1] * Math.sin(th[1])).toFixed(1)}`);
+      glow.forEach((c, i) => c.setAttribute('opacity', (0.55 * Math.sin(Math.PI * u[i])).toFixed(3)));
+      const gh = clamp((t - 0.12) / 0.05);
+      ghost.setAttribute('opacity', (0.8 * gh).toFixed(3)); fdim.setAttribute('opacity', gh.toFixed(3));
+      dims.setAttribute('opacity', clamp((t - 0.47) / 0.15).toFixed(3));
+      press.setAttribute('opacity', clamp((t - 0.82) / 0.12).toFixed(3));
+    },
+  };
+}
+
+function bendPanel() {
+  const a = formArt('mt', '#2dd4bf');
+  $('art-bend').append(a.svg);
+  const st = stat($('m-bend'), a.stats);
+  mats.push((t) => { a.draw(t); showStats(st, t); });
 }
 
 function cncPanel(s) {
@@ -358,9 +382,9 @@ function matFrame(p, u) {
 
 // ───────── Kavisli galeri (gerçek ekran görüntüleri)
 const CARDS = [
-  ['cut-1.webp', '0X Cut', 'live on Google Play'], ['tile-1.webp', '0X Tile', 'coming soon'], ['frame-1.webp', '0X Frame', 'coming soon'], ['cutplan.png', '0X Cut', 'phone & Windows', 1],
-  ['cut-2.webp', '0X Cut', 'live on Google Play'], ['tile-2.webp', '0X Tile', 'coming soon'], ['frame-2.webp', '0X Frame', 'coming soon'], ['layplan.png', '0X Tile', 'tile layout', 1],
-  ['cut-3.webp', '0X Cut', 'live on Google Play'], ['tile-3.webp', '0X Tile', 'coming soon'], ['frame-3.webp', '0X Frame', 'coming soon'], ['frame.png', '0X Frame', 'doors & windows', 1],
+  ['cut-1.webp', '0X Cut', 'live on Google Play'], ['form-1.webp', '0X Form', 'live on Google Play'], ['join-1.webp', '0X Join', 'live on Google Play'], ['cutplan.png', '0X Cut', 'cutting plans', 1],
+  ['cut-2.webp', '0X Cut', 'live on Google Play'], ['form-2.webp', '0X Form', 'live on Google Play'], ['join-2.webp', '0X Join', 'live on Google Play'], ['form.png', '0X Form', 'sheet metal bending', 1],
+  ['cut-3.webp', '0X Cut', 'live on Google Play'], ['form-3.webp', '0X Form', 'live on Google Play'], ['join-3.webp', '0X Join', 'live on Google Play'], ['join.png', '0X Join', 'welds & windows', 1],
 ];
 const cards = CARDS.map(([img, name, tag, icon]) => {
   const c = document.createElement('figure');
@@ -423,7 +447,7 @@ function openingFrame(p) {
 }
 
 // ───────── Kurulum
-for (const build of [zoomScene, () => { const s = woodPanel(); barsPanel(); tilePanel(); cncPanel(s); }]) {
+for (const build of [zoomScene, () => { const s = woodPanel(); barsPanel(); bendPanel(); cncPanel(s); }]) {
   try { build(); } catch (e) { console.error('[0x] scene build failed', e); }
 }
 layoutGallery();
